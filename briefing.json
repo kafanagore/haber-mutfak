@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-11-29T04:00:04.130Z",
+  "generatedAt": "2026-11-29T10:00:03.906Z",
   "categories": {
     "gundem": {
-      "text": "Kışlıkları çıkartın, İstanbul'da hava buz kesecek. Tüm ilçelere sarı kodlu uyarı yapıldı. Selçuk Bayraktar, Baykar'ın teknoloji geliştirme hızını anlattı. Denizlerde fırtına alarmı. Marmara ve Ege'de bazı feribot seferleri iptal edildi. Karadeniz'de nadir görülüyor. Balıkçılar yakalayıp denize bıraktı. Uşak'ta otomobil duvara çarptı. 3 kişi hayatını kaybetti, 2 kişi yaralandı. 13 yaşındaki kıza cinsel istismar iddiası. 6 çocuktan 4'ü tutuklandı. Ankara’da iki boz ayının vurulmasıyla ilgili soruşturma başlatıldı.",
+      "text": "Rize’nin Çayeli ilçesinde çay bahçesine yabancı menşeli İHA düştü. Çatalca'da dere taştı, araçlar su altında kaldı. Ömer Çelik’ten Filistin mesajı: Bu mücadeleden vazgeçmeyeceğiz. Dört çocuğunun annesini okul önünde katletti. \"Yaşananları torunlarımıza anlatmakta zorlanıyoruz\". Durakta bekleyen kadına koşarak saldırdı: O anlar kamerada. Sabah yürüyüşünde fark edildi: Sahilde ölü yavru yunus bulundu. TBMM'de yeni haftada gündem yoğun. 2,2 milyon kişinin GSS borcu silinecek.",
       "items": [
         {
-          "title": "Kışlıkları çıkartın, İstanbul'da hava buz kesecek. Tüm ilçelere sarı kodlu uyarı yapıldı",
-          "summary": "Türkiye'de önümüzdeki hafta soğuk hava dalgası etkili oluyor. İstanbul'da bugün şiddetlenen rüzgar, çarşamba gününe kadar hissedilen sıcaklıkları düşerecek. Yurt genelinde önümüzdeki hafta hava koşulları bir hayli zorlayacak. Türkiye genelinde sıcaklıklar düşecek, şiddetli poyraz ve bazı bölgelerde kar yağışı etkili olacak. İstanbul'da bugün şiddetini artıran rüzgar, özellikle çarşamba gününe kadar 70 kilometreye kadar çıkacak.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-kisliklari-cikartin-istanbulda-hava-buz-kesecek-tum-ilcelere-sari-kodlu-uyari-yapildi-1753058"
+          "title": "Rize’nin Çayeli ilçesinde çay bahçesine yabancı menşeli İHA düştü",
+          "summary": "Rize’nin Çayeli ilçesine bağlı Köprübaşı köyündeki çay bahçesine gece saatlerinde yabancı menşeli olduğu belirtilen insansız hava aracı düştü. Yakındaki 4 evin camlarının kırıldığı olayda can kaybı yaşanmazken, jandarma ekipleri tarafından toplanan parçalar incelenmek üzere götürüldü.",
+          "source": "https://www.hurriyet.com.tr/gundem/rizenin-cayeli-ilcesinde-cay-bahcesine-yabanci-menseli-iha-dustu-43395084"
         },
         {
-          "title": "Selçuk Bayraktar, Baykar'ın teknoloji geliştirme hızını anlattı",
-          "summary": "Baykar Yönetim Kurulu Başkanı Selçuk Bayraktar, şirketin bütün gücünü hızlı inovasyondan aldığını vurgulayarak, \"ASELSAN, ROKETSAN, TÜBİTAK ile çok yakın bağ içinde bir günde belki 20 farklı test yapıyoruz 20 farklı hava aracıyla. Bütün Avrupa'nın bir yılda yaptığı yeniliği ve testi bir günde yapıyoruz Baykar'da. Her gün yeni bir mühimmat, yeni bir elektronik harp sistemi, yeni bir yazılım, yeni bir özellik deneyebiliyoruz.\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/selcuk-bayraktar-baykarin-teknoloji-gelistirme-hizini-anlatti-43394779"
+          "title": "Çatalca'da dere taştı, araçlar su altında kaldı",
+          "summary": "Çatalca'da etkili olan sağanak nedeniyle bölgede bulunan dere taştı. Deredeki taşkın sonrası Karatepe Çıkmazı sokağı su altında kaldı. İstanbul'da etkili olan sağanak Çatalca Karamandere’de su baskınına neden oldu. Karatepe Çıkmazı Sokak’ta etkili olan sağanak nedeniyle dere yatağı taştı. Dereden taşan sular sokağı kaplarken, araçların su altında kalmasına yol açtı. Bölge sakinleri, Karatepe Çıkmazı'nda daha önce de yaşanan taşkın ve su baskınlarının tekrarlanmaması için kalıcı önlem alınmasını istedi.",
+          "source": "https://www.ntv.com.tr/turkiye/video-catalcada-dere-tasti-araclar-su-altinda-kaldi-1753134"
         },
         {
-          "title": "Denizlerde fırtına alarmı. Marmara ve Ege'de bazı feribot seferleri iptal edildi",
-          "summary": "Marmara ve Ege'de beklenen olumsuz hava koşulları nedeniyle bazı feribot seferleri iptal edildi. İDO'nun internet sitesinden yapılan duyurulara göre bugün yapılacak bazı seferler olumsuz hava koşulları nedeniyle iptal edildi. Kabataş-Kadıköy-Yenikapı-Armutlu-Bursa 11:15 seferi, Bursa-Armutlu-Armutlu Tatil Köyü-Yenikapı-Kadıköy 11:30 seferi, Bandırma-Yenikapı-Kadıköy 15:30 seferinin iptal edildiği duyuruldu.",
-          "source": "https://www.ntv.com.tr/turkiye/denizlerde-firtina-alarmi-marmara-ve-egede-bazi-feribot-seferleri-iptal-edildi-1753032"
+          "title": "Ömer Çelik’ten Filistin mesajı: Bu mücadeleden vazgeçmeyeceğiz",
+          "summary": "29 Kasım Filistin Halkıyla Uluslararası Dayanışma Günü’nde açıklama yapan AK Parti Sözcüsü Ömer Çelik, Filistinlilerin yanında olduklarını vurgulayarak, özgür Filistin hedefi gerçekleşene kadar haklı davayı savunmaya devam edeceklerini söyledi.",
+          "source": "https://www.hurriyet.com.tr/gundem/omer-celikten-filistin-mesaji-bu-mucadeleden-vazgecmeyecegiz-43395066"
         },
         {
-          "title": "Karadeniz'de nadir görülüyor. Balıkçılar yakalayıp denize bıraktı",
-          "summary": "Zonguldak'ta zıpkınla balık avlamak için denize açılan iki dalgıç, Karadeniz'de nadir görülen mavi yengeci kayıt altına aldı. Sabah saatlerinde Kozlu Limanı'ndan denize açılan Batur Hamarat (52) ve Şendoğan Arık (51), dalış yaptıkları sırada mavi yengeci fark etti. Yengeci su yüzeyine çıkaran Hamarat ve Arık, bir süre görüntüsünü kaydettikten sonra hayvanı yeniden denize bıraktı. Yaklaşık 30 yıldır balıkçılık ve dalgıçlık yapan Hamarat, gazetecilere, geçen yıl da dalış sırasında mavi yengeç gördüklerini söyledi.",
-          "source": "https://www.ntv.com.tr/turkiye/karadenizde-nadir-goruluyor-balikcilar-yakalayip-denize-birakti-1753053"
+          "title": "Dört çocuğunun annesini okul önünde katletti. \"Yaşananları torunlarımıza anlatmakta zorlanıyoruz\"",
+          "summary": "Bursa'da anaokuluna giden 5 yaşındaki kızlarını almaya gittiği okul önünde katledilen 4 çocuk annesi Filiz Yeşilyurt'un boşanma aşamasındaki eşiyle 16 yıl önce severek evlendiği öğrenildi. Bursa'nın Gürsu ilçesindeki kadın cinayetinden acı ayrıntılar ortaya çıktı. Olay, 26 Kasım'da saat 12.30 sıralarında İstiklal Mahallesi Fatih Caddesi Atatürk İlkokulu önünde meydana geldi.",
+          "source": "https://www.ntv.com.tr/turkiye/dort-cocugunun-annesini-okul-onunde-katletti-yasananlari-torunlarimiza-anlatmakta-zorlaniyoruz-1753123"
         },
         {
-          "title": "Uşak'ta otomobil duvara çarptı. 3 kişi hayatını kaybetti, 2 kişi yaralandı",
-          "summary": "Uşak'ta otomobilin iş yerinin duvarına çarpması sonucu sürücü, eşi ve kayınvalidesi öldü, biri çocuk 2 kişi yaralandı. Astsubay Mehmet Bulanmaz'ın (27) kullandığı 06 AJ 0643 plakalı otomobil, Gazi Bulvarı'nda yoldan çıkarak bir iş yerinin bahçe duvarına çarptı. İhbar üzerine kaza yerine sağlık, polis ve itfaiye ekibi sevk edildi. Sağlık personeli, sürücü Mehmet Bulanmaz ve polis memuru eşi Nazlıcan Sağsöz Bulanmaz (29) ile kayınvalidesi Lale Sağsöz'ün (62) hayatını kaybettiğini belirledi. Kazada yaralanan B.K.",
-          "source": "https://www.ntv.com.tr/turkiye/usakta-otomobil-duvara-carpti-3-kisi-hayatini-kaybetti-2-kisi-yaralandi-1753051"
+          "title": "Durakta bekleyen kadına koşarak saldırdı: O anlar kamerada",
+          "summary": "Kocaeli İzmit'te tramvay durağında bekleyen kadını darbeden erkek şüpheli polis ekiplerince gözaltına alındı. Saldırı anı güvenlik kamerasına yansıdı.",
+          "source": "https://www.hurriyet.com.tr/gundem/durakta-bekleyen-kadina-kosarak-saldirdi-o-anlar-kamerada-43395053"
         },
         {
-          "title": "13 yaşındaki kıza cinsel istismar iddiası. 6 çocuktan 4'ü tutuklandı",
-          "summary": "Aydın'ın Efeler ilçesinde cinsel istismarda bulundukları iddiasıyla adli süreçteki 6 çocuktan 4'ü tutuklandı. İl Emniyet Müdürlüğü ekipleri, Ovaeymir Mahallesi'nde 13 yaşındaki kız çocuğuna yönelik cinsel istismar iddiaları üzerine çalışma başlattı. Bu kapsamda S.A. (15), K.V. (15), M.K. (15), E.Ş. (16), M.T. (16) ve H.Y. (18) polislerce gözaltına alındı. Emniyetteki işlemlerinin ardından adliyeye sevk edilen adli süreçteki H.Y, K.V, S.A. ve M.K.",
-          "source": "https://www.ntv.com.tr/turkiye/13-yasindaki-kiza-cinsel-istismar-iddiasi-6-cocuktan-4u-tutuklandi-1753050"
+          "title": "Sabah yürüyüşünde fark edildi: Sahilde ölü yavru yunus bulundu",
+          "summary": "Çanakkale’nin Eceabat ilçesinde sahilde ölü yavru yunus bulundu. Vatandaşların fark ettiği yunus cep telefonu kamerasıyla görüntülendi.",
+          "source": "https://www.hurriyet.com.tr/gundem/sabah-yuruyusunde-fark-edildi-sahilde-olu-yavru-yunus-bulundu-43395027"
         },
         {
-          "title": "Ankara’da iki boz ayının vurulmasıyla ilgili soruşturma başlatıldı",
-          "summary": "Ankara Cumhuriyet Başsavcılığınca, Ankara’nın Kızılcahamam ilçesindeki Soğuksu Milli Parkında iki boz ayının vurulmasına ilişkin soruşturma başlatıldığı açıklandı. Başsavcılıktan yapılan açıklamada, soruşturmanın olayla ilgili medyada yer alan haber ve yorumlar üzerine başlatıldığı belirtildi. Soruşturmanın, Türk Ceza Kanunu'nun 257'nci maddesinin birinci fıkrası ile Hayvanları Koruma Kanunu'nun 28/A maddesi uyarınca başlatıldığı bildirildi.",
-          "source": "https://www.ntv.com.tr/turkiye/ankarada-iki-boz-ayinin-vurulmasiyla-ilgili-sorusturma-baslatildi-1753049"
+          "title": "TBMM'de yeni haftada gündem yoğun. 2,2 milyon kişinin GSS borcu silinecek",
+          "summary": "Meclis Genel Kurulu'nda bu hafta enerji ve sosyal güvenlik düzenlemeleri içeren kanun teklifini görüşecek. Teklif yasalaşırsa 2 milyonu aşkın kişinin Genel Sağlık Sigortası (GSS) borcu silinecek. TBMM Genel Kurulunda, enerjiye ve sosyal güvenliğe ilişkin düzenlemeleri de içeren Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Teklifi görüşülecek.",
+          "source": "https://www.ntv.com.tr/turkiye/tbmmde-yeni-haftada-gundem-yogun-22-milyon-kisinin-gss-borcu-silinecek-1753112"
         }
       ]
     },
     "dunya": {
-      "text": "Kaliforniya açıklarında 5 büyüklüğünde deprem. ABD'de \"Efsane Cuma\"da çevrim içi harcamalar 13 milyar doları aştı. Netanyahu'dan yeni hamle. İlk kez başbakanlık ısrarından vazgeçti. Arnavutluk'ta polis göstericilere müdahale etti. Tiran savaş alanına döndü. Putin'in göz bebeği hedefte! Ukrayna'dan Rusya'ya ağır darbe hazırlığı. Gazze'den Beşiktaşlı futbolcu Outtara'ya resimli teşekkür. Arnavutluk milli bayramda karıştı.",
+      "text": "Arap Koalisyonu, Yemen'deki Ras İsa Limanı'nı vuracağını duyurdu. Ukrayna, Starshield'daki hız kısıtlamaları nedeniyle İsrail merkezli uydu sistemine yöneldi. İsrail'de Eisenkot ile Netanyahu arasında kritik görüşme. The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti. İspanya sandık başında: Oy kullanma işlemi başladı. Pakistan Suudi Arabistan'a asker konuşlandırdı. ABD'nin son yaptırımlarının ardından İran'da dolar rekor kırdı.",
       "items": [
         {
-          "title": "Kaliforniya açıklarında 5 büyüklüğünde deprem",
-          "summary": "Amerika Birleşik Devletleri'nin Kaliforniya eyaleti açıklarında 5 büyüklüğünde deprem meydana geldi. ABD’nin Kaliforniya eyaletindeki Los Angeles kenti yakınlarında 5 büyüklüğünde deprem meydana geldi. ABD Jeolojik Araştırmalar Merkezi (USGS) verilerine göre deprem, yerel saatle 09.30'da Los Angeles yakınlarındaki Manhattan Beach açıklarında meydana geldi. Yaklaşık 12 kilometre derinlikte kaydedilen depremin merkez üssünün Manhattan Beach'in yaklaşık 6,4 kilometre güneybatısında olduğu belirtildi.",
-          "source": "https://www.ntv.com.tr/dunya/kaliforniya-aciklarinda-5-buyuklugunde-deprem-1753054"
+          "title": "Arap Koalisyonu, Yemen'deki Ras İsa Limanı'nı vuracağını duyurdu",
+          "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, sivillere güvenlikleri için Yemen'in Hudeyde kentindeki Ras İsa Limanı'nı tahliye etmeleri çağrısında bulundu.",
+          "source": "https://www.hurriyet.com.tr/dunya/arap-koalisyonu-yemendeki-ras-isa-limanini-vuracagini-duyurdu-43395078"
         },
         {
-          "title": "ABD'de \"Efsane Cuma\"da çevrim içi harcamalar 13 milyar doları aştı",
-          "summary": "ABD'de çevrim içi harcamalar, indirimli alışveriş kampanyalarının yoğunlaştığı \"Efsane Cuma\" (Black Friday) gününde geçen yılın aynı dönemine göre yüzde 11 artarak 13,1 milyar dolara ulaştı. Ülkede kasım ayının dördüncü perşembesi kutlanan \"Şükran Günü\" (Thanksgiving Day) ile başlayan ve \"Efsane Cuma\", \"Küçük İşletmeler Cumartesisi\" (Small Business Saturday) ve \"Siber Pazartesi\" (Cyber Monday) ile devam eden alışveriş dönemine ilişkin öncü veriler açıklanmaya başladı.",
-          "source": "https://www.ntv.com.tr/dunya/abdde-efsane-cumada-cevrim-ici-harcamalar-13-milyar-dolari-asti-1753052"
+          "title": "Ukrayna, Starshield'daki hız kısıtlamaları nedeniyle İsrail merkezli uydu sistemine yöneldi",
+          "summary": "Ukrayna ordusu, SpaceX'in askeri amaçlı uydu internet hizmeti Starshield'a getirilen hız kısıtlamaları nedeniyle İsrail merkezli uydu iletişim sağlayıcısı HiSKY'ın sistemine yöneldi. The New York Times (NYT) gazetesinin haberine göre Ukrayna ordusu, Rusya'nın cephe gerisindeki askeri unsurlarını, lojistik hatlarını ve ikmal noktalarını hedef alan orta menzilli insansız hava aracı (İHA) operasyonlarında büyük ölçüde Starshield hizmetine bağımlı durumda.",
+          "source": "https://www.ntv.com.tr/dunya/ukrayna-starshielddaki-hiz-kisitlamalari-nedeniyle-israil-merkezli-uydu-sistemine-yoneldi-1753124"
         },
         {
-          "title": "Netanyahu'dan yeni hamle. İlk kez başbakanlık ısrarından vazgeçti",
-          "summary": "İsrail geçici Başbakanı Binyamin Netanyahu, \"ulusal birlik hükümeti\" kurulması çağrısını yineleyerek dönüşümlü başbakanlığı ilk olarak Gadi Eisenkot'un yapmasına razı olduğunu duyurdu. Netanyahu, sosyal medya hesabından yaptığı açıklamada, Eisenkot'u İsrail'in güvenlik tehditleriyle karşı karşıya olduğunu ileri sürerek ulusal birlik hükümeti için müzakere yapmaya çağırdı.",
-          "source": "https://www.ntv.com.tr/dunya/netanyahudan-yeni-hamle-ilk-kez-basbakanlik-israrindan-vazgecti-1753040"
+          "title": "İsrail'de Eisenkot ile Netanyahu arasında kritik görüşme",
+          "summary": "İsrail'de koalisyon müzakereleri kapsamında hükümeti kurma görevi verilen Yashar Partisi lideri Gadi Eisenkot ile geçici Başbakan Binyamin Netanyahu arasında \"birlik hükümeti\" görüşmesi yapılıyor. İsrail devlet televizyonu KAN'ın haberine göre, Eisenkot ile Netanyahu arasındaki görüşmeye paralel olarak Likud ve Yashar partilerinin müzakere heyetleri de bir araya geldi.",
+          "source": "https://www.ntv.com.tr/dunya/israilde-eisenkot-ile-netanyahu-arasinda-kritik-gorusme-1753130"
         },
         {
-          "title": "Arnavutluk'ta polis göstericilere müdahale etti. Tiran savaş alanına döndü",
-          "summary": "Arnavutluk'un başkenti Tiran'da sokaklar yine hareketlendi. Bağımsızlık Günü'nde öğrencilerin başını çektiği hükümet karşıtı protestocular ile güvenlik güçleri arasında çatışma çıktı. Arnavutluk’un bağımsızlık yıl dönümünde binlerce gösterici, Arnavutluk bayraklarıyla başkent Tiran’ın merkezindeki İskender Bey Meydanı’nda toplandı. Gösteriye ülkenin farklı bölgelerinden ve yurt dışından gelen Arnavutlar da katılırken, kalabalık Başbakan Edi Rama’ya yönelik \"istifa\" sloganları attı.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-arnavutlukta-polis-gostericilere-mudahale-etti-tiran-savas-alanina-dondu-1753043"
+          "title": "The Beach Boys'un kurucularından, efsane şarkıcı Mike Love hayatını kaybetti",
+          "summary": "ABD'nin efsane gruplarından The Beach Boys'un kurucularından olan müzisyen Mike Love 85 yaşında hayatını kaybetti. 1961 yılında California'da kurulan ve \"Good Vibrations\", \"California Girls\" gibi şarkılarıyla bir döneme damgasını vuran The Beach Boys'un vokalisti ve kurucu üyelerinden olan Mike Love'ın vefat haberini duyuran yayıncısı Katie Altman, \"Mike Love'ın bu akşam ailesinin yanında hayatını kaybettiğini büyük bir saygıyla paylaşıyorum.",
+          "source": "https://www.ntv.com.tr/dunya/the-beach-boysun-kurucularindan-efsane-sarkici-mike-love-hayatini-kaybetti-1753120"
         },
         {
-          "title": "Putin'in göz bebeği hedefte! Ukrayna'dan Rusya'ya ağır darbe hazırlığı",
-          "summary": "Ukrayna'nın, Rusya lideri Putin'in gözü gibi koruduğu Kırım Köprüsü'nü tamamen yıkmak için hazırlandığı bildirildi. The Telegraph gazetesine konuşan yetkililer, talimatın bizzat Ukrayna Devlet Başkanı Volodimir Zelenski tarafından verildiğini söyledi.",
-          "source": "https://www.hurriyet.com.tr/dunya/putinin-goz-bebegi-hedefte-ukraynadan-rusyaya-agir-darbe-hazirligi-43394521"
+          "title": "İspanya sandık başında: Oy kullanma işlemi başladı",
+          "summary": "İspanya'da erken genel seçimlerde oy kullanma işlemi, yerel saatle 09.00'da (TSİ 11.00) başladı. 4 yıl ülkeyi yönetmeye aday olan siyasi liderlerden Sosyalist İşçi Partisi (PSOE) lideri ve Başbakan Pedro Sanchez, ana muhalefetteki sağ görüşlü Halk Partisi (PP) lideri Alberto Nunez Feijoo ve aşırı sağcı Vox partisinin lideri Santiago Abascal, oylarını başkent Madrid'de kullanacak.",
+          "source": "https://www.hurriyet.com.tr/dunya/ispanya-sandik-basinda-oy-kullanma-islemi-basladi-43395010"
         },
         {
-          "title": "Gazze'den Beşiktaşlı futbolcu Outtara'ya resimli teşekkür",
-          "summary": "Gazze şehrindeki Filistinli sanatçılar, İsrail ekibi Hapoel Beer-Sheva ile oynanan maçta Filistin halkıyla gösterdiği dayanışmaya teşekkür amacıyla yıkılan bir binanın duvarına Beşiktaşlı futbolcu Kassoum Ouattara'nın portresini çizdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/gazzeden-besiktasli-futbolcu-outtaraya-resimli-tesekkur-43394471"
+          "title": "Pakistan Suudi Arabistan'a asker konuşlandırdı",
+          "summary": "Pakistan, Suudi Arabistan'ın güvenliğini korumaya yönelik taahhütleri kapsamında ülkeye asker gönderdiğini belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/pakistan-suudi-arabistana-asker-konuslandirdi-43395005"
         },
         {
-          "title": "Arnavutluk milli bayramda karıştı",
-          "summary": "Arnavutluk'un başkenti Tiran'da, protestolar şiddet olaylarına dönüştü. Milli Bayram günü düzenlenen protestolarda, polis ile göstericiler çatıştı.",
-          "source": "https://www.hurriyet.com.tr/dunya/arnavutluk-milli-bayramda-karisti-43394388"
+          "title": "ABD'nin son yaptırımlarının ardından İran'da dolar rekor kırdı",
+          "summary": "İran'da doların serbest piyasadaki satış kuru, ABD'nin son yaptırımları sonrası tarihinin en yüksek seviyesine çıkarak 300 bin tümen sınırını gördü. Ülkedeki serbest döviz piyasasını takip eden \"pashizi.com\" adlı internet sitesinin verilerine göre, doların serbest piyasadaki satış kuru 300 bin tümene yükseldi. Böylece tümen, dolar karşısında serbest piyasada tarihinin en düşük seviyesine geriledi.",
+          "source": "https://www.ntv.com.tr/dunya/abdnin-son-yaptirimlarinin-ardindan-iranda-dolar-rekor-kirdi-1753108"
         }
       ]
     },
@@ -124,48 +124,53 @@
       ]
     },
     "spor": {
-      "text": "Fernando Muslera 40 yaşında futbolu bıraktığını açıkladı!. Besnik Hasi: '3 puan çok önemliydi!'. Volkan Demirel: 'Skor üretemiyoruz, bir şekilde kıracağız!'. Fenerbahçe'de Ake ve Oosterwolde sevinci!. Galatasaray Çağdaş Faktoring 73-69 Fenerbahçe Tarfin (Kadınlar Basketbol Süper Ligi). Fenerbahçe’den Maltepe’deki stadyum projesi iddialarına yalanlama!. Bayern Münih'te puan kayıpları sürüyor!.",
+      "text": "Yüksel Yıldırım’dan taraftara galibiyet teşekkürü. İzmir’de G3 Vali Koşusu Heyecanı! İşte Misli’den Günün Altılı Analizi…. Beşiktaş, derbide Galatasaray'ı ağırlayacak!. Galatasaray'da Beşiktaş derbisi öncesi Osimhen kararı! Plan belli oldu. Gabriel Jesus: 'Oynamadan antrenman yapmak zor!'. Alperen Şengün'den, Philadelphia potasına 21 sayı!. Fenerbahçe- Erzurumspor maçları gollü geçiyor! Liverpool son maçlarda formda …İşte Misli’den Günün Tüyoları!.",
       "items": [
         {
-          "title": "Fernando Muslera 40 yaşında futbolu bıraktığını açıkladı!",
-          "summary": "Galatasaray'ın efsane kalecisi Fernando Muslera, Copa Libertadores finalinde Estudiantes'in Palmeiras'a 1-0 kaybettiği karşılaşmanın ardından futbolu bıraktığını açıkladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fernando-muslera-40-yasinda-futbolu-biraktigini-acikladi-43394781"
+          "title": "Yüksel Yıldırım’dan taraftara galibiyet teşekkürü",
+          "summary": "Samsunspor Kulübü Başkanı Yüksel Yıldırım, Gençlerbirliği karşısında alınan galibiyetin ardından takımdan desteğini esirgemeyen taraftarlara teşekkür etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/yuksel-yildirimdan-taraftara-galibiyet-tesekkuru-43395090"
         },
         {
-          "title": "Besnik Hasi: '3 puan çok önemliydi!'",
-          "summary": "Amed Sportif Faaliyetler Teknik Direktörü Besnik Hasi, deplasmanda kazandıkları Gaziantep Futbol Kulübü maçının ardından, \"Galibiyet ve 3 puan bizim için çok önemliydi\" dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besnik-hasi-3-puan-cok-onemliydi-43394685"
+          "title": "İzmir’de G3 Vali Koşusu Heyecanı! İşte Misli’den Günün Altılı Analizi…",
+          "summary": "Misli’de heyecan hiç bitmiyor, at yarışıyla beraber katlanarak devam ediyor. Spor bahisleri başta olmak üzere birçok oyunla fark yaratan Misli, şimdi at yarışıyla da kullanıcılarına yeni bir deneyim sunuyor. Misli üyeleri hem yurt içi hem de yurt dışı koşularında kazanmanın tutkusunu yaşıyor. Ayrıca Misli, At Yarışı tutkunlarına yönelik yeni kampanyasıyla 1.000 TL’ye varan Misli Puan kazanma fırsatı sunuyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/izmirde-g3-vali-kosusu-heyecani-iste-misliden-gunun-altili-analizi-43395085"
         },
         {
-          "title": "Volkan Demirel: 'Skor üretemiyoruz, bir şekilde kıracağız!'",
-          "summary": "Gaziantep Futbol Kulübü Teknik Direktörü Volkan Demirel, Amed Sportif Faaliyetler maçının ardından, \"Basit goller yemeseydik skor farklı olurdu\" dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/volkan-demirel-skor-uretemiyoruz-bir-sekilde-kiracagiz-43394651"
+          "title": "Beşiktaş, derbide Galatasaray'ı ağırlayacak!",
+          "summary": "Beşiktaş, Süper Lig'in 13. haftasındaki derbide yarın Galatasaray'ı konuk edecek.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-derbide-galatasarayi-agirlayacak-43395087"
         },
         {
-          "title": "Fenerbahçe'de Ake ve Oosterwolde sevinci!",
-          "summary": "Fenerbahçe'de Erzurumspor FK maçı öncesi sakatlıklarını atlatan Nathan Ake ve Jayden Oosterwolde'nin takımla çalışmalara başladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-ake-ve-oosterwolde-sevinci-43394644"
+          "title": "Galatasaray'da Beşiktaş derbisi öncesi Osimhen kararı! Plan belli oldu",
+          "summary": "Süper Lig'de zirveyi yakından ilgilendiren Beşiktaş-Galatasaray derbisi öncesi sarı kırmızılılarda son durum belli oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-besiktas-derbisi-oncesi-osimhen-karari-plan-belli-oldu-43395052"
         },
         {
-          "title": "Galatasaray Çağdaş Faktoring 73-69 Fenerbahçe Tarfin (Kadınlar Basketbol Süper Ligi)",
-          "summary": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Basketbol Süper Ligi'nin 9. haftasında evinde oynanan derbide Fenerbahçe Tarfin'i 73-69 mağlup etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-cagdas-faktoring-73-69-fenerbahce-tarfin-kadinlar-basketbol-super-ligi-43394638"
+          "title": "Gabriel Jesus: 'Oynamadan antrenman yapmak zor!'",
+          "summary": "Barcelona forması giyen Gabriel Jesus, düzenli forma giyememesinin kendisini etkilediğini kabul ederken Raphinha'nın performansını övdü ve Hansi Flick'in kararlarına saygı duyduğunu belirtti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/gabriel-jesus-oynamadan-antrenman-yapmak-zor-43395009"
         },
         {
-          "title": "Fenerbahçe’den Maltepe’deki stadyum projesi iddialarına yalanlama!",
-          "summary": "Fenerbahçe Kulübü, Maltepe’de yapılması gündeme getirilen stadyum projesine ilişkin yetkili merciler tarafından kulübe iletilmiş herhangi bir teklif bulunmadığını ve bu konuda kongre planlaması yapılmadığını açıkladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-maltepedeki-stadyum-projesi-iddialarina-yalanlama-43394616"
+          "title": "Alperen Şengün'den, Philadelphia potasına 21 sayı!",
+          "summary": "NBA'de Houston Rockets konuk ettiği Philadelphia 76ers'ı 131-93 mağlup etti. Houston'da milli basketbolcu Alperen Şengül 21 sayı, Philadelphia'da da milli basketbolcu Adem Bona 8 sayıyla oynadı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengunden-philadelphia-potasina-21-sayi-43395056"
         },
         {
-          "title": "Bayern Münih'te puan kayıpları sürüyor!",
-          "summary": "Hamburg ile berabere kalan Bayern Münih, puan kayıplarını sürdürdü.",
-          "source": "https://www.hurriyet.com.tr/sporarena/bayern-munihte-puan-kayiplari-suruyor-43394615"
+          "title": "Fenerbahçe- Erzurumspor maçları gollü geçiyor! Liverpool son maçlarda formda …İşte Misli’den Günün Tüyoları!",
+          "summary": "Golcü takımlar, sağlam savunmalar ve seri galibiyetler… Misli editörlerinin hazırladığı günün tüyolarıyla bahis keyfi zirveye çıkıyor. Karşılaşmaların heyecanı Misli’de yaşanıyor!",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-erzurumspor-maclari-gollu-geciyor-liverpool-son-maclarda-formda-iste-misliden-gunun-tuyolari-43395030"
         }
       ]
     },
     "teknoloji": {
-      "text": "Google-SpaceX işbirliği derinleşiyor. OpenAI'dan Apple'a karşı dava. 100 yeni istihdamla İstanbul’daki tesiste üretim başladı. Siber güvenlik akademisi kuruldu. Bir gecede her şey değişti! Dönüşün sır perdesi... Trump'ın planı ne?. Üst düzey teknoloji yöneticileri İstanbul’da buluştu. GTA 6'yı sızdıran hacker'a 7 yıl hapis cezası : Otel odasından milyonluk saldırı yaptı.",
+      "text": "Yapay zekayla profesörün sesini kopyaladılar: \"İyi olmazsanız diplomamı yakarım\" dedirttiler. Google-SpaceX işbirliği derinleşiyor. OpenAI'dan Apple'a karşı dava. 100 yeni istihdamla İstanbul’daki tesiste üretim başladı. Siber güvenlik akademisi kuruldu. Bir gecede her şey değişti! Dönüşün sır perdesi... Trump'ın planı ne?. Üst düzey teknoloji yöneticileri İstanbul’da buluştu.",
       "items": [
+        {
+          "title": "Yapay zekayla profesörün sesini kopyaladılar: \"İyi olmazsanız diplomamı yakarım\" dedirttiler",
+          "summary": "Prof. Dr. Tevfik Özlü’nün haber röportajı görüntülerini yapay zeka teknolojisiyle yeniden seslendiren kişiler, sanal medyada sahte şurup pazarladı. Bir meslektaşının mesajıyla gerçeği öğrenen Özlü, hukuki işlem başlatırken \"Hiçbir bilim insanı bunları söylemez. Bir insanın itibarını sarsmak veya gölge düşürmek üzücü\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/yapay-zekayla-profesorun-sesini-kopyaladilar-iyi-olmazsaniz-diplomami-yakarim-dedirttiler-43394859"
+        },
         {
           "title": "Google-SpaceX işbirliği derinleşiyor",
           "summary": "Milyarder Elon Musk, Google'ın SpaceX'ten daha fazla bilgi işlem kapasitesi kiralamakla ilgilendiğini açıkladı. Tesla ve SpaceX'in CEO'su Elon Musk, X platformundan yaptığı paylaşımda, Google'ın SpaceX'ten daha fazla bilgi işlem kapasitesi kiralamak istediğini belirtti. Musk paylaşımda konuya ilişkin ek detay vermedi. SpaceX, halka arzından önce Google ile çok yıllı bulut hizmeti anlaşması imzalamıştı.",
@@ -195,17 +200,17 @@
           "title": "Üst düzey teknoloji yöneticileri İstanbul’da buluştu",
           "summary": "Farklı sektörlerden şirketlerin üst düzey teknoloji yöneticileri, İstanbul’da düzenlenen İşTurkcell Teknoloji Liderleri Buluşması’nda bir araya geldi.",
           "source": "https://www.hurriyet.com.tr/ik/ust-duzey-teknoloji-yoneticileri-istanbulda-bulustu-43389625"
-        },
-        {
-          "title": "GTA 6'yı sızdıran hacker'a 7 yıl hapis cezası : Otel odasından milyonluk saldırı yaptı",
-          "summary": "İngiltere'de, Grand Theft Auto VI (GTA 6) oyununun görüntülerini piyasaya sürülmesinden yıllar önce internete sızdıran 21 yaşındaki hacker Arion Kurtaj, yedi yıl hapis cezasına çarptırıldı. İngiltere'de bir mahkeme, GTA 6'nın görüntülerini sızdırmasıyla tanınan İngiliz hacker Arion Kurtaj'ı, büyük şirketlere yönelik bir dizi siber saldırı nedeniyle yedi yıl hapis cezasına çarptırdı.",
-          "source": "https://www.ntv.com.tr/teknoloji/gta-6yi-sizdiran-hackera-7-yil-hapis-cezasi-otel-odasindan-milyonluk-saldiri-yapti-1752261"
         }
       ]
     },
     "saglik": {
-      "text": "Uzmanı uyardı: Birbirine çok benzeyen zehirli türler var. Tek bir kuruş bile almıyor. İlaçsız, tamamen doğal yetiştirip kanser hastalarına hediye ediyor. Hastalıklara karşı direnç kazanmak isteyen tüketiyor. 16 saatte hazırlanıp, gün boyu tok tutuyor. Sağlıklı uykunun sırrı: Kaç saat uyumalısınız?. Çocuk hastalarda bir ilk: 7 günde ayağa kalktı. Botoksta ölümcül tehlike: 3 ayda 15 vaka. 3 bin 777 kişi, 30 yıl boyunca incelendi: Demans riskini artıran faktör belirlendi.",
+      "text": "Aşıda dünya çapında ses getirmişlerdi: Yeni hedefleri kanser. Uzmanı uyardı: Birbirine çok benzeyen zehirli türler var. Tek bir kuruş bile almıyor. İlaçsız, tamamen doğal yetiştirip kanser hastalarına hediye ediyor. Hastalıklara karşı direnç kazanmak isteyen tüketiyor. 16 saatte hazırlanıp, gün boyu tok tutuyor. Sağlıklı uykunun sırrı: Kaç saat uyumalısınız?. Çocuk hastalarda bir ilk: 7 günde ayağa kalktı. Botoksta ölümcül tehlike: 3 ayda 15 vaka.",
       "items": [
+        {
+          "title": "Aşıda dünya çapında ses getirmişlerdi: Yeni hedefleri kanser",
+          "summary": "BioNTech'in kurucuları Uğur Şahin ve Özlem Türeci, kanser tedavileri ve araştırmalarına odaklanacak Arife isimli yeni şirketlerini kurmaya hazırlanıyor.",
+          "source": "https://www.ntv.com.tr/saglik/video-asida-dunya-capinda-ses-getirmislerdi-yeni-hedefleri-kanser-1753096"
+        },
         {
           "title": "Uzmanı uyardı: Birbirine çok benzeyen zehirli türler var",
           "summary": "Yağışların artması ve hava sıcaklıklarının mevsim normallerinin üzerinde seyretmesiyle birlikte doğada mantar bolluğu yaşanırken, uzmanlardan vatandaşlara zehirli mantar uyarısı geldi. Yağışlar arttı, doğada mantar bolluğu yaşandı. Ancak mantarlı toplarken ve tüketirken son derece dikkatli olmak gerekiyor. Muğla Sıtkı Koçman Üniversitesi Fen Fakültesi Biyoloji Bölümü Öğretim Üyesi Doç. Dr.",
@@ -235,11 +240,6 @@
           "title": "Botoksta ölümcül tehlike: 3 ayda 15 vaka",
           "summary": "Son dönemde botoks zehirlenmesi nedeniyle acil başvuruları artıyor. Özellikle merdiven altı uygulamalar hayati risk oluşturuyor. Çukurova Üniversitesi Acil Servisi’ne son 3 ayda 15 hasta başvurdu.",
           "source": "https://www.ntv.com.tr/saglik/video-botoksta-olumcul-tehlike-3-ayda-15-vaka-1751990"
-        },
-        {
-          "title": "3 bin 777 kişi, 30 yıl boyunca incelendi: Demans riskini artıran faktör belirlendi",
-          "summary": "Bilim insanları, yaptıkları bir çalışmada, kronik yalnızlık yaşayan 65 yaş üstü kişilerde demans (bunama) riskinin yüzde 38 arttığını tespit etti. Fransa'daki Bordeaux Üniversitesi araştırmacılarının yaptığı çalışmada, 1988-2018 yıllarında 65 yaş üstündeki 3 bin 777 kişi incelendi. Katılımcılar \"hiç yalnız olmayanlar\", \"ara sıra yalnızlık yaşayanlar\" ile \"kronik yalnızlık yaşayanlar\" olmak üzere üç gruba ayrıldı. Çalışmada kronik yalnızlık grubundakilerin yüzde 49'unda demans gelişti.",
-          "source": "https://www.ntv.com.tr/saglik/3-bin-777-kisi-30-yil-boyunca-incelendi-demans-riskini-artiran-faktor-belirlendi-1751667"
         }
       ]
     },
