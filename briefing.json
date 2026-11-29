@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-11-28T04:00:04.112Z",
+  "generatedAt": "2026-11-29T04:00:04.130Z",
   "categories": {
     "gundem": {
-      "text": "Çamura saplanan minibüsün sürücüsü gözyaşlarını tutamadı. \"1 saat erken gitmek istedim\". Bolu'dan sevindiren haber! Bakan Göktaş açıkladı: 10 kız çocuğu ile 3 personele ulaşıldı, sağlık durumları iyi. Bolu'da kaybolan 10 kız çocuğu ve 3 personel bulundu. Ankara merkezli 8 ilde Alihan Kuriş suç örgütüne operasyon. 18 şüpheli tutuklandı. SPK'den 55,3 milyon liralık idari para cezası. RTÜK Başkanı Daniş'ten Yedigöller'de 13 kişinin kaybolduğu olaya ilişkin açıklama. Kartal Belediyesi’ne yönelik soruşturmada 10 şüpheli tutuklandı.",
+      "text": "Kışlıkları çıkartın, İstanbul'da hava buz kesecek. Tüm ilçelere sarı kodlu uyarı yapıldı. Selçuk Bayraktar, Baykar'ın teknoloji geliştirme hızını anlattı. Denizlerde fırtına alarmı. Marmara ve Ege'de bazı feribot seferleri iptal edildi. Karadeniz'de nadir görülüyor. Balıkçılar yakalayıp denize bıraktı. Uşak'ta otomobil duvara çarptı. 3 kişi hayatını kaybetti, 2 kişi yaralandı. 13 yaşındaki kıza cinsel istismar iddiası. 6 çocuktan 4'ü tutuklandı. Ankara’da iki boz ayının vurulmasıyla ilgili soruşturma başlatıldı.",
       "items": [
         {
-          "title": "Çamura saplanan minibüsün sürücüsü gözyaşlarını tutamadı. \"1 saat erken gitmek istedim\"",
-          "summary": "Bolu'da içinde 10 çocuğun bulunduğu minibüsü çamura saplanan şoför, yaşananları gözyaşlarıyla anlattı. Bolu'da Yedigöller'den dönüş yolunda çamura saplanan ve içerisindeki 10 kız çocuğu ile 3 görevlinin sağ salim bulunduğu minibüsün sürücüsü Nazif Ege, yaşanan süreci anlattı. Nazif Ege, \"Daha önce o yolu kullanmış mıydınız?\" sorusuna, \"Hayır kullanmadım. Sadece Yığılca'dan bir saat erken Düzce'ye geçerim düşüncesi olduğundan çıktım. Başka bir şey yok\" yanıtını verdi.",
-          "source": "https://www.ntv.com.tr/turkiye/camura-saplanan-minibusun-surucusu-gozyaslarini-tutamadi-1-saat-erken-gitmek-istedim-1752919"
+          "title": "Kışlıkları çıkartın, İstanbul'da hava buz kesecek. Tüm ilçelere sarı kodlu uyarı yapıldı",
+          "summary": "Türkiye'de önümüzdeki hafta soğuk hava dalgası etkili oluyor. İstanbul'da bugün şiddetlenen rüzgar, çarşamba gününe kadar hissedilen sıcaklıkları düşerecek. Yurt genelinde önümüzdeki hafta hava koşulları bir hayli zorlayacak. Türkiye genelinde sıcaklıklar düşecek, şiddetli poyraz ve bazı bölgelerde kar yağışı etkili olacak. İstanbul'da bugün şiddetini artıran rüzgar, özellikle çarşamba gününe kadar 70 kilometreye kadar çıkacak.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-kisliklari-cikartin-istanbulda-hava-buz-kesecek-tum-ilcelere-sari-kodlu-uyari-yapildi-1753058"
         },
         {
-          "title": "Bolu'dan sevindiren haber! Bakan Göktaş açıkladı: 10 kız çocuğu ile 3 personele ulaşıldı, sağlık durumları iyi",
-          "summary": "Aile ve Sosyal Hizmetler Bakanlığı, Bolu Yedigöller Bölgesine gezi amacıyla giden, çocukları taşıyan araçla irtibatın kesilmesi üzerine ilgili kurumlara bilgi verildiğini ve bölgeye arama kurtarma ekiplerinin sevk edildiğini bildirilmişti. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, araçtaki çocuklara ve personele ulaşıldığını, sağlık durumlarının iyi olduğunu açıkladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/live-boludan-sevindiren-haber-bakan-goktas-acikladi-10-kiz-cocugu-ile-3-personele-ulasildi-saglik-durumlari-iyi-43393761"
+          "title": "Selçuk Bayraktar, Baykar'ın teknoloji geliştirme hızını anlattı",
+          "summary": "Baykar Yönetim Kurulu Başkanı Selçuk Bayraktar, şirketin bütün gücünü hızlı inovasyondan aldığını vurgulayarak, \"ASELSAN, ROKETSAN, TÜBİTAK ile çok yakın bağ içinde bir günde belki 20 farklı test yapıyoruz 20 farklı hava aracıyla. Bütün Avrupa'nın bir yılda yaptığı yeniliği ve testi bir günde yapıyoruz Baykar'da. Her gün yeni bir mühimmat, yeni bir elektronik harp sistemi, yeni bir yazılım, yeni bir özellik deneyebiliyoruz.\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/selcuk-bayraktar-baykarin-teknoloji-gelistirme-hizini-anlatti-43394779"
         },
         {
-          "title": "Bolu'da kaybolan 10 kız çocuğu ve 3 personel bulundu",
-          "summary": "Bolu'nun Yedigöller mevkiisinde kaybolan 10 kız çocuğu ve 3 görevli, saatlerce süren aramalar sonucunda, araçları çamura saplanmış halde bulundu. Kocaeli'den Bolu Yedigöller'e gezi amacıyla giden çocukları taşıyan bir araçla dün 16.30'da irtibatın kesilmesi üzerine arama kurtarma çalışmaları başlatıldı. 10 kız çocuğu ve 3 görevlinin bulunduğu araca ulaşılması için arama kurtarna çalışmaları gece saatlerine kadar sürdü.",
-          "source": "https://www.ntv.com.tr/turkiye/boluda-kaybolan-10-kiz-cocugu-ve-3-personel-bulundu-1752910"
+          "title": "Denizlerde fırtına alarmı. Marmara ve Ege'de bazı feribot seferleri iptal edildi",
+          "summary": "Marmara ve Ege'de beklenen olumsuz hava koşulları nedeniyle bazı feribot seferleri iptal edildi. İDO'nun internet sitesinden yapılan duyurulara göre bugün yapılacak bazı seferler olumsuz hava koşulları nedeniyle iptal edildi. Kabataş-Kadıköy-Yenikapı-Armutlu-Bursa 11:15 seferi, Bursa-Armutlu-Armutlu Tatil Köyü-Yenikapı-Kadıköy 11:30 seferi, Bandırma-Yenikapı-Kadıköy 15:30 seferinin iptal edildiği duyuruldu.",
+          "source": "https://www.ntv.com.tr/turkiye/denizlerde-firtina-alarmi-marmara-ve-egede-bazi-feribot-seferleri-iptal-edildi-1753032"
         },
         {
-          "title": "Ankara merkezli 8 ilde Alihan Kuriş suç örgütüne operasyon. 18 şüpheli tutuklandı",
-          "summary": "Ankara merkezli 8 ilde suç örgütüne yönelik yürütülen soruşturmada gözaltına alınan 21 şüpheliden 18'i tutuklandı. Başsavcılıktan yapılan açıklamaya göre, Ankara İl Emniyet Müdürlüğü Mali Suçlarla Mücadele Şube Müdürlüğünce yürütülen çalışmalar doğrultusunda, \"Alihan Kuriş çıkar amaçlı suç örgütü\"ne yönelik 28 zanlı hakkında gözaltı kararı verildi. Operasyonda, gözaltı kararı verilen 28 şüpheliden 22'si yakalandı.",
-          "source": "https://www.ntv.com.tr/turkiye/ankara-merkezli-8-ilde-alihan-kuris-suc-orgutune-operasyon-18-supheli-tutuklandi-1752915"
+          "title": "Karadeniz'de nadir görülüyor. Balıkçılar yakalayıp denize bıraktı",
+          "summary": "Zonguldak'ta zıpkınla balık avlamak için denize açılan iki dalgıç, Karadeniz'de nadir görülen mavi yengeci kayıt altına aldı. Sabah saatlerinde Kozlu Limanı'ndan denize açılan Batur Hamarat (52) ve Şendoğan Arık (51), dalış yaptıkları sırada mavi yengeci fark etti. Yengeci su yüzeyine çıkaran Hamarat ve Arık, bir süre görüntüsünü kaydettikten sonra hayvanı yeniden denize bıraktı. Yaklaşık 30 yıldır balıkçılık ve dalgıçlık yapan Hamarat, gazetecilere, geçen yıl da dalış sırasında mavi yengeç gördüklerini söyledi.",
+          "source": "https://www.ntv.com.tr/turkiye/karadenizde-nadir-goruluyor-balikcilar-yakalayip-denize-birakti-1753053"
         },
         {
-          "title": "SPK'den 55,3 milyon liralık idari para cezası",
-          "summary": "Sermaye Piyasası Kurulu (SPK), 3 gerçek ve 7 tüzel kişiye toplam 55 milyon 345 bin 53 lira idari para cezası uygulanmasına karar verdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/spkden-55-3-milyon-liralik-idari-para-cezasi-43393841"
+          "title": "Uşak'ta otomobil duvara çarptı. 3 kişi hayatını kaybetti, 2 kişi yaralandı",
+          "summary": "Uşak'ta otomobilin iş yerinin duvarına çarpması sonucu sürücü, eşi ve kayınvalidesi öldü, biri çocuk 2 kişi yaralandı. Astsubay Mehmet Bulanmaz'ın (27) kullandığı 06 AJ 0643 plakalı otomobil, Gazi Bulvarı'nda yoldan çıkarak bir iş yerinin bahçe duvarına çarptı. İhbar üzerine kaza yerine sağlık, polis ve itfaiye ekibi sevk edildi. Sağlık personeli, sürücü Mehmet Bulanmaz ve polis memuru eşi Nazlıcan Sağsöz Bulanmaz (29) ile kayınvalidesi Lale Sağsöz'ün (62) hayatını kaybettiğini belirledi. Kazada yaralanan B.K.",
+          "source": "https://www.ntv.com.tr/turkiye/usakta-otomobil-duvara-carpti-3-kisi-hayatini-kaybetti-2-kisi-yaralandi-1753051"
         },
         {
-          "title": "RTÜK Başkanı Daniş'ten Yedigöller'de 13 kişinin kaybolduğu olaya ilişkin açıklama",
-          "summary": "RADYO ve Televizyon Üst Kurulu (RTÜK) Başkanı Mehmet Daniş, Bolu Yedigöller bölgesine gezi amacıyla giden çocukları taşıyan araçla irtibatın kesilmesine ilişkin, \"Bu tür hassas olaylarda yayıncılarımızın haber süreçlerini büyük bir dikkat, sorumluluk ve hassasiyetle yürütmeleri, doğrulanmamış bilgi ile kamuoyunda endişeyi artırabilecek içeriklerden kaçınmaları önem taşımaktadır\" uyarısında bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/rtuk-baskani-danisten-yedigollerde-13-kisinin-kayboldugu-olaya-iliskin-aciklama-43393839"
+          "title": "13 yaşındaki kıza cinsel istismar iddiası. 6 çocuktan 4'ü tutuklandı",
+          "summary": "Aydın'ın Efeler ilçesinde cinsel istismarda bulundukları iddiasıyla adli süreçteki 6 çocuktan 4'ü tutuklandı. İl Emniyet Müdürlüğü ekipleri, Ovaeymir Mahallesi'nde 13 yaşındaki kız çocuğuna yönelik cinsel istismar iddiaları üzerine çalışma başlattı. Bu kapsamda S.A. (15), K.V. (15), M.K. (15), E.Ş. (16), M.T. (16) ve H.Y. (18) polislerce gözaltına alındı. Emniyetteki işlemlerinin ardından adliyeye sevk edilen adli süreçteki H.Y, K.V, S.A. ve M.K.",
+          "source": "https://www.ntv.com.tr/turkiye/13-yasindaki-kiza-cinsel-istismar-iddiasi-6-cocuktan-4u-tutuklandi-1753050"
         },
         {
-          "title": "Kartal Belediyesi’ne yönelik soruşturmada 10 şüpheli tutuklandı",
-          "summary": "Kartal Belediyesi'ndeki bazı görevlilerin, kentsel dönüşüm kapsamında riskli binalara ilişkin hazırlanan ölçüm raporlarında usulsüzlük yaparak maddi menfaat sağladıkları iddiasıyla başlatılan soruşturmada gözaltına alınan 10 şüpheli adliyeye sevk edildi. Sulh Ceza Hakimliği'ne çıkarılan şüpheliler tutuklandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/kartal-belediyesine-yonelik-sorusturmada-10-supheli-tutuklandi-43393789"
+          "title": "Ankara’da iki boz ayının vurulmasıyla ilgili soruşturma başlatıldı",
+          "summary": "Ankara Cumhuriyet Başsavcılığınca, Ankara’nın Kızılcahamam ilçesindeki Soğuksu Milli Parkında iki boz ayının vurulmasına ilişkin soruşturma başlatıldığı açıklandı. Başsavcılıktan yapılan açıklamada, soruşturmanın olayla ilgili medyada yer alan haber ve yorumlar üzerine başlatıldığı belirtildi. Soruşturmanın, Türk Ceza Kanunu'nun 257'nci maddesinin birinci fıkrası ile Hayvanları Koruma Kanunu'nun 28/A maddesi uyarınca başlatıldığı bildirildi.",
+          "source": "https://www.ntv.com.tr/turkiye/ankarada-iki-boz-ayinin-vurulmasiyla-ilgili-sorusturma-baslatildi-1753049"
         }
       ]
     },
     "dunya": {
-      "text": "Gürcistan'da Beşiktaş taraftarına bıçaklı saldırı. İran: Düşman ablukasını kırma faaliyeti devam ediyor, limanlarımız aktif. Beşiktaş'ın Filistin'e desteği Gazze'de duvar resmine taşındı. KKTC feribot faciası. 9 şüpheli tutuklu yargılanmak üzere cezaevine gönderildi. Gürcistan'ın Ankara Büyükelçisi Kalandia Dışişleri Bakanlığı'na çağrıldı. İsrail Meclis Başkanı Kahana'dan erken seçim açıklaması. Mavi Nil'de savaş şiddetlendi: Sudan ordusu bir eyaleti ele geçirdi.",
+      "text": "Kaliforniya açıklarında 5 büyüklüğünde deprem. ABD'de \"Efsane Cuma\"da çevrim içi harcamalar 13 milyar doları aştı. Netanyahu'dan yeni hamle. İlk kez başbakanlık ısrarından vazgeçti. Arnavutluk'ta polis göstericilere müdahale etti. Tiran savaş alanına döndü. Putin'in göz bebeği hedefte! Ukrayna'dan Rusya'ya ağır darbe hazırlığı. Gazze'den Beşiktaşlı futbolcu Outtara'ya resimli teşekkür. Arnavutluk milli bayramda karıştı.",
       "items": [
         {
-          "title": "Gürcistan'da Beşiktaş taraftarına bıçaklı saldırı",
-          "summary": "Gürcistan'ın Batum kentinde bir grup, Beşiktaş taraftarı üniversite öğrencilere saldırdı. 1 öğrenci bıçakla yaralandı. UEFA Avrupa Ligi'nin 5. haftasında Gürcistan'ın Batum kentinde dün akşam oynanan Beşiktaş-Hapoel Beer-Sheva maçında Gürcistan polisinin Türk taraftarlara uyguladığı orantısız güç ve sonrasında yaşananlar sıcaklığını korurken, bir olay daha yaşandı.",
-          "source": "https://www.ntv.com.tr/dunya/gurcistanda-besiktas-taraftarina-bicakli-saldiri-1752918"
+          "title": "Kaliforniya açıklarında 5 büyüklüğünde deprem",
+          "summary": "Amerika Birleşik Devletleri'nin Kaliforniya eyaleti açıklarında 5 büyüklüğünde deprem meydana geldi. ABD’nin Kaliforniya eyaletindeki Los Angeles kenti yakınlarında 5 büyüklüğünde deprem meydana geldi. ABD Jeolojik Araştırmalar Merkezi (USGS) verilerine göre deprem, yerel saatle 09.30'da Los Angeles yakınlarındaki Manhattan Beach açıklarında meydana geldi. Yaklaşık 12 kilometre derinlikte kaydedilen depremin merkez üssünün Manhattan Beach'in yaklaşık 6,4 kilometre güneybatısında olduğu belirtildi.",
+          "source": "https://www.ntv.com.tr/dunya/kaliforniya-aciklarinda-5-buyuklugunde-deprem-1753054"
         },
         {
-          "title": "İran: Düşman ablukasını kırma faaliyeti devam ediyor, limanlarımız aktif",
-          "summary": "İran Ordusu Deniz Kuvvetleri Komutanı Amiral Şehram İrani, ABD’nin uyguladığı deniz ablukasına ilişkin, “Düşman ablukasını kırma faaliyeti devam ediyor. Limanlarımız aktif.” dedi. İrani, katıldığı bir televizyon programında gündeme ilişkin açıklamalarda bulundu. ABD ve İsrail medyası tarafından yapılan propagandalara rağmen İranlı denizcilerin ve gemilerin yanında olduklarını ve refakat hizmetlerini sürdürdüklerini vurgulayan İrani, “Düşman ablukasını kırma faaliyeti devam ediyor.",
-          "source": "https://www.ntv.com.tr/dunya/irandan-abdye-abluka-uyarisi-dusman-havada-ve-denizde-eylemimizi-beklesin-1752893"
+          "title": "ABD'de \"Efsane Cuma\"da çevrim içi harcamalar 13 milyar doları aştı",
+          "summary": "ABD'de çevrim içi harcamalar, indirimli alışveriş kampanyalarının yoğunlaştığı \"Efsane Cuma\" (Black Friday) gününde geçen yılın aynı dönemine göre yüzde 11 artarak 13,1 milyar dolara ulaştı. Ülkede kasım ayının dördüncü perşembesi kutlanan \"Şükran Günü\" (Thanksgiving Day) ile başlayan ve \"Efsane Cuma\", \"Küçük İşletmeler Cumartesisi\" (Small Business Saturday) ve \"Siber Pazartesi\" (Cyber Monday) ile devam eden alışveriş dönemine ilişkin öncü veriler açıklanmaya başladı.",
+          "source": "https://www.ntv.com.tr/dunya/abdde-efsane-cumada-cevrim-ici-harcamalar-13-milyar-dolari-asti-1753052"
         },
         {
-          "title": "Beşiktaş'ın Filistin'e desteği Gazze'de duvar resmine taşındı",
-          "summary": "Beşiktaş ile İsrail ekibi Hapoel Beer-Sheva arasında Gürcistan'da oynanan maçta, Beşiktaşlı oyuncu ve taraftarların Filistin halkıyla sergilediği dayanışma Gazze'de duvar resmine dönüştü. UEFA Avrupa Ligi'nin beşinci haftasında Beşiktaş ile İsrail ekibi Hapoel Beer-Sheva arasında Gürcistan'ın Batum kentinde oynanan maçta, Beşiktaşlı oyuncu ve taraftarların Filistin halkıyla sergilediği dayanışmaya teşekkür amacıyla Gazze'de çizim yapıldı.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-besiktasin-filistine-destegi-gazzede-duvar-resmine-tasindi-1752897"
+          "title": "Netanyahu'dan yeni hamle. İlk kez başbakanlık ısrarından vazgeçti",
+          "summary": "İsrail geçici Başbakanı Binyamin Netanyahu, \"ulusal birlik hükümeti\" kurulması çağrısını yineleyerek dönüşümlü başbakanlığı ilk olarak Gadi Eisenkot'un yapmasına razı olduğunu duyurdu. Netanyahu, sosyal medya hesabından yaptığı açıklamada, Eisenkot'u İsrail'in güvenlik tehditleriyle karşı karşıya olduğunu ileri sürerek ulusal birlik hükümeti için müzakere yapmaya çağırdı.",
+          "source": "https://www.ntv.com.tr/dunya/netanyahudan-yeni-hamle-ilk-kez-basbakanlik-israrindan-vazgecti-1753040"
         },
         {
-          "title": "KKTC feribot faciası. 9 şüpheli tutuklu yargılanmak üzere cezaevine gönderildi",
-          "summary": "KKTC'de batan yolcu gemisi davasında yargılanan, aralarında kaptan ve şirket yöneticisinin de bulunduğu gözaltındaki 9 şüphelinin tutuklu yargılanmasına karar verildi. Filo Denizciliğe ait FiloJet yolcu gemisinin batması ile ilgili \"kasten öldürme\" suçlaması ile yargılanan 9 şüpheli Girne Kaza Mahkemesi'ne geniş güvenlik önlemleri altında getirildi. Şüphelilerin getirilişi sırasında mahkeme dışında toplanan kazazede yakınları, şüphelilerin müebbet hapisle cezalandırılmalarını istedi.",
-          "source": "https://www.ntv.com.tr/dunya/kktc-feribot-faciasi-9-supheli-tutuklu-yargilanmak-uzere-cezaevine-gonderildi-1752894"
+          "title": "Arnavutluk'ta polis göstericilere müdahale etti. Tiran savaş alanına döndü",
+          "summary": "Arnavutluk'un başkenti Tiran'da sokaklar yine hareketlendi. Bağımsızlık Günü'nde öğrencilerin başını çektiği hükümet karşıtı protestocular ile güvenlik güçleri arasında çatışma çıktı. Arnavutluk’un bağımsızlık yıl dönümünde binlerce gösterici, Arnavutluk bayraklarıyla başkent Tiran’ın merkezindeki İskender Bey Meydanı’nda toplandı. Gösteriye ülkenin farklı bölgelerinden ve yurt dışından gelen Arnavutlar da katılırken, kalabalık Başbakan Edi Rama’ya yönelik \"istifa\" sloganları attı.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-arnavutlukta-polis-gostericilere-mudahale-etti-tiran-savas-alanina-dondu-1753043"
         },
         {
-          "title": "Gürcistan'ın Ankara Büyükelçisi Kalandia Dışişleri Bakanlığı'na çağrıldı",
-          "summary": "Beşiktaş'ın Batum'da oynadığı UEFA Avrupa Ligi maçında yaşanan vahim olaylar nedeniyle Gürcistan'ın Ankara Büyükelçisi Archil Kalandia'nın Dışişleri Bakanlığına çağrıldığı bildirildi. Yaşanan olayların tüm yönleriyle soruşturulmasını talep eden Dışişleri Bakanlığı, sorumlulara yönelik soruşturma başlatılmasını istedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/gurcistanin-ankara-buyukelcisi-kalandia-disisleri-bakanligina-cagrildi-43393519"
+          "title": "Putin'in göz bebeği hedefte! Ukrayna'dan Rusya'ya ağır darbe hazırlığı",
+          "summary": "Ukrayna'nın, Rusya lideri Putin'in gözü gibi koruduğu Kırım Köprüsü'nü tamamen yıkmak için hazırlandığı bildirildi. The Telegraph gazetesine konuşan yetkililer, talimatın bizzat Ukrayna Devlet Başkanı Volodimir Zelenski tarafından verildiğini söyledi.",
+          "source": "https://www.hurriyet.com.tr/dunya/putinin-goz-bebegi-hedefte-ukraynadan-rusyaya-agir-darbe-hazirligi-43394521"
         },
         {
-          "title": "İsrail Meclis Başkanı Kahana'dan erken seçim açıklaması",
-          "summary": "İsrail Geçici Başbakanı Binyamin Netanyahu'nun ülkeyi erken seçime götürmesine izin vermeyeceklerini ifade eden İsrail Meclis Başkanı Matan Kahana, Likud Partisi'nin koalisyon görüşmelerini özellikle uzattığını kaydetti. Kahana, bir ulusal birlik hükümetini desteklediğini ancak bunu \"her ne pahasına olursa olsun\" savunmadığını belirtti.",
-          "source": "https://www.hurriyet.com.tr/dunya/israil-meclis-baskani-kahanadan-erken-secim-aciklamasi-43393490"
+          "title": "Gazze'den Beşiktaşlı futbolcu Outtara'ya resimli teşekkür",
+          "summary": "Gazze şehrindeki Filistinli sanatçılar, İsrail ekibi Hapoel Beer-Sheva ile oynanan maçta Filistin halkıyla gösterdiği dayanışmaya teşekkür amacıyla yıkılan bir binanın duvarına Beşiktaşlı futbolcu Kassoum Ouattara'nın portresini çizdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/gazzeden-besiktasli-futbolcu-outtaraya-resimli-tesekkur-43394471"
         },
         {
-          "title": "Mavi Nil'de savaş şiddetlendi: Sudan ordusu bir eyaleti ele geçirdi",
-          "summary": "Sudan ordusu, Mavi Nil eyaletinde Hızlı Destek Kuvvetlerinin (HDK) kontrolündeki Makanza bölgesini yeniden ele geçirdiğini duyurdu. Çatışmalar nedeniyle ailelerin geçim kaynaklarını kaybetmesinden ve sığınmacıların bölgedeki yerel topluluklar üzerindeki baskıyı artırmasından endişe duyuluyor.",
-          "source": "https://www.hurriyet.com.tr/dunya/mavi-nilde-savas-siddetlendi-sudan-ordusu-bir-eyaleti-ele-gecirdi-43393460"
+          "title": "Arnavutluk milli bayramda karıştı",
+          "summary": "Arnavutluk'un başkenti Tiran'da, protestolar şiddet olaylarına dönüştü. Milli Bayram günü düzenlenen protestolarda, polis ile göstericiler çatıştı.",
+          "source": "https://www.hurriyet.com.tr/dunya/arnavutluk-milli-bayramda-karisti-43394388"
         }
       ]
     },
@@ -124,48 +124,53 @@
       ]
     },
     "spor": {
-      "text": "Uğur Uçar'dan hakem kararlarına tepki!. Recep Uçar: 'En kötü senaryoyla karşılaştık!'. Alfred Schreuder: 'Son dakika biraz şanssız oldu!'. İlhan Palut: 'Galibiyet serisine ihtiyacımız var!'. Bayern Münih'te Icardi sürprizi: 'Kane'in boşluğunu dolduracak' iddiası!. Yunus Akgün dünyaevine girdi! Nikâhta yıldızlar geçidi. Trabzonspor’da Göztepe mesaisi başladı!.",
+      "text": "Fernando Muslera 40 yaşında futbolu bıraktığını açıkladı!. Besnik Hasi: '3 puan çok önemliydi!'. Volkan Demirel: 'Skor üretemiyoruz, bir şekilde kıracağız!'. Fenerbahçe'de Ake ve Oosterwolde sevinci!. Galatasaray Çağdaş Faktoring 73-69 Fenerbahçe Tarfin (Kadınlar Basketbol Süper Ligi). Fenerbahçe’den Maltepe’deki stadyum projesi iddialarına yalanlama!. Bayern Münih'te puan kayıpları sürüyor!.",
       "items": [
         {
-          "title": "Uğur Uçar'dan hakem kararlarına tepki!",
-          "summary": "Corendon Alanyaspor Teknik Direktörü Uğur Uçar, Konyaspor maçının ardından yaptığı açıklamada son dakikalarda yedikleri gollerle üst üste puan kaybettiklerini belirterek, hakem kararlarına tepki gösterdi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ugur-ucardan-hakem-kararlarina-tepki-43393796"
+          "title": "Fernando Muslera 40 yaşında futbolu bıraktığını açıkladı!",
+          "summary": "Galatasaray'ın efsane kalecisi Fernando Muslera, Copa Libertadores finalinde Estudiantes'in Palmeiras'a 1-0 kaybettiği karşılaşmanın ardından futbolu bıraktığını açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fernando-muslera-40-yasinda-futbolu-biraktigini-acikladi-43394781"
         },
         {
-          "title": "Recep Uçar: 'En kötü senaryoyla karşılaştık!'",
-          "summary": "Çaykur Rizespor Teknik Direktörü Recep Uçar, Kasımpaşa maçının ardından, \"Oyuna giren, girmeyen, inanılmaz sinerji yapan, vazgeçmeyen, geriye düşsek de vazgeçmeyen, Erzurum sonrası ikinci defa evimizde kazanmamıza vesile olan bütün oyuncularımı canıgönülden kutluyorum\" dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/recep-ucar-en-kotu-senaryoyla-karsilastik-43393793"
+          "title": "Besnik Hasi: '3 puan çok önemliydi!'",
+          "summary": "Amed Sportif Faaliyetler Teknik Direktörü Besnik Hasi, deplasmanda kazandıkları Gaziantep Futbol Kulübü maçının ardından, \"Galibiyet ve 3 puan bizim için çok önemliydi\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besnik-hasi-3-puan-cok-onemliydi-43394685"
         },
         {
-          "title": "Alfred Schreuder: 'Son dakika biraz şanssız oldu!'",
-          "summary": "Kasımpaşa Teknik Direktörü Alfred Schreuder, Çaykur Rizespor maçının ardından, \"Sonuçtan dolayı birazcık şanssızız, son dakikada kaybettiğimiz için\" dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/alfred-schreuder-son-dakika-biraz-sanssiz-oldu-43393791"
+          "title": "Volkan Demirel: 'Skor üretemiyoruz, bir şekilde kıracağız!'",
+          "summary": "Gaziantep Futbol Kulübü Teknik Direktörü Volkan Demirel, Amed Sportif Faaliyetler maçının ardından, \"Basit goller yemeseydik skor farklı olurdu\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/volkan-demirel-skor-uretemiyoruz-bir-sekilde-kiracagiz-43394651"
         },
         {
-          "title": "İlhan Palut: 'Galibiyet serisine ihtiyacımız var!'",
-          "summary": "Konyaspor Teknik Direktörü İlhan Palut, Alanyaspor maçının ardından yaptığı açıklamada galibiyetin kendileri için çok kritik olduğunu belirterek, artık bir galibiyet serisi yakalamak istediklerini söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ilhan-palut-galibiyet-serisine-ihtiyacimiz-var-43393745"
+          "title": "Fenerbahçe'de Ake ve Oosterwolde sevinci!",
+          "summary": "Fenerbahçe'de Erzurumspor FK maçı öncesi sakatlıklarını atlatan Nathan Ake ve Jayden Oosterwolde'nin takımla çalışmalara başladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-ake-ve-oosterwolde-sevinci-43394644"
         },
         {
-          "title": "Bayern Münih'te Icardi sürprizi: 'Kane'in boşluğunu dolduracak' iddiası!",
-          "summary": "Galatasaray ile sözleşmesinin sona ermesinin ardından henüz bir takımla anlaşma sağlamayan ve bonservisi elinde bulunan Arjantinli yıldız Mauro Icardi'nin, sezon sonuna kadar Bayern Münih forması giyebileceği öne sürüldü.",
-          "source": "https://www.hurriyet.com.tr/sporarena/bayern-munihte-icardi-surprizi-kanein-boslugunu-dolduracak-iddiasi-43393733"
+          "title": "Galatasaray Çağdaş Faktoring 73-69 Fenerbahçe Tarfin (Kadınlar Basketbol Süper Ligi)",
+          "summary": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Basketbol Süper Ligi'nin 9. haftasında evinde oynanan derbide Fenerbahçe Tarfin'i 73-69 mağlup etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-cagdas-faktoring-73-69-fenerbahce-tarfin-kadinlar-basketbol-super-ligi-43394638"
         },
         {
-          "title": "Yunus Akgün dünyaevine girdi! Nikâhta yıldızlar geçidi",
-          "summary": "Galatasaray'ın milli futbolcusu Yunus Akgün, hayatını Tuğçe Alaca ile birleştirdi. Çiftin nikâh şahitliğini Dursun Özbek, Fatih Terim ve Okan Buruk yaptı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/yunus-akgun-dunyaevine-girdi-nikahta-yildizlar-gecidi-43393685"
+          "title": "Fenerbahçe’den Maltepe’deki stadyum projesi iddialarına yalanlama!",
+          "summary": "Fenerbahçe Kulübü, Maltepe’de yapılması gündeme getirilen stadyum projesine ilişkin yetkili merciler tarafından kulübe iletilmiş herhangi bir teklif bulunmadığını ve bu konuda kongre planlaması yapılmadığını açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-maltepedeki-stadyum-projesi-iddialarina-yalanlama-43394616"
         },
         {
-          "title": "Trabzonspor’da Göztepe mesaisi başladı!",
-          "summary": "Trabzonspor, Trendyol Süper Lig’in 13. haftasında deplasmanda karşılaşacağı Göztepe maçının hazırlıklarına başladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonsporda-goztepe-mesaisi-basladi-43393662"
+          "title": "Bayern Münih'te puan kayıpları sürüyor!",
+          "summary": "Hamburg ile berabere kalan Bayern Münih, puan kayıplarını sürdürdü.",
+          "source": "https://www.hurriyet.com.tr/sporarena/bayern-munihte-puan-kayiplari-suruyor-43394615"
         }
       ]
     },
     "teknoloji": {
-      "text": "OpenAI'dan Apple'a karşı dava. 100 yeni istihdamla İstanbul’daki tesiste üretim başladı. Siber güvenlik akademisi kuruldu. Bir gecede her şey değişti! Dönüşün sır perdesi... Trump'ın planı ne?. Üst düzey teknoloji yöneticileri İstanbul’da buluştu. GTA 6'yı sızdıran hacker'a 7 yıl hapis cezası : Otel odasından milyonluk saldırı yaptı. Bolivya Cumhurbaşkanı Pereira'dan ASELSAN'a övgü: İleri teknolojiye sahip bir şirket.",
+      "text": "Google-SpaceX işbirliği derinleşiyor. OpenAI'dan Apple'a karşı dava. 100 yeni istihdamla İstanbul’daki tesiste üretim başladı. Siber güvenlik akademisi kuruldu. Bir gecede her şey değişti! Dönüşün sır perdesi... Trump'ın planı ne?. Üst düzey teknoloji yöneticileri İstanbul’da buluştu. GTA 6'yı sızdıran hacker'a 7 yıl hapis cezası : Otel odasından milyonluk saldırı yaptı.",
       "items": [
+        {
+          "title": "Google-SpaceX işbirliği derinleşiyor",
+          "summary": "Milyarder Elon Musk, Google'ın SpaceX'ten daha fazla bilgi işlem kapasitesi kiralamakla ilgilendiğini açıkladı. Tesla ve SpaceX'in CEO'su Elon Musk, X platformundan yaptığı paylaşımda, Google'ın SpaceX'ten daha fazla bilgi işlem kapasitesi kiralamak istediğini belirtti. Musk paylaşımda konuya ilişkin ek detay vermedi. SpaceX, halka arzından önce Google ile çok yıllı bulut hizmeti anlaşması imzalamıştı.",
+          "source": "https://www.ntv.com.tr/teknoloji/google-spacex-isbirligi-derinlesiyor-1752983"
+        },
         {
           "title": "OpenAI'dan Apple'a karşı dava",
           "summary": "OpenAI, ticari sırlarını ele geçirmekle suçlayarak Apple'ea karşı dava açtı. Yapay zeka şirketi OpenAI, ticari sırlarını ele geçirmekle ve donanım tedarikçilerine erişimini kısıtlamakla suçladığı Apple'a karşı dava açtı.",
@@ -195,11 +200,6 @@
           "title": "GTA 6'yı sızdıran hacker'a 7 yıl hapis cezası : Otel odasından milyonluk saldırı yaptı",
           "summary": "İngiltere'de, Grand Theft Auto VI (GTA 6) oyununun görüntülerini piyasaya sürülmesinden yıllar önce internete sızdıran 21 yaşındaki hacker Arion Kurtaj, yedi yıl hapis cezasına çarptırıldı. İngiltere'de bir mahkeme, GTA 6'nın görüntülerini sızdırmasıyla tanınan İngiliz hacker Arion Kurtaj'ı, büyük şirketlere yönelik bir dizi siber saldırı nedeniyle yedi yıl hapis cezasına çarptırdı.",
           "source": "https://www.ntv.com.tr/teknoloji/gta-6yi-sizdiran-hackera-7-yil-hapis-cezasi-otel-odasindan-milyonluk-saldiri-yapti-1752261"
-        },
-        {
-          "title": "Bolivya Cumhurbaşkanı Pereira'dan ASELSAN'a övgü: İleri teknolojiye sahip bir şirket",
-          "summary": "Bolivya Cumhurbaşkanı Rodrigo Paz Pereira, Ankara'daki programı kapsamında ziyaret ettiği ASELSAN'dan övgüyle bahsetti.",
-          "source": "https://www.hurriyet.com.tr/gundem/bolivya-cumhurbaskani-pereiradan-aselsan-ovgusu-ileri-teknolojiye-sahip-bir-sirket-43387245"
         }
       ]
     },
