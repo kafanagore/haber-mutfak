@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-11-30T04:00:04.188Z",
+  "generatedAt": "2026-11-30T10:00:04.074Z",
   "categories": {
     "gundem": {
-      "text": "Küçükçekmece E-5’te zincirleme kaza… 10 araç birbirine girdi: 1 yaralı. Markette çalışanı kadını tabancayla yaraladı… Polis baskınında intihar etti. Bir ilçede eğitime kar engeli. Sinop’ta korkutan heyelan: 5 katlı apartman boşaltıldı. Ambulansın camını kırıp sürücüsüne saldıran şüpheli gözaltına alındı. İzmir'de ambulansa saldırı... Sürücüyü darbeden şüpheli gözaltına alındı. BUDO'nun 12 seferi iptal edildi.",
+      "text": "Ekrem İmamoğlu için yeni diploma soruşturması. Kılıçdaroğlu'ndan Özgür Özel açıklaması. \"Dokunulmazlığının kaldırılmasını doğru bulmam\". Ekrem İmamoğlu'nun ikinci diplomasına soruşturma. Uzaklaştırma kararı aldırdığı eşinin önünü kesti: Maltepe’de bıçaklanan Mine Tepe hayatını kaybetti. Yol kenarında halıya sarılı ceset bulundu: 2 şüpheli gözaltında. Yusufeli Barajı’nda su çekildi, sular altındaki Tekkale yeniden ortaya çıktı. Ev arkadaşını silahla vurdu.",
       "items": [
         {
-          "title": "Küçükçekmece E-5’te zincirleme kaza… 10 araç birbirine girdi: 1 yaralı",
-          "summary": "Küçükçekmece E-5 Karayolu’nda yoldaki yağlanma nedeniyle 1 motosiklet, 1 panelvan ve 8 otomobilin karıştığı zincirleme kaza meydana geldi. Kazada 1 kişi hafif yaralanırken, yolun Florya istikameti yaklaşık 1,5 saat trafiğe kapandı. Sürücüler yan yola yönlendirildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/kucukcekmece-e-5te-zincirleme-kaza-10-arac-birbirine-girdi-1-yarali-43395607"
+          "title": "Ekrem İmamoğlu için yeni diploma soruşturması",
+          "summary": "Ankara Cumhuriyet Başsavcılığı, Ekrem İmamoğlu'nun Belçika'dan sahte diploma aldığı iddiasına ilişkin soruşturma başlattı. İstanbul Üniversitesi diploması iptal edilen Ekrem İmamoğlu hakkında, bu kez Belçika'daki bir üniversite adına düzenlendiği öne sürülen diploma belgesi nedeniyle “resmi belgede sahtecilik” suçlamasıyla soruşturma başlatıldı. Ankara Cumhuriyet Başsavcılığınca başlatılan soruşturma kapsamında, belgenin Türkçe tercümesinin onaylandığı belirlendi.",
+          "source": "https://www.ntv.com.tr/turkiye/ekrem-imamoglu-icin-yeni-diploma-sorusturmasi-1753284"
         },
         {
-          "title": "Markette çalışanı kadını tabancayla yaraladı… Polis baskınında intihar etti",
-          "summary": "MERSİN'in Silifke ilçesinde geçen hafta bir zincir marketin şubesinde S.G.E. isimli kadın çalışanı bacaklarından vurarak yaralayan şüpheli Cemal Taşkıran (45), polis baskınında yakalanacağını anlayınca tabancayla intihar etti.",
-          "source": "https://www.hurriyet.com.tr/gundem/markette-calisani-kadini-tabancayla-yaraladi-polis-baskininda-intihar-etti-43395606"
+          "title": "Kılıçdaroğlu'ndan Özgür Özel açıklaması. \"Dokunulmazlığının kaldırılmasını doğru bulmam\"",
+          "summary": "Cumhuriyet Halk Partisi (CHP) Genel Başkanı Kemal Kılıçdaroğlu, Yeni Parti Genel Başkanı Özgür Özel hakkında hazırlanan fezlekeyi değerlendirdi. Ankara'da gazetecilerle bir araya gelen CHP Genel Başkanı Kemal Kılıçdaroğlu'na, partisinin dokunulmazlık dosyaları konusundaki tavrı soruldu.",
+          "source": "https://www.ntv.com.tr/turkiye/kilicdaroglundan-ozgur-ozel-aciklamasi-dokunulmazliginin-kaldirilmasini-dogru-bulmam-1753273"
         },
         {
-          "title": "Bir ilçede eğitime kar engeli",
-          "summary": "Kırklareli'nin Kofçaz ilçesinde yoğun kar yağışı nedeniyle eğitime 1 gün ara verildi. Kırklareli'nin yüksek kesimlerinde etkili olan kar yağışı yaşamı olumsuz etkiliyor. Demirköy ile Kofçaz ilçeleri ve Bulgaristan'a ulaşımın sağlandığı Dereköy Sınır Kapısı yakınlarında kar yağışı etkisini artırdı. Kar kalınlığı Bulgaristan'a ulaşımın sağlandığı Dereköy Sınır Kapısı'nda 5 santimetreye ulaştı. Kofçaz ilçesinde yoğun kar yağışı nedeniyle eğitime ara verildi.",
-          "source": "https://www.ntv.com.tr/turkiye/bir-ilcede-egitime-kar-engeli-1753199"
+          "title": "Ekrem İmamoğlu'nun ikinci diplomasına soruşturma",
+          "summary": "Ekrem İmamoğlu hakkında dikkat çeken bir iddia gündeme geldi. İstanbul Üniversitesi diploması iptal edilen Ekrem İmamoğlu hakkında, bu kez Belçika'daki bir üniversite adına düzenlendiği öne sürülen diploma belgesi nedeniyle soruşturma başlatıldı. Ankara Cumhuriyet Başsavcılığınca başlatılan soruşturma kapsamında, belgenin Türkçe tercümesinin onaylandığı belirlendi.",
+          "source": "https://www.hurriyet.com.tr/gundem/ekrem-imamoglunun-ikinci-diplomasina-sorusturma-43396013"
         },
         {
-          "title": "Sinop’ta korkutan heyelan: 5 katlı apartman boşaltıldı",
-          "summary": "Sinop’un Ayancık ilçesinde yürütülen istinat duvarı çalışmaları sırasında yaşanan toprak kayması, çevrede paniğe yol açtı. Olayın ardından 5 katlı bir apartman güvenlik gerekçesiyle tahliye edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/sinopta-korkutan-heyelan-5-katli-apartman-bosaltildi-43395575"
+          "title": "Uzaklaştırma kararı aldırdığı eşinin önünü kesti: Maltepe’de bıçaklanan Mine Tepe hayatını kaybetti",
+          "summary": "İstanbul’da boşanma aşamasındaki eşi Mine Tepe'nin önünü keserek bıçakladığı öne sürülen A.T., mahalle sakinlerince darbedildikten sonra polis ekiplerince gözaltına alındı. Hastaneye kaldırılan iki çocuk annesi kadın tüm müdahalelere rağmen hayatını kaybetti.",
+          "source": "https://www.hurriyet.com.tr/gundem/uzaklastirma-karari-aldirdigi-esinin-onunu-kesti-maltepede-bicaklanan-mine-tepe-hayatini-kaybetti-43395988"
         },
         {
-          "title": "Ambulansın camını kırıp sürücüsüne saldıran şüpheli gözaltına alındı",
-          "summary": "İzmir'de durdurduğu ambulansın camını kırıp, sürücüsünü darbeden R.A.Y., polis ekiplerince yakalanarak gözaltına alındı. EGM'nin sosyal medya hesabından yapılan paylaşımda, İzmir'de ambulansı durdurarak sürücü tarafındaki camı kıran ve ambulans sürücüsünü darbeden şüpheli R.A.Y'nin İzmir İl Emniyet Müdürlüğü ekiplerince yakalanarak gözaltına alındığı belirtildi. Paylaşımda, sağlık çalışanlarına el kaldırmaya, acil yardım bekleyen bir hastaya ulaşmayı engellemeye hiç kimsenin hakkının olmadığı vurgulandı.",
-          "source": "https://www.ntv.com.tr/turkiye/ambulansin-camini-kirip-surucusune-saldiran-supheli-gozaltina-alindi-1753194"
+          "title": "Yol kenarında halıya sarılı ceset bulundu: 2 şüpheli gözaltında",
+          "summary": "Tekirdağ'ın Çorlu ilçesinde sokakta yürüyen bir vatandaş, yol kenarına bırakılan halıya sarılı ceset buldu. Cesedin Türkmenistan uyruklu bir erkeğe ait olduğu belirtildi. Polis, olayla ilgili aynı ülke vatandaşı 2 şüpheliyi gözaltına aldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/yol-kenarinda-haliya-sarili-ceset-bulundu-43395962"
         },
         {
-          "title": "İzmir'de ambulansa saldırı... Sürücüyü darbeden şüpheli gözaltına alındı",
-          "summary": "İZMİR'de durdurduğu ambulansın camını kırıp, sürücüsünü darbeden R.A.Y., polis ekiplerince yakalanarak gözaltına alındı.",
-          "source": "https://www.hurriyet.com.tr/gundem/izmirde-ambulansa-saldiri-surucuyu-darbeden-supheli-gozaltina-alindi-43395562"
+          "title": "Yusufeli Barajı’nda su çekildi, sular altındaki Tekkale yeniden ortaya çıktı",
+          "summary": "Artvin’deki Yusufeli Barajı’nda su seviyesinin yaklaşık 80 metre düşmesiyle, daha önce sular altında kalan Tekkale köyünde cami, okul, evler ve yollar yeniden görünür hale geldi. Ortaya çıkan eski yerleşim alanları havadan görüntülendi.",
+          "source": "https://www.hurriyet.com.tr/gundem/yusufeli-barajinda-su-cekildi-sular-altindaki-tekkale-yeniden-ortaya-cikti-43395971"
         },
         {
-          "title": "BUDO'nun 12 seferi iptal edildi",
-          "summary": "Bursa Deniz Otobüslerinin (BUDO) 12 seferi olumsuz hava şartları nedeniyle iptal edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/budonun-yarinki-12-seferi-iptal-edildi-43395556"
+          "title": "Ev arkadaşını silahla vurdu",
+          "summary": "Bursa'nın İnegöl ilçesinde iki ev arkadaşının tartışması kanlı bitti. Evde çıkan tartışmada Alican L. (21), arkadaşı Emre Ç. tarafından silahla vurularak iki bacağından yaralandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/ev-arkadasini-silahla-vurdu-43395934"
         }
       ]
     },
     "dunya": {
-      "text": "Alaska'da 7.5 büyüklüğünde deprem. Hamas’tan ateşkes anlaşmasından çekilme sinyali: Her aşamada masada. Kuzey Kore lideri Kim, Çin'i ziyaret edecek. İspanya 8 yıl sonra yüzünü sağa çevirdi. 8 yıllık Sanchez dönemi sona erdi… İspanya’da sandıktan merkez sağ çıktı…. Zelenski: Rusya'nın ilhakını tanımayacağız. İspanya'da iktidar değişiyor mu? Sandık çıkış anketleri belli oldu.",
+      "text": "Hindistan'da feci kaza: 26 kişi yaşamını yitirdi. Avrupa’da yeni cephe: Sağ ittifakın şifreleri! Trump ve İsrail memnun, şimdi ne olacak?. Şili'de Tarapaca Devi'ne zarar verdiği iddia edilen Fransız sporculara gözaltı. İngiliz savunma sanayisinde kriz. Hükümet çağrı yapıyor, ihaleler açılmıyor. İran'dan 'sahte bayrak operasyonu' uyarısı. BM'den insan ticareti uyarısı: Kız çocukları dijital platformlarda hedef alınıyor. Bu gece \"Pleiades\" yıldız kümesine dikkat.",
       "items": [
         {
-          "title": "Alaska'da 7.5 büyüklüğünde deprem",
-          "summary": "Alaska'daki Attu Adası yakınlarında 7.5 büyüklüğünde deprem meydana geldi. ABD Jeolojik Araştırmalar Kurumu (USGS) tsunami uyarısı yayınladı. USGS'nin verilerine göre, Alaska açıklarındaki Attu Adası'nın 295 kilometre doğusunda 7.5 büyüklüğünde deprem oldu. USGS, Bering Denizi yakınlarında Kuzey Pasifik Okyanusu'ndaki depremin 31 kilometre derinlikte meydana geldiğini duyurdu. Depremin ardından tsunami uyarısı yayınlandı. Ayrıntılar birazdan NTV.COM.TR'de...",
-          "source": "https://www.ntv.com.tr/dunya/alaskada-75-buyuklugunde-deprem-1753203"
+          "title": "Hindistan'da feci kaza: 26 kişi yaşamını yitirdi",
+          "summary": "Hindistan'ın Madhya Pradeş eyaletinde çakıl taşıyan bir kamyon, karşı yönden gelen yolcu otobüsüyle çarpışarak aracın üzerine devrildi. Kazada 26 kişi hayatını kaybetti, 12 kişi yaralandı.",
+          "source": "https://www.hurriyet.com.tr/dunya/hindistanda-feci-kaza-26-kisi-yasamini-yitirdi-43396055"
         },
         {
-          "title": "Hamas’tan ateşkes anlaşmasından çekilme sinyali: Her aşamada masada",
-          "summary": "Hamas Siyasi Büro Üyesi Musa Ebu Merzuk, İsrail'in ihlallerinde yaşanan artış nedeniyle Gazze'deki ateşkes anlaşmasından çekilebilecekleri sinyali verdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/hamastan-ateskes-anlasmasindan-cekilme-sinyali-her-asamada-masada-43395605"
+          "title": "Avrupa’da yeni cephe: Sağ ittifakın şifreleri! Trump ve İsrail memnun, şimdi ne olacak?",
+          "summary": "İspanya’da sandıktan çıkan sonuçlar yalnızca iktidarı değiştirmekle kalmadı, Avrupa siyasetinde de yeni bir tartışmanın fitilini ateşledi. Pedro Sanchez’in seçim yenilgisiyle başlayan süreçte gözler, aşırı sağcı Vox’un yeni hükümette üstleneceği role çevrildi. Peki, Alberto Nunez Feijoo’yu bekleyen kritik pazarlıklar neler ve bu değişim ABD, AB ve İsrail ilişkilerini nasıl etkileyecek?",
+          "source": "https://www.hurriyet.com.tr/dunya/avrupada-yeni-cephe-sag-ittifakin-sifreleri-trump-ve-israil-memnun-simdi-ne-olacak-43396003"
         },
         {
-          "title": "Kuzey Kore lideri Kim, Çin'i ziyaret edecek",
-          "summary": "Kuzey Kore lideri Kim Jong-un'un Çin'i ziyaret edeceği bildirildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/kuzey-kore-lideri-kim-cini-ziyaret-edecek-43395603"
+          "title": "Şili'de Tarapaca Devi'ne zarar verdiği iddia edilen Fransız sporculara gözaltı",
+          "summary": "Şili polisi, 14 Fransız sporcuyu koruma altındaki arkeolojik anıt \"Tarapaca Devi\"ne zarar verdikleri iddiasıyla gözaltına aldı. Şili Ulusal Anıtlar Konseyi, olaya ilişkin suç duyurusunda bulundu.",
+          "source": "https://www.hurriyet.com.tr/dunya/silide-tarapaca-devine-zarar-verdigi-iddia-edilen-fransiz-sporculara-gozalti-43396017"
         },
         {
-          "title": "İspanya 8 yıl sonra yüzünü sağa çevirdi",
-          "summary": "Seçime katılımda rekor kırılan İspanya'da, 8 yıllık solcu Pedro Sanchez iktidarı devrildi. Ana muhalefetteki sağcı Halk Partisi birinci oldu, aşırı sağcı Vox ile koalisyon için yeterli vekili kazandı. İspanya'da yapılan erken genel seçimlerde ana muhalefetteki sağ görüşlü Halk Partisi (PP) zafer kazandı. Sandıktan birinci çıkan Alberto Nunez Feijoo liderliğindeki PP, diğer sağ görüşlü parti Vox ile koalisyon hükümeti kurabilmek için yeterli meclis çoğunluğunu da yakaladı.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-ispanya-8-yil-sonra-yuzunu-saga-cevirdi-1753198"
+          "title": "İngiliz savunma sanayisinde kriz. Hükümet çağrı yapıyor, ihaleler açılmıyor",
+          "summary": "İngiltere'de ülkenin savaşa hazır hale gelmesi için bin günden biraz fazla süre kaldığı yönündeki uyarısına rağmen, bu yıl açılan savunma ihalelerinin sayısı beş yılın en düşük seviyesine geriledi. İngiltere'de savunma sanayisi temsilcileri, yatırımcılar ve askeri yetkililer, hükümetin savunma harcamalarını artırma taahhüdünün üzerinden bir yıldan uzun süre geçmesine rağmen ne beklenen tedarik artışının gerçekleştiğini ne de yatırımlara yön verecek önceliklerin belirlendiğini vurguluyor.",
+          "source": "https://www.ntv.com.tr/dunya/ingiliz-savunma-sanayisinde-kriz-hukumet-cagri-yapiyor-ihaleler-acilmiyor-1753277"
         },
         {
-          "title": "8 yıllık Sanchez dönemi sona erdi… İspanya’da sandıktan merkez sağ çıktı…",
-          "summary": "İspanya'da yapılan erken genel seçimleri ana muhalefetteki sağ görüşlü Halk Partisi (PP) kazanırken, diğer sağ görüşlü parti Vox ile koalisyon hükümeti kurabilmek için yeterli meclis çoğunluğunu yakaladı.",
-          "source": "https://www.hurriyet.com.tr/dunya/8-yillik-sanchez-donemi-sona-erdi-ispanyada-sandiktan-merkez-sag-cikti-43395587"
+          "title": "İran'dan 'sahte bayrak operasyonu' uyarısı",
+          "summary": "İran Dışişleri Bakanlığı Sözcüsü İsmail Bekayi, Kuveyt'te 2 İtalyan teknisyenin yaşamını yitirdiği saldırıyı İran'ın düzenlemediğini belirtti. Bekayi, \"Kuveyt'e yönelik İHA saldırısı şüpheli bir olay ve bu bölgedeki ilk sahte bayrak operasyonu değil.\" açıklamasını yaptı.",
+          "source": "https://www.hurriyet.com.tr/dunya/irandan-sahte-bayrak-operasyonu-uyarisi-43396008"
         },
         {
-          "title": "Zelenski: Rusya'nın ilhakını tanımayacağız",
-          "summary": "Ukrayna Devlet Başkanı Volodimir Zelenski, çatışmaları temas hattında durdurmaya hazır oluklarını söyledi. Ancak Rusya'nın Ukrayna topraklarını ilhakını resmen tanımayacaklarının altını çizdi. Zelenski, Kiev'de El Cezire televizyonuna röportaj verdi. Rusya Devlet Başkanı Vladimir Putin'in Rus güçlerini Ukrayna topraklarından çekmeye hiç istekli görünmediğini söyleyen Zelenski, bu durumun Kiev'i \"burada duralım ve diplomasiye geçelim\" pozisyonunda bıraktığını belirtti.",
-          "source": "https://www.ntv.com.tr/dunya/zelenski-rusyanin-ilhakini-tanimayacagiz-1753195"
+          "title": "BM'den insan ticareti uyarısı: Kız çocukları dijital platformlarda hedef alınıyor",
+          "summary": "Birleşmiş Milletler (BM), insan ticareti şebekelerinin mağdurları tuzağa düşürmek için dijital teknolojilere giderek daha fazla başvurduğunu belirtti. Cinsel istismar amacıyla insan ticaretine maruz bırakılan kız çocuklarının sayısının 2019'dan 2024'e kadar yüzde 78 arttığı kaydedildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/bmden-insan-ticareti-uyarisi-kiz-cocuklari-dijital-platformlarda-hedef-aliniyor-43395978"
         },
         {
-          "title": "İspanya'da iktidar değişiyor mu? Sandık çıkış anketleri belli oldu",
-          "summary": "Avrupa'da aşırı sağın yeni kazanımlar elde edebileceği bir dizi seçimin ilki bugün İspanya'da yapıldı. Seçime katılım rekor kırarken, ilk sandık çıkış anketleri belli oldu. İspanya'da normal şartlarda 4 yılda bir yapılan ve son olarak Temmuz 2023'te gerçekleşen genel seçimler, ülkede kitlesel tepkilere yol açan konut krizine karşı azınlık sol koalisyon hükümetinin aldığı acil önlemlerin mecliste kabul edilmemesinin ardından 5 Ekim'de Başbakan Pedro Sanchez'in açıkladığı kararla öne çekildi.",
-          "source": "https://www.ntv.com.tr/dunya/ispanya-erken-genel-secimler-icin-bugun-sandik-basinda-1753061"
+          "title": "Bu gece \"Pleiades\" yıldız kümesine dikkat",
+          "summary": "Türkçede \"Ülker\" ya da \"Yedi Kız Kardeşler\" olarak bilinen ve gece gökyüzünün en gizemli manzaralarından biri olan Pleiades yıldız kümesi bu hafta en yüksek görünürlüğe ulaşacak. Bugün (30 Kasım) gün batımının ardından doğu ufku üzerinde yükselecek olan Ülker (astronomideki adıyla Messier 45 / M45) yıldız kümesi, Boğa Takımyıldızı'nın üst tarafında gözlemlenebilecek. Hava bulutsuz ve gözlem yapmaya uygunsa, karanlık bir bölgeden doğu ufkunda yukarı doğru bakıldığında Ülker puslu bir ışık lekesi gibi görünür.",
+          "source": "https://www.ntv.com.tr/dunya/bu-gece-pleiades-yildiz-kumesine-dikkat-1753266"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Arsenal 2-2 Manchester City (İngiltere Premier Lig). Mason Greenwood Avrupa'nın zirvesine oynuyor! Sadece Raphinha... Ergin Ataman: 'Dünya Şampiyonası'na gideceğiz!'. Hidayet Türkoğlu: 'Sorumluluk alanları görmek mutlu edici!'. Emre Belözoğlu: 'İkinci yarı daha keskindik, oyuncularımı tebrik ediyorum'. Mason Greenwood: 'Fenerbahçe beni gol atmam için getirdi!'. Milan Skriniar kariyer rekoruna doğru! Şanssız seri son buldu.",
+      "text": "Spurs, Wembanyama'nın 40 sayı attığı maçta Celtics'i mağlup etti. İsveç Ligi’nde şampiyon Sirius!. Beşiktaş - Galatasaray derbisinin VAR hakemi belli oldu!. VakıfBank CEV Şampiyonlar Ligi'nde Volley Mulhouse Alsace'a konuk olacak. Batrakov'un menajeri açıkladı: Galatasaray yönetimi ile görüşmelerimizden olumlu ayrıldım. Al-Nassr'ın Fransız futbolcusu Kingsley Coman Müslüman oldu. Şanlıurfa'da 8 koşuluk program! İşte Misli'den günün altılı analizi...",
       "items": [
         {
-          "title": "Arsenal 2-2 Manchester City (İngiltere Premier Lig)",
-          "summary": "Arsenal ile Manchester City, İngiltere Premier Lig'in 12. haftasında 2-2 berabere kaldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/arsenal-2-2-manchester-city-ingiltere-premier-lig-43395564"
+          "title": "Spurs, Wembanyama'nın 40 sayı attığı maçta Celtics'i mağlup etti",
+          "summary": "NBA'de San Antonio Spurs, Fransız yıldız oyuncu Victor Wembanyama'nın 40 sayı attığı maçta Boston Celtics'i 126-105 yendi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/spurs-wembanyamanin-40-sayi-attigi-macta-celticsi-maglup-etti-43396028"
         },
         {
-          "title": "Mason Greenwood Avrupa'nın zirvesine oynuyor! Sadece Raphinha...",
-          "summary": "Fenerbahçe'nin yıldız oyuncusu Mason Greenwood, son 3 lig maçında rakip fileleri 4 kez sarsarak Avrupa'da zirveye oynuyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-avrupanin-zirvesine-oynuyor-sadece-raphinha-43395508"
+          "title": "İsveç Ligi’nde şampiyon Sirius!",
+          "summary": "İsveç Ligi’nde Sirius, ligin son haftasında IFK Göteborg'u 1-0 mağlup ederek 119 yıllık tarihinde ilk kez şampiyon oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/isvec-liginde-sampiyon-sirius-43395997"
         },
         {
-          "title": "Ergin Ataman: 'Dünya Şampiyonası'na gideceğiz!'",
-          "summary": "A Milli Erkek Basketbol Takımı Başantrenörü Ergin Ataman, net bir galibiyet aldıklarını söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ergin-ataman-dunya-sampiyonasina-gidecegiz-43395505"
+          "title": "Beşiktaş - Galatasaray derbisinin VAR hakemi belli oldu!",
+          "summary": "Süper Lig'de bu akşam Beşiktaş ile Galatasaray arasında oynanacak derbi maçta görev yapacak VAR hakemi açıklandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-galatasaray-derbisinin-var-hakemi-belli-oldu-43395993"
         },
         {
-          "title": "Hidayet Türkoğlu: 'Sorumluluk alanları görmek mutlu edici!'",
-          "summary": "Türkiye Basketbol Federasyonu (TBF) Başkanı Hidayet Türkoğlu, Türk taraftarların önünde İzlanda'ya karşı galip geldikleri için mutlu olduklarını söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/hidayet-turkoglu-sorumluluk-alanlari-gormek-mutlu-edici-43395502"
+          "title": "VakıfBank CEV Şampiyonlar Ligi'nde Volley Mulhouse Alsace'a konuk olacak",
+          "summary": "VakıfBank, CEV Şampiyonlar Ligi A Grubu'nun ikinci haftasında yarın Fransa'nın Volley Mulhouse Alsace ekibiyle deplasmanda karşı karşıya gelecek.",
+          "source": "https://www.hurriyet.com.tr/sporarena/vakifbank-cev-sampiyonlar-liginde-volley-mulhouse-alsacea-konuk-olacak-43395977"
         },
         {
-          "title": "Emre Belözoğlu: 'İkinci yarı daha keskindik, oyuncularımı tebrik ediyorum'",
-          "summary": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, Erzurumspor FK'yı 3-0 mağlup ettikleri maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/emre-belozoglu-ikinci-yari-daha-keskindik-oyuncularimi-tebrik-ediyorum-43395493"
+          "title": "Batrakov'un menajeri açıkladı: Galatasaray yönetimi ile görüşmelerimizden olumlu ayrıldım",
+          "summary": "Galatasaray'ın Rus yıldızı Aleksey Batrakov'un menajeri Vladimir Kuzmichev, sarı kırmızılı kulübün yönetimi ile toplantı yaptığını açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/batrakovun-menajeri-acikladi-galatasaray-yonetimi-ile-gorusmelerimizden-olumlu-ayrildim-43395903"
         },
         {
-          "title": "Mason Greenwood: 'Fenerbahçe beni gol atmam için getirdi!'",
-          "summary": "Fenerbahçe'de Mason Greenwood, Milan Skriniar ve Nene, Erzurumspor FK galibiyetinin ardından açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-fenerbahce-beni-gol-atmam-icin-getirdi-43395490"
+          "title": "Al-Nassr'ın Fransız futbolcusu Kingsley Coman Müslüman oldu",
+          "summary": "Suudi Arabistan Pro Lig takımlarından Al-Nassr'da forma giyen Fransız kanat oyuncusu Kingsley Coman, Müslüman oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/al-nassrin-fransiz-futbolcusu-kingsley-coman-musluman-oldu-43395884"
         },
         {
-          "title": "Milan Skriniar kariyer rekoruna doğru! Şanssız seri son buldu",
-          "summary": "Fenerbahçe'nin Erzurumspor FK karşısında 3-0 kazandığı mücadelede fileleri havalandıran Milan Skriniar, üst üste ikinci lig maçında gol sevinci yaşadı. Süper Lig'de 3 gole ulaşan Slovak savunmacının gol attığı maçlardaki galibiyet hasretini de bu maçla sona erdirdi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/milan-skriniar-kariyer-rekoruna-dogru-sanssiz-seri-son-buldu-43395462"
+          "title": "Şanlıurfa'da 8 koşuluk program! İşte Misli'den günün altılı analizi...",
+          "summary": "Şanlıurfa Hipodromu’nda bugün 8 koşudan oluşan birbirinden çekişmeli bir program yarışseverleri bekliyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/sanliurfada-8-kosuluk-program-iste-misliden-gunun-altili-analizi-43395891"
         }
       ]
     },
@@ -204,8 +204,18 @@
       ]
     },
     "saglik": {
-      "text": "Aşıda dünya çapında ses getirmişlerdi: Yeni hedefleri kanser. Uzmanı uyardı: Birbirine çok benzeyen zehirli türler var. Tek bir kuruş bile almıyor. İlaçsız, tamamen doğal yetiştirip kanser hastalarına hediye ediyor. Hastalıklara karşı direnç kazanmak isteyen tüketiyor. 16 saatte hazırlanıp, gün boyu tok tutuyor. Sağlıklı uykunun sırrı: Kaç saat uyumalısınız?. Çocuk hastalarda bir ilk: 7 günde ayağa kalktı. Botoksta ölümcül tehlike: 3 ayda 15 vaka.",
+      "text": "Kışın bardak bardak içiliyor ama dikkat. Ölçülü tüketin uyarısı. 10 yaşında kemik kanserini yendi. Gökyüzüne balon bırakıldı, sevincine ortak oldular. Aşıda dünya çapında ses getirmişlerdi: Yeni hedefleri kanser. Uzmanı uyardı: Birbirine çok benzeyen zehirli türler var. Tek bir kuruş bile almıyor. İlaçsız, tamamen doğal yetiştirip kanser hastalarına hediye ediyor. Hastalıklara karşı direnç kazanmak isteyen tüketiyor. 16 saatte hazırlanıp, gün boyu tok tutuyor. Sağlıklı uykunun sırrı: Kaç saat uyumalısınız?.",
       "items": [
+        {
+          "title": "Kışın bardak bardak içiliyor ama dikkat. Ölçülü tüketin uyarısı",
+          "summary": "Havaların soğumasıyla birlikte aktarlara olan ilgi de arttı. Hastalıklardan korunmak isteyenler bitki çaylarına yöneldi. Ancak bitki çaylarını tüketirken ölçülü olmak gerekiyor. Kış yüzünü gösterdi, hastalıklardan korunmak isteyenler ve bağışıklığını güçlü tutmak isteyenler aktarların yolunu tutmaya başladı.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-kisin-bardak-bardak-iciliyor-ama-dikkat-olculu-tuketin-uyarisi-1753251"
+        },
+        {
+          "title": "10 yaşında kemik kanserini yendi. Gökyüzüne balon bırakıldı, sevincine ortak oldular",
+          "summary": "Mersin'de yaşayan 10 yaşındaki Aydın Yumlu, bir yıl süren tedavisinin ardından kanseri yendi. Mersin'de yakalandığı kanser hastalığını yaklaşık bir yıl süren tedavinin ardından yenmeyi başaran 10 yaşındaki Aydın Yumlu ve tedavi gören diğer çocuklar için gökyüzüne yüzlerce balon bırakıldı. Henüz 9 yaşındayken osteosarkom (kemik kanseri) teşhisi konulan Aydın Yumlu, yaklaşık bir yıl süren tedavisinin ardından sağlığına kavuştu.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-10-yasinda-kemik-kanserini-yendi-gokyuzune-balon-birakildi-sevincine-ortak-oldular-1753242"
+        },
         {
           "title": "Aşıda dünya çapında ses getirmişlerdi: Yeni hedefleri kanser",
           "summary": "BioNTech'in kurucuları Uğur Şahin ve Özlem Türeci, kanser tedavileri ve araştırmalarına odaklanacak Arife isimli yeni şirketlerini kurmaya hazırlanıyor.",
@@ -230,16 +240,6 @@
           "title": "Sağlıklı uykunun sırrı: Kaç saat uyumalısınız?",
           "summary": "Her Cuma NTV'de yayınlanan Zincirleme Reaksiyon, bu hafta sağlıklı uykunun önemini, uyku süresinin insan sağlığı üzerindeki etkilerini ve uyku bozukluklarını ele aldı. Programın konuklarından Nörolog Prof. Dr. Taşkın Duman, Psikolog Dr. Hicran Tülüce ve Müzisyen Pınar Aylin, uyku alışkanlıklarını ve uyku kalitesini etkileyen faktörleri değerlendirdi. Sağlıklı uyku süresinin yaşa göre değiştiğini belirten Prof. Dr. Taşkın Duman, yetişkinlerin günde 7 ila 9 saat uyuması gerektiğini söyledi.",
           "source": "https://www.ntv.com.tr/saglik/video-saglikli-uykunun-sirri-kac-saat-uyumalisiniz-1752052"
-        },
-        {
-          "title": "Çocuk hastalarda bir ilk: 7 günde ayağa kalktı",
-          "summary": "Ankara Üniversitesi Cebeci Hastanesi’nde 10 yaşındaki bir çocuk, ECMO cihazına bağlıyken bilinci açık şekilde yürütüldü.",
-          "source": "https://www.ntv.com.tr/saglik/video-cocuk-hastalarda-bir-ilk-7-gunde-ayaga-kalkti-1752006"
-        },
-        {
-          "title": "Botoksta ölümcül tehlike: 3 ayda 15 vaka",
-          "summary": "Son dönemde botoks zehirlenmesi nedeniyle acil başvuruları artıyor. Özellikle merdiven altı uygulamalar hayati risk oluşturuyor. Çukurova Üniversitesi Acil Servisi’ne son 3 ayda 15 hasta başvurdu.",
-          "source": "https://www.ntv.com.tr/saglik/video-botoksta-olumcul-tehlike-3-ayda-15-vaka-1751990"
         }
       ]
     },
