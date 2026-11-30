@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-11-29T16:00:04.766Z",
+  "generatedAt": "2026-11-30T04:00:04.188Z",
   "categories": {
     "gundem": {
-      "text": "Davetle gittiği evde pusu iddiası: Tavayla vurulup parası alındı. İstanbul'u sağanak ve fırtına vurdu. Dere taştı, mahsur kalanlar kurtarıldı. Dükkanını kapatıp evine çıktı, apartman merdivenlerinde ölü bulundu. 89 yıllık kanun değişiyor. Polisin çalışma süresine sınır ve fazla mesai ücreti yolda. Rabia'yı otomobilde öldürdü, cesediyle karakola gidip teslim oldu... Cani sevgili tutuklandı. Boşanma aşamasındaki eşinin peşine satırla düştü: Evi bastı, camı satırla böyle parçaladı. İletişim Başkanlığı, 1 Aralık'ta Ankara'da 'Yapay Zeka ve İletişim Forumu' düzenleyecek.",
+      "text": "Küçükçekmece E-5’te zincirleme kaza… 10 araç birbirine girdi: 1 yaralı. Markette çalışanı kadını tabancayla yaraladı… Polis baskınında intihar etti. Bir ilçede eğitime kar engeli. Sinop’ta korkutan heyelan: 5 katlı apartman boşaltıldı. Ambulansın camını kırıp sürücüsüne saldıran şüpheli gözaltına alındı. İzmir'de ambulansa saldırı... Sürücüyü darbeden şüpheli gözaltına alındı. BUDO'nun 12 seferi iptal edildi.",
       "items": [
         {
-          "title": "Davetle gittiği evde pusu iddiası: Tavayla vurulup parası alındı",
-          "summary": "Burdur’da eski sevgilisinin evine giden H.A., iddiaya göre karanlık odada saklanan kişi tarafından tavayla darbedildi. Üzerindeki 36 bin liranın alındığını öne süren H.A.’nın ihbarı üzerine gözaltına alınan 3 şüpheli tutuklandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/davetle-gittigi-evde-pusu-iddiasi-tavayla-vurulup-parasi-alindi-43395373"
+          "title": "Küçükçekmece E-5’te zincirleme kaza… 10 araç birbirine girdi: 1 yaralı",
+          "summary": "Küçükçekmece E-5 Karayolu’nda yoldaki yağlanma nedeniyle 1 motosiklet, 1 panelvan ve 8 otomobilin karıştığı zincirleme kaza meydana geldi. Kazada 1 kişi hafif yaralanırken, yolun Florya istikameti yaklaşık 1,5 saat trafiğe kapandı. Sürücüler yan yola yönlendirildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/kucukcekmece-e-5te-zincirleme-kaza-10-arac-birbirine-girdi-1-yarali-43395607"
         },
         {
-          "title": "İstanbul'u sağanak ve fırtına vurdu. Dere taştı, mahsur kalanlar kurtarıldı",
-          "summary": "Sibirya soğuklarının etkili olduğu İstanbul, fırtına ve sağanak yağışla mücadele ediyor. Çatalca'da dere taşması ve su baskınları nedeniyle mahsur kalan toplam 66 kişi kurtarıldı. İstanbul'da kuvvetli yağış ve sert esen rüzgar hayatı olumsuz etkiledi. Meteoroloji Genel Müdürlüğü'nün günlerdir dikkatli olunması konusunda uyardığı Sibirya kökenli soğuk hava dalgası, kentte gece saatlerinden itibaren etkisini göstermeye başladı. Çatalca'da kuvvetli yağış nedeniyle Karamandere taştı.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-istanbulu-saganak-ve-firtina-vurdu-dere-tasti-mahsur-kalanlar-kurtarildi-1753137"
+          "title": "Markette çalışanı kadını tabancayla yaraladı… Polis baskınında intihar etti",
+          "summary": "MERSİN'in Silifke ilçesinde geçen hafta bir zincir marketin şubesinde S.G.E. isimli kadın çalışanı bacaklarından vurarak yaralayan şüpheli Cemal Taşkıran (45), polis baskınında yakalanacağını anlayınca tabancayla intihar etti.",
+          "source": "https://www.hurriyet.com.tr/gundem/markette-calisani-kadini-tabancayla-yaraladi-polis-baskininda-intihar-etti-43395606"
         },
         {
-          "title": "Dükkanını kapatıp evine çıktı, apartman merdivenlerinde ölü bulundu",
-          "summary": "Eskişehir'de iş yerini kapattıktan sonra evine gitmek üzere ayrılan 39 yaşındaki kokoreç işletmecisi, apartman merdivenlerinde ölü bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/dukkanini-kapatip-evine-cikti-apartman-merdivenlerinde-olu-bulundu-43395343"
+          "title": "Bir ilçede eğitime kar engeli",
+          "summary": "Kırklareli'nin Kofçaz ilçesinde yoğun kar yağışı nedeniyle eğitime 1 gün ara verildi. Kırklareli'nin yüksek kesimlerinde etkili olan kar yağışı yaşamı olumsuz etkiliyor. Demirköy ile Kofçaz ilçeleri ve Bulgaristan'a ulaşımın sağlandığı Dereköy Sınır Kapısı yakınlarında kar yağışı etkisini artırdı. Kar kalınlığı Bulgaristan'a ulaşımın sağlandığı Dereköy Sınır Kapısı'nda 5 santimetreye ulaştı. Kofçaz ilçesinde yoğun kar yağışı nedeniyle eğitime ara verildi.",
+          "source": "https://www.ntv.com.tr/turkiye/bir-ilcede-egitime-kar-engeli-1753199"
         },
         {
-          "title": "89 yıllık kanun değişiyor. Polisin çalışma süresine sınır ve fazla mesai ücreti yolda",
-          "summary": "İçişleri Bakanlığı, Emniyet Teşkilatı'nda köklü reforma hazırlanıyor. Yeni yasal düzenleme çalışması, polislerin mesleğe girişinden emekliliğine kadar pek çok alanda yeni düzenlemeler öngörüyor. Emniyet Teşkilatı’nın 89 yıllık kanununda kapsamlı değişiklik geliyor. Emniyet'in yapısını ve personelin çalışma hayatını baştan aşağı değiştirecek kanun çalışmasında sona gelindi.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-89-yillik-kanun-degisiyor-polisin-calisma-suresine-sinir-ve-fazla-mesai-ucreti-yolda-1753153"
+          "title": "Sinop’ta korkutan heyelan: 5 katlı apartman boşaltıldı",
+          "summary": "Sinop’un Ayancık ilçesinde yürütülen istinat duvarı çalışmaları sırasında yaşanan toprak kayması, çevrede paniğe yol açtı. Olayın ardından 5 katlı bir apartman güvenlik gerekçesiyle tahliye edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/sinopta-korkutan-heyelan-5-katli-apartman-bosaltildi-43395575"
         },
         {
-          "title": "Rabia'yı otomobilde öldürdü, cesediyle karakola gidip teslim oldu... Cani sevgili tutuklandı",
-          "summary": "Aksaray'da tüyler ürperten bir kadın cinayeti gerçekleşti. Kendisinden ayrılmak isteyen sevgilisi Rabia Yeşildal’ı (31) otomobilinde tabancayla öldürüp, cesediyle polis merkezine giderek teslim oldu. Katil Necati Doğanay (39), çıkarıldığı mahkemece tutuklandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/rabiayi-otomobilde-oldurdu-cesediyle-karakola-gidip-teslim-oldu-cani-sevgili-tutuklandi-43395323"
+          "title": "Ambulansın camını kırıp sürücüsüne saldıran şüpheli gözaltına alındı",
+          "summary": "İzmir'de durdurduğu ambulansın camını kırıp, sürücüsünü darbeden R.A.Y., polis ekiplerince yakalanarak gözaltına alındı. EGM'nin sosyal medya hesabından yapılan paylaşımda, İzmir'de ambulansı durdurarak sürücü tarafındaki camı kıran ve ambulans sürücüsünü darbeden şüpheli R.A.Y'nin İzmir İl Emniyet Müdürlüğü ekiplerince yakalanarak gözaltına alındığı belirtildi. Paylaşımda, sağlık çalışanlarına el kaldırmaya, acil yardım bekleyen bir hastaya ulaşmayı engellemeye hiç kimsenin hakkının olmadığı vurgulandı.",
+          "source": "https://www.ntv.com.tr/turkiye/ambulansin-camini-kirip-surucusune-saldiran-supheli-gozaltina-alindi-1753194"
         },
         {
-          "title": "Boşanma aşamasındaki eşinin peşine satırla düştü: Evi bastı, camı satırla böyle parçaladı",
-          "summary": "Bursa’da boşanma aşamasındaki eşinin yaşadığı siteye gelen şahıs, elindeki satırla saldırdı. Korku içinde eve sığınan kadının ardından evin camına satır fırlatan şahıs, camı tuzla buz etti. Olay, dün gece Nilüfer ilçesi 30 Ağustos Zafer Mahallesi’nde meydana geldi. İddiaya göre S.G., boşanma aşamasındaki eşi Y.G.’nin yaşadığı siteye geldi. Eşine ölüm tehditleri savurduğu öne sürülen şahıs, elindeki satırla saldırmaya başladı. Korkuya kapılan kadın eve sığınırken, şahıs bu kez evin penceresinden satır fırlattı.",
-          "source": "https://www.ntv.com.tr/turkiye/video-bosanma-asamasindaki-esinin-pesine-satirla-dustu-evi-basti-cami-satirla-boyle-parcaladi-1753172"
+          "title": "İzmir'de ambulansa saldırı... Sürücüyü darbeden şüpheli gözaltına alındı",
+          "summary": "İZMİR'de durdurduğu ambulansın camını kırıp, sürücüsünü darbeden R.A.Y., polis ekiplerince yakalanarak gözaltına alındı.",
+          "source": "https://www.hurriyet.com.tr/gundem/izmirde-ambulansa-saldiri-surucuyu-darbeden-supheli-gozaltina-alindi-43395562"
         },
         {
-          "title": "İletişim Başkanlığı, 1 Aralık'ta Ankara'da 'Yapay Zeka ve İletişim Forumu' düzenleyecek",
-          "summary": "İletişim Başkanlığı, yapay zeka teknolojilerinin iletişim, bilgi güvenliği ve dijital dönüşüm üzerindeki etkilerinin ele alınacağı 'Yapay Zeka ve İletişim Forumu'nu 1 Aralık'ta Ankara'da düzenleyecek. Forumda yapay zeka yönetişimi, dezenformasyonla mücadele, veri güvenliği ve dijital mahremiyet gibi başlıklar masaya yatırılacak.",
-          "source": "https://www.hurriyet.com.tr/gundem/iletisim-baskanligi-1-aralikta-ankarada-yapay-zeka-ve-iletisim-forumu-duzenleyecek-43395306"
+          "title": "BUDO'nun 12 seferi iptal edildi",
+          "summary": "Bursa Deniz Otobüslerinin (BUDO) 12 seferi olumsuz hava şartları nedeniyle iptal edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/budonun-yarinki-12-seferi-iptal-edildi-43395556"
         }
       ]
     },
     "dunya": {
-      "text": "Polonya'dan Baltık ülkelerine asker gönderme planı. MIKTA ülkelerinden Türkiye'ye COP31 teşekkürü. Belçika'da trafik kazası mağdurlarını görüntüleyene ve paylaşana ceza geliyor. İspanya, erken genel seçimler için bugün sandık başında. ABD'nin son yaptırımlarının ardından İran'da dolar rekor kırdı. İsrail’den Yunanistan’a SPICE ve Rampage silah sistemleri teslimatı başladı. Dışişleri Bakanlığı'ndan \"Filistin Halkıyla Uluslararası Dayanışma Günü\" paylaşımı.",
+      "text": "Alaska'da 7.5 büyüklüğünde deprem. Hamas’tan ateşkes anlaşmasından çekilme sinyali: Her aşamada masada. Kuzey Kore lideri Kim, Çin'i ziyaret edecek. İspanya 8 yıl sonra yüzünü sağa çevirdi. 8 yıllık Sanchez dönemi sona erdi… İspanya’da sandıktan merkez sağ çıktı…. Zelenski: Rusya'nın ilhakını tanımayacağız. İspanya'da iktidar değişiyor mu? Sandık çıkış anketleri belli oldu.",
       "items": [
         {
-          "title": "Polonya'dan Baltık ülkelerine asker gönderme planı",
-          "summary": "Polonya, Baltık ülkelerinden birine yönelik olası Rusya kaynaklı silahlı provokasyon durumunda NATO müttefiklerini beklemeden askeri müdahalede bulunmayı değerlendiriyor. Polonya'nın olası askeri desteğinin, saldırıya uğrayan Baltık ülkesine yardım etmenin yanı sıra Rusya'nın NATO'nun birliğini bozmasını önleme amacı taşıdığı belirtildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/polonyadan-baltik-ulkelerine-asker-gonderme-plani-43395378"
+          "title": "Alaska'da 7.5 büyüklüğünde deprem",
+          "summary": "Alaska'daki Attu Adası yakınlarında 7.5 büyüklüğünde deprem meydana geldi. ABD Jeolojik Araştırmalar Kurumu (USGS) tsunami uyarısı yayınladı. USGS'nin verilerine göre, Alaska açıklarındaki Attu Adası'nın 295 kilometre doğusunda 7.5 büyüklüğünde deprem oldu. USGS, Bering Denizi yakınlarında Kuzey Pasifik Okyanusu'ndaki depremin 31 kilometre derinlikte meydana geldiğini duyurdu. Depremin ardından tsunami uyarısı yayınlandı. Ayrıntılar birazdan NTV.COM.TR'de...",
+          "source": "https://www.ntv.com.tr/dunya/alaskada-75-buyuklugunde-deprem-1753203"
         },
         {
-          "title": "MIKTA ülkelerinden Türkiye'ye COP31 teşekkürü",
-          "summary": "MIKTA 12’nci Parlamento Başkanları Toplantısı ortak bildirisinde, COP31 iklim müzakerelerindeki ilerlemeler ve Türkiye’nin zirvedeki liderliği takdir edilirken bir sonraki toplantının hazırlıkları kapsamında TBMM ile yakın iş birliği içinde çalışılacağı kaydedildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/mikta-ulkelerinden-turkiyeye-cop31-tesekkuru-43395352"
+          "title": "Hamas’tan ateşkes anlaşmasından çekilme sinyali: Her aşamada masada",
+          "summary": "Hamas Siyasi Büro Üyesi Musa Ebu Merzuk, İsrail'in ihlallerinde yaşanan artış nedeniyle Gazze'deki ateşkes anlaşmasından çekilebilecekleri sinyali verdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/hamastan-ateskes-anlasmasindan-cekilme-sinyali-her-asamada-masada-43395605"
         },
         {
-          "title": "Belçika'da trafik kazası mağdurlarını görüntüleyene ve paylaşana ceza geliyor",
-          "summary": "Belçika'da trafik kazalarında ölen ya da yaralananların fotoğraf ve videolarını çekenlere cezai yaptırım uygulanmasını öngören yasa tasarısı parlamentoda görüşülmeye hazırlanıyor. İngilizce yayın yapan Brussels Times internet sitesinin haberine göre, Federal milletvekili ve Flaman Hristiyan Demokrat Partisi (CD&V) Meclis Grup Başkanı Nawal Farih, trafik kazası mağdurlarına ilişkin yasa tasarısı hazırladı.",
-          "source": "https://www.ntv.com.tr/dunya/belcikada-trafik-kazasi-magdurlarini-goruntuleyene-ve-paylasana-ceza-geliyor-1753144"
+          "title": "Kuzey Kore lideri Kim, Çin'i ziyaret edecek",
+          "summary": "Kuzey Kore lideri Kim Jong-un'un Çin'i ziyaret edeceği bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/kuzey-kore-lideri-kim-cini-ziyaret-edecek-43395603"
         },
         {
-          "title": "İspanya, erken genel seçimler için bugün sandık başında",
-          "summary": "İspanya'da 38 milyondan fazla seçmen erken genel seçimler için bugün sandık başına gidiyor. Anketler, koalisyon hükümeti zorunluluğunun bu seçim sonrasında da süreceğini gösteriyor. İspanya'da normal şartlarda 4 yılda bir yapılan ve son olarak Temmuz 2023'te gerçekleşen genel seçimler, ülkede kitlesel tepkilere yol açan konut krizine karşı azınlık sol koalisyon hükümetinin aldığı acil önlemlerin mecliste kabul edilmemesinin ardından 5 Ekim'de Başbakan Pedro Sanchez'in açıkladığı kararla öne çekildi.",
+          "title": "İspanya 8 yıl sonra yüzünü sağa çevirdi",
+          "summary": "Seçime katılımda rekor kırılan İspanya'da, 8 yıllık solcu Pedro Sanchez iktidarı devrildi. Ana muhalefetteki sağcı Halk Partisi birinci oldu, aşırı sağcı Vox ile koalisyon için yeterli vekili kazandı. İspanya'da yapılan erken genel seçimlerde ana muhalefetteki sağ görüşlü Halk Partisi (PP) zafer kazandı. Sandıktan birinci çıkan Alberto Nunez Feijoo liderliğindeki PP, diğer sağ görüşlü parti Vox ile koalisyon hükümeti kurabilmek için yeterli meclis çoğunluğunu da yakaladı.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-ispanya-8-yil-sonra-yuzunu-saga-cevirdi-1753198"
+        },
+        {
+          "title": "8 yıllık Sanchez dönemi sona erdi… İspanya’da sandıktan merkez sağ çıktı…",
+          "summary": "İspanya'da yapılan erken genel seçimleri ana muhalefetteki sağ görüşlü Halk Partisi (PP) kazanırken, diğer sağ görüşlü parti Vox ile koalisyon hükümeti kurabilmek için yeterli meclis çoğunluğunu yakaladı.",
+          "source": "https://www.hurriyet.com.tr/dunya/8-yillik-sanchez-donemi-sona-erdi-ispanyada-sandiktan-merkez-sag-cikti-43395587"
+        },
+        {
+          "title": "Zelenski: Rusya'nın ilhakını tanımayacağız",
+          "summary": "Ukrayna Devlet Başkanı Volodimir Zelenski, çatışmaları temas hattında durdurmaya hazır oluklarını söyledi. Ancak Rusya'nın Ukrayna topraklarını ilhakını resmen tanımayacaklarının altını çizdi. Zelenski, Kiev'de El Cezire televizyonuna röportaj verdi. Rusya Devlet Başkanı Vladimir Putin'in Rus güçlerini Ukrayna topraklarından çekmeye hiç istekli görünmediğini söyleyen Zelenski, bu durumun Kiev'i \"burada duralım ve diplomasiye geçelim\" pozisyonunda bıraktığını belirtti.",
+          "source": "https://www.ntv.com.tr/dunya/zelenski-rusyanin-ilhakini-tanimayacagiz-1753195"
+        },
+        {
+          "title": "İspanya'da iktidar değişiyor mu? Sandık çıkış anketleri belli oldu",
+          "summary": "Avrupa'da aşırı sağın yeni kazanımlar elde edebileceği bir dizi seçimin ilki bugün İspanya'da yapıldı. Seçime katılım rekor kırarken, ilk sandık çıkış anketleri belli oldu. İspanya'da normal şartlarda 4 yılda bir yapılan ve son olarak Temmuz 2023'te gerçekleşen genel seçimler, ülkede kitlesel tepkilere yol açan konut krizine karşı azınlık sol koalisyon hükümetinin aldığı acil önlemlerin mecliste kabul edilmemesinin ardından 5 Ekim'de Başbakan Pedro Sanchez'in açıkladığı kararla öne çekildi.",
           "source": "https://www.ntv.com.tr/dunya/ispanya-erken-genel-secimler-icin-bugun-sandik-basinda-1753061"
-        },
-        {
-          "title": "ABD'nin son yaptırımlarının ardından İran'da dolar rekor kırdı",
-          "summary": "İran'da doların serbest piyasadaki satış kuru, ABD'nin son yaptırımları sonrası tarihinin en yüksek seviyesine çıkarak 300 bin tümen sınırını gördü. Ülkedeki serbest döviz piyasasını takip eden \"pashizi.com\" adlı internet sitesinin verilerine göre, doların serbest piyasadaki satış kuru 300 bin tümene yükseldi. Böylece tümen, dolar karşısında serbest piyasada tarihinin en düşük seviyesine geriledi.",
-          "source": "https://www.ntv.com.tr/dunya/abdnin-son-yaptirimlarinin-ardindan-iranda-dolar-rekor-kirdi-1753108"
-        },
-        {
-          "title": "İsrail’den Yunanistan’a SPICE ve Rampage silah sistemleri teslimatı başladı",
-          "summary": "Yunanistan'ın, İsrail'den aldığı SPICE-1000 ve SPICE-2000 tipi hassas güdüm kitleri ile Rampage tipi havadan karaya balistik füzelerin teslimat sürecinin başladığı belirtildi. Yunan basınında yer alan haberlere göre, Savunma Bakanlığı kaynakları, Yunanistan'ın F-16 savaş uçaklarında kullanılmak üzere İsrail'den sipariş ettiği SPICE-1000 tipi hassas güdüm kitleri ve Rampage tipi havadan karaya balistik füzelerin ilk teslimatlarının başladığını teyit etti.",
-          "source": "https://www.ntv.com.tr/dunya/israilden-yunanistana-spice-ve-rampage-silah-sistemleri-teslimati-basladi-1753136"
-        },
-        {
-          "title": "Dışişleri Bakanlığı'ndan \"Filistin Halkıyla Uluslararası Dayanışma Günü\" paylaşımı",
-          "summary": "Dışişleri Bakanlığı, bağımsız ve egemen bir Filistin Devleti kuruluncaya kadar Türkiye'nin dost ve kardeş Filistin halkının kutsal ve haklı davasında her daim yanında olacağını vurguladı. Dışişleri Bakanlığının NSosyal hesabından 29 Kasım Filistin Halkıyla Uluslararası Dayanışma Günü vesilesiyle paylaşım yapıldı.",
-          "source": "https://www.ntv.com.tr/dunya/disisleri-bakanligindan-filistin-halkiyla-uluslararasi-dayanisma-gunu-paylasimi-1753170"
         }
       ]
     },
@@ -124,48 +124,53 @@
       ]
     },
     "spor": {
-      "text": "Burak Yılmaz'dan 'istifa' tezahüratlarına yanıt: 'Çok kırıldım'. Avrupa'da gözler Acun Ilıcalı’nın takımlarında. Son Ayakta Tek Geldi! 450 TL’ye 520.801 TL Kazandı! İşte Misli’de Günün Kazanan Altılısı…. TFF'den yayın ihalesi açıklaması: Yeni bir sayfa açma olarak görüyoruz. Pochettino'dan çarpıcı açıklama: '10 gün önce göreve gelen bir teknik direktörden ne bekleniyor?'. Beşiktaş-Galatasaray derbisi öncesi Italiano uyardı! 'Tekrarlanmasını istemiyor'. Yüksel Yıldırım’dan taraftara galibiyet teşekkürü.",
+      "text": "Arsenal 2-2 Manchester City (İngiltere Premier Lig). Mason Greenwood Avrupa'nın zirvesine oynuyor! Sadece Raphinha... Ergin Ataman: 'Dünya Şampiyonası'na gideceğiz!'. Hidayet Türkoğlu: 'Sorumluluk alanları görmek mutlu edici!'. Emre Belözoğlu: 'İkinci yarı daha keskindik, oyuncularımı tebrik ediyorum'. Mason Greenwood: 'Fenerbahçe beni gol atmam için getirdi!'. Milan Skriniar kariyer rekoruna doğru! Şanssız seri son buldu.",
       "items": [
         {
-          "title": "Burak Yılmaz'dan 'istifa' tezahüratlarına yanıt: 'Çok kırıldım'",
-          "summary": "Çorum FK Teknik Direktörü Burak Yılmaz, Kocaelispor'a 1-0 yenildikleri maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/burak-yilmazdan-istifa-tezahuratlarina-yanit-cok-kirildim-43395313"
+          "title": "Arsenal 2-2 Manchester City (İngiltere Premier Lig)",
+          "summary": "Arsenal ile Manchester City, İngiltere Premier Lig'in 12. haftasında 2-2 berabere kaldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/arsenal-2-2-manchester-city-ingiltere-premier-lig-43395564"
         },
         {
-          "title": "Avrupa'da gözler Acun Ilıcalı’nın takımlarında",
-          "summary": "Acun Ilıcalı’nın Slovenya Ligi’nde mücadele eden takımı Maribor, deplasmanda Mura’yı 4-0 mağlup ederek haftaya damga vurdu. İkinci yarıda bulduğu gollerle farklı galibiyete uzanan Sloven ekibi, zirve takibini sürdürdü.",
-          "source": "https://www.hurriyet.com.tr/sporarena/avrupada-gozler-acun-ilicalinin-takimlarinda-43395266"
+          "title": "Mason Greenwood Avrupa'nın zirvesine oynuyor! Sadece Raphinha...",
+          "summary": "Fenerbahçe'nin yıldız oyuncusu Mason Greenwood, son 3 lig maçında rakip fileleri 4 kez sarsarak Avrupa'da zirveye oynuyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-avrupanin-zirvesine-oynuyor-sadece-raphinha-43395508"
         },
         {
-          "title": "Son Ayakta Tek Geldi! 450 TL’ye 520.801 TL Kazandı! İşte Misli’de Günün Kazanan Altılısı…",
-          "summary": "At yarışı tutkusu Misli’de yaşanıyor, Misli üyeleri kazanmaya devam ediyor! Dün koşulan Adana 1. 6’lı Ganyan koşularında Misli üyesi, 450 TL’ye 520.801 TL kazandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/son-ayakta-tek-geldi-450-tlye-520-801-tl-kazandi-iste-mislide-gunun-kazanan-altilisi-43395233"
+          "title": "Ergin Ataman: 'Dünya Şampiyonası'na gideceğiz!'",
+          "summary": "A Milli Erkek Basketbol Takımı Başantrenörü Ergin Ataman, net bir galibiyet aldıklarını söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ergin-ataman-dunya-sampiyonasina-gidecegiz-43395505"
         },
         {
-          "title": "TFF'den yayın ihalesi açıklaması: Yeni bir sayfa açma olarak görüyoruz",
-          "summary": "Türkiye Futbol Federasyonu, 30 Kasım Pazartesi günü başlayacak Süper Lig, 1. Lig yayın ihalesine ilişkin açıklama yayınladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/tffden-yayin-ihalesi-aciklamasi-yeni-bir-sayfa-acma-olarak-goruyoruz-43395213"
+          "title": "Hidayet Türkoğlu: 'Sorumluluk alanları görmek mutlu edici!'",
+          "summary": "Türkiye Basketbol Federasyonu (TBF) Başkanı Hidayet Türkoğlu, Türk taraftarların önünde İzlanda'ya karşı galip geldikleri için mutlu olduklarını söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/hidayet-turkoglu-sorumluluk-alanlari-gormek-mutlu-edici-43395502"
         },
         {
-          "title": "Pochettino'dan çarpıcı açıklama: '10 gün önce göreve gelen bir teknik direktörden ne bekleniyor?'",
-          "summary": "Premier Lig'in 12'nci haftasında Manchester United, sahasında Brentford'a 4-0 mağlup oldu. Mauricio Pochettino, karşılaşma sonrası açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/pochettinodan-carpici-aciklama-10-gun-once-goreve-gelen-bir-teknik-direktorden-ne-bekleniyor-43395152"
+          "title": "Emre Belözoğlu: 'İkinci yarı daha keskindik, oyuncularımı tebrik ediyorum'",
+          "summary": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, Erzurumspor FK'yı 3-0 mağlup ettikleri maçın ardından konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/emre-belozoglu-ikinci-yari-daha-keskindik-oyuncularimi-tebrik-ediyorum-43395493"
         },
         {
-          "title": "Beşiktaş-Galatasaray derbisi öncesi Italiano uyardı! 'Tekrarlanmasını istemiyor'",
-          "summary": "Beşiktaş'ın zirve yarışındaki kritik Galatasaray derbisi öncesi siyah beyazlıların teknik direktörü Vincenzo Italiano, kritik uyarıda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-galatasaray-derbisi-oncesi-italiano-uyardi-tekrarlanmasini-istemiyor-43395095"
+          "title": "Mason Greenwood: 'Fenerbahçe beni gol atmam için getirdi!'",
+          "summary": "Fenerbahçe'de Mason Greenwood, Milan Skriniar ve Nene, Erzurumspor FK galibiyetinin ardından açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-fenerbahce-beni-gol-atmam-icin-getirdi-43395490"
         },
         {
-          "title": "Yüksel Yıldırım’dan taraftara galibiyet teşekkürü",
-          "summary": "Samsunspor Kulübü Başkanı Yüksel Yıldırım, Gençlerbirliği karşısında alınan galibiyetin ardından takımdan desteğini esirgemeyen taraftarlara teşekkür etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/yuksel-yildirimdan-taraftara-galibiyet-tesekkuru-43395090"
+          "title": "Milan Skriniar kariyer rekoruna doğru! Şanssız seri son buldu",
+          "summary": "Fenerbahçe'nin Erzurumspor FK karşısında 3-0 kazandığı mücadelede fileleri havalandıran Milan Skriniar, üst üste ikinci lig maçında gol sevinci yaşadı. Süper Lig'de 3 gole ulaşan Slovak savunmacının gol attığı maçlardaki galibiyet hasretini de bu maçla sona erdirdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/milan-skriniar-kariyer-rekoruna-dogru-sanssiz-seri-son-buldu-43395462"
         }
       ]
     },
     "teknoloji": {
-      "text": "Yapay zekayla profesörün sesini kopyaladılar: \"İyi olmazsanız diplomamı yakarım\" dedirttiler. Google-SpaceX işbirliği derinleşiyor. OpenAI'dan Apple'a karşı dava. 100 yeni istihdamla İstanbul’daki tesiste üretim başladı. Siber güvenlik akademisi kuruldu. Bir gecede her şey değişti! Dönüşün sır perdesi... Trump'ın planı ne?. Üst düzey teknoloji yöneticileri İstanbul’da buluştu.",
+      "text": "İlk Pakistanlı astronot dünyaya döndü. Yapay zekayla profesörün sesini kopyaladılar: \"İyi olmazsanız diplomamı yakarım\" dedirttiler. Google-SpaceX işbirliği derinleşiyor. OpenAI'dan Apple'a karşı dava. 100 yeni istihdamla İstanbul’daki tesiste üretim başladı. Siber güvenlik akademisi kuruldu. Bir gecede her şey değişti! Dönüşün sır perdesi... Trump'ın planı ne?.",
       "items": [
+        {
+          "title": "İlk Pakistanlı astronot dünyaya döndü",
+          "summary": "Çin'in Dünya yörüngesine kurduğu Tiengong Uzay İstasyonu'na 24 Kasım'da düzenlediği sefere katılan Pakistanlı astronot Muhammed Zişan Ali, istasyonda 6 aydır görev yapan iki taykonotla Dünya'ya döndü. Çin İnsanlı Uzay Programı Ajansı (CMSA) taykonotlar Cang Cıyüen ve Lai Ka-ying ile Pakistanlı astronot Muhammed Zişan Ali'yi taşıyan \"Şıncou-23\" uzay mekiğinin Dünya'ya ulaştığını açıkladı. Gece uzay istasyonu Tiengong'dan ayrılan kapsül, sabah saatlerinde Gobi Çölü'ndeki Dongfıng sahasına indi.",
+          "source": "https://www.ntv.com.tr/teknoloji/ilk-pakistanli-astronot-dunyaya-dondu-1753200"
+        },
         {
           "title": "Yapay zekayla profesörün sesini kopyaladılar: \"İyi olmazsanız diplomamı yakarım\" dedirttiler",
           "summary": "Prof. Dr. Tevfik Özlü’nün haber röportajı görüntülerini yapay zeka teknolojisiyle yeniden seslendiren kişiler, sanal medyada sahte şurup pazarladı. Bir meslektaşının mesajıyla gerçeği öğrenen Özlü, hukuki işlem başlatırken \"Hiçbir bilim insanı bunları söylemez. Bir insanın itibarını sarsmak veya gölge düşürmek üzücü\" ifadelerini kullandı.",
@@ -195,11 +200,6 @@
           "title": "Bir gecede her şey değişti! Dönüşün sır perdesi... Trump'ın planı ne?",
           "summary": "Yasak aşk ve Çin casusluğu iddiaları nedeniyle 12 Kasım’da Nvidia CEO’luğundan ayrılan Jensen Huang, ABD Başkanı Donald Trump’ın perde arkasındaki müdahalesiyle sürpriz biçimde görevine döndü. JD Vance’in yürüttüğü gizli görüşmeler ve Beyaz Saray’ın verdiği ulusal güvenlik ile hukuki güvenceler anlaşmanın önünü açarken, karar borsalarda sert yükseliş ve Nvidia hisselerinde yaklaşık 1 trilyon dolarlık değer kazancı getirdi. Peki CEO koltuğuna geri dönüşün perde arkasında neler yaşandı?",
           "source": "https://www.hurriyet.com.tr/dunya/bir-gecede-her-sey-degisti-donusun-sir-perdesi-trumpin-plani-ne-43388898"
-        },
-        {
-          "title": "Üst düzey teknoloji yöneticileri İstanbul’da buluştu",
-          "summary": "Farklı sektörlerden şirketlerin üst düzey teknoloji yöneticileri, İstanbul’da düzenlenen İşTurkcell Teknoloji Liderleri Buluşması’nda bir araya geldi.",
-          "source": "https://www.hurriyet.com.tr/ik/ust-duzey-teknoloji-yoneticileri-istanbulda-bulustu-43389625"
         }
       ]
     },
