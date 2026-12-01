@@ -1,90 +1,90 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-01T10:00:06.493Z",
+  "generatedAt": "2026-12-01T16:00:04.021Z",
   "categories": {
     "gundem": {
-      "text": "AKOM'dan İstanbul için kar uyarısı: İşte yarın kar yağışı beklenen şehirler. Sermaye piyasası soruşturması: 13 kişi adliyeye sevk edildi. Önce baldızını vurdu, ardından polislere ateş açtı: O anlar kamerada. Yaptığı binalarda 194 kişi öldü. Tahliye edilen müteahhit kaçak olarak aranıyor. Çete yargılamasında ceza artacak. Sokak ortasında meydan savaşı gibi kavga! Ne buldularsa onunla birbirlerine vurdular. Mavi Vatan’ın yeni kozu: YAKTU! ‘En hassas noktayı hedef alıyor, denizlerin akıncısı olacak’.",
+      "text": "13 ilde 'kaçak kozmetik' ürün operasyonu: 43 şüpheli gözaltına alındı. Emine Erdoğan, Şeyha Fatima bint Mubarak ile görüştü. Kan donduran vahşet… Başını duvar ve kalorifer peteğine vurarak öldürmüşler. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler. İzmir'deki orman yangını davasında 10 sanığa hapis cezası. Çekmeköy’de yol verme tartışması yumruklu kavgaya dönüştü. Doğal gazı açıp evi havaya uçurmakla tehdit eden şüpheli operasyonla yakalandı.",
       "items": [
         {
-          "title": "AKOM'dan İstanbul için kar uyarısı: İşte yarın kar yağışı beklenen şehirler",
-          "summary": "Aralık ayı buz gibi bir havayla başladı. Yurdun birçok şehrinde kar yağışı etkili oluyor. İstanbul'da da önümüzdeki hafta kar ve karla karışık yağmur ihtimali var. Türkiye aralık ayına soğuk ve yağışlı havanın etkisi altında başladı. Başta İstanbul ve Ankara olmak üzere bugün birçok şehirde sağanak yağmur ve kar yağışı etkili oluyor. Doğuda kar yağışının etkili olduğu bazı şehirlerde eğitime bugün ara verildi. Başkent Ankara'da bu hafta kar yağışı bekleniyor.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-akomdan-istanbul-icin-kar-uyarisi-iste-yarin-kar-yagisi-beklenen-sehirler-1753461"
+          "title": "13 ilde 'kaçak kozmetik' ürün operasyonu: 43 şüpheli gözaltına alındı",
+          "summary": "Botoks ve estetik işlemlerde kullanılan kaçak ürünlerin ticaretine yönelik Ankara Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında, 13 ilde düzenlenen eş zamanlı operasyonlarda 43 kişi gözaltına alındı. Operasyonda 44 bin kayıt dışı tıbbi ve kozmetik ürün ele geçirildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/13-ilde-kacak-kozmetik-urun-operasyonu-43-supheli-gozaltina-alindi-43397778"
         },
         {
-          "title": "Sermaye piyasası soruşturması: 13 kişi adliyeye sevk edildi",
-          "summary": "Sermaye piyasası işlemlerine yönelik yürütülen soruşturmada, 13 şüpheli adliyeye sevk edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/sermaye-piyasasi-sorusturmasi-13-kisi-adliyeye-sevk-edildi-43397249"
+          "title": "Emine Erdoğan, Şeyha Fatima bint Mubarak ile görüştü",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, Birleşik Arap Emirlikleri (BAE) Devlet Başkanı Muhammed bin Zayid Al Nahyan'ın annesi Şeyha Fatima bint Mubarak ile bir araya geldi.",
+          "source": "https://www.hurriyet.com.tr/gundem/emine-erdogan-seyha-fatima-bint-mubarak-ile-gorustu-43397779"
         },
         {
-          "title": "Önce baldızını vurdu, ardından polislere ateş açtı: O anlar kamerada",
-          "summary": "İstanbul, Pendik’te yaşanan silahlı saldırının yeni görüntüleri ortaya çıktı. Baldızı Meral Ağalar’ı öldüren Kenan Arıkan’ın, olay yerine gelen polis ekiplerine de ateş açtığı anlar güvenlik kamerasına yansıdı.",
-          "source": "https://www.hurriyet.com.tr/gundem/once-baldizini-vurdu-ardindan-polislere-ates-acti-o-anlar-kamerada-43397240"
+          "title": "Kan donduran vahşet… Başını duvar ve kalorifer peteğine vurarak öldürmüşler",
+          "summary": "TEKİRDAĞ'ın Çorlu ilçesinde yol kenarında halıya sarılı cesedi bulunan Türkmenistan uyruklu M.R.’yi öldürdükleri suçlamasıyla gözaltına alınan aynı ülke vatandaşı 2 şüpheli tutuklandı. Şüphelilerin alkol aldıkları sırada tartıştıkları M.R.'nin başını duvar ve kalorifer peteğine vurarak öldürdükten sonra el ve ayaklarını bağlayıp halıya sardıkları belirlendi.",
+          "source": "https://www.hurriyet.com.tr/gundem/kan-donduran-vahset-basini-duvar-ve-kalorifer-petegine-vurarak-oldurmusler-43397775"
         },
         {
-          "title": "Yaptığı binalarda 194 kişi öldü. Tahliye edilen müteahhit kaçak olarak aranıyor",
-          "summary": "Adıyaman'da 6 Şubat depremlerinde müteahhidi aynı olan ve toplam 194 kişinin öldüğü Arı Apartmanı, Üzümkent Sitesi ve Yukarı Şehir Kooperatif Evleri'ni yapan Şükrü İşitmen firari olarak aranıyor. 6 Şubat depremlerinin üzerinden neredeyse 4 yıl geçti. Yakınlarını kaybedenlerin adalet mücadelesi sürüyor. Adıyaman Besni'de Mustafa Sucu'nun annesiyle birlikte 31 kişinin hayatını kaybetti Arı Apartmanı'nın ilk duruşması ise 3 Aralık'ta görülecek.",
-          "source": "https://www.ntv.com.tr/turkiye/yaptigi-binalarda-194-kisi-oldu-tahliye-edilen-muteahhit-kacak-olarak-araniyor-1753427"
+          "title": "Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler",
+          "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,79 değer kazanarak 11.140,63 puandan tamamladı.",
+          "source": "https://www.hurriyet.com.tr/gundem/borsa-gunu-yukselisle-tamamladi-iste-en-cok-kazandiran-sektorler-43397774"
         },
         {
-          "title": "Çete yargılamasında ceza artacak",
-          "summary": "İçişleri Bakanı Mustafa Çiftçi, yeni nesil suç örgütlerine yönelik cezaların artacağını açıkladı. Yeni nesil çetelerle mücadele sürerken İçişleri Bakanı Mustafa Çiftçi, dikkat çeken mesajlar verdi. Hürriyet gazetesine konuşan Çiftçi, bu çetelere karşı cezaların ve infaz koşullarının ağırlaştırılmasını öngören kapsamlı bir düzenleme üzerinde çalışıldığını söyledi. YENİ YARGI PAKETİNDE OLACAK Mevcut kanunların bazı yönlerden yetersiz kalabildiğine işaret eden Bakan Çiftçi, \"Adalet Bakanımızla çalışma yürütüyoruz.",
-          "source": "https://www.ntv.com.tr/turkiye/cete-yargilamasinda-ceza-artacak-1753451"
+          "title": "İzmir'deki orman yangını davasında 10 sanığa hapis cezası",
+          "summary": "İZMİR'in Karşıyaka ilçesindeki Yamanlar Dağı'nda çıkan ve 2 bin 196 hektar alanda etkili olan orman yangınını, tarihi eser bulmak için kaçak kazı yaparken çıkardıkları iddiasıyla yargılanan 11 sanıktan 10'u, 1 yıl 3 ay ile 11 yıl arasında değişen hapis cezasına çarptırılırken, 1 sanık beraat etti.",
+          "source": "https://www.hurriyet.com.tr/gundem/izmirdeki-orman-yangini-davasinda-10-saniga-hapis-cezasi-43397772"
         },
         {
-          "title": "Sokak ortasında meydan savaşı gibi kavga! Ne buldularsa onunla birbirlerine vurdular",
-          "summary": "Sakarya'nın Karasu ilçesinde yan yana olan iki çiğ köfte dükkanının sahipleri arasında çıkan kavgaya tarafların yakınları da dahil olunca ortalık savaş alanına döndü. Kavgaya karışan kişilerden biri karşı taraftaki kişinin kafasına tahtayla vurdu. Olayda 7 kişi yaralandı. Polis ekipleri, 3 kişiyi gözaltına aldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/sokak-ortasinda-meydan-savasi-gibi-kavga-ne-buldularsa-onunla-birbirlerine-vurdular-43397093"
+          "title": "Çekmeköy’de yol verme tartışması yumruklu kavgaya dönüştü",
+          "summary": "Çekmeköy’de motosiklet sürücüsü ile otomobil sürücüsü arasında yol verme meselesi nedeniyle çıkan tartışma, tekmeli yumruklu kavgaya dönüştü. Cadde ortasında yaşanan kavga çevredekilerin araya girmesiyle son bulurken, o anlar cep telefonu kamerasına yansıdı.",
+          "source": "https://www.hurriyet.com.tr/gundem/cekmekoyde-yol-verme-tartismasi-yumruklu-kavgaya-donustu-43397734"
         },
         {
-          "title": "Mavi Vatan’ın yeni kozu: YAKTU! ‘En hassas noktayı hedef alıyor, denizlerin akıncısı olacak’",
-          "summary": "Türkiye’nin insansız hava araçlarında elde ettiği tecrübe, denizlerde de yeni bir dönemin kapısını aralıyor. STM’nin geliştirdiği YAKTU, sahip olduğu kabiliyetlerle savunma gündeminde dikkat çekiyor. Peki, ülkemizin insansız hava araçlarında elde ettiği tecrübeyi deniz platformlarına taşıması açısından YAKTU nasıl bir önem taşıyor? Bu proje, Mavi Vatan’ın güvenliğine nasıl bir katkı sunabilir? İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/gundem/mavi-vatanin-yeni-kozu-yaktu-en-hassas-noktayi-hedef-aliyor-denizlerin-akincisi-olacak-43397003"
+          "title": "Doğal gazı açıp evi havaya uçurmakla tehdit eden şüpheli operasyonla yakalandı",
+          "summary": "Eskişehir’de babasıyla yaşadığı tartışmanın ardından eve giderek doğal gazı açan ve 112 Acil Çağrı Merkezi’ni arayarak evi patlatmakla tehdit ettiği öne sürülen Yunus Ö., Özel Harekat polislerinin düzenlediği operasyonla gözaltına alındı.",
+          "source": "https://www.hurriyet.com.tr/gundem/dogal-gazi-acip-evi-havaya-ucurmakla-tehdit-eden-supheli-operasyonla-yakalandi-43397702"
         }
       ]
     },
     "dunya": {
-      "text": "Merkez bankası yetkilisi evde nakit para bulundurun dedi, siber saldırılara karşı uyardı. Trump'tan Aliyev'e Beyaz Saray daveti! Yeni ortaklık masada. İngiltere Veliaht Prensi William'ın evini soymuşlardı. İki Arnavut vatandaşı hakim karşısına çıktı. Emine Erdoğan Doha'da \"Gelin Hazineleri\" sergisinin açılışını yaptı. Kuzey Kore lideri Kim'den 44 yıl sonra bir ilk. Kentte terör estirdi, \"Ben GTA 6 karakteri Jason Duval'ım\" dedi. Suriye'de tarihi tören: Esad döneminde yasaklanmıştı.",
+      "text": "Netanyahu'nun koltuğu tehlikede: Eisenkot koalisyon ortaklarıyla anlaştı. Meta'dan geri adım! Avrupa'ya boyun eğdi. Rum liderden 2028 iddiası! KKTC'nin önerisini reddetti. Uluslararası Af Örgütü'nden İsrail'i Eurovision'dan çıkarma çağrısı. İsrail'de koalisyon görüşmelerinde kritik anlaşma! Eisenkot: Görüşmeler tamamlandı. İran deniz ablukasına karşı harekete geçeceğini duyurdu. Akıllı gözlük hırsızı ayna karşısında kendini kaydedince yakayı ele verdi.",
       "items": [
         {
-          "title": "Merkez bankası yetkilisi evde nakit para bulundurun dedi, siber saldırılara karşı uyardı",
-          "summary": "Belçika Merkez Bankası Başkan Yardımcılığı görevi bugün sona eren Tom Dechaene, siber saldırı riskine karşı, vatandaşlara evlerinde bir miktar nakit bulundurmalarını tavsiye etti. Belçika'da 12 yıl boyunca bankacılık sektörünün denetiminden sorumlu olan ve merkez bankası başkan yardımcılığı görevi sona eren Tom Dechaene, Le Soir gazetesine açıklamalarda bulundu. Dechaene, \"Avrupa'da bir bankanın birkaç gün, belki de daha uzun süre devre dışı kalması an meselesi.\" ifadesini kullandı.",
-          "source": "https://www.ntv.com.tr/dunya/merkez-bankasi-yetkilisi-evde-nakit-para-bulundurun-dedi-siber-saldirilara-karsi-uyardi-1753462"
+          "title": "Netanyahu'nun koltuğu tehlikede: Eisenkot koalisyon ortaklarıyla anlaştı",
+          "summary": "İsrail'in eski Genelkurmay Başkanı Gadi Eisenkot, koalisyon ortaklarıyla anlaşmaya vardığını ve hükümeti kısa sürede kurmayı hedeflediğini açıkladı. İsrail'in eski Genelkurmay Başkanı Gadi Eisenkot, koalisyon ortaklarıyla anlaşmaya varmasının ardından, Başbakan Binyamin Netanyahu'nun yerine geçecek hükümeti kısa süre içinde kuracağına inandığını söyledi.",
+          "source": "https://www.ntv.com.tr/dunya/netanyahunun-koltugu-tehlikede-eisenkot-koalisyon-ortaklariyla-anlasti-1753491"
         },
         {
-          "title": "Trump'tan Aliyev'e Beyaz Saray daveti! Yeni ortaklık masada",
-          "summary": "Azerbaycan Cumhurbaşkanı İlham Aliyev'in ABD'de Başkan Donald Trump ile görüşerek Kapsamlı Stratejik Ortaklık Belgesi imzalayacağı bildirildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/trumptan-aliyeve-beyaz-saray-daveti-yeni-ortaklik-masada-43397266"
+          "title": "Meta'dan geri adım! Avrupa'ya boyun eğdi",
+          "summary": "Meta, Avrupa Komisyonu'nun baskısı sonrası geri adım attı. Meta, Facebook ve Instagram'daki şikayet ve itiraz sistemlerini değiştirmeyi kabul ederek yeni düzenlemeleri dört ay içinde hayata geçirme taahhüdünde bulundu.",
+          "source": "https://www.hurriyet.com.tr/dunya/metadan-geri-adim-avrupaya-boyun-egdi-43397733"
         },
         {
-          "title": "İngiltere Veliaht Prensi William'ın evini soymuşlardı. İki Arnavut vatandaşı hakim karşısına çıktı",
-          "summary": "İngiltere Veliaht Prensi William ile eşi Kate Middleton'ın Norfolk bölgesindeki kır evine girerek mücevher ve saat çalan iki Arnavut vatandaşı, çıkarıldıkları mahkemede suçlarını kabul etti. İngiltere Veliaht Prensi William ile eşi Galler Prensesi Catherine'in (Kate Middleton) doğu İngiltere'deki Norfolk bölgesinde yer alan kır evine girerek hırsızlık yapan iki Arnavut vatandaşı, yargılandıkları davada suçlarını kabul etti.",
-          "source": "https://www.ntv.com.tr/dunya/ingiltere-veliaht-prensi-williamin-evini-soymuslardi-iki-arnavut-vatandasi-hakim-karsisina-cikti-1753446"
+          "title": "Rum liderden 2028 iddiası! KKTC'nin önerisini reddetti",
+          "summary": "Güney Kıbrıs Rum Yönetimi (GKRY) lideri Nikos Hristodulidis, İngiliz basınına dikkat çeken açıklamalarda bulundu. İngiliz Financial Times gazetesine konuşan Hristodulidis, Kıbrıs meselesinin 2028 yılına kadar çözülebileceğini iddia etti. Hristodulidis, Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Cumhurbaşkanı Tufan Erhürman’ın Kıbrıs meselesinde dengeleri değiştirebileceğini belirttiği teklifine karşı çıkarak, \"Erhürman’ın önerisi dengeleri değiştirecek nitelikte değil\" ifadesine bulundu.",
+          "source": "https://www.hurriyet.com.tr/dunya/rum-liderden-2028-iddiasi-kktcnin-onerisini-reddetti-43397665"
         },
         {
-          "title": "Emine Erdoğan Doha'da \"Gelin Hazineleri\" sergisinin açılışını yaptı",
-          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, Osmanlı ve Anadolu çeyiz mirasından örnekler sunan \"Gelin Hazineleri: Osmanlı ve Anadolu Çeyizlerinde Bir Yolculuk\" sergisinin açılışını yaptı. Osmanlı'dan bu yana süregelen köklü ve zarif bir geleneğin izleri, Katar'ın başkenti Doha'da \"Gelin Hazineleri: Osmanlı ve Anadolu Çeyizlerine Bir Yolculuk\" sergisi ile ziyarete açıldı. Sergi, Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan'ın himayelerinde düzenleniyor.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-emine-erdogan-dohada-gelin-hazineleri-sergisinin-acilisini-yapti-1753447"
+          "title": "Uluslararası Af Örgütü'nden İsrail'i Eurovision'dan çıkarma çağrısı",
+          "summary": "Uluslararası Af Örgütü, Avrupa Yayın Birliğine (EBU), İsrail'in Eurovision Şarkı Yarışması'na katılımını askıya alma çağrısında bulundu. Uluslararası Af Örgütünden yapılan yazılı açıklamaya göre, Genel Sekreter Agnes Callamard, 3-4 Aralık'ta İsviçre'nin Cenevre kentinde düzenlenecek EBU Genel Kurulu öncesinde İsrail'in yarışmaya katılımına ilişkin değerlendirmelerde bulundu.",
+          "source": "https://www.ntv.com.tr/dunya/uluslararasi-af-orgutunden-israili-eurovisiondan-cikarma-cagrisi-1753487"
         },
         {
-          "title": "Kuzey Kore lideri Kim'den 44 yıl sonra bir ilk",
-          "summary": "Kuzey Kore lideri Kim Jong-Un, Çin Devlet Başkanı Şi Cinping'in davetiyle 44 yıl aradan sonra bir Kuzey Kore liderinin gerçekleştirdiği ilk devlet ziyareti kapsamında Pekin'e geldi.",
-          "source": "https://www.hurriyet.com.tr/dunya/kuzey-kore-lideri-kimden-44-yil-sonra-bir-ilk-43397210"
+          "title": "İsrail'de koalisyon görüşmelerinde kritik anlaşma! Eisenkot: Görüşmeler tamamlandı",
+          "summary": "İsrail'de yeni hükümeti kurmakla görevlendirilen Yashar Partisi lideri Gadi Eisenkot ile müttefiki Yair Lapid, eski başbakan Naftali Bennett ile yürüttüğü koalisyon görüşmelerinde uzlaşıya vardı. Eisenkot, koalisyon görüşmelerinin tamamlandığını ifade ederek, hükümeti kurmaya hazır olduklarını kaydetti.",
+          "source": "https://www.hurriyet.com.tr/dunya/israilde-koalisyon-gorusmelerinde-kritik-anlasma-43397527"
         },
         {
-          "title": "Kentte terör estirdi, \"Ben GTA 6 karakteri Jason Duval'ım\" dedi",
-          "summary": "Oyun tutkunlarının nihayet kavuştuğu Grand Theft Auto VI (GTA 6), bu kez de sabaha kadar araç gasbı dahil birçok suça karışan zanlının, \"Ben GTA 6 karakteri Jason Duval'ım.\" demesiyle gündeme geldi. Oyun dünyasının 13 yıldır heyecanla beklediği Grand Theft Auto VI (GTA 6) 19 Kasım'da nihayet yayımlanmış ve ilk gününde 3,79 milyar dolarlık perakende satış geliri elde ederek eğlence sektörünün tüm zamanlardaki açılış rekorlarını geride bırakmıştı.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-kentte-teror-estirdi-ben-gta-6-karakteri-jason-duvalim-dedi-1753439"
+          "title": "İran deniz ablukasına karşı harekete geçeceğini duyurdu",
+          "summary": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri Siyasi İşlerden Sorumlu Başkan Yardımcısı Ali Muhammedi, ABD'nin uyguladığı deniz ablukasına karşı geliştirilen harekat planlarının kısa süre içinde devreye alınacağını açıkladı. Muhammedi, Washington yönetiminin bölgedeki askeri ve sivil çıkarlarının da hedef haline gelebileceği uyarısında bulundu.",
+          "source": "https://www.hurriyet.com.tr/dunya/iran-deniz-ablukasina-karsi-harekete-gececegini-duyurdu-43397521"
         },
         {
-          "title": "Suriye'de tarihi tören: Esad döneminde yasaklanmıştı",
-          "summary": "Suriye'de, Esad rejiminin devrilmesinin ardından mezun olan ilk astsubaylar cemaatle namaz kıldı. Suriyeli askerler, Türk savunma sanayisi şirketi tarafından geliştirilen tüfekler ile törene katıldı.",
-          "source": "https://www.hurriyet.com.tr/dunya/suriyede-tarihi-toren-esad-doneminde-yasaklanmisti-43397040"
+          "title": "Akıllı gözlük hırsızı ayna karşısında kendini kaydedince yakayı ele verdi",
+          "summary": "Kanada'da, ayna karşısında denediği orijinal Ray-Ban Meta akıllı gözlüğü sahtesiyle değiştirerek mağazadan ayrılan zanlı, deneme sırasında kendini kaydedince yakayı ele verdi. Kanada'nın Ontario eyaletindeki Innisfil kasabasında bulunan bir gözlük mağazasına giren genç, orijinal bir Ray-Ban Meta akıllı gözlük çalabilmek için yanında sahte bir gözlük getirdi.",
+          "source": "https://www.ntv.com.tr/dunya/akilli-gozluk-hirsizi-ayna-karsisinda-kendini-kaydedince-yakayi-ele-verdi-1753480"
         }
       ]
     },
     "ekonomi": {
-      "text": "Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?. Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur. KESİAD’dan Teknoloji Merkezi için yeni adım. Borsa günü yükselişle tamamladı… İşte en çok kazandıran ve kaybettiren sektörler. İzmir Bridal Week’te moda rüzgaları esti. Aralarında Çin ve AB de var… ABD yönetiminden 14 ekonomiye ek tarife önerisi. Kemalpaşalı sanayiciler ABD pazarını hedefliyor.",
+      "text": "Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?. Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur. KESİAD’dan Teknoloji Merkezi için yeni adım. İzmir Bridal Week’te moda rüzgaları esti. Aralarında Çin ve AB de var… ABD yönetiminden 14 ekonomiye ek tarife önerisi. Kemalpaşalı sanayiciler ABD pazarını hedefliyor. Bahçeli’den orta sınıf uyarısı.",
       "items": [
         {
           "title": "Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?",
@@ -102,11 +102,6 @@
           "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/kesiaddan-teknoloji-merkezi-icin-yeni-adim-43396324"
         },
         {
-          "title": "Borsa günü yükselişle tamamladı… İşte en çok kazandıran ve kaybettiren sektörler",
-          "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,82 değer kazanarak 10.743,11 puandan tamamladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/borsa-gunu-yukselisle-tamamladi-iste-en-cok-kazandiran-ve-kaybettiren-sektorler-43392329"
-        },
-        {
           "title": "İzmir Bridal Week’te moda rüzgaları esti",
           "summary": "İZMİR Büyükşehir Belediyesi ev sahipliğinde, İZFAŞ tarafından 24-26 Kasım tarihlerinde ilk kez düzenlenen İzmir Bridal Week, ilk gününde üç defileyle moda dünyasını bir araya getirdi. 52 firmanın 166 farklı tasarımının sergilendiği defilelerde gelinlik, abiye ve damatlık koleksiyonları moda tutkunlarıyla buluşturuldu.",
           "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/izmir-bridal-weekte-moda-ruzgalari-esti-43392033"
@@ -120,52 +115,62 @@
           "title": "Kemalpaşalı sanayiciler ABD pazarını hedefliyor",
           "summary": "İZMİR Kemalpaşa Sanayici ve İş İnsanları Derneği (KESİAD), üyelerinin ABD pazarındaki ticaret ve yatırım fırsatlarını değerlendirmesi, iki ülke arasındaki ekonomik ilişkilerin geliştirilmesi ve ilçe sanayisinin uluslararası pazarlardaki etkinliğinin artırılması amacıyla önemli bir buluşmaya ev sahipliği yaptı.",
           "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/kemalpasali-sanayiciler-abd-pazarini-hedefliyor-43390804"
+        },
+        {
+          "title": "Bahçeli’den orta sınıf uyarısı",
+          "summary": "MHP Lideri Bahçeli, “Orta sınıfın zayıflaması, ekonomiden siyasete, eğitimden demografik yapıya kadar toplumun bütün temel sütunlarında zincirleme yapısal sorunlara yol açacaktır. Buna karşı tedbirler üretmek zorunluluk” dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bahceliden-orta-sinif-uyarisi-43389999"
         }
       ]
     },
     "spor": {
-      "text": "Ülker Basketbol Gençler Ligi'nde Kasım penceresi tamamlandı. Premier Lig’de gol bahsi öne çıkıyor, Inter farklı kazanmaya devam ediyor! İşte Misli’den günün tüyoları. Kocaelispor'da sürpriz ayrılık! Sözleşmesini tek taraflı feshetti. Gaziantep FK tarihinin en başarısız sezonunu geçiriyor. Ömer Faruk Yurtseven'den harika performans! Takımına galibiyeti getirdi. Alperen Şengün 'en skorer' oldu; Rockets, Lakers'ı devirdi!. Beşiktaş-Galatasaray derbisi dünya gündeminde! 'Beraberlikle kurtulmayı başardı'.",
+      "text": "Kenan Yıldız'ın dönüş tarihi belli oldu!. Fenerbahçe'den sürpriz transfer hamlesi: Aranan oyuncu Süper Lig'de bulundu!. ÖZEL - Alman gazeteci Patrick Berger, Beşiktaş - Galatasaray derbisini yorumladı: 'İki takım da 1-1'e razıydı'. Arda Turan'dan Fenerbahçe maçı açıklaması! 'Böyle bir reaksiyona ihtiyacımız vardı'. Montella'nın yeni takımı belli oluyor! Listede zirvede, Salah detayı. Eljif Elmas'tan Filistin'e destek! Beşiktaşlı yıldızın hareketini yaptı. Süper Lig’de yayın geliri dağılımı belli oldu: Şampiyon ne kadar kazanacak? İşte kalem kalem dağıtılacak para.",
       "items": [
         {
-          "title": "Ülker Basketbol Gençler Ligi'nde Kasım penceresi tamamlandı",
-          "summary": "Ülker Basketbol Gençler Ligi (BGL) 2026-2027 Sezonu’nun Kasım penceresi, 27-28-29 Kasım tarihlerinde Turkcell Basketbol Gelişim Merkezi’nde oynanan 48 maçla tamamlandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ulker-basketbol-gencler-liginde-kasim-penceresi-tamamlandi-43397177"
+          "title": "Kenan Yıldız'ın dönüş tarihi belli oldu!",
+          "summary": "Ağustos ayından bu yana forma giyemeyen milli futbolcu Kenan Yıldız'ın sahalara dönüş tarihi belli oldu. İşte detaylar..",
+          "source": "https://www.hurriyet.com.tr/sporarena/kenan-yildizin-donus-tarihi-belli-oldu-43397726"
         },
         {
-          "title": "Premier Lig’de gol bahsi öne çıkıyor, Inter farklı kazanmaya devam ediyor! İşte Misli’den günün tüyoları",
-          "summary": "Golcü takımlar, sağlam savunmalar ve seri galibiyetler… Misli editörlerinin hazırladığı günün tüyolarıyla bahis keyfi zirveye çıkıyor. Karşılaşmaların heyecanı Misli’de yaşanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/premier-ligde-gol-bahsi-one-cikiyor-inter-farkli-kazanmaya-devam-ediyor-iste-misliden-gunun-tuyolari-43397138"
+          "title": "Fenerbahçe'den sürpriz transfer hamlesi: Aranan oyuncu Süper Lig'de bulundu!",
+          "summary": "Ara transfer döneminde Nelson Semedo ile yollarını ayırıp yabancı kontenjanında yer açmak isteyen sarı-lacivertliler, sağ bek rotasyonu için aradığı oyuncusu Süper Lig'de buldu. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-surpriz-transfer-hamlesi-aranan-oyuncu-super-ligde-bulundu-43397483"
         },
         {
-          "title": "Kocaelispor'da sürpriz ayrılık! Sözleşmesini tek taraflı feshetti",
-          "summary": "Süper Lig ekiplerinden Kocaelispor, Sırp kaleci Aleksandar Jovanovic'in kulüple olan sözleşmesini tek taraflı feshettiğini bildirdi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/kocaelisporda-surpriz-ayrilik-sozlesmesini-tek-tarafli-feshetti-43397121"
+          "title": "ÖZEL - Alman gazeteci Patrick Berger, Beşiktaş - Galatasaray derbisini yorumladı: 'İki takım da 1-1'e razıydı'",
+          "summary": "Beşiktaş - Galatasaray derbisini stadyumda izleyen Sky Sport Almanya muhabiri Patrick Berger, Spor Arena’dan Selen Cansu Aksoy’a verdiği özel röportajda maçı değerlendirdi. “İki takım da 1-1’e razıydı” diyen Berger, tribünlerin ilk 20 dakikadaki sesi için \"Keşke yanıma kulak tıkacı alsaydım\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ozel-alman-gazeteci-patrick-berger-besiktas-galatasaray-derbisini-yorumladi-iki-takim-da-1-1e-raziydi-43397488"
         },
         {
-          "title": "Gaziantep FK tarihinin en başarısız sezonunu geçiriyor",
-          "summary": "Süper Lig'de üst üste aldığı mağlubiyetlerle küme düşme hattına gerileyen Gaziantep FK, teknik direktör değişikliklerine rağmen kötü gidişatına engel olamayarak tarihinin en kötü ilk 13 haftasını geride bıraktı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/gaziantep-fk-tarihinin-en-basarisiz-sezonunu-geciriyor-43397104"
+          "title": "Arda Turan'dan Fenerbahçe maçı açıklaması! 'Böyle bir reaksiyona ihtiyacımız vardı'",
+          "summary": "Shakhtar Donetsk Teknik Direktörü Arda Turan, Bukovnya ile oynadıkları maç sonrası basın mensuplarına açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/arda-turandan-fenerbahce-maci-aciklamasi-boyle-bir-reaksiyona-ihtiyacimiz-vardi-43397465"
         },
         {
-          "title": "Ömer Faruk Yurtseven'den harika performans! Takımına galibiyeti getirdi",
-          "summary": "Amerikan Basketbol Ligi'nin alt organizasyonu G Lig'de (NBA G League) forma giyen milli oyuncu Ömer Faruk Yurtseven, takımı Rio Grande Valley Vipers'ın Memphis Hustle'ı 114-110 yendiği maçta \"double-double\" yaptı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/omer-faruk-yurtsevenden-harika-performans-takimina-galibiyeti-getirdi-43397089"
+          "title": "Montella'nın yeni takımı belli oluyor! Listede zirvede, Salah detayı",
+          "summary": "Son olarak A Milli Futbol Takmı'mızı çalıştıran Vincenzo Montella, kariyerine Afrika'da devam edebilir.",
+          "source": "https://www.hurriyet.com.tr/sporarena/montellanin-yeni-takimi-belli-oluyor-listede-zirvede-salah-detayi-43397394"
         },
         {
-          "title": "Alperen Şengün 'en skorer' oldu; Rockets, Lakers'ı devirdi!",
-          "summary": "NBA'de milli oyuncu Alperen Şengün'ün 27 sayıyla en skorer oyuncu olduğu maçta Houston Rockets, konuk ettiği Los Angeles Lakers'ı 110-105 yendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengun-en-skorer-oldu-rockets-lakersi-devirdi-43397072"
+          "title": "Eljif Elmas'tan Filistin'e destek! Beşiktaşlı yıldızın hareketini yaptı",
+          "summary": "Bir dönem ülkemizde Fenerbahçe'de de forma giyen Eljif Elmas, Beşiktaşlı Ouattara'nın hareketini yaparak Filistin'e desek verdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/eljif-elmastan-filistine-destek-besiktasli-yildizin-hareketini-yapti-43397325"
         },
         {
-          "title": "Beşiktaş-Galatasaray derbisi dünya gündeminde! 'Beraberlikle kurtulmayı başardı'",
-          "summary": "Beşiktaş ve Galatasaray, Süper Lig'in 13. haftasında Dolmabahçe'de karşı karşıya geldi. Mücadele, 1-1'lik eşitlikle sonuçlanırken dünya basını bu dev randevuyu okurlarıyla paylaştı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-galatasaray-derbisi-dunya-gundeminde-beraberlikle-kurtulmayi-basardi-43396923"
+          "title": "Süper Lig’de yayın geliri dağılımı belli oldu: Şampiyon ne kadar kazanacak? İşte kalem kalem dağıtılacak para",
+          "summary": "Süper Lig ve 1. Lig yayın hakları ihalesini 342 milyon dolarlık teklifle beIN Media Group'un kazanmasının ardından yayın gelirinin nasıl dağıtılacağı da belli oldu. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/super-ligde-yayin-geliri-dagilimi-belli-oldu-sampiyon-ne-kadar-kazanacak-iste-kalem-kalem-dagitilacak-para-43397284"
         }
       ]
     },
     "teknoloji": {
-      "text": "GTA 6 şifreleri nasıl aktif edilir? 61 hile kodundan ilk çözülenler belli oldu. İlk Pakistanlı astronot dünyaya döndü. Yapay zekayla profesörün sesini kopyaladılar: \"İyi olmazsanız diplomamı yakarım\" dedirttiler. Google-SpaceX işbirliği derinleşiyor. OpenAI'dan Apple'a karşı dava. 100 yeni istihdamla İstanbul’daki tesiste üretim başladı. Siber güvenlik akademisi kuruldu.",
+      "text": "GençBizzTech 2027 başvuruları başladı. GTA 6 şifreleri nasıl aktif edilir? 61 hile kodundan ilk çözülenler belli oldu. İlk Pakistanlı astronot dünyaya döndü. Yapay zekayla profesörün sesini kopyaladılar: \"İyi olmazsanız diplomamı yakarım\" dedirttiler. Google-SpaceX işbirliği derinleşiyor. OpenAI'dan Apple'a karşı dava. 100 yeni istihdamla İstanbul’daki tesiste üretim başladı.",
       "items": [
+        {
+          "title": "GençBizzTech 2027 başvuruları başladı",
+          "summary": "Türkiye İş Bankası ve Genç Başarı Eğitim Vakfı (GBEV) iş birliğiyle yürütülen GençBizzTech Bilim ve Teknoloji Temelli Lise Girişimcilik Programı’na başvurular başladı. GençBizzTech, ülke genelindeki devlet fen liselerinde öğrenim gören gençleri, bilim ve teknoloji temelli projeler geliştirmeye ve bu çalışmaları somutlaştırmaya davet ediyor.",
+          "source": "https://www.hurriyet.com.tr/teknoloji/gencbizztech-2027-basvurulari-basladi-43397736"
+        },
         {
           "title": "GTA 6 şifreleri nasıl aktif edilir? 61 hile kodundan ilk çözülenler belli oldu",
           "summary": "GTA 6, serinin geleneksel hile kodu mekaniğini yeni koşullarla sürdürüyor. Oyunda yer alan onlarca hileyi aktif hale getirebilmek için öncelikle ana hikayenin tamamlanması gerekiyor. Rockstar Games'in geliştirdiği Grand Theft Auto (GTA) serisinde ilk yapımlardan bu yana oynanışın bir parçası olan hile kodları, 19 Kasım'da çıkan GTA 6'da da yerini koruyor.",
@@ -195,17 +200,17 @@
           "title": "100 yeni istihdamla İstanbul’daki tesiste üretim başladı",
           "summary": "HONOR, İstanbul Avcılar’daki üretim tesisinde yerel üretime başladı. İlk aşamada 10 milyon dolarlık yatırımla 100'ü aşkın yeni istihdam yaratıldı.",
           "source": "https://www.hurriyet.com.tr/teknoloji/100-yeni-istihdamla-istanbuldaki-tesiste-uretim-basladi-43390965"
-        },
-        {
-          "title": "Siber güvenlik akademisi kuruldu",
-          "summary": "İstanbul Teknik Üniversitesi ve Vodafone Business iş birliğiyle hayata geçirilen Siber Güvenlik Akademisi ile Türkiye’nin siber güvenlik alanındaki insan kaynağının gelişimine katkı sağlamak hedefleniyor.",
-          "source": "https://www.hurriyet.com.tr/teknoloji/siber-guvenlik-akademisi-kuruldu-43390961"
         }
       ]
     },
     "saglik": {
-      "text": "Kış geldi, talep arttı. Bilinçsiz tüketimi sağlığı tehdit ediyor. Kışın bardak bardak içiliyor ama dikkat. Ölçülü tüketin uyarısı. 10 yaşında kemik kanserini yendi. Gökyüzüne balon bırakıldı, sevincine ortak oldular. Aşıda dünya çapında ses getirmişlerdi: Yeni hedefleri kanser. Uzmanı uyardı: Birbirine çok benzeyen zehirli türler var. Tek bir kuruş bile almıyor. İlaçsız, tamamen doğal yetiştirip kanser hastalarına hediye ediyor. Hastalıklara karşı direnç kazanmak isteyen tüketiyor. 16 saatte hazırlanıp, gün boyu tok tutuyor.",
+      "text": "Şifa deposu \"Keloğlan çorbası\". Antibiyotik gibi... Bir kaşığı gribe karşı iyi geliyor. Kış geldi, talep arttı. Bilinçsiz tüketimi sağlığı tehdit ediyor. Kışın bardak bardak içiliyor ama dikkat. Ölçülü tüketin uyarısı. 10 yaşında kemik kanserini yendi. Gökyüzüne balon bırakıldı, sevincine ortak oldular. Aşıda dünya çapında ses getirmişlerdi: Yeni hedefleri kanser. Uzmanı uyardı: Birbirine çok benzeyen zehirli türler var. Tek bir kuruş bile almıyor. İlaçsız, tamamen doğal yetiştirip kanser hastalarına hediye ediyor.",
       "items": [
+        {
+          "title": "Şifa deposu \"Keloğlan çorbası\". Antibiyotik gibi... Bir kaşığı gribe karşı iyi geliyor",
+          "summary": "Çankırı'da \"Keloğlan çorbası\" olarak da adlandırılan tarhana çorbası, soğuk havaların da etkisiyle sofraların vazgeçilmezi haline geldi. Çankırı'da, havaların soğumasıyla birlikte gribal enfeksiyon ve soğuk algınlıklarına karşı korunmak isteyen vatandaşlar, bağışıklıklarını güçlendirmek amacıyla ‘şifa deposu' olarak adlandırılan tarhana çorbasına yöneliyor.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-sifa-deposu-keloglan-corbasi-antibiyotik-gibi-bir-kasigi-gribe-karsi-iyi-geliyor-1753467"
+        },
         {
           "title": "Kış geldi, talep arttı. Bilinçsiz tüketimi sağlığı tehdit ediyor",
           "summary": "Kışın gelmesiyle soğuk algınlığı ve gripten korunmak isteyen vatandaşlar aktarlara yönelirken, bitki çayları ile gıda takviyelerine talep arttı. Kışın gelmesiyle birlikte soğuk algınlığı ve gripten korunmak isteyen vatandaşlar aktarlara yönelirken, bitki çayları ile gıda takviyelerine talep arttı. Bağışıklığını güçlendirmek isteyenlerin bir kısmı sosyal medya tarifleri, yapay zeka önerileri ve çevre tavsiyeleriyle takviye kullanırken, bazıları da içeriğini bilmeden açık bitki karışımlarına yöneliyor.",
@@ -235,11 +240,6 @@
           "title": "Tek bir kuruş bile almıyor. İlaçsız, tamamen doğal yetiştirip kanser hastalarına hediye ediyor",
           "summary": "Bilecik'te emekli olduktan sonra hobi olarak aronya üretmeyen başlayan kişi, kanser hastalarına iyi geldiği belirtilen bu meyveyi, tüketmeleri için talep edenlere ücretsiz olarak gönderiyor. Emekli olduktan sonra Kocaeli Gebze'den gelerek 700 rakımlı Bilecik'in Osmaneli ilçesine bağlı Adliye Köyü'nde yerleşen edebiyat öğretmeni Sıtkı Akçayır, hobi olarak aronya meyveyi yetiştirmeye başladı.",
           "source": "https://www.ntv.com.tr/saglik/galeri-tek-bir-kurus-bile-almiyor-ilacsiz-tamamen-dogal-yetistirip-kanser-hastalarina-hediye-ediyor-1752369"
-        },
-        {
-          "title": "Hastalıklara karşı direnç kazanmak isteyen tüketiyor. 16 saatte hazırlanıp, gün boyu tok tutuyor",
-          "summary": "Sivas'ta havaların soğumasıyla hastalıklara karşı bağışıklık sistemlerini güçlendirmek isteyenlerin kelleye olan ilgisi arttı. Yöresel lezzetlerden Sivas kellesi, havaların soğumasıyla yoğun ilgi görmeye başladı. Gün boyu tok tutma ve şifa deposu olan Sivas kellesi, genelde sabah kahvaltısı olarak tüketiliyor. 16 saat süren zahmetli hazırlık sürecinin ardından odun ateşinde pişirilen kuzu kellesi fiyatıyla da sevenlerini cezbediyor.",
-          "source": "https://www.ntv.com.tr/saglik/galeri-hastaliklara-karsi-direnc-kazanmak-isteyen-tuketiyor-16-saatte-hazirlanip-gun-boyu-tok-tutuyor-1752346"
         }
       ]
     },
