@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-01T04:00:06.681Z",
+  "generatedAt": "2026-12-01T10:00:06.493Z",
   "categories": {
     "gundem": {
-      "text": "Pentagon'da kritik görüşme: Güler'den F-35 mesajı. Derbiyi izlemeye gelen Beşiktaşlı taraftar kalp krizi sonrası hayatını kaybetti. Zincirleme kazaya karışan otomobil yandı. Kırklareli ve Kars'ta eğitime kar engeli. Soğuk hava ne kadar sürecek?. Borsa İstanbul'da yeni düzenleme… Yüzde 5 tetikleme oranlı yukarı yönlü devre kesici uygulanacak. Yargıtay hapis cezasını işe devamsızlık olarak görmedi, işçi tazminata hak kazandı.",
+      "text": "AKOM'dan İstanbul için kar uyarısı: İşte yarın kar yağışı beklenen şehirler. Sermaye piyasası soruşturması: 13 kişi adliyeye sevk edildi. Önce baldızını vurdu, ardından polislere ateş açtı: O anlar kamerada. Yaptığı binalarda 194 kişi öldü. Tahliye edilen müteahhit kaçak olarak aranıyor. Çete yargılamasında ceza artacak. Sokak ortasında meydan savaşı gibi kavga! Ne buldularsa onunla birbirlerine vurdular. Mavi Vatan’ın yeni kozu: YAKTU! ‘En hassas noktayı hedef alıyor, denizlerin akıncısı olacak’.",
       "items": [
         {
-          "title": "Pentagon'da kritik görüşme: Güler'den F-35 mesajı",
-          "summary": "ABD Savunma Bakanı Pete Hegseth ile Pentagon’da bir araya gelen Milli Savunma Bakanı Yaşar Güler, \"Türk-Amerikan savunma ilişkilerinde yeni bir sayfa açmak için tarihi bir fırsata sahibiz.\" dedi. Pentagon'da gerçekleştirilen karşılama töreninde iki ülkenin milli marşlarının çalınmasının ardından Hegseth ve Güler el sıkıştı ve fotoğraf çektirdi.",
-          "source": "https://www.ntv.com.tr/turkiye/pentagonda-kritik-gorusme-gulerden-f-35-mesaji-1753348"
+          "title": "AKOM'dan İstanbul için kar uyarısı: İşte yarın kar yağışı beklenen şehirler",
+          "summary": "Aralık ayı buz gibi bir havayla başladı. Yurdun birçok şehrinde kar yağışı etkili oluyor. İstanbul'da da önümüzdeki hafta kar ve karla karışık yağmur ihtimali var. Türkiye aralık ayına soğuk ve yağışlı havanın etkisi altında başladı. Başta İstanbul ve Ankara olmak üzere bugün birçok şehirde sağanak yağmur ve kar yağışı etkili oluyor. Doğuda kar yağışının etkili olduğu bazı şehirlerde eğitime bugün ara verildi. Başkent Ankara'da bu hafta kar yağışı bekleniyor.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-akomdan-istanbul-icin-kar-uyarisi-iste-yarin-kar-yagisi-beklenen-sehirler-1753461"
         },
         {
-          "title": "Derbiyi izlemeye gelen Beşiktaşlı taraftar kalp krizi sonrası hayatını kaybetti",
-          "summary": "Beşiktaş, Galatasaray derbisi için Tüpraş Stadyumu'na gelen bir taraftarın kalp krizi sonucu hayatını kaybettiğini açıkladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/derbiyi-izlemeye-gelen-besiktasli-taraftar-kalp-krizi-sonrasi-hayatini-kaybetti-43396784"
+          "title": "Sermaye piyasası soruşturması: 13 kişi adliyeye sevk edildi",
+          "summary": "Sermaye piyasası işlemlerine yönelik yürütülen soruşturmada, 13 şüpheli adliyeye sevk edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/sermaye-piyasasi-sorusturmasi-13-kisi-adliyeye-sevk-edildi-43397249"
         },
         {
-          "title": "Zincirleme kazaya karışan otomobil yandı",
-          "summary": "Hatay'ın İskenderun ilçesinde 3 otomobilin karıştığı zincirleme kazada araçlardan biri alev alıp yandı. Yanan otomobil, itfaiye ekibinin müdahalesiyle söndürülürken, kazada yaralanan olmadı.",
-          "source": "https://www.hurriyet.com.tr/gundem/zincirleme-kazaya-karisan-otomobil-yandi-43396783"
+          "title": "Önce baldızını vurdu, ardından polislere ateş açtı: O anlar kamerada",
+          "summary": "İstanbul, Pendik’te yaşanan silahlı saldırının yeni görüntüleri ortaya çıktı. Baldızı Meral Ağalar’ı öldüren Kenan Arıkan’ın, olay yerine gelen polis ekiplerine de ateş açtığı anlar güvenlik kamerasına yansıdı.",
+          "source": "https://www.hurriyet.com.tr/gundem/once-baldizini-vurdu-ardindan-polislere-ates-acti-o-anlar-kamerada-43397240"
         },
         {
-          "title": "Kırklareli ve Kars'ta eğitime kar engeli",
-          "summary": "Kırklareli'nin üç ilçesinde kar yağışı nedeniyle eğitime bir gün ara verilirken, Kars'ta da taşımalı eğitim kapsamındaki okullarda eğitime ara verildiği duyuruldu. Kırklareli Valiliğinden yapılan açıklamada, etkili olan kar yağışı ve olumsuz hava şartları nedeniyle oluşabilecek buzlanma riski dolayısıyla Kofçaz ve Vize ilçelerinde tüm eğitim kurumlarında eğitime ara verildiği bildirildi.",
-          "source": "https://www.ntv.com.tr/turkiye/kirklareli-ve-karsta-egitime-kar-engeli-1753353"
+          "title": "Yaptığı binalarda 194 kişi öldü. Tahliye edilen müteahhit kaçak olarak aranıyor",
+          "summary": "Adıyaman'da 6 Şubat depremlerinde müteahhidi aynı olan ve toplam 194 kişinin öldüğü Arı Apartmanı, Üzümkent Sitesi ve Yukarı Şehir Kooperatif Evleri'ni yapan Şükrü İşitmen firari olarak aranıyor. 6 Şubat depremlerinin üzerinden neredeyse 4 yıl geçti. Yakınlarını kaybedenlerin adalet mücadelesi sürüyor. Adıyaman Besni'de Mustafa Sucu'nun annesiyle birlikte 31 kişinin hayatını kaybetti Arı Apartmanı'nın ilk duruşması ise 3 Aralık'ta görülecek.",
+          "source": "https://www.ntv.com.tr/turkiye/yaptigi-binalarda-194-kisi-oldu-tahliye-edilen-muteahhit-kacak-olarak-araniyor-1753427"
         },
         {
-          "title": "Soğuk hava ne kadar sürecek?",
-          "summary": "Soğuk ve yağışlı hava yurdun büyük bölümünde etkisini sürdürüyor. İstanbul'da rüzgarın etkisiyle sıcaklık iki gün daha 0 derece hissedilecek. Ayrıca, 8-10 dereceyi bulan ani değişimler bekleniyor. NTV Meteoroloji Uzmanı Dilek Çalışkan, İstanbul ve batıda rüzgarın şiddetiyle soğuk havanın etkili olmaya devam edeceğini söyledi. Çalışkan, “İstanbul'da sıcaklık gündüz 5-6 derece ama rüzgarla 0 dereceye yakın hissediliyor sıcaklık. Bu şiddetli rüzgar Perşembe'ye kadar devam edecek.” dedi.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-soguk-ve-yagisli-hava-surecek-istanbulda-iki-gun-daha-0-derece-hissedilecek-1753352"
+          "title": "Çete yargılamasında ceza artacak",
+          "summary": "İçişleri Bakanı Mustafa Çiftçi, yeni nesil suç örgütlerine yönelik cezaların artacağını açıkladı. Yeni nesil çetelerle mücadele sürerken İçişleri Bakanı Mustafa Çiftçi, dikkat çeken mesajlar verdi. Hürriyet gazetesine konuşan Çiftçi, bu çetelere karşı cezaların ve infaz koşullarının ağırlaştırılmasını öngören kapsamlı bir düzenleme üzerinde çalışıldığını söyledi. YENİ YARGI PAKETİNDE OLACAK Mevcut kanunların bazı yönlerden yetersiz kalabildiğine işaret eden Bakan Çiftçi, \"Adalet Bakanımızla çalışma yürütüyoruz.",
+          "source": "https://www.ntv.com.tr/turkiye/cete-yargilamasinda-ceza-artacak-1753451"
         },
         {
-          "title": "Borsa İstanbul'da yeni düzenleme… Yüzde 5 tetikleme oranlı yukarı yönlü devre kesici uygulanacak",
-          "summary": "Borsa İstanbul Pay Piyasası'nda işlem gören paylarda bugünden itibaren yüzde 5 tetikleme oranıyla yukarı yönlü devre kesici uygulaması başlayacak.",
-          "source": "https://www.hurriyet.com.tr/gundem/borsa-istanbulda-yeni-duzenleme-yuzde-5-tetikleme-oranli-yukari-yonlu-devre-kesici-uygulanacak-43396759"
+          "title": "Sokak ortasında meydan savaşı gibi kavga! Ne buldularsa onunla birbirlerine vurdular",
+          "summary": "Sakarya'nın Karasu ilçesinde yan yana olan iki çiğ köfte dükkanının sahipleri arasında çıkan kavgaya tarafların yakınları da dahil olunca ortalık savaş alanına döndü. Kavgaya karışan kişilerden biri karşı taraftaki kişinin kafasına tahtayla vurdu. Olayda 7 kişi yaralandı. Polis ekipleri, 3 kişiyi gözaltına aldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/sokak-ortasinda-meydan-savasi-gibi-kavga-ne-buldularsa-onunla-birbirlerine-vurdular-43397093"
         },
         {
-          "title": "Yargıtay hapis cezasını işe devamsızlık olarak görmedi, işçi tazminata hak kazandı",
-          "summary": "Yargıtay, hapishanede yatan işçiye kıdem tazminatı ödemeyen işvereni haksız buldu. Yüksek Mahkemeye göre, hapis cezası işe devamsızlık değil. Yargıtay, “işyeri dışında ve işiyle ilgisiz bir suçtan dolayı kesinleyen infazı bulunan\" işçiye kıdem tazminat ödemeyen işverini haksız buldu. Mahkumiyet, haklı fesih nedeni sayıldı buna karşılık kıdem tazminatı ödenmesi gerektiğine hükmedildi. Yargıtay 9.Hukuk Dairesi'nin 2026 yılına ait 10959 esas numaralı kararı Resmi Gazete'de yayınlandı.",
-          "source": "https://www.ntv.com.tr/turkiye/yargitay-hapis-cezasini-ise-devamsizlik-olarak-gormedi-isci-tazminata-hak-kazandi-1753341"
+          "title": "Mavi Vatan’ın yeni kozu: YAKTU! ‘En hassas noktayı hedef alıyor, denizlerin akıncısı olacak’",
+          "summary": "Türkiye’nin insansız hava araçlarında elde ettiği tecrübe, denizlerde de yeni bir dönemin kapısını aralıyor. STM’nin geliştirdiği YAKTU, sahip olduğu kabiliyetlerle savunma gündeminde dikkat çekiyor. Peki, ülkemizin insansız hava araçlarında elde ettiği tecrübeyi deniz platformlarına taşıması açısından YAKTU nasıl bir önem taşıyor? Bu proje, Mavi Vatan’ın güvenliğine nasıl bir katkı sunabilir? İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/gundem/mavi-vatanin-yeni-kozu-yaktu-en-hassas-noktayi-hedef-aliyor-denizlerin-akincisi-olacak-43397003"
         }
       ]
     },
     "dunya": {
-      "text": "Husilerin Suudi Arabistan'a fırlattığı 2 seyir füzesi ve 6 İHA imha edildi. Yılın Oxford kelimesi belli oldu. Slopaganda nedir?. ABD Temsilciler Meclisi’nden CIA’e suçlama: Kennedy suikastında gerçekleri gizledi. Kim Jong Un, Çin'e gidiyor: Şi ile kritik görüşme. İspanya'da Sanchez'in seçim yenilgisi İsrail'i mutlu etti. Putin ile dansı tepki çekmişti. Eski Avusturya Dışişleri Bakanı vatandaşlıktan çıkarılabilir. Trump, Gazze Barış Kurulu yetkilileriyle bir araya gelecek.",
+      "text": "Merkez bankası yetkilisi evde nakit para bulundurun dedi, siber saldırılara karşı uyardı. Trump'tan Aliyev'e Beyaz Saray daveti! Yeni ortaklık masada. İngiltere Veliaht Prensi William'ın evini soymuşlardı. İki Arnavut vatandaşı hakim karşısına çıktı. Emine Erdoğan Doha'da \"Gelin Hazineleri\" sergisinin açılışını yaptı. Kuzey Kore lideri Kim'den 44 yıl sonra bir ilk. Kentte terör estirdi, \"Ben GTA 6 karakteri Jason Duval'ım\" dedi. Suriye'de tarihi tören: Esad döneminde yasaklanmıştı.",
       "items": [
         {
-          "title": "Husilerin Suudi Arabistan'a fırlattığı 2 seyir füzesi ve 6 İHA imha edildi",
-          "summary": "Arap Koalisyonu, Husilerin Suudi Arabistan’ın başkenti Riyad’a fırlattığı 2 seyir füzesinin ve Suudi Arabistan’ın doğu bölgesini hedef alan 6 İHA'nın imha edildiğini duyurdu. Koalisyon Sözcüsü Tuğgeneral Turki el-Maliki, ABD merkezli X şirketinin sosyal medya platformundaki hesabından konuya ilişkin paylaşımda bulundu. Maliki, hava savunma kuvvetlerinin Husiler tarafından Riyad bölgesine yönelik ateşlenen 2 seyir füzesini tespit edip imha ettiğini belirtti.",
-          "source": "https://www.ntv.com.tr/dunya/husilerin-suudi-arabistana-firlattigi-2-seyir-fuzesi-ve-6-iha-imha-edildi-1753358"
+          "title": "Merkez bankası yetkilisi evde nakit para bulundurun dedi, siber saldırılara karşı uyardı",
+          "summary": "Belçika Merkez Bankası Başkan Yardımcılığı görevi bugün sona eren Tom Dechaene, siber saldırı riskine karşı, vatandaşlara evlerinde bir miktar nakit bulundurmalarını tavsiye etti. Belçika'da 12 yıl boyunca bankacılık sektörünün denetiminden sorumlu olan ve merkez bankası başkan yardımcılığı görevi sona eren Tom Dechaene, Le Soir gazetesine açıklamalarda bulundu. Dechaene, \"Avrupa'da bir bankanın birkaç gün, belki de daha uzun süre devre dışı kalması an meselesi.\" ifadesini kullandı.",
+          "source": "https://www.ntv.com.tr/dunya/merkez-bankasi-yetkilisi-evde-nakit-para-bulundurun-dedi-siber-saldirilara-karsi-uyardi-1753462"
         },
         {
-          "title": "Yılın Oxford kelimesi belli oldu. Slopaganda nedir?",
-          "summary": "Dünyanın dört bir yanından prestijli akademilerden sözlükler yılın kelimesini seçiyor. Oxford Sözlüğün kelimesi ise \"slopaganda\" oldu. Yapay zeka tarafından hazırlanan görüntüler, videolar ve metinler, Oxford’un yılın kelimesine de yansıdı. Oxford University Press’in açıkladığı “slopaganda”, üretken yapay zekanın kamuoyunu etkilemek amacıyla kullanılmasına ilişkin kaygıları yansıtıyor. Terim, dört adayın yer aldığı kısa listenin değerlendirilmesinin ardından seçildi.",
-          "source": "https://www.ntv.com.tr/dunya/yilin-oxford-kelimesi-belli-oldu-slopaganda-nedir-1753355"
+          "title": "Trump'tan Aliyev'e Beyaz Saray daveti! Yeni ortaklık masada",
+          "summary": "Azerbaycan Cumhurbaşkanı İlham Aliyev'in ABD'de Başkan Donald Trump ile görüşerek Kapsamlı Stratejik Ortaklık Belgesi imzalayacağı bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/trumptan-aliyeve-beyaz-saray-daveti-yeni-ortaklik-masada-43397266"
         },
         {
-          "title": "ABD Temsilciler Meclisi’nden CIA’e suçlama: Kennedy suikastında gerçekleri gizledi",
-          "summary": "ABD Temsilciler Meclisi'nin yayımladığı yeni raporunda, ABD'nin istihbarat servisi CIA'nin 1963'teki Başkan John F. Kennedy suikastına ilişkin gerçekleri onlarca yıldır gizlediği ileri sürüldü.",
-          "source": "https://www.hurriyet.com.tr/dunya/abd-temsilciler-meclisinden-ciae-suclama-kennedy-suikastinda-gercekleri-gizledi-43396746"
+          "title": "İngiltere Veliaht Prensi William'ın evini soymuşlardı. İki Arnavut vatandaşı hakim karşısına çıktı",
+          "summary": "İngiltere Veliaht Prensi William ile eşi Kate Middleton'ın Norfolk bölgesindeki kır evine girerek mücevher ve saat çalan iki Arnavut vatandaşı, çıkarıldıkları mahkemede suçlarını kabul etti. İngiltere Veliaht Prensi William ile eşi Galler Prensesi Catherine'in (Kate Middleton) doğu İngiltere'deki Norfolk bölgesinde yer alan kır evine girerek hırsızlık yapan iki Arnavut vatandaşı, yargılandıkları davada suçlarını kabul etti.",
+          "source": "https://www.ntv.com.tr/dunya/ingiltere-veliaht-prensi-williamin-evini-soymuslardi-iki-arnavut-vatandasi-hakim-karsisina-cikti-1753446"
         },
         {
-          "title": "Kim Jong Un, Çin'e gidiyor: Şi ile kritik görüşme",
-          "summary": "Kuzey Kore lideri Kim Jong Un, Çin Devlet Başkanı Şi Cinping'in daveti üzerine Pekin'e resmi ziyaret gerçekleştiriyor. Kuzey Kore lideri Kim Jong Un'un Çin Devlet Başkanı Şi Cinping'in daveti üzerine salı günü Pekin'e doğru yola çıktığı belirtildi. Ziyaret, ABD Başkanı Donald Trump'ın bu ay Çin'in ev sahipliğinde düzenlenen zirvede Kim ile görüşme girişimlerinin sonuçsuz kalmasının ardından ve Şi'nin ABD'de düzenlenecek G20 Zirvesi'ne katılmasından haftalar önce gerçekleşiyor.",
-          "source": "https://www.ntv.com.tr/dunya/kim-jong-un-cine-gidiyor-si-ile-kritik-gorusme-1753338"
+          "title": "Emine Erdoğan Doha'da \"Gelin Hazineleri\" sergisinin açılışını yaptı",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, Osmanlı ve Anadolu çeyiz mirasından örnekler sunan \"Gelin Hazineleri: Osmanlı ve Anadolu Çeyizlerinde Bir Yolculuk\" sergisinin açılışını yaptı. Osmanlı'dan bu yana süregelen köklü ve zarif bir geleneğin izleri, Katar'ın başkenti Doha'da \"Gelin Hazineleri: Osmanlı ve Anadolu Çeyizlerine Bir Yolculuk\" sergisi ile ziyarete açıldı. Sergi, Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan'ın himayelerinde düzenleniyor.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-emine-erdogan-dohada-gelin-hazineleri-sergisinin-acilisini-yapti-1753447"
         },
         {
-          "title": "İspanya'da Sanchez'in seçim yenilgisi İsrail'i mutlu etti",
-          "summary": "Gazze'deki soykırımı ve işgal altındaki Batı Şeria'da toprak gasbını eleştiren İspanya Başbakanı Pedro Sanchez'in dün yapılan seçimlerde kaybetmesi ve sağın kazanması İsrail'de sevinç yarattı. İspanya'da dün yapılan erken genel seçimlerde 8 yıllık sol iktidarın devrilip sağ blokun Meclis çoğunluğunu elde etmesi, İsrailli yetkililer tarafından memnuniyetle karşılandı.",
-          "source": "https://www.ntv.com.tr/dunya/ispanyada-sanchezin-secim-yenilgisi-israili-mutlu-etti-1753285"
+          "title": "Kuzey Kore lideri Kim'den 44 yıl sonra bir ilk",
+          "summary": "Kuzey Kore lideri Kim Jong-Un, Çin Devlet Başkanı Şi Cinping'in davetiyle 44 yıl aradan sonra bir Kuzey Kore liderinin gerçekleştirdiği ilk devlet ziyareti kapsamında Pekin'e geldi.",
+          "source": "https://www.hurriyet.com.tr/dunya/kuzey-kore-lideri-kimden-44-yil-sonra-bir-ilk-43397210"
         },
         {
-          "title": "Putin ile dansı tepki çekmişti. Eski Avusturya Dışişleri Bakanı vatandaşlıktan çıkarılabilir",
-          "summary": "Rusya ile yakın ilişkileriyle bilinen eski Avusturya Dışişleri Bakanı Karin Kneissl, Avusturya vatandaşlığından çıkarılma girişimi nedeniyle vatansız kalma tehlikesi yaşadığını açıkladı. Avusturya'da 2017-2019 döneminde Dışişleri Bakanlığı görevini yürüten ve şu anda Rusya'da yaşayan Karin Kneissl, Moskova ile ilişkileri gerekçe gösterilerek vatandaşlığının iptal edilmek istenmesini \"siyasi bir kovuşturma\" olarak niteledi.",
-          "source": "https://www.ntv.com.tr/dunya/putin-ile-dansi-tepki-cekmisti-eski-avusturya-disisleri-bakani-vatandasliktan-cikarilabilir-1753319"
+          "title": "Kentte terör estirdi, \"Ben GTA 6 karakteri Jason Duval'ım\" dedi",
+          "summary": "Oyun tutkunlarının nihayet kavuştuğu Grand Theft Auto VI (GTA 6), bu kez de sabaha kadar araç gasbı dahil birçok suça karışan zanlının, \"Ben GTA 6 karakteri Jason Duval'ım.\" demesiyle gündeme geldi. Oyun dünyasının 13 yıldır heyecanla beklediği Grand Theft Auto VI (GTA 6) 19 Kasım'da nihayet yayımlanmış ve ilk gününde 3,79 milyar dolarlık perakende satış geliri elde ederek eğlence sektörünün tüm zamanlardaki açılış rekorlarını geride bırakmıştı.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-kentte-teror-estirdi-ben-gta-6-karakteri-jason-duvalim-dedi-1753439"
         },
         {
-          "title": "Trump, Gazze Barış Kurulu yetkilileriyle bir araya gelecek",
-          "summary": "ABD Başkanı Donald Trump, Gazze Barış Kurulu yetkilileriyle Gazze'ye yönelik yönetim planını görüşmek üzere bir araya gelecek.",
-          "source": "https://www.hurriyet.com.tr/dunya/trump-gazze-baris-kurulu-yetkilileriyle-bir-araya-gelecek-43396637"
+          "title": "Suriye'de tarihi tören: Esad döneminde yasaklanmıştı",
+          "summary": "Suriye'de, Esad rejiminin devrilmesinin ardından mezun olan ilk astsubaylar cemaatle namaz kıldı. Suriyeli askerler, Türk savunma sanayisi şirketi tarafından geliştirilen tüfekler ile törene katıldı.",
+          "source": "https://www.hurriyet.com.tr/dunya/suriyede-tarihi-toren-esad-doneminde-yasaklanmisti-43397040"
         }
       ]
     },
     "ekonomi": {
-      "text": "Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur. KESİAD’dan Teknoloji Merkezi için yeni adım. Borsa günü yükselişle tamamladı… İşte en çok kazandıran ve kaybettiren sektörler. İzmir Bridal Week’te moda rüzgaları esti. Aralarında Çin ve AB de var… ABD yönetiminden 14 ekonomiye ek tarife önerisi. Kemalpaşalı sanayiciler ABD pazarını hedefliyor. Bahçeli’den orta sınıf uyarısı.",
+      "text": "Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?. Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur. KESİAD’dan Teknoloji Merkezi için yeni adım. Borsa günü yükselişle tamamladı… İşte en çok kazandıran ve kaybettiren sektörler. İzmir Bridal Week’te moda rüzgaları esti. Aralarında Çin ve AB de var… ABD yönetiminden 14 ekonomiye ek tarife önerisi. Kemalpaşalı sanayiciler ABD pazarını hedefliyor.",
       "items": [
+        {
+          "title": "Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?",
+          "summary": "Türkiye ile Rusya arasındaki ticarette dengeleri değiştirebilecek yeni bir dönem başlıyor. 100 milyar dolarlık hedefin konuşulduğu bu süreçte, Türkiye’de ilk kez üretilecek bir sanayi ürünü, milyarlarca dolarlık enerji projeleri ve dikkat çeken yatırım hamleleri öne çıkıyor. İki ülke arasındaki ortaklığın bilinmeyen boyutu ise ortaya çıkan rakamlarda gizli. Peki, bu iş birliği Türkiye’ye neler kazandıracak? İşte detaylar…",
+          "source": "https://www.hurriyet.com.tr/gundem/rusya-ile-yeni-ekonomik-denklem-100-milyar-dolarlik-hedef-turkiyeyi-neler-bekliyor-hangi-firsatlar-kapida-43396281"
+        },
         {
           "title": "Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur",
           "summary": "YENİ Parti Genel Başkanı Özgür Özel, İstanbul Büyükşehir Belediye Başkanlığı görevinden uzaklaştırılan tutuklu Ekrem İmamoğlu'nun Brüksel Özgür Üniversitesi’ne 10 Eylül 2025’te başvurduğunu ve 2 Temmuz 2026'da mezun olduğunu söyleyerek, \"Bugün Ekrem Başkan’ın adaylığının önünde bir engel yoktur\" dedi.",
@@ -115,51 +120,46 @@
           "title": "Kemalpaşalı sanayiciler ABD pazarını hedefliyor",
           "summary": "İZMİR Kemalpaşa Sanayici ve İş İnsanları Derneği (KESİAD), üyelerinin ABD pazarındaki ticaret ve yatırım fırsatlarını değerlendirmesi, iki ülke arasındaki ekonomik ilişkilerin geliştirilmesi ve ilçe sanayisinin uluslararası pazarlardaki etkinliğinin artırılması amacıyla önemli bir buluşmaya ev sahipliği yaptı.",
           "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/kemalpasali-sanayiciler-abd-pazarini-hedefliyor-43390804"
-        },
-        {
-          "title": "Bahçeli’den orta sınıf uyarısı",
-          "summary": "MHP Lideri Bahçeli, “Orta sınıfın zayıflaması, ekonomiden siyasete, eğitimden demografik yapıya kadar toplumun bütün temel sütunlarında zincirleme yapısal sorunlara yol açacaktır. Buna karşı tedbirler üretmek zorunluluk” dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bahceliden-orta-sinif-uyarisi-43389999"
         }
       ]
     },
     "spor": {
-      "text": "Beşiktaş, serisiyle Galatasaray derbisiyle vedalaştı!. Barış Alper Yılmaz, Beşiktaş'a karşı ilki yaşadı!. Beşiktaş - Galatasaray derbisinden ekrana yansımayanlar. İrfan Saraloğlu: '1 puan değerli, hedefimiz lider dönmekti'. Vincenzo Italiano: 'Yorgunluk olmasa kazanabilirdik, daha iyiydik'. Barış Alper Yılmaz: 'Lider geldik, lider dönüyoruz!'. Dusan Vlahovic: 'Golümün önemli olmasını isterdim, değil!'.",
+      "text": "Ülker Basketbol Gençler Ligi'nde Kasım penceresi tamamlandı. Premier Lig’de gol bahsi öne çıkıyor, Inter farklı kazanmaya devam ediyor! İşte Misli’den günün tüyoları. Kocaelispor'da sürpriz ayrılık! Sözleşmesini tek taraflı feshetti. Gaziantep FK tarihinin en başarısız sezonunu geçiriyor. Ömer Faruk Yurtseven'den harika performans! Takımına galibiyeti getirdi. Alperen Şengün 'en skorer' oldu; Rockets, Lakers'ı devirdi!. Beşiktaş-Galatasaray derbisi dünya gündeminde! 'Beraberlikle kurtulmayı başardı'.",
       "items": [
         {
-          "title": "Beşiktaş, serisiyle Galatasaray derbisiyle vedalaştı!",
-          "summary": "Trendyol Süper Lig’in 13. haftasında konuk ettiği Galatasaray ile 1-1 berabere kalan Beşiktaş, bu sezon lig müsabakalarında evindeki ilk puan kaybını yaşadı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-serisiyle-galatasaray-derbisiyle-vedalasti-43396721"
+          "title": "Ülker Basketbol Gençler Ligi'nde Kasım penceresi tamamlandı",
+          "summary": "Ülker Basketbol Gençler Ligi (BGL) 2026-2027 Sezonu’nun Kasım penceresi, 27-28-29 Kasım tarihlerinde Turkcell Basketbol Gelişim Merkezi’nde oynanan 48 maçla tamamlandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ulker-basketbol-gencler-liginde-kasim-penceresi-tamamlandi-43397177"
         },
         {
-          "title": "Barış Alper Yılmaz, Beşiktaş'a karşı ilki yaşadı!",
-          "summary": "Galatasaray, Trendyol Süper Lig’de deplasmanda Beşiktaş ile berabere kalırken, Barış Alper Yılmaz, Beşiktaş filelerini ilk kez sarstı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/baris-alper-yilmaz-besiktasa-karsi-ilki-yasadi-43396719"
+          "title": "Premier Lig’de gol bahsi öne çıkıyor, Inter farklı kazanmaya devam ediyor! İşte Misli’den günün tüyoları",
+          "summary": "Golcü takımlar, sağlam savunmalar ve seri galibiyetler… Misli editörlerinin hazırladığı günün tüyolarıyla bahis keyfi zirveye çıkıyor. Karşılaşmaların heyecanı Misli’de yaşanıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/premier-ligde-gol-bahsi-one-cikiyor-inter-farkli-kazanmaya-devam-ediyor-iste-misliden-gunun-tuyolari-43397138"
         },
         {
-          "title": "Beşiktaş - Galatasaray derbisinden ekrana yansımayanlar",
-          "summary": "Süper Lig'in 13. haftasında Beşiktaş ile Galatasaray karşı karşıya geldi. Mücadele 1-1 sona erdi. Galatasaray, 17. dakikada Barış Alper Yılmaz'ın golüyle öne geçti. Beşiktaş'ın yanıtı 31. dakikada Vlahovic'ten geldi. Karşılaşmanın ikinci yarısından gol sesi çıkmadı. Dev maçtan kameralara yansımayanları derledik.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galeri-besiktas-galatasaray-derbisinden-ekrana-yansimayanlar-43396715"
+          "title": "Kocaelispor'da sürpriz ayrılık! Sözleşmesini tek taraflı feshetti",
+          "summary": "Süper Lig ekiplerinden Kocaelispor, Sırp kaleci Aleksandar Jovanovic'in kulüple olan sözleşmesini tek taraflı feshettiğini bildirdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/kocaelisporda-surpriz-ayrilik-sozlesmesini-tek-tarafli-feshetti-43397121"
         },
         {
-          "title": "İrfan Saraloğlu: '1 puan değerli, hedefimiz lider dönmekti'",
-          "summary": "Galatasaray Yardımcı Antrenörü İrfan Saraloğlu, Beşiktaş ile 1-1 berabere kaldıkları maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/irfan-saraloglu-1-puan-degerli-hedefimiz-lider-donmekti-43396713"
+          "title": "Gaziantep FK tarihinin en başarısız sezonunu geçiriyor",
+          "summary": "Süper Lig'de üst üste aldığı mağlubiyetlerle küme düşme hattına gerileyen Gaziantep FK, teknik direktör değişikliklerine rağmen kötü gidişatına engel olamayarak tarihinin en kötü ilk 13 haftasını geride bıraktı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/gaziantep-fk-tarihinin-en-basarisiz-sezonunu-geciriyor-43397104"
         },
         {
-          "title": "Vincenzo Italiano: 'Yorgunluk olmasa kazanabilirdik, daha iyiydik'",
-          "summary": "Beşiktaş Teknik Direktörü Vincenzo Italiano, Galatasaray ile 1-1 berabere kaldıkları maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/vincenzo-italiano-yorgunluk-olmasa-kazanabilirdik-daha-iyiydik-43396708"
+          "title": "Ömer Faruk Yurtseven'den harika performans! Takımına galibiyeti getirdi",
+          "summary": "Amerikan Basketbol Ligi'nin alt organizasyonu G Lig'de (NBA G League) forma giyen milli oyuncu Ömer Faruk Yurtseven, takımı Rio Grande Valley Vipers'ın Memphis Hustle'ı 114-110 yendiği maçta \"double-double\" yaptı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/omer-faruk-yurtsevenden-harika-performans-takimina-galibiyeti-getirdi-43397089"
         },
         {
-          "title": "Barış Alper Yılmaz: 'Lider geldik, lider dönüyoruz!'",
-          "summary": "Galatasaray'da Barış Alper Yılmaz, Davinson Sanchez ve Yunus Akgün, 1-1 beraberlikle tamamlanan Beşiktaş derbisinin ardından açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/baris-alper-yilmaz-lider-geldik-lider-donuyoruz-43396703"
+          "title": "Alperen Şengün 'en skorer' oldu; Rockets, Lakers'ı devirdi!",
+          "summary": "NBA'de milli oyuncu Alperen Şengün'ün 27 sayıyla en skorer oyuncu olduğu maçta Houston Rockets, konuk ettiği Los Angeles Lakers'ı 110-105 yendi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengun-en-skorer-oldu-rockets-lakersi-devirdi-43397072"
         },
         {
-          "title": "Dusan Vlahovic: 'Golümün önemli olmasını isterdim, değil!'",
-          "summary": "Beşiktaş'ta Salih Özcan, Dusan Vlahovic ve Emirhan Topçu, 1-1 beraberlikle sona eren Galatasaray derbisinin ardından açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/dusan-vlahovic-golumun-onemli-olmasini-isterdim-degil-43396697"
+          "title": "Beşiktaş-Galatasaray derbisi dünya gündeminde! 'Beraberlikle kurtulmayı başardı'",
+          "summary": "Beşiktaş ve Galatasaray, Süper Lig'in 13. haftasında Dolmabahçe'de karşı karşıya geldi. Mücadele, 1-1'lik eşitlikle sonuçlanırken dünya basını bu dev randevuyu okurlarıyla paylaştı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-galatasaray-derbisi-dunya-gundeminde-beraberlikle-kurtulmayi-basardi-43396923"
         }
       ]
     },
@@ -204,8 +204,13 @@
       ]
     },
     "saglik": {
-      "text": "Kışın bardak bardak içiliyor ama dikkat. Ölçülü tüketin uyarısı. 10 yaşında kemik kanserini yendi. Gökyüzüne balon bırakıldı, sevincine ortak oldular. Aşıda dünya çapında ses getirmişlerdi: Yeni hedefleri kanser. Uzmanı uyardı: Birbirine çok benzeyen zehirli türler var. Tek bir kuruş bile almıyor. İlaçsız, tamamen doğal yetiştirip kanser hastalarına hediye ediyor. Hastalıklara karşı direnç kazanmak isteyen tüketiyor. 16 saatte hazırlanıp, gün boyu tok tutuyor. Sağlıklı uykunun sırrı: Kaç saat uyumalısınız?.",
+      "text": "Kış geldi, talep arttı. Bilinçsiz tüketimi sağlığı tehdit ediyor. Kışın bardak bardak içiliyor ama dikkat. Ölçülü tüketin uyarısı. 10 yaşında kemik kanserini yendi. Gökyüzüne balon bırakıldı, sevincine ortak oldular. Aşıda dünya çapında ses getirmişlerdi: Yeni hedefleri kanser. Uzmanı uyardı: Birbirine çok benzeyen zehirli türler var. Tek bir kuruş bile almıyor. İlaçsız, tamamen doğal yetiştirip kanser hastalarına hediye ediyor. Hastalıklara karşı direnç kazanmak isteyen tüketiyor. 16 saatte hazırlanıp, gün boyu tok tutuyor.",
       "items": [
+        {
+          "title": "Kış geldi, talep arttı. Bilinçsiz tüketimi sağlığı tehdit ediyor",
+          "summary": "Kışın gelmesiyle soğuk algınlığı ve gripten korunmak isteyen vatandaşlar aktarlara yönelirken, bitki çayları ile gıda takviyelerine talep arttı. Kışın gelmesiyle birlikte soğuk algınlığı ve gripten korunmak isteyen vatandaşlar aktarlara yönelirken, bitki çayları ile gıda takviyelerine talep arttı. Bağışıklığını güçlendirmek isteyenlerin bir kısmı sosyal medya tarifleri, yapay zeka önerileri ve çevre tavsiyeleriyle takviye kullanırken, bazıları da içeriğini bilmeden açık bitki karışımlarına yöneliyor.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-kis-geldi-talep-artti-bilincsiz-tuketimi-sagligi-tehdit-ediyor-1753421"
+        },
         {
           "title": "Kışın bardak bardak içiliyor ama dikkat. Ölçülü tüketin uyarısı",
           "summary": "Havaların soğumasıyla birlikte aktarlara olan ilgi de arttı. Hastalıklardan korunmak isteyenler bitki çaylarına yöneldi. Ancak bitki çaylarını tüketirken ölçülü olmak gerekiyor. Kış yüzünü gösterdi, hastalıklardan korunmak isteyenler ve bağışıklığını güçlü tutmak isteyenler aktarların yolunu tutmaya başladı.",
@@ -235,11 +240,6 @@
           "title": "Hastalıklara karşı direnç kazanmak isteyen tüketiyor. 16 saatte hazırlanıp, gün boyu tok tutuyor",
           "summary": "Sivas'ta havaların soğumasıyla hastalıklara karşı bağışıklık sistemlerini güçlendirmek isteyenlerin kelleye olan ilgisi arttı. Yöresel lezzetlerden Sivas kellesi, havaların soğumasıyla yoğun ilgi görmeye başladı. Gün boyu tok tutma ve şifa deposu olan Sivas kellesi, genelde sabah kahvaltısı olarak tüketiliyor. 16 saat süren zahmetli hazırlık sürecinin ardından odun ateşinde pişirilen kuzu kellesi fiyatıyla da sevenlerini cezbediyor.",
           "source": "https://www.ntv.com.tr/saglik/galeri-hastaliklara-karsi-direnc-kazanmak-isteyen-tuketiyor-16-saatte-hazirlanip-gun-boyu-tok-tutuyor-1752346"
-        },
-        {
-          "title": "Sağlıklı uykunun sırrı: Kaç saat uyumalısınız?",
-          "summary": "Her Cuma NTV'de yayınlanan Zincirleme Reaksiyon, bu hafta sağlıklı uykunun önemini, uyku süresinin insan sağlığı üzerindeki etkilerini ve uyku bozukluklarını ele aldı. Programın konuklarından Nörolog Prof. Dr. Taşkın Duman, Psikolog Dr. Hicran Tülüce ve Müzisyen Pınar Aylin, uyku alışkanlıklarını ve uyku kalitesini etkileyen faktörleri değerlendirdi. Sağlıklı uyku süresinin yaşa göre değiştiğini belirten Prof. Dr. Taşkın Duman, yetişkinlerin günde 7 ila 9 saat uyuması gerektiğini söyledi.",
-          "source": "https://www.ntv.com.tr/saglik/video-saglikli-uykunun-sirri-kac-saat-uyumalisiniz-1752052"
         }
       ]
     },
