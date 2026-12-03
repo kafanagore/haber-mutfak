@@ -1,51 +1,76 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-02T16:00:04.265Z",
+  "generatedAt": "2026-12-03T04:00:06.424Z",
   "categories": {
     "gundem": {
-      "text": "AK Parti'de yeni atama: Haydar Ali Yıldız Siyasi ve Hukuki İşler Başkanı oldu. CHP Sözcüsü Sarı: Mahkeme, kurultayda bir şaibe olduğunu cezai yönden de tescil etti. Bakan Gürlek, Bulgaristan İçişleri Bakanı Demerdzhiev ile görüştü. DMM \"Türkiye ile İsrail arasındaki ticaretin devam ettiği\" iddiasını yalanladı. Sapanca Belediye Başkanı Şahin CHP'den istifa etti. Şişli'de otomobil ile özel halk otobüsü çarpıştı! Yaralılar var. Haraç çetesi akaryakıt istasyonunu kurşunladı: 8 şüpheli gözaltına alındı.",
+      "text": "Eğitime kar engeli: İşte okulların tatil edildiği il ve ilçeler. Vali Gül'den karaya oturan gemiye ilişkin açıklama: Mürettebat hava normalleşince kurtarılacak. Sultangazi'de rögarlardan beyaz köpük taştı… Mahalleli tedirgin. Altı faili meçhul cinayet aydınlatıldı. Bakan Bolat: BAE'den Türkiye'ye 9,2 milyar dolarlık yabancı doğrudan yatırım geldi. Bakan Ersoy “İpek Yolu” konserinde | Dünyaca ünlü piyanist Lang Lang, Türk genç yeteneklerle aynı sahnede. 16 yaşındaki oğlunu boğduğu iddia edilen anne tutuklandı.",
       "items": [
         {
-          "title": "AK Parti'de yeni atama: Haydar Ali Yıldız Siyasi ve Hukuki İşler Başkanı oldu",
-          "summary": "AK Parti Sözcüsü Ömer Çelik, Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan'ın takdirleriyle MKYK Üyesi Haydar Ali Yıldız'ın Siyasi ve Hukuki İşler Başkanlığına atandığını duyurdu.",
-          "source": "https://www.hurriyet.com.tr/gundem/ak-partide-yeni-atama-haydar-ali-yildiz-siyasi-ve-hukuki-isler-baskani-oldu-43399042"
+          "title": "Eğitime kar engeli: İşte okulların tatil edildiği il ve ilçeler",
+          "summary": "Türkiye'nin birçok bölgesinde etkili olan kar yağışı ve buzlanma nedeniyle 8 ilde bazı ilçelerde eğitime bir gün ara verildi. Yurdun birçok noktasında kar etkili oldu. Başkent Ankara'da sokaklar beyaza büründü. Yoğun kar ve buzlanma bazı yerlerde ulaşımı aksattı. Antalya-Seydişehir kara yolu trafiğe kapatıldı. İç Anadolu ve Doğu Anadolu'da da bazı yerleşim yerlerine ulaşım sağlanamıyor. Kar yağışı ve soğuk hava koşulları, eğitimde aksamalara da neden oldu.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-egitime-kar-engeli-iste-okullarin-tatil-edildigi-il-ve-ilceler-1753665"
         },
         {
-          "title": "CHP Sözcüsü Sarı: Mahkeme, kurultayda bir şaibe olduğunu cezai yönden de tescil etti",
-          "summary": "CHP Genel Başkan Yardımcısı ve Parti Sözcüsü Müslim Sarı, \"Libya ile yapmış olduğumuz Deniz Yetki Anlaşması, uluslararası hukuk açısından meşru bir anlaşmadır her boyutuyla. Türkiye'nin ulusal çıkarlarına uygun bir anlaşmadır. Mavi Vatan konsepti açısından son derece önemlidir ve CHP olarak Türkiye'nin ulusal çıkarlarına uygun olan bu anlaşmanın sonuna kadar yanında duruyoruz.\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/chp-sozcusu-sari-mahkeme-kurultayda-bir-saibe-oldugunu-cezai-yonden-de-tescil-etti-43399037"
+          "title": "Vali Gül'den karaya oturan gemiye ilişkin açıklama: Mürettebat hava normalleşince kurtarılacak",
+          "summary": "İstanbul'un Sarıyer ilçesinde karaya oturan kuru yük gemisindeki 10 mürettebatın kurtarılması için hava koşullarının normale dönmesi bekleniyor. İstanbul'da etkili olan şiddetli fırtına deniz ulaşımını olumsuz etkiliyor. Romanya'dan yola çıkan Liberya bayraklı 78 metrelik \"Alya Beren\" isimli kuru yük gemisi 3 gündür şiddetli fırtına nedeniyle Sarıyer'e demirlemişti. Gemi, sabaha karşı dümen arızası verdi, Kilyos açıklarında karaya oturdu.",
+          "source": "https://www.ntv.com.tr/turkiye/vali-gulden-karaya-oturan-gemiye-iliskin-aciklama-murettebat-hava-normallesince-kurtarilacak-1753667"
         },
         {
-          "title": "Bakan Gürlek, Bulgaristan İçişleri Bakanı Demerdzhiev ile görüştü",
-          "summary": "Adalet Bakanı Akın Gürlek, Bulgaristan İçişleri Bakanı Ivan Demerdzhiev ve beraberindeki heyetle bir araya geldi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-bulgaristan-icisleri-bakani-demerdzhiev-ile-gorustu-43399026"
+          "title": "Sultangazi'de rögarlardan beyaz köpük taştı… Mahalleli tedirgin",
+          "summary": "Sultangazi'de rögarlardan taşarak sokağa yayılan beyaz köpük belediye ekiplerince temizlendi.",
+          "source": "https://www.hurriyet.com.tr/gundem/sultangazide-rogarlardan-beyaz-kopuk-tasti-mahalleli-tedirgin-43399271"
         },
         {
-          "title": "DMM \"Türkiye ile İsrail arasındaki ticaretin devam ettiği\" iddiasını yalanladı",
-          "summary": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), bazı basın yayın organlarında ve sosyal medya hesaplarında yer alan \"Türkiye ile İsrail arasındaki ticaretin devam ettiği ve arttığı\" yönündeki iddiaların doğru olmadığını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/dmm-turkiye-ile-israil-arasindaki-ticaretin-devam-ettigi-iddiasini-yalanladi-43399018"
+          "title": "Altı faili meçhul cinayet aydınlatıldı",
+          "summary": "Faili Meçhul Suçları Araştırma Daire Başkanlığı'nın yaptığı çalışmalar sonucu altı faili meçhul cinayet aydınlatıldı. Adalet Bakanlığı bünyesinde kurulan Faili Meçhul Suçları Araştırma Daire Başkanlığı altı faili meçhul cinayet dosyasını aydınlattı. Elazığ'da 2001 yılında kaybolan Zinnur Çimenyer'e ilişkin dosyayı bir kez daha ele alan başkanlık, HTS kayıtlarını inceledi, yeni tanık beyanları aldı. Bu kapsamda düzenlenen eş zamanlı operasyonda gözaltına alınan şüphelilerden biri tutuklandı.",
+          "source": "https://www.ntv.com.tr/turkiye/alti-faili-mechul-cinayet-aydinlatildi-1753640"
         },
         {
-          "title": "Sapanca Belediye Başkanı Şahin CHP'den istifa etti",
-          "summary": "Sakarya'nın Sapanca ilçesi Belediye Başkanı Nihat Arda Şahin, Cumhuriyet Halk Partisi'nden (CHP) istifa ettiğini ve görevine bağımsız olarak devam edeceğini açıkladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/sapanca-belediye-baskani-sahin-chpden-istifa-etti-43399013"
+          "title": "Bakan Bolat: BAE'den Türkiye'ye 9,2 milyar dolarlık yabancı doğrudan yatırım geldi",
+          "summary": "Ticaret Bakanı Ömer Bolat, Birleşik Arap Emirlikleri'nden (BAE) Türkiye'ye 9,2 milyar dolarlık yabancı doğrudan yatırım geldiğini belirterek, \"Türkiye'den de BAE'ye 800 milyon dolarlık doğrudan yatırım akışı olmuştur.\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-bolat-baeden-turkiyeye-9-2-milyar-dolarlik-yabanci-dogrudan-yatirim-geldi-43399174"
         },
         {
-          "title": "Şişli'de otomobil ile özel halk otobüsü çarpıştı! Yaralılar var",
-          "summary": "Şişli Mecidiyeköy'de otomobil ile özel halk otobüsünün çarpışması sonucu yaralanan 5 kişi hastaneye kaldırıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/sislide-otomobil-ile-ozel-halk-otobusu-carpisti-yaralilar-var-43399009"
+          "title": "Bakan Ersoy “İpek Yolu” konserinde | Dünyaca ünlü piyanist Lang Lang, Türk genç yeteneklerle aynı sahnede",
+          "summary": "Dünyaca ünlü piyanist Lang Lang ile Türkiye’nin genç müzisyenlerini İstanbul Atatürk Kültür Merkezi'nde bir araya getiren “İpek Yolu” konserine katılan Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, sanatın farklı kültürler arasında köprüler kuran gücüne dikkat çekti. Konserden elde edilecek gelirin genç yeteneklerin müzik eğitimine aktarılacağını belirten Ersoy, organizasyonun genç sanatçılara yeni ufuklar açacağına inandığını söyledi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-bu-bulusmanin-kulturler-arasinda-yeni-kopruler-kuracagina-inaniyorum-43399172"
         },
         {
-          "title": "Haraç çetesi akaryakıt istasyonunu kurşunladı: 8 şüpheli gözaltına alındı",
-          "summary": "Haraç çetesi, Bolu'daki bir akaryakıt istasyonunu hedef aldı. Akaryakıt istasyonuna gelip işletmecilerden haraç isteyen 8 şüpheliden 2'si, istekleri reddedilince çıkan kavgada iş yerine 7 kez ateş etti. Şüpheliler gözaltına alındı.",
-          "source": "https://www.hurriyet.com.tr/gundem/harac-cetesi-akaryakit-istasyonunu-kursunladi-8-supheli-gozaltina-alindi-43398970"
+          "title": "16 yaşındaki oğlunu boğduğu iddia edilen anne tutuklandı",
+          "summary": "Denizli'nin Pamukkale ilçesinde 16 yaşındaki oğlunu boğduğu iddia edilen anne tutuklandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/16-yasindaki-oglunu-bogdugu-iddia-edilen-anne-tutuklandi-43399170"
         }
       ]
     },
     "dunya": {
-      "text": "ABD'de silahlı saldırı: 3 ölü. Batum Belediyesinin sitesi hacklendi! 'Türkler buradaydı'. FBI alarmda! Camiye yönelik kan donduran tehdit. NATO dışişleri bakanları Brüksel'de toplandı. Türkiye'yi Bakan Fidan temsil ediyor. Renault'dan AB'nin \"Made in Europe\" taslağına Türkiye ve Fas uyarısı. Rum liderden NATO çıkışı: Katılmaya hazırız. KKTC'yi sel vurdu! 'Evden çıkmayın' uyarısı.",
+      "text": "Suriye: Devrik Esed rejiminin İran ve Rusya'ya olan borçlarını tanımıyoruz. İngiltere'de siber saldırılara karşı ikinci banka hesabı önerisi. Fransız bankasına siber saldırı… Veriler sızdırıldı. Zelenskiy: Rusya’nın Kiev'e yaptığı saldırılarda 8 kişi hayatını kaybetti. Bakan Fidan’dan NATO Dışişleri Bakanları Toplantısı’na ilişkin açıklama. ABD'de silahlı saldırı: 3 ölü. Batum Belediyesinin sitesi hacklendi! 'Türkler buradaydı'.",
       "items": [
+        {
+          "title": "Suriye: Devrik Esed rejiminin İran ve Rusya'ya olan borçlarını tanımıyoruz",
+          "summary": "Suriye Maliye Bakanı Muhammed Yusr Berniye, devrik Esed döneminden kalan İran ve Rusya'ya olan borçları tanımadıklarını ve bu ülkelere herhangi bir ödeme yapmayacaklarını söyledi.",
+          "source": "https://www.hurriyet.com.tr/dunya/suriye-devrik-esed-rejiminin-iran-ve-rusyaya-olan-borclarini-tanimiyoruz-43399297"
+        },
+        {
+          "title": "İngiltere'de siber saldırılara karşı ikinci banka hesabı önerisi",
+          "summary": "İngiliz Bakan Kanishka Narayan, bankacılık hizmetlerinde yaşanabilecek kesintilere karşı dikkat çeken bir öneride bulundu. İngiltere'nin Yapay Zekadan Sorumlu Devlet Bakanı Kanishka Narayan, siber saldırılar ve teknolojik arızalar nedeniyle bankacılık hizmetlerinde yaşanabilecek kesintilere karşı vatandaşlara ikinci bir banka hesabı açmayı değerlendirmeleri tavsiyesinde bulundu.",
+          "source": "https://www.ntv.com.tr/dunya/ingilterede-siber-saldirilara-karsi-ikinci-banka-hesabi-onerisi-1753660"
+        },
+        {
+          "title": "Fransız bankasına siber saldırı… Veriler sızdırıldı",
+          "summary": "Fransa'da bankacılık grubu BPCE bünyesinde faaliyet gösteren kooperatif bankası BRED Banque Populaire'in siber saldırıya uğradığı bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/fransiz-bankasina-siber-saldiri-veriler-sizdirildi-43399149"
+        },
+        {
+          "title": "Zelenskiy: Rusya’nın Kiev'e yaptığı saldırılarda 8 kişi hayatını kaybetti",
+          "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rus ordusunun Kiev'e yönelik gerçekleştirdiği saldırıda en az 8 kişinin öldüğünü bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/zelenskiy-rusyanin-kieve-yaptigi-saldirilarda-8-kisi-hayatini-kaybetti-43399076"
+        },
+        {
+          "title": "Bakan Fidan’dan NATO Dışişleri Bakanları Toplantısı’na ilişkin açıklama",
+          "summary": "DIŞİŞLERİ Bakanı Hakan Fidan, \"Türkiye, NATO’nun güçlü ve güvenilir bir müttefiki olarak, Avrupa-Atlantik bölgesinde barış, güvenlik ve istikrarın korunması ve güçlendirilmesine yönelik katkılarını kararlılıkla sürdürecektir” dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/bakan-fidandan-nato-disisleri-bakanlari-toplantisina-iliskin-aciklama-43399051"
+        },
         {
           "title": "ABD'de silahlı saldırı: 3 ölü",
           "summary": "ABD'nin New Jersey eyaletindeki silahlı saldırıda, 2 çocuk ve 1 polis hayatını kaybetti.",
@@ -55,31 +80,6 @@
           "title": "Batum Belediyesinin sitesi hacklendi! 'Türkler buradaydı'",
           "summary": "Gürcistan'ın Batum Belediyesinin resmi internet sitesine siber saldırı düzenlendi. Siber saldırıyı düzenleyen hackerlar, siteye \"Türkler buradaydı\" mesajı bıraktı.",
           "source": "https://www.hurriyet.com.tr/dunya/batum-belediyesinin-sitesi-hacklendi-turkler-buradaydi-43399006"
-        },
-        {
-          "title": "FBI alarmda! Camiye yönelik kan donduran tehdit",
-          "summary": "ABD'de, FBI'ı arayıp camiyi havaya uçurmakla tehdit eden kişi tutuklandı.",
-          "source": "https://www.hurriyet.com.tr/dunya/fbi-alarmda-camiye-yonelik-kan-donduran-tehdit-43398856"
-        },
-        {
-          "title": "NATO dışişleri bakanları Brüksel'de toplandı. Türkiye'yi Bakan Fidan temsil ediyor",
-          "summary": "NATO dışişleri bakanları, 7-8 Temmuz'da Ankara'da düzenlenen NATO Zirvesi'nin ardından yapılan ilk üst düzey toplantı için Brüksel'deki karargahta toplandı. NATO dışişleri bakanları, Rusya'nın müttefiklere yönelik artan hibrit saldırılarına verilecek yanıtları, İttifak'ın caydırıcılık ve savunma kapasitesinin güçlendirilmesini ve Ukrayna'ya desteği ele almak üzere Brüksel'deki NATO Karargahında bir araya geldi. Türkiye'yi toplantıda Dışişleri Bakanı Hakan Fidan temsil ediyor.",
-          "source": "https://www.ntv.com.tr/dunya/nato-disisleri-bakanlari-brukselde-toplandi-turkiyeyi-bakan-fidan-temsil-ediyor-1753613"
-        },
-        {
-          "title": "Renault'dan AB'nin \"Made in Europe\" taslağına Türkiye ve Fas uyarısı",
-          "summary": "Fransız otomotiv üreticisi Renault, AB'nin yerli üretimi teşvik etmeyi amaçlayan \"Made in Europe\" düzenleme taslağının Türkiye ve Fas'taki üretim ekosistemlerini yeterince dikkate almadığını duyurdu. Fransız otomotiv üreticisi Renault, Avrupa Birliği'nin (AB) otomotiv sektöründe yerli üretimi korumak ve düşük maliyetli ithalata karşı önlem almak amacıyla hazırladığı \"Made in Europe\" (Avrupa Menşeli) modeline ilişkin müzakereleri değerlendirdi.",
-          "source": "https://www.ntv.com.tr/dunya/renaultdan-abnin-made-in-europe-taslagina-turkiye-ve-fas-uyarisi-1753651"
-        },
-        {
-          "title": "Rum liderden NATO çıkışı: Katılmaya hazırız",
-          "summary": "Güney Kıbrıs Rum Yönetimi (GKRY) lideri Nikos Hristodulidis, Kıbrıs’taki İngiliz askeri üslerinin kaldırılmasını istediklerini belirterek, siyasi şartların oluşması halinde NATO’ya katılmaya hazır olduklarını söyledi.",
-          "source": "https://www.hurriyet.com.tr/dunya/rum-liderden-nato-cikisi-katilmaya-haziriz-43398841"
-        },
-        {
-          "title": "KKTC'yi sel vurdu! 'Evden çıkmayın' uyarısı",
-          "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nin (KKTC) Girne kentinde aşırı yağış ve su baskınlarının hayatı olumsuz etkilemesi üzerine vatandaşlardan, \"mecbur kalmadıkça evlerinizden çıkmamaları\" istendi.",
-          "source": "https://www.hurriyet.com.tr/dunya/kktcyi-sel-vurdu-evden-cikmayin-uyarisi-43398793"
         }
       ]
     },
@@ -124,8 +124,28 @@
       ]
     },
     "spor": {
-      "text": "Trabzonspor Teknik Direktörü Thomas Reis'ten başarı açıklaması. Galatasaray'da Rizespor maçı hazırlıkları başladı. Fenerbahçe, Başakşehir maçı hazırlıklarını sürdürdü. Süper Kupa maçlarının yerleri ve tarihleri belli oldu!. Mesut Özil'den Mourinho ve Arda Güler sözleri!. Fenerbahçe'den taraftarlara çağrı!. Fenerbahçe Medicana, Levallois Paris Saint-Cloud deplasmanında!.",
+      "text": "Barcelona, Atletico Madrid engelini 2 golle aştı!. Fenerbahçe Tarfin, EuroLeague'de ikinci tura yükseldi!. Mason Greenwood'dan İsmail Kartal ve Emre Belözoğlu karşılaştırması: 'Onun oyun tarzı bana daha uygun'. Kocaelispor kupada tur biletini 5 golle kaptı. Trabzonspor Teknik Direktörü Thomas Reis'ten başarı açıklaması. Galatasaray'da Rizespor maçı hazırlıkları başladı. Fenerbahçe, Başakşehir maçı hazırlıklarını sürdürdü.",
       "items": [
+        {
+          "title": "Barcelona, Atletico Madrid engelini 2 golle aştı!",
+          "summary": "İspanya La Liga'da lider Barcelona, sahasında karşılaştığı şampiyonluk adaylarından Atletico Madrid'i 2-1 mağlup etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/barcelona-atletico-madrid-engelini-2-golle-asti-43399293"
+        },
+        {
+          "title": "Fenerbahçe Tarfin, EuroLeague'de ikinci tura yükseldi!",
+          "summary": "Fenerbahçe Tarfin, Kadınlar EuroLeague'in 6. haftasında deplasmanda karşılaştığı Flammes Carolo Basket'i 77-48 mağlup ederek ikinci tura yükseldi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-euroleaguede-ikinci-tura-yukseldi-43399288"
+        },
+        {
+          "title": "Mason Greenwood'dan İsmail Kartal ve Emre Belözoğlu karşılaştırması: 'Onun oyun tarzı bana daha uygun'",
+          "summary": "Fenerbahçe'nin İngiliz futbolcusu Mason Greenwood, teknik direktör Emre Belözoğlu'nun oyun anlayışının kendisine daha uygun olduğunu belirterek, 'Bu anlamda mutluyum. Her geçen gün daha da iyisini yapmaya çalışıyorum. Takım olarak da hafta hafta daha iyiye gittiğimizi düşünüyorum.' ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwooddan-ismail-kartal-ve-emre-belozoglu-karsilastirmasi-onun-oyun-tarzi-bana-daha-uygun-43399138"
+        },
+        {
+          "title": "Kocaelispor kupada tur biletini 5 golle kaptı",
+          "summary": "Ziraat Türkiye Kupası 4. eleme turunda Kocaelispor, sahasında karşılaştığı Serikspor'u 5-0 mağlup ederek üst tura yükseldi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/kocaelispor-kupada-tur-biletini-5-golle-kapti-43399098"
+        },
         {
           "title": "Trabzonspor Teknik Direktörü Thomas Reis'ten başarı açıklaması",
           "summary": "Trabzonspor Teknik Direktörü Thomas Reis, şu an sonuçların istedikleri gibi olduğunu ancak bu noktaya kolay gelmediklerini söyledi.",
@@ -140,32 +160,17 @@
           "title": "Fenerbahçe, Başakşehir maçı hazırlıklarını sürdürdü",
           "summary": "Fenerbahçe, Süper Lig'in 14. hafta maçında 5 Aralık Cumartesi günü Başakşehir ile oynayacağı karşılaşmanın hazırlıklarını sürdürdü.",
           "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-basaksehir-maci-hazirliklarini-surdurdu-43398938"
-        },
-        {
-          "title": "Süper Kupa maçlarının yerleri ve tarihleri belli oldu!",
-          "summary": "2026 Turkcell Süper Kupa'da yarı final maçlarının Yeni Adana Stadyumu ile Gürsel Aksel Stadı'nda, finalin ise Antalya Stadyumu'nda oynanacağı açıklandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/tff-super-kupa-maclarinin-oynanacagi-statlari-acikladi-43398902"
-        },
-        {
-          "title": "Mesut Özil'den Mourinho ve Arda Güler sözleri!",
-          "summary": "Mesut Özil, İspanyol basınına verdiği röportajda Jose Mourinho ve Arda Güler hakkında dikkat çeken açıklamalarda bulundu. Mourinho'nun kendisini nasıl geliştirdiğini anlatan Özil, Arda Güler'in oyununda kendisinden izler gördüğünü söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/mesut-ozilden-mourinho-ve-arda-guler-sozleri-43398860"
-        },
-        {
-          "title": "Fenerbahçe'den taraftarlara çağrı!",
-          "summary": "Fenerbahçe, UEFA tarafından verilen para cezalarına istinaden taraftarlarına çağrı yaptı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-taraftarlara-cagri-43398682"
-        },
-        {
-          "title": "Fenerbahçe Medicana, Levallois Paris Saint-Cloud deplasmanında!",
-          "summary": "Fenerbahçe Medicana, CEV Şampiyonlar Ligi dördüncü turunun ikinci haftasında C Grubu'nda yarın Fransa'nın Levallois Paris Saint-Cloud takımına konuk olacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-medicana-levallois-paris-saint-cloud-deplasmaninda-43398670"
         }
       ]
     },
     "teknoloji": {
-      "text": "Spotify Wrapped 2026 yayınlandı: Wrapped 2026'ya nereden bakılır?. Nvidia ve SpaceX, yapay zeka veri merkezlerini yörüngeye taşıyacak \"Kyber Galaxy\"yi tanıttı. ABD'de velilerden Google'a yapay zeka davası. Cumhurbaşkanı Erdoğan: Yankı odalarından adalet çıkmaz. Beş ayda hazırladılar, yapay zeka beş saatte aştı. GençBizzTech 2027 başvuruları başladı. GTA 6 şifreleri nasıl aktif edilir? 61 hile kodundan ilk çözülenler belli oldu.",
+      "text": "ABD'nin yeni endişesi kuantum bilgisayarlar. Spotify Wrapped 2026 yayınlandı: Wrapped 2026'ya nereden bakılır?. Nvidia ve SpaceX, yapay zeka veri merkezlerini yörüngeye taşıyacak \"Kyber Galaxy\"yi tanıttı. ABD'de velilerden Google'a yapay zeka davası. Cumhurbaşkanı Erdoğan: Yankı odalarından adalet çıkmaz. Beş ayda hazırladılar, yapay zeka beş saatte aştı. GençBizzTech 2027 başvuruları başladı.",
       "items": [
+        {
+          "title": "ABD'nin yeni endişesi kuantum bilgisayarlar",
+          "summary": "Yeni nesil kuantum bilgisayarların tehlikesine dikkat çeken Amerikan Ulusal Güvenlik Ajansı NSA, yeni nesil şifreleme teknolojilerine geçişin hızlandırılmasını istedi. Askeri haberleşmeden bankacılık işlemlerine kadar birçok alanda kullanılan şifreleme teknolojileri, yeni tehditlerle karşı karşıya. Yapay zeka ve kuantum bilgisayarlar alanındaki gelişmeler, devletlerin gizli bilgilerini korumak için kullandığı şifreleme sistemlerinin geleceğini de tartışmaya açtı.",
+          "source": "https://www.ntv.com.tr/teknoloji/abdnin-yeni-endisesi-kuantum-bilgisayarlar-1753680"
+        },
         {
           "title": "Spotify Wrapped 2026 yayınlandı: Wrapped 2026'ya nereden bakılır?",
           "summary": "Spotify yıl sonunda geleneksel hale gelen Wrapped özelliğini 2026 için kullanıcılarına sundu. Milyonlarca müzik tutkununun merakla beklediği Spotify Wrapped 2026 kullanıcılarla buluştu. Popüler müzik uygulaması Spotify, yıl boyunca dinlediğiniz en sevilen şarkıları, albümleri ve podcastleri bir araya getirerek kullanıcılarına bir müzik yolculuğu sundu. Kişisel özet, geride kalan yılın favori anılarını hatırlamanıza ve müzik zevkinizi yeniden keşfetmenize olanak sağlıyor SPOTIFY WRAPPED 2026'YA NASIL BAKILIR?",
@@ -195,11 +200,6 @@
           "title": "GençBizzTech 2027 başvuruları başladı",
           "summary": "Türkiye İş Bankası ve Genç Başarı Eğitim Vakfı (GBEV) iş birliğiyle yürütülen GençBizzTech Bilim ve Teknoloji Temelli Lise Girişimcilik Programı’na başvurular başladı. GençBizzTech, ülke genelindeki devlet fen liselerinde öğrenim gören gençleri, bilim ve teknoloji temelli projeler geliştirmeye ve bu çalışmaları somutlaştırmaya davet ediyor.",
           "source": "https://www.hurriyet.com.tr/teknoloji/gencbizztech-2027-basvurulari-basladi-43397736"
-        },
-        {
-          "title": "GTA 6 şifreleri nasıl aktif edilir? 61 hile kodundan ilk çözülenler belli oldu",
-          "summary": "GTA 6, serinin geleneksel hile kodu mekaniğini yeni koşullarla sürdürüyor. Oyunda yer alan onlarca hileyi aktif hale getirebilmek için öncelikle ana hikayenin tamamlanması gerekiyor. Rockstar Games'in geliştirdiği Grand Theft Auto (GTA) serisinde ilk yapımlardan bu yana oynanışın bir parçası olan hile kodları, 19 Kasım'da çıkan GTA 6'da da yerini koruyor.",
-          "source": "https://www.ntv.com.tr/teknoloji/gta-6-sifreleri-nasil-aktif-edilir-61-hile-kodundan-ilk-cozulenler-belli-oldu-1753289"
         }
       ]
     },
