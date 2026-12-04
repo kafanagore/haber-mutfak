@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-03T16:00:04.365Z",
+  "generatedAt": "2026-12-04T04:00:04.212Z",
   "categories": {
     "gundem": {
-      "text": "15 yaşındaki sürücü kazaya neden oldu... 6 aylık bebek hayatını kaybetti, 5 yaralı. Yapay zeka ve siber güvenlik endişeleri piyasaları etkiledi… Kripto paralar sert düştü, altın ve gümüş yükseldi. Bakan Uraloğlu'ndan karla mücadele paylaşımı: Çalışmalarımızı aralıksız sürdürüyoruz. Tiyatro yönetmenine istismardan hapis cezası. İBB'deki ihalelere fesat karıştırıldığı iddiasına ilişkin davada ara karar çıktı. Bakan Çiftçi, Diyarbakır'da kaykamlara Terörsüz Türkiye'yi anlatacak. Özgür Özel'den İmamoğlu'nun diplomasına ilişkin soruya yanıt.",
+      "text": "TBMM’de kabul edildi... GSS prim borçları siliniyor. Spikerler Gözde Şeker ve Seda Selek’in ifadesi ortaya çıktı: Halk TV'de eşit şartlarda çalışma ortamı yoktu. Hakimler ve Savcılar Kurulu kararları Resmi Gazete’de. SPK, Metro Menkul Değerler'in faaliyetlerini 2 yıl süre durdurdu. MSB’den Suriye’ye taziye mesajı. HSK kararları Resmi Gazete’de… 101 hakim ve savcı adayı atandı. Bugün okullar tatil mi? Hangi illerde okullar tatil? 4 Aralık Cuma günü tatil olan iller.",
       "items": [
         {
-          "title": "15 yaşındaki sürücü kazaya neden oldu... 6 aylık bebek hayatını kaybetti, 5 yaralı",
-          "summary": "Adana’da 15 yaşındaki çocuğun kullandığı hafif ticari aracın otomobille kafa kafaya çarpıştığı kazada ağır yaralanan 6 aylık bebek, kaldırıldığı hastanede hayatını kaybetti.",
-          "source": "https://www.hurriyet.com.tr/gundem/15-yasindaki-surucu-kazaya-neden-oldu-6-aylik-bebek-hayatini-kaybetti-5-yarali-43400516"
+          "title": "TBMM’de kabul edildi... GSS prim borçları siliniyor",
+          "summary": "GSS prim borçlarının silinmesini de içeren enerjiye ilişkin düzenlemeleri de içeren kanun teklifi kabul edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/tbmmde-kabul-edildi-gss-prim-borclari-siliniyor-43400788"
         },
         {
-          "title": "Yapay zeka ve siber güvenlik endişeleri piyasaları etkiledi… Kripto paralar sert düştü, altın ve gümüş yükseldi",
-          "summary": "Küresel piyasalarda yapay zeka ve siber güvenliğe yönelik endişelerle bitcoinin fiyatı 51 bin doların altına gerilerken yatırımcıların güvenli liman arayışıyla altın ve gümüş fiyatları yükseldi.",
-          "source": "https://www.hurriyet.com.tr/gundem/yapay-zeka-ve-siber-guvenlik-endiseleri-piyasalari-etkiledi-iste-kripto-para-altin-ve-gumusteki-son-durum-43400509"
+          "title": "Spikerler Gözde Şeker ve Seda Selek’in ifadesi ortaya çıktı: Halk TV'de eşit şartlarda çalışma ortamı yoktu",
+          "summary": "Halk TV eski spikerleri Gözde Şeker ve Seda Selek, Halk TV’ye yönelik soruşturma kapsamında bilgi sahibi sıfatıyla ifade verdi. Şeker ifadesinde, \"Cafer Mahiroğlu'nun üslubundan kaynaklı ben kendisiyle iletişimimi kesmiştim. Cafer Mahiroğlu kendi atmış olduğu tweeti ekrana bir anda verdirerek benim okumamı sağlardı. Fakat benim yayın esnasında buna müdahale edebilmem mümkün değildi. Bu şekilde kendi paylaşımlarını canlı yayınlardan okutturduğu olmuştur\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/spikerler-gozde-seker-ve-seda-selekin-ifadesi-ortaya-cikti-halk-tvde-esit-sartlarda-calisma-ortami-yoktu-43400787"
         },
         {
-          "title": "Bakan Uraloğlu'ndan karla mücadele paylaşımı: Çalışmalarımızı aralıksız sürdürüyoruz",
-          "summary": "ULAŞTIRMA ve Altyapı Bakanı Abdulkadir Uraloğlu, Karayolları Genel Müdürlüğü ekiplerinin yurt genelindeki karla mücadelesine ilişkin video paylaştı.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-uraloglundan-karla-mucadele-paylasimi-43400486"
+          "title": "Hakimler ve Savcılar Kurulu kararları Resmi Gazete’de",
+          "summary": "Hakimler ve Savcılar Kurulu (HSK) atama ve Genel Kurul kararları Resmi Gazete’de yayımlandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/hakimler-ve-savcilar-kurulu-kararlari-resmi-gazetede-43400784"
         },
         {
-          "title": "Tiyatro yönetmenine istismardan hapis cezası",
-          "summary": "ANTALYA’da, tiyatro eğitimine giden ve o dönem 13 yaşında olan Y.E.’ye (28) istismarda bulunduğu suçlamasıyla yargılanan tiyatro yönetmeni ve yazar Ü.Z.A. (52), toplam 11 yıl 5 ay 15 gün hapis cezasına çarptırıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/tiyatro-yonetmenine-istismardan-hapis-cezasi-43400479"
+          "title": "SPK, Metro Menkul Değerler'in faaliyetlerini 2 yıl süre durdurdu",
+          "summary": "SERMAYE Piyasası Kurulu (SPK), Metro Menkul Değerler AŞ'nin faaliyetlerinin şirketin talebi üzerine 4 Aralık 2026 tarihinden itibaren 2 yıl süreyle geçici olarak durdurulmasına karar verdi. Kurul, pay piyasalarında gerçekleştirilen işlemlere ilişkin 3 kişi ve 1 şirkete de 6 ay süreyle geçici işlem yasağı uygulanmasını kararlaştırdı.",
+          "source": "https://www.hurriyet.com.tr/gundem/spk-metro-menkul-degerlerin-faaliyetlerini-2-yil-sure-durdurdu-43400775"
         },
         {
-          "title": "İBB'deki ihalelere fesat karıştırıldığı iddiasına ilişkin davada ara karar çıktı",
-          "summary": "İstanbul Büyükşehir Belediye Başkanlığı (İBB) Basın Yayın ve Halkla İlişkiler Daire Başkanlığı bünyesinde yapılan ihalelere fesat karıştırıldığı iddiasıyla 37 sanığın yargılandığı davada bir sanığın tahliyesine karar verildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/ibbdeki-ihalelere-fesat-karistirildigi-iddiasina-iliskin-davada-ara-karar-cikti-43400474"
+          "title": "MSB’den Suriye’ye taziye mesajı",
+          "summary": "MİLLİ Savunma Bakanlığı (MSB), Suudi Arabistan’da askeri eğitim programında meydana gelen kazada hayatını kaybeden Suriyeli askeri personeller için taziye mesajı yayımladı.",
+          "source": "https://www.hurriyet.com.tr/gundem/msbden-suriyeye-taziye-mesaji-43400773"
         },
         {
-          "title": "Bakan Çiftçi, Diyarbakır'da kaykamlara Terörsüz Türkiye'yi anlatacak",
-          "summary": "İçişleri Bakanı Mustafa Çiftçi, Terörsüz Türkiye süreci kapsamında saha ve koordinasyon toplantılarına Diyarbakır’da devam edecek. Bakan Çiftçi, yarın 28 ilden 116 kaymakamla bir araya gelecek. Hizmet İçi Eğitim Semineri’nde kaymakamlara hitap edecek İçişleri Bakanı Mustafa Çiftçi, süreci akamete uğratabilecek eylem ve girişimlerin önlenmesi ve sürecin sahada takip edilmesi yönünde talimat verecek.",
-          "source": "https://www.ntv.com.tr/turkiye/bakan-ciftci-diyarbakirda-kaykamlara-terorsuz-turkiyeyi-anlatacak-1753817"
+          "title": "HSK kararları Resmi Gazete’de… 101 hakim ve savcı adayı atandı",
+          "summary": "HAKİMLER ve Savcılar Kurulu (HSK) tarafından 91 adli yargı hakim ve Cumhuriyet savcısı adayı ile 10 idari yargı hakim adayının atamalarına ilişkin kararlar Resmi Gazete’de yayımlandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/hsk-kararlari-resmi-gazetede-101-hakim-ve-savci-adayi-atandi-43400759"
         },
         {
-          "title": "Özgür Özel'den İmamoğlu'nun diplomasına ilişkin soruya yanıt",
-          "summary": "Yeni Parti Genel Başkanı Özgür Özel, Türk Tabipleri Birliği'ni (TTB) ve Kamu Emekçileri Sendikaları Konfederasyonu'nu (KESK) ziyaret etti. Özel, burada yaptığı basın toplantısında Ekrem İmamoğlu'nun Belçika diplomasına ilişkin sorulan soruya yanıt verdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/ozgur-ozelden-imamoglunun-diplomasina-iliskin-soruya-yanit-43400452"
+          "title": "Bugün okullar tatil mi? Hangi illerde okullar tatil? 4 Aralık Cuma günü tatil olan iller",
+          "summary": "Yurt genelinde etkili olan kar yağışı ve buzlanma nedeniyle iki gündür birçok ilde ve ilçede eğitime ara verildi. Peki, 4 Aralık okullar tatil mi? 4 Aralık Cuma günü kar tatili olan iller hangileri? Hafta başından bu yana Türkiye'nin birçok bölgesinde kar yağışı etkili oluyor. Soğuk havayla birlikte buzlanmaların yaşandığı bölgelerde ulaşımda da olumsuzluklar yaşanıyor. İç Anadolu ve Doğu Anadolu'da da bazı yerleşim yerlerine ulaşım sağlanamıyor.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-bugun-okullar-tatil-mi-4-aralik-cuma-okullar-tatil-mi-kar-tatili-olan-iller-hangileri-1753812"
         }
       ]
     },
     "dunya": {
-      "text": "Trump'tan Hegseth iddialarına yanıt. ABD'de eğitim uçağı eve çarptı: 2 ölü. Sonu atom bombası ile biten mesaj! 85 yıllık kayıp telegraf bulundu: ABD II. Dünya Savaşı'na nasıl girdi?. Küresel servet rekoru: Milyarderler bir yılda yüzde 25 zenginleşti. Kızılay, Bangladeş'teki kamplarda Arakanlı ailelere yardım ulaştırıyor. İsrail'den itiraf! 5 ülkeyle gizli işbirliği. Avrupa'nın kalbinde panik! Bomba ihbarı sonrası alarma geçildi.",
+      "text": "Ankara'daki görüşmeden 5 gün sonra... Doğu Akdeniz'de dikkat çeken hamle: Hafter donanmasına Türk imzası. Almanya'da Ukrayna'ya füze desteği. Prens Harry'nin polis koruması talebi reddedildi. Teknoloji devlerini alarma geçiren gizemli keşif: \"Bunu hafife almayın\". ABD’li askeri yetkili: ISF, Gazze’ye 60 gün içinde yaklaşık 500 asker konuşlandırabilir. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Trump'tan Hegseth iddialarına yanıt.",
       "items": [
+        {
+          "title": "Ankara'daki görüşmeden 5 gün sonra... Doğu Akdeniz'de dikkat çeken hamle: Hafter donanmasına Türk imzası",
+          "summary": "Türkiye'nin Libya'nın batısındaki askeri eğitim faaliyetleri sürerken ülkenin doğusundaki Hafter yönetiminin deniz filosuna üç Türk yapımı gemi katıldı. Gemiler, Hafter'in Ankara ziyaretinden beş gün sonra Bingazi'de düzenlenen törenle hizmete alındı. Peki, bu gemiler Libya'ya hangi kabiliyetleri kazandıracak? Gelişme, Türkiye-Libya ilişkileri ve Doğu Akdeniz açısından ne anlam taşıyor?",
+          "source": "https://www.hurriyet.com.tr/dunya/ankaradaki-gorusmeden-5-gun-sonra-dogu-akdenizde-dikkat-ceken-hamle-hafter-donanmasina-turk-imzasi-43398995"
+        },
+        {
+          "title": "Almanya'da Ukrayna'ya füze desteği",
+          "summary": "Almanya Savunma Bakanı Boris Pistorius, Rusya’nın başkent Kiev’e yönelik insansız hava aracı (İHA) saldırısında Alman Büyükelçiliği binasının hasar görmesinin ardından Ukrayna’ya IRIS-T hava savunma sistemleri için ilave füzeler sağlayacağını duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/almanyada-ukraynaya-fuze-destegi-43400789"
+        },
+        {
+          "title": "Prens Harry'nin polis koruması talebi reddedildi",
+          "summary": "İngiltere Kralı 3. Charles'ın oğlu Sussex Dükü Prens Harry'nin, kendisi ve ailesi için kamu kaynaklarıyla finanse edilen polis koruması sağlanması talebi reddedildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/prens-harrynin-polis-korumasi-talebi-reddedildi-43400657"
+        },
+        {
+          "title": "Teknoloji devlerini alarma geçiren gizemli keşif: \"Bunu hafife almayın\"",
+          "summary": "OpenAI, Google, Anthropic ve diğer teknoloji devleri, kuruluşlara gelişmiş şifreleme sistemlerine acilen geçmeleri çağrısında bulundu. Uyarıya neden olan keşiflerin ayrıntıları açıklanmadı. ABD'nin önde gelen teknoloji şirketleri, gece geç saatlerde yaptıkları olağan dışı ortak açıklamayla kuruluşlara gelişmiş şifreleme teknolojilerine \"mümkün olan en kısa sürede\" geçmeleri çağrısında bulundu. Şirketlerden birinin üst düzey yöneticisi ise \"Bunu görmezden gelmeyin, hafife almayın\" uyarısında bulundu.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-teknoloji-devlerini-alarma-geciren-gizemli-kesif-bunu-hafife-almayin-1753820"
+        },
+        {
+          "title": "ABD’li askeri yetkili: ISF, Gazze’ye 60 gün içinde yaklaşık 500 asker konuşlandırabilir",
+          "summary": "Gazze Şeridi’nde sağlanan ateşkes kapsamında göreve başlaması beklenen Uluslararası İstikrar Gücü’nün (ISF) Komutanı ABD’li Tümgeneral Jasper Jeffers, gelecek 60 gün içinde Gazze’ye yaklaşık 500 askeri personelin konuşlandırılmasının hedeflendiğini açıkladı.",
+          "source": "https://www.hurriyet.com.tr/dunya/abdli-askeri-yetkili-isf-gazzeye-60-gun-icinde-yaklasik-500-asker-konuslandirabilir-43400631"
+        },
+        {
+          "title": "Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı",
+          "summary": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) ülkelerinin yaklaşık yarısında enerji fiyatlarındaki artışın etkisiyle yıllık enflasyon hızlandı.",
+          "source": "https://www.hurriyet.com.tr/dunya/enerji-fiyatlarindaki-artisla-oecd-ulkelerinin-yaklasik-yarisinda-enflasyon-hizlandi-43400554"
+        },
         {
           "title": "Trump'tan Hegseth iddialarına yanıt",
           "summary": "ABD Başkanı Donald Trump, Savunma Bakanı Pete Hegseth'in yerine başka birisini getirmek istediğine ilişkin iddiaların asılsız olduğunu belirterek, Hegseth'in yaptığı işten \"çok memnun\" olduğunu belirtti.",
           "source": "https://www.hurriyet.com.tr/dunya/trumptan-hegseth-iddialarina-yanit-43400497"
-        },
-        {
-          "title": "ABD'de eğitim uçağı eve çarptı: 2 ölü",
-          "summary": "ABD'nin Texas eyaletindeki Dallas kentinin güneydoğusunda bir bölgede, küçük eğitim uçağının eve çarpmasının ardından uçaktaki 2 kişi yaşamını yitirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/abdde-egitim-ucagi-eve-carpti-2-olu-43400498"
-        },
-        {
-          "title": "Sonu atom bombası ile biten mesaj! 85 yıllık kayıp telegraf bulundu: ABD II. Dünya Savaşı'na nasıl girdi?",
-          "summary": "ABD'nin II. Dünya Savaşı'na girmesine yol açan Pearl Harbor saldırısını haber veren 85 yıllık kayıp telgraf bulundu. Üzerinde iki kez \"ACİL\" damgası bulunan tarihi mesaj, Japonya'nın saldırısının ardından Washington'a gönderildi. Pearl Harbor'dan Hiroşima ve Nagazaki'ye uzanan süreçte yaşanan gelişmeler, II. Dünya Savaşı'nın seyrini değiştiren olayları yeniden gündeme taşıdı.",
-          "source": "https://www.hurriyet.com.tr/dunya/sonu-atom-bombasi-ile-biten-mesaj-85-yillik-kayip-telegraf-bulundu-abd-ii-dunya-savasina-nasil-girdi-43400443"
-        },
-        {
-          "title": "Küresel servet rekoru: Milyarderler bir yılda yüzde 25 zenginleşti",
-          "summary": "Dünyadaki milyarderlerin toplam serveti 2026'da yaklaşık yüzde 25 artarak 19,7 trilyon dolarla rekor kırdı. Milyarder sayısı 3 bin 302'ye yükselirken teknoloji, servetin en büyük kaynağı oldu. İsviçre merkezli bankacılık devi UBS'nin yayımladığı rapora göre, dünya genelindeki milyarderlerin toplam serveti 2026 yılında yaklaşık yüzde 25 artarak 19,7 trilyon dolarla rekor seviyeye ulaştı.",
-          "source": "https://www.ntv.com.tr/dunya/kuresel-servet-rekoru-milyarderler-bir-yilda-yuzde-25-zenginlesti-1753815"
-        },
-        {
-          "title": "Kızılay, Bangladeş'teki kamplarda Arakanlı ailelere yardım ulaştırıyor",
-          "summary": "Türk Kızılay ise yurtlarını terk etmek zorunda kalan Arakanlı ailelere Bangladeş’teki kamplarda insani yardım ulaştırmayı sürdürüyor. Bangladeş’te 1999’dan bu yana 3,5 milyonun üzerinde ihtiyaç sahibine ulaşan Türk Kızılay, Arakanlı mültecilerin yaşadığı Myanmar sınırındaki Cox’s Bazar kamplarında gıdadan eğitime farklı alanlarda destek sağlıyor. Birleşmiş Milletler’in yargı organı UAD, Gambiya’nın Myanmar aleyhine açtığı davada kararını 19 Kasım 2026’da açıkladı.",
-          "source": "https://www.ntv.com.tr/dunya/kizilay-bangladesteki-kamplarda-arakanli-ailelere-yardim-ulastiriyor-1753814"
-        },
-        {
-          "title": "İsrail'den itiraf! 5 ülkeyle gizli işbirliği",
-          "summary": "İsrail Ordusu Planlama Direktörü Hidai Zilberman, Ekim 2023'ten bu yana 6 ülkenin topraklarına saldırı düzenledikleri süreçte en az 5 yeni ülkeyle gizli ilişkiler kurduklarını savundu.",
-          "source": "https://www.hurriyet.com.tr/dunya/israilden-itiraf-5-ulkeyle-gizli-isbirligi-43400287"
-        },
-        {
-          "title": "Avrupa'nın kalbinde panik! Bomba ihbarı sonrası alarma geçildi",
-          "summary": "Belçika'nın başkenti Brüksel'de bomba ihbarı nedeniyle alışveriş merkezi tahliye edilirken, bir metro istasyonu kapatıldı.",
-          "source": "https://www.hurriyet.com.tr/dunya/avrupanin-kalbinde-panik-bomba-ihbari-sonrasi-alarma-gecildi-43400248"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Deplasman yasağı kalktı! Fenerbahçe - Trabzonspor derbisinde 15 yıllık hasret bitecek. 12 Dev Adam'ın dünya sıralamasındaki yeri belli oldu!. Fenerbahçe'nin eski yıldızına silahlı soygun! Saldırıya uğradı. Samsunspor, Trabzonspor'dan Batista Mendy ile ilgileniyor. Alex de Souza: 'Fenerbahçe'ye geldiğimde endişeliydim!'. Asensio sakatlıktan ne zaman dönecek? Korkutan detay: 'Kariyeri boyunca…'. Parkede yeni bir dönem: NBA takımları, Avrupa kulüpleriyle resmî maçlarda karşılaşabilir.",
+      "text": "Sarunas Jasikevicius: 'Mental olarak çok iyiydik'. PFDK'den 7 Süper Lig kulübüne para cezası!. Galatasaray, Çaykur Rizespor maçına hazır!. Gençlerbirliği derbiyi 3 golle kazandı, kupada turladı!. Beşiktaş penaltı beklemişti, Anthoy Taylor değerlendirdi! Derbi kararları doğru mu?. Fenerbahçe'den Mazraoui operasyonu! Manchester United ile görüşme yapıldı. Basketbol Şampiyonlar Ligi Dörtlü Finali, Malaga'da düzenlenecek!.",
       "items": [
         {
-          "title": "Deplasman yasağı kalktı! Fenerbahçe - Trabzonspor derbisinde 15 yıllık hasret bitecek",
-          "summary": "Süper Lig'in 15. haftasında oynanacak Fenerbahçe-Trabzonspor mücadelesi öncesinde Trabzonspor taraftarına uygulanan deplasman yasağı kaldırıldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/deplasman-yasagi-kalkti-fenerbahce-trabzonspor-derbisinde-15-yillik-hasret-bitecek-43400403"
+          "title": "Sarunas Jasikevicius: 'Mental olarak çok iyiydik'",
+          "summary": "Basketbol Avrupa Ligi'nin 15. haftasında sahasında Kızılyıldız'ı 95-85 yenen Fenerbahçe Tarfin'de başantrenör Sarunas Jasikevicius, sonuçtan memnun olduğunu söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/sarunas-jasikevicius-mental-olarak-cok-iyiydik-43400754"
         },
         {
-          "title": "12 Dev Adam'ın dünya sıralamasındaki yeri belli oldu!",
-          "summary": "FIBA'nın açıkladığı dünya sıralamasında A Milli Erkek Basketbol Takımımız 9. sıradaki yerini korudu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/12-dev-adamin-dunya-siralamasindaki-yeri-belli-oldu-43400391"
+          "title": "PFDK'den 7 Süper Lig kulübüne para cezası!",
+          "summary": "Türkiye Futbol Federasyonu (TFF) Profesyonel Futbol Disiplin Kurulu (PFDK), Trendyol Süper Lig'den 7 kulübe para cezası verdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/pfdkden-7-super-lig-kulubune-para-cezasi-43400684"
         },
         {
-          "title": "Fenerbahçe'nin eski yıldızına silahlı soygun! Saldırıya uğradı",
-          "summary": "Bir dönem Fenerbahçe'de de forma giyen İspanyol eski futbolcu Roberto Soldado'nun evi silahlı soyguncular tarafından soyuldu. 41 yaşındaki Soldado, ailesinin önünde darp edildi. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-eski-yildizina-silahli-soygun-saldiriya-ugradi-43400323"
+          "title": "Galatasaray, Çaykur Rizespor maçına hazır!",
+          "summary": "Galatasaray, Trendyol Süper Lig’in 14. haftasında yarın sahasında Çaykur Rizespor ile oynayacağı maçın hazırlıklarını bugün yaptığı antrenmanla tamamladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-caykur-rizespor-macina-hazir-43400612"
         },
         {
-          "title": "Samsunspor, Trabzonspor'dan Batista Mendy ile ilgileniyor",
-          "summary": "Süper Lig ekiplerinden Samsunspor'un basın sözcüsü Suat Çakır, Trabzonsporlu futbolcu Batista Mendy ile ilgilendiklerini söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/samsunspor-trabzonspordan-batista-mendy-ile-ilgileniyor-43400230"
+          "title": "Gençlerbirliği derbiyi 3 golle kazandı, kupada turladı!",
+          "summary": "Gençlerbirliği, Ziraat Türkiye Kupası 4. eleme turunda MKE Ankaragücü'nü 3-1 mağlup ederek 5. tura yükseldi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/genclerbirligi-derbiyi-3-golle-kazandi-kupada-turladi-43400603"
         },
         {
-          "title": "Alex de Souza: 'Fenerbahçe'ye geldiğimde endişeliydim!'",
-          "summary": "Fenerbahçe'nin efsane oyuncularından Alex de Souza, sarı-lacivertliler hakkında açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/alex-de-souza-fenerbahceye-geldigimde-endiseliydim-43400106"
+          "title": "Beşiktaş penaltı beklemişti, Anthoy Taylor değerlendirdi! Derbi kararları doğru mu?",
+          "summary": "MHK Başkanı Anthony Taylor tarafından ele alınan Hakem Kararları Analizi videosu yayınlandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-penalti-beklemisti-anthoy-taylor-degerlendirdi-derbi-kararlari-dogru-mu-43400581"
         },
         {
-          "title": "Asensio sakatlıktan ne zaman dönecek? Korkutan detay: 'Kariyeri boyunca…'",
-          "summary": "Yaşadığı sakatlık nedeniyle yaklaşık 2 aydır sahalardan uzak kalan ve geçirdiği operasyon nedeniyle bireysel antrenmanlara Ocak ayında başlaması beklenen Marco Asensio'nun tedavi sürecine ilişkin yeni bilgiler ortaya çıktı. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/asensio-sakatliktan-ne-zaman-donecek-korkutan-detay-kariyeri-boyunca-43399983"
+          "title": "Fenerbahçe'den Mazraoui operasyonu! Manchester United ile görüşme yapıldı",
+          "summary": "Fenerbahçe'nin, Manchester United'ın sağ beki Noussair Mazraoui'nin transferi için görüşmelere başladığı belirtildi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-mazraoui-operasyonu-manchester-united-ile-gorusme-yapildi-43400550"
         },
         {
-          "title": "Parkede yeni bir dönem: NBA takımları, Avrupa kulüpleriyle resmî maçlarda karşılaşabilir",
-          "summary": "NBA Europe projesi, Avrupa kulüplerine NBA takımlarıyla turnuva maçına çıkma fırsatı verebilir. NBA Avrupa ve Orta Doğu İcra Direktörü George Aivazoglou, bu karşılaşmaların birden fazla turnuvada oynanabileceğini söyledi. İstanbul da yeni ligin hedef şehirleri arasında.",
-          "source": "https://www.hurriyet.com.tr/sporarena/parkede-yeni-bir-donem-nba-takimlari-avrupa-kulupleriyle-resmi-maclarda-karsilasabilir-43399964"
+          "title": "Basketbol Şampiyonlar Ligi Dörtlü Finali, Malaga'da düzenlenecek!",
+          "summary": "Basketbol Şampiyonlar Ligi Dörtlü Finali'nin ev sahibi, İspanya'nın Malaga şehri oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/basketbol-sampiyonlar-ligi-dortlu-finali-malagada-duzenlenecek-43400532"
         }
       ]
     },
