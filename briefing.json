@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-04T04:00:04.212Z",
+  "generatedAt": "2026-12-04T10:00:04.316Z",
   "categories": {
     "gundem": {
-      "text": "TBMM’de kabul edildi... GSS prim borçları siliniyor. Spikerler Gözde Şeker ve Seda Selek’in ifadesi ortaya çıktı: Halk TV'de eşit şartlarda çalışma ortamı yoktu. Hakimler ve Savcılar Kurulu kararları Resmi Gazete’de. SPK, Metro Menkul Değerler'in faaliyetlerini 2 yıl süre durdurdu. MSB’den Suriye’ye taziye mesajı. HSK kararları Resmi Gazete’de… 101 hakim ve savcı adayı atandı. Bugün okullar tatil mi? Hangi illerde okullar tatil? 4 Aralık Cuma günü tatil olan iller.",
+      "text": "Cumhurbaşkanı Erdoğan'dan Prof. Dr. Yusuf Ziya Kavakçı için taziye mesajı. Başak Gürkan Arslan davasında karar: Kayınpedere indirimsiz ağırlaştırılmış müebbet. Güngören'de vinç parka devrildi! Araçlar zarar gördü. Karadeniz'de SİPER 1-D testi: Hedef uçak başarıyla vuruldu. Bakan Çiftçi Diyarbakır'da 115 kaymakama seslendi: 3T anlayışı ve mahremiyet uyarısı. Tunceli'de korkunç olay! Kayıp Mert Demir metruk binada ölü bulundu. Kasapoğlu: Engelli çocuğun hikayesi kağıtla bitmez, asıl yolculuk başlar.",
       "items": [
         {
-          "title": "TBMM’de kabul edildi... GSS prim borçları siliniyor",
-          "summary": "GSS prim borçlarının silinmesini de içeren enerjiye ilişkin düzenlemeleri de içeren kanun teklifi kabul edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/tbmmde-kabul-edildi-gss-prim-borclari-siliniyor-43400788"
+          "title": "Cumhurbaşkanı Erdoğan'dan Prof. Dr. Yusuf Ziya Kavakçı için taziye mesajı",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, vefat eden ilahiyatçı Prof. Dr. Yusuf Ziya Kavakçı'nın ailesine ve yakınlarına başsağlığı diledi. Kavakçı'nın Sakarya'daki cenaze törenine Erdoğan da katılacak. Cumhurbaşkanı Recep Tayyip Erdoğan, yaşamını yitiren eski milletvekili Merve Kavakçı'nın babası Prof. Dr. Yusuf Ziya Kavakçı'nın vefatı nedeniyle taziye mesajı yayımladı. Erdoğan, sosyal medya hesabından yaptığı paylaşımda “Vefatından dolayı derin üzüntü duyduğumuz değerli ilim insanı Prof. Dr.",
+          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-prof-dr-yusuf-ziya-kavakci-icin-taziye-mesaji-1753875"
         },
         {
-          "title": "Spikerler Gözde Şeker ve Seda Selek’in ifadesi ortaya çıktı: Halk TV'de eşit şartlarda çalışma ortamı yoktu",
-          "summary": "Halk TV eski spikerleri Gözde Şeker ve Seda Selek, Halk TV’ye yönelik soruşturma kapsamında bilgi sahibi sıfatıyla ifade verdi. Şeker ifadesinde, \"Cafer Mahiroğlu'nun üslubundan kaynaklı ben kendisiyle iletişimimi kesmiştim. Cafer Mahiroğlu kendi atmış olduğu tweeti ekrana bir anda verdirerek benim okumamı sağlardı. Fakat benim yayın esnasında buna müdahale edebilmem mümkün değildi. Bu şekilde kendi paylaşımlarını canlı yayınlardan okutturduğu olmuştur\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/spikerler-gozde-seker-ve-seda-selekin-ifadesi-ortaya-cikti-halk-tvde-esit-sartlarda-calisma-ortami-yoktu-43400787"
+          "title": "Başak Gürkan Arslan davasında karar: Kayınpedere indirimsiz ağırlaştırılmış müebbet",
+          "summary": "Ankara’da gelini Başak Gürkan Arslan’ı (46) 5 yaşındaki kızının gözü önünde bıçaklayarak öldüren Kudret Arslan (63), haksız tahrik ve takdiri indirim uygulanmaksızın ağırlaştırılmış müebbet hapis cezasına çarptırıldı. Davada yargılanan boşanma aşamasındaki eşi Barış Arslan hakkında ise öldürme eylemine iştirak ettiği sabit görülmediğinden beraat ve tahliye kararı verildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/basak-gurkan-arslan-davasinda-karar-kayinpedere-indirimsiz-agirlastirilmis-muebbet-43401306"
         },
         {
-          "title": "Hakimler ve Savcılar Kurulu kararları Resmi Gazete’de",
-          "summary": "Hakimler ve Savcılar Kurulu (HSK) atama ve Genel Kurul kararları Resmi Gazete’de yayımlandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/hakimler-ve-savcilar-kurulu-kararlari-resmi-gazetede-43400784"
+          "title": "Güngören'de vinç parka devrildi! Araçlar zarar gördü",
+          "summary": "İstanbul'da Güngören Ali Rıza Gürcan Caddesi'nde bulunan bir vinç henüz belirlenemeyen nedenle devrildi. Büyük gürültüyle devrilen vinçin bir kısmı çocuk parkına bir kısmı ise caddede park halinde bulunan araçların üzerine düştü.",
+          "source": "https://www.hurriyet.com.tr/gundem/gungorende-vinc-parka-devrildi-araclar-zarar-gordu-43401296"
         },
         {
-          "title": "SPK, Metro Menkul Değerler'in faaliyetlerini 2 yıl süre durdurdu",
-          "summary": "SERMAYE Piyasası Kurulu (SPK), Metro Menkul Değerler AŞ'nin faaliyetlerinin şirketin talebi üzerine 4 Aralık 2026 tarihinden itibaren 2 yıl süreyle geçici olarak durdurulmasına karar verdi. Kurul, pay piyasalarında gerçekleştirilen işlemlere ilişkin 3 kişi ve 1 şirkete de 6 ay süreyle geçici işlem yasağı uygulanmasını kararlaştırdı.",
-          "source": "https://www.hurriyet.com.tr/gundem/spk-metro-menkul-degerlerin-faaliyetlerini-2-yil-sure-durdurdu-43400775"
+          "title": "Karadeniz'de SİPER 1-D testi: Hedef uçak başarıyla vuruldu",
+          "summary": "SİPER 1-D güdümlü mermisinin test ve kalifikasyon atışı başarıyla gerçekleştirildi. Atış sırasında hedef uçak, başarıyla vuruldu. Deniz Kuvvetleri Komutanlığına ait TCG İstanbul'a montajı ve entegrasyonu yapılan Milli Dikey Atım Lançer Sistemi (MİDLAS) ile SİPER 1-D güdümlü mermisinin test ve kalifikasyon atışı yapıldı. Milli Savunma Bakanlığı'nın sosyal medya hesabından yapılan paylaşımda, \"Mavi Vatan'ın sarsılmaz gücü, göklerin milli muhafızı.",
+          "source": "https://www.ntv.com.tr/turkiye/karadenizde-siper-1-d-testi-hedef-ucak-basariyla-vuruldu-1753901"
         },
         {
-          "title": "MSB’den Suriye’ye taziye mesajı",
-          "summary": "MİLLİ Savunma Bakanlığı (MSB), Suudi Arabistan’da askeri eğitim programında meydana gelen kazada hayatını kaybeden Suriyeli askeri personeller için taziye mesajı yayımladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/msbden-suriyeye-taziye-mesaji-43400773"
+          "title": "Bakan Çiftçi Diyarbakır'da 115 kaymakama seslendi: 3T anlayışı ve mahremiyet uyarısı",
+          "summary": "‘Kaymakamlar Hizmet İçi Eğitim Semineri’nde konuşan İçişleri Bakanı Mustafa Çiftçi, terörün doğrudan ve dolaylı maliyetinin 2 trilyon doları aştığını vurgulayarak silah bırakma ve örgütsel tasfiyeye dair taahhütlerin sahada izleneceğini belirtti. Çiftçi ayrıca kaymakamlara ziyaretlerde mahremiyeti koruma ve kurgulu görüntülerden sakınma çağrısında bulundu.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-diyarbakirda-115-kaymakama-seslendi-3t-anlayisi-ve-mahremiyet-uyarisi-43401290"
         },
         {
-          "title": "HSK kararları Resmi Gazete’de… 101 hakim ve savcı adayı atandı",
-          "summary": "HAKİMLER ve Savcılar Kurulu (HSK) tarafından 91 adli yargı hakim ve Cumhuriyet savcısı adayı ile 10 idari yargı hakim adayının atamalarına ilişkin kararlar Resmi Gazete’de yayımlandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/hsk-kararlari-resmi-gazetede-101-hakim-ve-savci-adayi-atandi-43400759"
+          "title": "Tunceli'de korkunç olay! Kayıp Mert Demir metruk binada ölü bulundu",
+          "summary": "Tunceli'de kayıp olarak aranan 21 yaşındaki Mert Demir metruk bir binada ölü bulundu.",
+          "source": "https://www.hurriyet.com.tr/gundem/tuncelide-korkunc-olay-kayip-mert-demir-metruk-binada-olu-bulundu-43401288"
         },
         {
-          "title": "Bugün okullar tatil mi? Hangi illerde okullar tatil? 4 Aralık Cuma günü tatil olan iller",
-          "summary": "Yurt genelinde etkili olan kar yağışı ve buzlanma nedeniyle iki gündür birçok ilde ve ilçede eğitime ara verildi. Peki, 4 Aralık okullar tatil mi? 4 Aralık Cuma günü kar tatili olan iller hangileri? Hafta başından bu yana Türkiye'nin birçok bölgesinde kar yağışı etkili oluyor. Soğuk havayla birlikte buzlanmaların yaşandığı bölgelerde ulaşımda da olumsuzluklar yaşanıyor. İç Anadolu ve Doğu Anadolu'da da bazı yerleşim yerlerine ulaşım sağlanamıyor.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-bugun-okullar-tatil-mi-4-aralik-cuma-okullar-tatil-mi-kar-tatili-olan-iller-hangileri-1753812"
+          "title": "Kasapoğlu: Engelli çocuğun hikayesi kağıtla bitmez, asıl yolculuk başlar",
+          "summary": "Türkiye Büyük Millet Meclisi (TBMM) Engelli Bireylerin Sorunlarını Araştırma Komisyonu Başkanı Mehmet Kasapoğlu, \"Bir engelli çocuğun hikayesinin başlangıcı bir rapordur ama hikaye o kağıtla bitmez, asıl yolculuk o zaman başlar. Bir devletin gelişmişlik düzeyi her bir ferdinin tüm fırsatlara adil şekilde nasıl eriştiği ile ölçülür\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/kasapoglu-engelli-cocugun-hikayesi-kagitla-bitmez-asil-yolculuk-baslar-43401275"
         }
       ]
     },
     "dunya": {
-      "text": "Ankara'daki görüşmeden 5 gün sonra... Doğu Akdeniz'de dikkat çeken hamle: Hafter donanmasına Türk imzası. Almanya'da Ukrayna'ya füze desteği. Prens Harry'nin polis koruması talebi reddedildi. Teknoloji devlerini alarma geçiren gizemli keşif: \"Bunu hafife almayın\". ABD’li askeri yetkili: ISF, Gazze’ye 60 gün içinde yaklaşık 500 asker konuşlandırabilir. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Trump'tan Hegseth iddialarına yanıt.",
+      "text": "Cinayet sonrası tepki çekmişlerdi. ABD'nin Japonya'daki askerlerine yeni yasaklar. Rusya'daki nükleer tesiste gizemli acil durum! 5 kişi hayatını kaybetti. Bağımsızlık protestolarında kan döküldü! Can kaybı artıyor. Ölümlü kazalar kararı getirdi! New York'ta elektrikli bisikletlere yasak. Rusya'dan Fransa ve İngiltere'ye rest! Kapıyı kapattı. İngiltere'de kriz hazırlığı yapanların sayısı artıyor. NASA'da akılalmaz hırsızlık! 2 bin dolara satışa çıkardı.",
       "items": [
         {
-          "title": "Ankara'daki görüşmeden 5 gün sonra... Doğu Akdeniz'de dikkat çeken hamle: Hafter donanmasına Türk imzası",
-          "summary": "Türkiye'nin Libya'nın batısındaki askeri eğitim faaliyetleri sürerken ülkenin doğusundaki Hafter yönetiminin deniz filosuna üç Türk yapımı gemi katıldı. Gemiler, Hafter'in Ankara ziyaretinden beş gün sonra Bingazi'de düzenlenen törenle hizmete alındı. Peki, bu gemiler Libya'ya hangi kabiliyetleri kazandıracak? Gelişme, Türkiye-Libya ilişkileri ve Doğu Akdeniz açısından ne anlam taşıyor?",
-          "source": "https://www.hurriyet.com.tr/dunya/ankaradaki-gorusmeden-5-gun-sonra-dogu-akdenizde-dikkat-ceken-hamle-hafter-donanmasina-turk-imzasi-43398995"
+          "title": "Cinayet sonrası tepki çekmişlerdi. ABD'nin Japonya'daki askerlerine yeni yasaklar",
+          "summary": "ABD ordusu, Japonya'nın Okinawa adasında bir askerin cinayetle suçlanmasının ardından üs dışı davranış kurallarını kalıcı olarak sıkılaştırdı. ABD ordusu, Japonya'da görev yapan askerlerinin üs dışındaki faaliyetlerine yönelik yeni davranış kurallarını duyurdu. ABD'nin Japonya Kuvvetleri'nin internet sitesinde dün yayımlanan açıklamaya göre, yeni \"izin\" politikası 7 Aralık 2026 Pazartesi günü yürürlüğe girecek.",
+          "source": "https://www.ntv.com.tr/dunya/cinayet-sonrasi-tepki-cekmislerdi-abdnin-japonyadaki-askerlerine-yeni-yasaklar-1753899"
         },
         {
-          "title": "Almanya'da Ukrayna'ya füze desteği",
-          "summary": "Almanya Savunma Bakanı Boris Pistorius, Rusya’nın başkent Kiev’e yönelik insansız hava aracı (İHA) saldırısında Alman Büyükelçiliği binasının hasar görmesinin ardından Ukrayna’ya IRIS-T hava savunma sistemleri için ilave füzeler sağlayacağını duyurdu.",
-          "source": "https://www.hurriyet.com.tr/dunya/almanyada-ukraynaya-fuze-destegi-43400789"
+          "title": "Rusya'daki nükleer tesiste gizemli acil durum! 5 kişi hayatını kaybetti",
+          "summary": "Rusya'nın Sarov kentindeki nükleer araştırma tesisinde, \"olağan dışı acil durum meydana geldi. Yaşanan olayın ardından Rosatom \"kurbanlar\" var açıklaması yaparken, Rus basını 5 kişinin hayatını kaybettiğini aktardı.",
+          "source": "https://www.hurriyet.com.tr/dunya/rusyadaki-nukleer-tesiste-gizemli-acil-durum-5-kisi-hayatini-kaybetti-43401205"
         },
         {
-          "title": "Prens Harry'nin polis koruması talebi reddedildi",
-          "summary": "İngiltere Kralı 3. Charles'ın oğlu Sussex Dükü Prens Harry'nin, kendisi ve ailesi için kamu kaynaklarıyla finanse edilen polis koruması sağlanması talebi reddedildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/prens-harrynin-polis-korumasi-talebi-reddedildi-43400657"
+          "title": "Bağımsızlık protestolarında kan döküldü! Can kaybı artıyor",
+          "summary": "Endonezya’nın Papua bölgesinde salı günü gerçekleştirilen protestoların ayaklanmaya dönmesi sonucu yaşanan olaylarda 62 kişi hayatını kaybetti.",
+          "source": "https://www.hurriyet.com.tr/dunya/bagimsizlik-protestolarinda-kan-dokuldu-can-kaybi-artiyor-43401109"
         },
         {
-          "title": "Teknoloji devlerini alarma geçiren gizemli keşif: \"Bunu hafife almayın\"",
-          "summary": "OpenAI, Google, Anthropic ve diğer teknoloji devleri, kuruluşlara gelişmiş şifreleme sistemlerine acilen geçmeleri çağrısında bulundu. Uyarıya neden olan keşiflerin ayrıntıları açıklanmadı. ABD'nin önde gelen teknoloji şirketleri, gece geç saatlerde yaptıkları olağan dışı ortak açıklamayla kuruluşlara gelişmiş şifreleme teknolojilerine \"mümkün olan en kısa sürede\" geçmeleri çağrısında bulundu. Şirketlerden birinin üst düzey yöneticisi ise \"Bunu görmezden gelmeyin, hafife almayın\" uyarısında bulundu.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-teknoloji-devlerini-alarma-geciren-gizemli-kesif-bunu-hafife-almayin-1753820"
+          "title": "Ölümlü kazalar kararı getirdi! New York'ta elektrikli bisikletlere yasak",
+          "summary": "ABD'nin New York kentinde yüksek hızlı elektrikli bisikletlere yasak getirilmesi kararı Şehir Meclisinde kabul edildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/olumlu-kazalar-karari-getirdi-new-yorkta-elektrikli-bisikletlere-yasak-43401008"
         },
         {
-          "title": "ABD’li askeri yetkili: ISF, Gazze’ye 60 gün içinde yaklaşık 500 asker konuşlandırabilir",
-          "summary": "Gazze Şeridi’nde sağlanan ateşkes kapsamında göreve başlaması beklenen Uluslararası İstikrar Gücü’nün (ISF) Komutanı ABD’li Tümgeneral Jasper Jeffers, gelecek 60 gün içinde Gazze’ye yaklaşık 500 askeri personelin konuşlandırılmasının hedeflendiğini açıkladı.",
-          "source": "https://www.hurriyet.com.tr/dunya/abdli-askeri-yetkili-isf-gazzeye-60-gun-icinde-yaklasik-500-asker-konuslandirabilir-43400631"
+          "title": "Rusya'dan Fransa ve İngiltere'ye rest! Kapıyı kapattı",
+          "summary": "Rusya Dışişleri Bakanı Sergey Lavrov, Fransa Cumhurbaşkanı Emmanuel Macron ve İngiltere Başbakanı Andy Burnham ile diyalog yürütmenin mümkün olmayacağını söyledi.",
+          "source": "https://www.hurriyet.com.tr/dunya/rusyadan-fransa-ve-ingiltereye-rest-kapiyi-kapatti-43400959"
         },
+        {
+          "title": "İngiltere'de kriz hazırlığı yapanların sayısı artıyor",
+          "summary": "İngiltere'de hayat pahalılığı, siber saldırılar ve aşırı hava olayları karşısında hükümetin halka en az üç günlük gıda ve su stoku yapma çağrısı, kriz hazırlığı hareketini büyüttü. İngiltere hükümetinin zamlar, siber saldırılar, dış tehditler ve aşırı hava olayları nedeniyle kamuoyuna yaptığı acil durum çağrısı, ada genelinde kriz hazırlığı yapanların sayısını artırdı.",
+          "source": "https://www.ntv.com.tr/dunya/ingilterede-kriz-hazirligi-yapanlarin-sayisi-artiyor-1753876"
+        },
+        {
+          "title": "NASA'da akılalmaz hırsızlık! 2 bin dolara satışa çıkardı",
+          "summary": "Eski NASA çalışanının, çaldığı uzay aracı tekerleğini internette satmaya çalıştığı ortaya çıktı. Asıl değeri 40 bin doların üzerinde olan tekerleğin, 2 bin dolara ilana koyulduğu belirtildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/nasada-akilalmaz-hirsizlik-2-bin-dolara-satisa-cikardi-43400880"
+        }
+      ]
+    },
+    "ekonomi": {
+      "text": "Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler. Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?. Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur. KESİAD’dan Teknoloji Merkezi için yeni adım.",
+      "items": [
         {
           "title": "Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı",
           "summary": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) ülkelerinin yaklaşık yarısında enerji fiyatlarındaki artışın etkisiyle yıllık enflasyon hızlandı.",
           "source": "https://www.hurriyet.com.tr/dunya/enerji-fiyatlarindaki-artisla-oecd-ulkelerinin-yaklasik-yarisinda-enflasyon-hizlandi-43400554"
         },
-        {
-          "title": "Trump'tan Hegseth iddialarına yanıt",
-          "summary": "ABD Başkanı Donald Trump, Savunma Bakanı Pete Hegseth'in yerine başka birisini getirmek istediğine ilişkin iddiaların asılsız olduğunu belirterek, Hegseth'in yaptığı işten \"çok memnun\" olduğunu belirtti.",
-          "source": "https://www.hurriyet.com.tr/dunya/trumptan-hegseth-iddialarina-yanit-43400497"
-        }
-      ]
-    },
-    "ekonomi": {
-      "text": "Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler. Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?. Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur. KESİAD’dan Teknoloji Merkezi için yeni adım. İzmir Bridal Week’te moda rüzgaları esti.",
-      "items": [
         {
           "title": "Orta ölçekli işletmelerde iyimserlik artıyor",
           "summary": "Almanya'da orta ölçekli işletmelerin ekonomiye bakışı üç çeyrektir üst üste iyileşiyor. DZ Bank ve Alman Kooperatif Bankaları Birliği (BVR) tarafından binden fazla şirketle yapılan ankete göre, işletmelerin yüzde 74'ü mevcut durumlarını \"iyi\" veya \"çok iyi\" olarak değerlendirdi. Bu oran bahar aylarında yüzde 71 seviyesindeydi.",
@@ -115,51 +120,46 @@
           "title": "KESİAD’dan Teknoloji Merkezi için yeni adım",
           "summary": "KEMALPAŞA’ya Teknoloji Merkezi (TEKMER) kazandırmayı hedefleyen Kemalpaşa Sanayici ve İş İnsanları Derneği (KESİAD), proje için yeni bir adım daha attı.",
           "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/kesiaddan-teknoloji-merkezi-icin-yeni-adim-43396324"
-        },
-        {
-          "title": "İzmir Bridal Week’te moda rüzgaları esti",
-          "summary": "İZMİR Büyükşehir Belediyesi ev sahipliğinde, İZFAŞ tarafından 24-26 Kasım tarihlerinde ilk kez düzenlenen İzmir Bridal Week, ilk gününde üç defileyle moda dünyasını bir araya getirdi. 52 firmanın 166 farklı tasarımının sergilendiği defilelerde gelinlik, abiye ve damatlık koleksiyonları moda tutkunlarıyla buluşturuldu.",
-          "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/izmir-bridal-weekte-moda-ruzgalari-esti-43392033"
         }
       ]
     },
     "spor": {
-      "text": "Sarunas Jasikevicius: 'Mental olarak çok iyiydik'. PFDK'den 7 Süper Lig kulübüne para cezası!. Galatasaray, Çaykur Rizespor maçına hazır!. Gençlerbirliği derbiyi 3 golle kazandı, kupada turladı!. Beşiktaş penaltı beklemişti, Anthoy Taylor değerlendirdi! Derbi kararları doğru mu?. Fenerbahçe'den Mazraoui operasyonu! Manchester United ile görüşme yapıldı. Basketbol Şampiyonlar Ligi Dörtlü Finali, Malaga'da düzenlenecek!.",
+      "text": "Ertuğrul Doğan'dan Fenerbahçe maçı sözleri: 'Centilmence, güzel bir maç olsun!'. Marca'dan Arda Güler'e övgü: 'Fark yaratan bir silah!'. Fenerbahçe'den Van Dijk'a yakın markaj! Transferde Nathan Ake kozu. Beşiktaş'ın EuroLeague'de konuğu Panathinaikos! Maçın heyecanı canlı yayın ile Misli'de. Galatasaray, Rizespor’u ağırlıyor! Maçın heyecanı canlı sohbet ile Misli’de. Beşiktaş'tan Junior Olaitan kararı!. Fenerbahçe'den transferde Endrick sürprizi! Ailesiyle görüşülecek, Ederson devrede.",
       "items": [
         {
-          "title": "Sarunas Jasikevicius: 'Mental olarak çok iyiydik'",
-          "summary": "Basketbol Avrupa Ligi'nin 15. haftasında sahasında Kızılyıldız'ı 95-85 yenen Fenerbahçe Tarfin'de başantrenör Sarunas Jasikevicius, sonuçtan memnun olduğunu söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/sarunas-jasikevicius-mental-olarak-cok-iyiydik-43400754"
+          "title": "Ertuğrul Doğan'dan Fenerbahçe maçı sözleri: 'Centilmence, güzel bir maç olsun!'",
+          "summary": "Trabzonspor Ertuğrul Doğan, Fenerbahçe maçı hakkında açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ertugrul-dogandan-fenerbahce-maci-sozleri-centilmence-guzel-bir-mac-olsun-43401289"
         },
         {
-          "title": "PFDK'den 7 Süper Lig kulübüne para cezası!",
-          "summary": "Türkiye Futbol Federasyonu (TFF) Profesyonel Futbol Disiplin Kurulu (PFDK), Trendyol Süper Lig'den 7 kulübe para cezası verdi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/pfdkden-7-super-lig-kulubune-para-cezasi-43400684"
+          "title": "Marca'dan Arda Güler'e övgü: 'Fark yaratan bir silah!'",
+          "summary": "İspanyol basınından Marca, Real Madrid'in La Liga'da konuk olduğu Real Sociedad'ı 4-0 mağlup ettiği karşılaşmanın ardından eflatun-beyazlıların duran top organizasyonlarını mercek altına aldı. Haberde, Arda Güler'in kullandığı kornerlerin takımın bu alandaki başarısında önemli rol oynadığına dikkat çekildi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/marcadan-arda-gulere-ovgu-fark-yaratan-bir-silah-43401027"
         },
         {
-          "title": "Galatasaray, Çaykur Rizespor maçına hazır!",
-          "summary": "Galatasaray, Trendyol Süper Lig’in 14. haftasında yarın sahasında Çaykur Rizespor ile oynayacağı maçın hazırlıklarını bugün yaptığı antrenmanla tamamladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-caykur-rizespor-macina-hazir-43400612"
+          "title": "Fenerbahçe'den Van Dijk'a yakın markaj! Transferde Nathan Ake kozu",
+          "summary": "Ara transfer döneminde savunma hattını güçlendirmek isteyen Fenerbahçe, Virgil van Dijk'i gündemine aldı. Sarı-lacivertlilerin transferdeki en büyük kozu ise Hollanda Milli Takımı'ndan takım arkadaşı Nathan Ake oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-van-dijke-yakin-markaj-transferde-nathan-ake-kozu-43400913"
         },
         {
-          "title": "Gençlerbirliği derbiyi 3 golle kazandı, kupada turladı!",
-          "summary": "Gençlerbirliği, Ziraat Türkiye Kupası 4. eleme turunda MKE Ankaragücü'nü 3-1 mağlup ederek 5. tura yükseldi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/genclerbirligi-derbiyi-3-golle-kazandi-kupada-turladi-43400603"
+          "title": "Beşiktaş'ın EuroLeague'de konuğu Panathinaikos! Maçın heyecanı canlı yayın ile Misli'de",
+          "summary": "Beşiktaş, EuroLeague'in 15. haftasında sahasında Yunan ekibi Panathinaikos ile karşı karşıya geliyor. Maçın heyecanı canlı yayın ve canlı sohbet ile Misli'de yaşanıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktasin-euroleaguede-konugu-panathinaikos-macin-heyecani-canli-yayin-ile-mislide-43400968"
         },
         {
-          "title": "Beşiktaş penaltı beklemişti, Anthoy Taylor değerlendirdi! Derbi kararları doğru mu?",
-          "summary": "MHK Başkanı Anthony Taylor tarafından ele alınan Hakem Kararları Analizi videosu yayınlandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-penalti-beklemisti-anthoy-taylor-degerlendirdi-derbi-kararlari-dogru-mu-43400581"
+          "title": "Galatasaray, Rizespor’u ağırlıyor! Maçın heyecanı canlı sohbet ile Misli’de",
+          "summary": "Süper Lig’in 14. haftasında Galatasaray, Rizespor'u konuk ediyor. Maçın heyecanı canlı sohbet ile Misli'de yaşanıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-rizesporu-agirliyor-macin-heyecani-canli-sohbet-ile-mislide-43400920"
         },
         {
-          "title": "Fenerbahçe'den Mazraoui operasyonu! Manchester United ile görüşme yapıldı",
-          "summary": "Fenerbahçe'nin, Manchester United'ın sağ beki Noussair Mazraoui'nin transferi için görüşmelere başladığı belirtildi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-mazraoui-operasyonu-manchester-united-ile-gorusme-yapildi-43400550"
+          "title": "Beşiktaş'tan Junior Olaitan kararı!",
+          "summary": "Beşiktaş'ta gösterdiği başarılı performansla Avrupa kulüplerinin transfer listesine giren Junior Olaitan için siyah-beyazlılar kararını verdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktastan-junior-olaitan-karari-43400850"
         },
         {
-          "title": "Basketbol Şampiyonlar Ligi Dörtlü Finali, Malaga'da düzenlenecek!",
-          "summary": "Basketbol Şampiyonlar Ligi Dörtlü Finali'nin ev sahibi, İspanya'nın Malaga şehri oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/basketbol-sampiyonlar-ligi-dortlu-finali-malagada-duzenlenecek-43400532"
+          "title": "Fenerbahçe'den transferde Endrick sürprizi! Ailesiyle görüşülecek, Ederson devrede",
+          "summary": "Real Madrid'in genç yıldızı Endrick’in 'Bırakın, oynayacağım bir takıma gideyim!' çıkışı, Fenerbahçe dahil birçok kulübü harekete geçirdi. Sarı-Lacivertliler, Milan ve Roma ile birlikte genç yeteneği kiralamak istiyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-transferde-endrick-surprizi-ailesiyle-gorusulecek-ederson-devrede-43400801"
         }
       ]
     },
@@ -244,8 +244,13 @@
       ]
     },
     "magazin": {
-      "text": "Sevgi kuyruğu. Önce sohbet sonra çekim.",
+      "text": "Kerem Bürsin ve Selin Yağcıoğlu barıştı mı?. Sevgi kuyruğu. Önce sohbet sonra çekim.",
       "items": [
+        {
+          "title": "Kerem Bürsin ve Selin Yağcıoğlu barıştı mı?",
+          "summary": "Nisan ayında ayrılan eski âşıklar Kerem Bürsin ve Selin Yağcıoğlu barıştıkları iddiasını yalanladı.",
+          "source": "https://www.hurriyet.com.tr/kelebek/stil/kerem-bursin-ve-selin-yagcioglu-baristi-mi-43400820"
+        },
         {
           "title": "Sevgi kuyruğu",
           "summary": "Teoman önceki gün Bebek Kahve’deydi. Rock’çıyı görenler fotoğraf çektirmek için sıraya girdi.",
