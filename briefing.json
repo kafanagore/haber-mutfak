@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-06T04:00:03.976Z",
+  "generatedAt": "2026-12-06T10:00:04.118Z",
   "categories": {
     "gundem": {
-      "text": "Kendini odaya kilitleyen kadın polis ikna etmeye çalışırken balkondan düştü. Darp edilen kadın taksi şoförünün ihbarıyla hastaneye kaldırıldı. Makas tehlikesi kamerada: Savrulan otomobili son anda kontrol etti. Manisa’da gece yarısı korkutan kaza: Minibüs şarampole uçtu. Bursa-İstanbul deniz otobüsü seferlerine fırtına engeli: 14 sefer iptal edildi. Rabia Naz'ın şüpheli ölümü. Bakan Gürlek: Adaletin tecellisi için hiçbir gayretten kaçınmayacağız. Ekrem İmamoğlu'nun yeni diploması. Bakan Tekin: 30 yıl önceki dersler geçerliyse burada sorun var.",
+      "text": "Doğum günü sürprizi faciayla sonuçlandı: Uçağın pervanesine çarpan Ersan Uslu Şan toprağa verildi. İzmir'de AK Parti'ye üye olan 700 gence rozetleri takıldı. Kopan tekerlek kaldırımda yürüyen kadına çarptı: Korku dolu anlar kamerada. Yamaçtan kopan kaya parçası tek katlı evin duvarına çarptı. 4 katlı binada heyelan paniği: 2 kişi tahliye edildi. Çiftlikleri uyuşturucu serasına çevirmişler: 10 kişi tutuklandı. Arızalanan metrobüs seferlerde aksamaya neden oldu.",
       "items": [
         {
-          "title": "Kendini odaya kilitleyen kadın polis ikna etmeye çalışırken balkondan düştü",
-          "summary": "Bursa’da ev sahibiyle tartıştıktan sonra kendisini odaya kilitleyen kadın, polis ekipleriyle görüşmeye çalıştığı sırada balkona çıktı. Dengesini kaybederek birinci kattan düşen kadın, hafif yaralı olarak hastaneye kaldırıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/kendini-odaya-kilitleyen-kadin-polis-ikna-etmeye-calisirken-balkondan-dustu-43403179"
+          "title": "Doğum günü sürprizi faciayla sonuçlandı: Uçağın pervanesine çarpan Ersan Uslu Şan toprağa verildi",
+          "summary": "Adana'da yolcu olarak bindiği tek motorlu uçaktan indikten sonra çalışır durumdaki pervaneye çarparak hayatını kaybeden Ersan Uslu Şan, son yolculuğuna uğurlandı. Şan'ın, eşinin hazırladığı doğum günü sürprizi kapsamında uçuşa katıldığı öğrenildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/dogum-gunu-surprizi-faciayla-sonuclandi-ucagin-pervanesine-carpan-ersan-uslu-san-topraga-verildi-43403462"
         },
         {
-          "title": "Darp edilen kadın taksi şoförünün ihbarıyla hastaneye kaldırıldı",
-          "summary": "Bursa'nın Osmangazi ilçesinde darbedildiği öne sürülen bir kadın, kendisini taksiye bindiren kişiler tarafından olay yerinden uzaklaştırılmak istendi. Kadının yaralı olduğunu fark eden taksi şoförünün ihbarı üzerine polis ve sağlık ekipleri harekete geçti.",
-          "source": "https://www.hurriyet.com.tr/gundem/darp-edilen-kadin-taksi-soforunun-ihbariyla-hastaneye-kaldirildi-43403178"
+          "title": "İzmir'de AK Parti'ye üye olan 700 gence rozetleri takıldı",
+          "summary": "İzmir'de AK Parti'ye üye olan gençler için \"Geleceğin Neferleri Rozet Töreni\" gerçekleştirildi. İl Gençlik Kolları Başkanlığınca düzenlenen törende 700 gence AK Parti rozeti takıldı. İzmir'de AK Parti'ye üye olan gençler için \"Geleceğin Neferleri Rozet Töreni\" gerçekleştirildi. AK Parti İzmir İl Başkanlığından yapılan açıklamaya göre, İl Gençlik Kolları Başkanlığınca düzenlenen törende konuşan AK Parti İzmir Milletvekili Yaşar Kırkpınar, bırakılacak en önemli mirasın dürüstlük ve yüksek ahlak olduğunu belirtti.",
+          "source": "https://www.ntv.com.tr/turkiye/izmirde-ak-partiye-uye-olan-700-gence-rozetleri-takildi-1754192"
         },
         {
-          "title": "Makas tehlikesi kamerada: Savrulan otomobili son anda kontrol etti",
-          "summary": "Bursa’da trafikte tehlikeli şekilde makas atan sürücü, direksiyon hakimiyetini kaybedince ölümle burun buruna geldi. Savrulan otomobil, son anda yapılan manevrayla kazadan kurtuldu.",
-          "source": "https://www.hurriyet.com.tr/gundem/makas-tehlikesi-kamerada-savrulan-otomobili-son-anda-kontrol-etti-43403177"
+          "title": "Kopan tekerlek kaldırımda yürüyen kadına çarptı: Korku dolu anlar kamerada",
+          "summary": "Diyarbakır’da meydana gelen zincirleme kazada, çarpışmanın etkisiyle araçtan kopan tekerlek kaldırımda yürüyen kadına isabet etti. Kadının yere yığıldığı anlar güvenlik kamerası tarafından saniye saniye kaydedildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/kopan-tekerlek-kaldirimda-yuruyen-kadina-carpti-korku-dolu-anlar-kamerada-43403438"
         },
         {
-          "title": "Manisa’da gece yarısı korkutan kaza: Minibüs şarampole uçtu",
-          "summary": "Şehzadeler ilçesinde sürücüsünün direksiyon hakimiyetini kaybettiği minibüs şarampole devrildi. Kazada aynı aileden 7 kişi yaralanırken, olay yerine çok sayıda sağlık, polis ve itfaiye ekibi sevk edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/manisada-gece-yarisi-korkutan-kaza-minibus-sarampole-uctu-43403176"
+          "title": "Yamaçtan kopan kaya parçası tek katlı evin duvarına çarptı",
+          "summary": "Rize'nin Ardeşen ilçesinde, yamaçtan kopan kaya parçası tek katlı evin dış cephe duvarına çarptı. Kayanın düşme anı, güvenlik kamerasına yansıdı. Olay, dün öğle saatlerinde, Şenyamaç köyünde meydana geldi. Yamaçtan koparak yuvarlanan kaya parçası, Kerim Karabulut'a ait tek katlı evin dış cephesine çarptı. Çarpmanın etkisiyle evin dış duvarında hasar meydana geldi. Olayda yaralanan olmazken, kaya parçasının yuvarlanarak eve çarptığı anlar ise güvenlik kamerasına yansıdı.",
+          "source": "https://www.ntv.com.tr/turkiye/video-yamactan-kopan-kaya-parcasi-tek-katli-evin-duvarina-carpti-1754191"
         },
         {
-          "title": "Bursa-İstanbul deniz otobüsü seferlerine fırtına engeli: 14 sefer iptal edildi",
-          "summary": "Bursa ile İstanbul arasında deniz ulaşımını sağlayan deniz otobüslerinin bazı seferleri, olumsuz hava şartları nedeniyle iptal edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bursa-istanbul-deniz-otobusu-seferlerine-firtina-engeli-14-sefer-iptal-edildi-43403175"
+          "title": "4 katlı binada heyelan paniği: 2 kişi tahliye edildi",
+          "summary": "Rize'de sağanak sonrası 4 katlı binanın arkasındaki istinat duvarının çökmesi tedirginlik yarattı. Çökme ile birlikte yaşanan heyelanda binanın giriş ve birinci katı çamur ve toprakla kaplanırken, evde yaşayan 2 kişi tedbir amaçlı tahliye edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/rizede-heyelan-panigi-2-kisi-tahliye-edildi-43403416"
         },
         {
-          "title": "Rabia Naz'ın şüpheli ölümü. Bakan Gürlek: Adaletin tecellisi için hiçbir gayretten kaçınmayacağız",
-          "summary": "2018 yılında Giresun’un Eynesil ilçesinde hayatını kaybeden Rabia Naz Vatan dosyası yeniden açılıyor. Adalet Bakanı Akın Gürlek, \"Tüm bilgi, belge ve deliller yeniden değerlendirilmektedir.\" dedi. Adalet Bakanı Akın Gürlek, 2018 yılında hayatını kaybeden Rabia Naz Vatan’ın ölümüne ilişkin araştırmaların devam ettiğini belirterek, “Adaletin tecellisi için hiçbir gayretten kaçınmayacağız” dedi.",
-          "source": "https://www.ntv.com.tr/turkiye/rabia-nazin-supheli-olumu-bakan-gurlek-adaletin-tecellisi-icin-hicbir-gayretten-kacinmayacagiz-1754130"
+          "title": "Çiftlikleri uyuşturucu serasına çevirmişler: 10 kişi tutuklandı",
+          "summary": "Tekirdağ, Kırklareli ve İstanbul’da düzenlenen eş zamanlı operasyonlarda, özel çiftliklerde kurulan seralarda Hint keneviri yetiştirildiği öne sürülen şüpheliler yakalandı. Bir aylık teknik ve fiziki takibin ardından gözaltına alınan 10 kişi tutuklanarak cezaevine gönderildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/ciftlikleri-uyusturucu-serasina-cevirmisler-10-kisi-tutuklandi-43403400"
         },
         {
-          "title": "Ekrem İmamoğlu'nun yeni diploması. Bakan Tekin: 30 yıl önceki dersler geçerliyse burada sorun var",
-          "summary": "Milli Eğitim Bakanı Yusuf Tekin, Ekrem İmamoğlu'na Belçika'dan diploma verilmesiyle ilgili, \"Üniversite, minimum 30 yıl önce alınmış dersi sayıyorsa burada bir sorun var demektir.\" dedi. Ekrem İmamoğlu'nun Belçika'dan aldığı diploma tartışmasına ilişkin Milli Eğitim Bakanı Yusuf Tekin'den de açıklama geldi. Tekin, Tivi6 canlı yayınında gündeme ilişkin açıklamalarda bulundu, soruları yanıtladı.",
-          "source": "https://www.ntv.com.tr/turkiye/ekrem-imamoglunun-yeni-diplomasi-bakan-tekin-30-yil-onceki-dersler-gecerliyse-burada-sorun-var-1754132"
+          "title": "Arızalanan metrobüs seferlerde aksamaya neden oldu",
+          "summary": "Üsküdar'da, bir metrobüsün arızalanması seferlerde kısa süreli aksamaya neden oldu.",
+          "source": "https://www.hurriyet.com.tr/gundem/arizalanan-metrobus-seferlerde-aksamaya-neden-oldu-43403395"
         }
       ]
     },
     "dunya": {
-      "text": "ABD'de 1961'den bu yana bir ilk. 13 askeri öldüren binbaşı Nidal Hasan idam edildi. Bakan Fidan'dan ABD-İran açıklaması. \"İsrail'in müdahil olması işleri karmaşık hale getiriyor\". ABD'den Libya'daki vatandaşlarına güvenlik uyarısı. Bakan Fidan, R4 Grubu ve İran ile Katar’dan mevkidaşlarıyla görüştü. KKTC Başbakanı Üstel’den seçim mesajı: Devletimize sahip çıkalım. İran Dışişleri Bakanı Erakçi: ABD ile diplomasi ve anlaşma yolu hala açık. Mısır, Doğu Port Said’de atık yönetimi tesisi kurmak için Yunan şirketiyle anlaştı.",
+      "text": "Dışişleri Bakanı Fidan: Sorunlar karşısında bölge ülkeleri birlik olmalı. Dışişleri Bakanı Hakan Fidan: İstikrar bozucu hamleler İsrail'den geliyor. Dünyadan Türkiye'nin iklim diplomasisine övgü. İsrail'in Gazze'ye düzenlediği saldırıda Hamas komutanı Subeyh hayatını kaybetti. İspanya'da kaybolan Türk gençten 10 gündür haber alınamıyor. Nidal Hasan'ın kurşuna dizilerek infazına tanıklık eden Reuters muhabiri o anları anlattı. İsrail'de İran casusluğu ile suçlanan 6 kişiye gözaltı.",
       "items": [
         {
-          "title": "ABD'de 1961'den bu yana bir ilk. 13 askeri öldüren binbaşı Nidal Hasan idam edildi",
-          "summary": "ABD ordusu, Teksas'taki Fort Hood Üssü'nde 2009'da 13 kişiyi öldürmekten hüküm giyen ABD askeri Nidal Hasan'ın kurşuna dizilerek idam edildiğini açıkladı. Amerikan ordusunda binbaşı olan Nidal Hasan, 2009 yılında Teksas'taki Fort Hood üssüne yaptığı saldırıda 13 kişiyi öldürmüş, 31 kişiyi de yaralamıştı. Hasan, saldırının düzenlendiği Fort Hood Üssü'nde, kurşuna dizilerek idam edildi. İnfaz, ABD ordusunun 1961'den bu yana gerçekleştirdiği ilk idam olmasının yanı sıra, ülkede 2.",
-          "source": "https://www.ntv.com.tr/dunya/abdde-1961den-bu-yana-bir-ilk-13-askeri-olduren-binbasi-nidal-hasan-idam-edildi-1754116"
+          "title": "Dışişleri Bakanı Fidan: Sorunlar karşısında bölge ülkeleri birlik olmalı",
+          "summary": "Dışişleri Bakanı Hakan Fidan, \"Bölge devletlerinin artık birlik olup kendi güvenlik meselelerine kendilerinin eğilme vakti geldi. Bu, herhangi bir ülkeyi hedef almak anlamı taşımıyor.\" dedi. Dışişleri Bakanı Hakan Fidan, Katar'ın başkenti Doha'da düzenlenen 24. Doha Forumu kapsamında, mülakat formatındaki \"Newsmaker\" oturumuna katıldı.",
+          "source": "https://www.ntv.com.tr/dunya/disisleri-bakani-fidan-sorunlar-karsisinda-bolge-ulkeleri-birlik-olmali-1754189"
         },
         {
-          "title": "Bakan Fidan'dan ABD-İran açıklaması. \"İsrail'in müdahil olması işleri karmaşık hale getiriyor\"",
-          "summary": "Dışişleri Bakanı Hakan Fidan, ABD ile İran arasında nükleer anlaşmaya ulaşma çabalarına ilişkin, \"Bence sorun, İsrail'in hedefleri ve konuya müdahil olması işleri daha karmaşık hale getiriyor\" dedi. Fidan, Katar'ın başkenti Doha'da düzenlenen 24. Katar Doha Forum'u kapsamında Doha News haber sitesine açıklamalarda bulundu. İran ve ABD arasındaki nükleer sorunun uzun süredir devam ettiğine işaret eden Fidan, \"Bence sorun, İran ile ABD arasında yürütülen görüşmelerin niteliği değil.",
-          "source": "https://www.ntv.com.tr/dunya/bakan-fidandan-abd-iran-aciklamasi-israilin-mudahil-olmasi-isleri-karmasik-hale-getiriyor-1754121"
+          "title": "Dışişleri Bakanı Hakan Fidan: İstikrar bozucu hamleler İsrail'den geliyor",
+          "summary": "Dışişleri Bakanı Hakan Fidan 24. Doha Forumu kapsamında \"Newsmaker Interview\" Oturumu'na katıldı. Fidan, dünyada güvenlik yapısının değiştiğine dikkat çekerek, Orta Doğu ülkelerinin bir araya gelmesi ve kendi güvenlik stratejilerini belirlemesi gerektiğini kaydetti. Fidan, Suriye'deki duruma ilişkin değerlendirmede bulunarak, \"istikrar bozucu hamleler İsrail'den geliyor. Dolayısıyla uluslararası toplum ve bölge ülkeleri oldukça endişeli.",
+          "source": "https://www.hurriyet.com.tr/dunya/disisleri-bakani-hakan-fidan-problemlerimizi-sahiplenerek-bunlara-kendi-cozumlerimizi-getirmeliyiz-43403412"
         },
         {
-          "title": "ABD'den Libya'daki vatandaşlarına güvenlik uyarısı",
-          "summary": "ABD'nin Libya'daki diplomatik işlerini yürüten Tunus Büyükelçiliği, aralık ve ocak aylarında yaşanabilecek muhtemel güvenlik risklerine ilişkin Libya'daki vatandaşlarına uyarı bildirisi yayımladı.",
-          "source": "https://www.hurriyet.com.tr/dunya/abdden-libyadaki-vatandaslarina-guvenlik-uyarisi-43403040"
+          "title": "Dünyadan Türkiye'nin iklim diplomasisine övgü",
+          "summary": "Antalya'da düzenlenen COP31'in ardından uluslararası kuruluşların temsilcilerinden Türkiye'nin ev sahipliğine ve iklim diplomasisindeki rolüne övgü geldi. Zirvede temiz enerjiye geçiş, iklim finansmanı ve afet risklerinin azaltılması gibi alanlarda önemli ilerlemeler kaydedildiği belirtildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/dunyadan-turkiyenin-iklim-diplomasisine-ovgu-43403380"
         },
         {
-          "title": "Bakan Fidan, R4 Grubu ve İran ile Katar’dan mevkidaşlarıyla görüştü",
-          "summary": "Dışişleri Bakanı Hakan Fidan, Katar’ın başkenti Doha’daki temasları kapsamında Türkiye, Pakistan, Suudi Arabistan ve Mısır’dan oluşan Bölgesel Dörtlü (R4) Grubu’nun yanı sıra İran ve Katar’dan mevkidaşlarıyla bir araya geldi.",
-          "source": "https://www.hurriyet.com.tr/dunya/bakan-fidan-r4-grubu-ve-iran-ile-katardan-mevkidaslariyla-gorustu-43403025"
+          "title": "İsrail'in Gazze'ye düzenlediği saldırıda Hamas komutanı Subeyh hayatını kaybetti",
+          "summary": "İsrail'in Gazze kentine düzenlediği saldırıda, Hamas'ın askeri kanadı İzzeddin el-Kassam Tugayları komutanlarından \"Ebu Celal\" lakaplı Nafiz Subeyh'in hayatını kaybettiği bildirildi. Katar merkezli Al Araby televizyonu, ismini açıklamadığı kaynaklara dayandırdığı haberinde, söz konusu saldırıda Nafiz Subeyh'in yaşamını yitirdiğini aktardı. Filistin tarafından konuya ilişkin henüz resmi bir açıklama yapılmazken, İsrail, gece saatlerinde Gazze kentine düzenlediği saldırıda Subeyh'in öldürüldüğünü duyurdu.",
+          "source": "https://www.ntv.com.tr/dunya/israilin-gazzeye-duzenledigi-saldirida-hamas-komutani-subeyh-hayatini-kaybetti-1754181"
         },
         {
-          "title": "KKTC Başbakanı Üstel’den seçim mesajı: Devletimize sahip çıkalım",
-          "summary": "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Başbakanı ve Ulusal Birlik Partisi (UBP) Genel Başkanı Ünal Üstel, yarın gerçekleştirilecek milletvekilliği erken genel seçimleri ve yerel seçimler öncesinde yayımladığı seçim mesajında, Kıbrıs Türk halkına sandığa gitme çağrısında bulunarak, \"Devletimize sahip çıkalım. Ülkemizin siyasi istikrara ve güçlü bir hükümete ihtiyacı var\" dedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/kktc-basbakani-ustelden-secim-mesaji-devletimize-sahip-cikalim-43402980"
+          "title": "İspanya'da kaybolan Türk gençten 10 gündür haber alınamıyor",
+          "summary": "İspanya'nın Barcelona kentinde kaybolan 26 yaşındaki Mustafa Elçi'yi bulmak için arama çalışmaları başlatıldı. Katalan polisi, Türk gencin bulunması için halka yardım çağrısı yaptı.",
+          "source": "https://www.hurriyet.com.tr/dunya/ispanyada-kaybolan-turk-gencten-10-gundur-haber-alinamiyor-43403371"
         },
         {
-          "title": "İran Dışişleri Bakanı Erakçi: ABD ile diplomasi ve anlaşma yolu hala açık",
-          "summary": "İran Dışişleri Bakanı Abbas Erakçi, ABD ile müzakere ve anlaşma yolunun hala açık olduğunu belirterek, bunun için Washington yönetiminin müzakerelerde ciddi olduğunu göstermesi gerektiğini söyledi.",
-          "source": "https://www.hurriyet.com.tr/gundem/iran-disisleri-bakani-erakci-abd-ile-diplomasi-ve-anlasma-yolu-hala-acik-43402942"
+          "title": "Nidal Hasan'ın kurşuna dizilerek infazına tanıklık eden Reuters muhabiri o anları anlattı",
+          "summary": "ABD'deki bir askeri üste 13 kişiyi öldüren, 31 kişiyi de yaralayan Nidal Hasan'ın kurşuna dizilerek infazına tanıklık eden Reuters Muhabiri Phil Stewart, o anları ayrıntılarıyla anlattı. Amerikan ordusunda binbaşı olan Nidal Hasan, 2009 yılında Teksas'taki Fort Hood Üssü'nde düzenlediği silahlı saldırıda 12'si asker 13 kişiyi öldürmüş, 31 kişiyi de yaralamıştı. Hasan'a verilen kurşuna dizilerek idam cezası, katliam yaptığı askeri üste infaz edildi.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-nidal-hasanin-kursuna-dizilerek-infazina-taniklik-eden-reuters-muhabiri-o-anlari-anlatti-1754169"
         },
         {
-          "title": "Mısır, Doğu Port Said’de atık yönetimi tesisi kurmak için Yunan şirketiyle anlaştı",
-          "summary": "Mısır Süveyş Kanalı Ekonomik Bölgesi Genel Kurumu, Doğu Port Said Entegre Sanayi Bölgesi'nde 40 bin metrekarelik bir alan üzerinde entegre bir atık toplama ve yönetim tesisi kurulması için bir Yunan şirketiyle sözleşme imzaladı.",
-          "source": "https://www.hurriyet.com.tr/dunya/misir-dogu-port-saidde-atik-yonetimi-tesisi-kurmak-icin-yunan-sirketiyle-anlasti-43402938"
+          "title": "İsrail'de İran casusluğu ile suçlanan 6 kişiye gözaltı",
+          "summary": "İsrail'de İran istihbaratıyla bağlantılı oldukları öne sürülen biri asker 6 kişi gözaltına alındı. Şüphelilerin kripto para karşılığında ülkenin farklı kentlerinde belirlenen noktaları fotoğrafladıkları ve kendilerine verilen çeşitli görevleri yerine getirdikleri öne sürüldü.",
+          "source": "https://www.hurriyet.com.tr/dunya/israilde-iran-casuslugu-ile-suclanan-6-kisiye-gozalti-43403351"
         }
       ]
     },
     "ekonomi": {
-      "text": "Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler. Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?. Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur. KESİAD’dan Teknoloji Merkezi için yeni adım.",
+      "text": "Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler. Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?. Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur.",
       "items": [
+        {
+          "title": "Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz",
+          "summary": "‘2’nci Palandöken Ekonomi Forumu’na bir video mesaj gönderen Cumhurbaşkanı Erdoğan, “Türkiye Yüzyılı vizyonumuz doğrultusunda ülkemizi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz” dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/erdogandan-ekonomi-forumuna-mesaj-guclu-aktor-olmak-icin-calisiyoruz-43403165"
+        },
         {
           "title": "Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı",
           "summary": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) ülkelerinin yaklaşık yarısında enerji fiyatlarındaki artışın etkisiyle yıllık enflasyon hızlandı.",
@@ -115,51 +120,46 @@
           "title": "Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur",
           "summary": "YENİ Parti Genel Başkanı Özgür Özel, İstanbul Büyükşehir Belediye Başkanlığı görevinden uzaklaştırılan tutuklu Ekrem İmamoğlu'nun Brüksel Özgür Üniversitesi’ne 10 Eylül 2025’te başvurduğunu ve 2 Temmuz 2026'da mezun olduğunu söyleyerek, \"Bugün Ekrem Başkan’ın adaylığının önünde bir engel yoktur\" dedi.",
           "source": "https://www.hurriyet.com.tr/gundem/ozgur-ozelden-ekrem-imamoglu-aciklamasi-adayliginin-onunde-engel-yoktur-43396545"
-        },
-        {
-          "title": "KESİAD’dan Teknoloji Merkezi için yeni adım",
-          "summary": "KEMALPAŞA’ya Teknoloji Merkezi (TEKMER) kazandırmayı hedefleyen Kemalpaşa Sanayici ve İş İnsanları Derneği (KESİAD), proje için yeni bir adım daha attı.",
-          "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/kesiaddan-teknoloji-merkezi-icin-yeni-adim-43396324"
         }
       ]
     },
     "spor": {
-      "text": "Nuri Şahin'den Emre Belözoğlu yorumu: 'Beklentiyi karşılamaya çalışıyor!'. Mason Greenwood, kariyerinin en uzun serisini Fenerbahçe'de yakaladı!. Emre Belözoğlu cezalı duruma düştü! Trabzonspor maçında yok. Emre Belözoğlu: 'Vazgeçmeden devam etmek zorundayız'. Mason Greenwood: 'Emre Belözoğlu'na ve takıma güveniyorum!'. Manchester United olaylı Coventry maçında hasreti bitirdi! Evinde 3 golle güldü. Fenerbahçe'de maç sonu protesto: Taraftar ıslıkladı, Emre Belözoğlu özür diledi!.",
+      "text": "AEK - Galatasaray maçının hakemi açıklandı. Trabzonspor'un borcu açıklandı. Ergin Ataman'dan Alperen Şengün sözleri!. Gaziantep FK, Süper Lig'de 10 maçtır galibiyete hasret. Jose Mourinho'dan Arda Güler sorusuna yanıt: 'Benim yorumlarıma ihtiyacı yok!'. Trabzonspor, Çorum FK’yi ağırlayacak! Maçın heyecanı canlı sohbet ile Misli'de. Nihat Kahveci'den Fenerbahçe için flaş sözler: 'Allah sabır versin, işleri çok zor!'.",
       "items": [
         {
-          "title": "Nuri Şahin'den Emre Belözoğlu yorumu: 'Beklentiyi karşılamaya çalışıyor!'",
-          "summary": "Başakşehir FK Teknik Direktörü Nuri Şahin, “Zorluk derecesi çok yüksek bir maç oynadık. İyi oynadık, anları doğru oynadığımızı düşünüyorum. Maçın son anları iki tarafa da gidip geldi. Kazanan onlar da olabilirdi biz de olabilirdik. Çok üzgünüm ama oyuncularımın kattığı karakterden çok memnunum. Sakatlıkları da göz önünde bulunduracak olursak iyi bir maç çıkardığımızı düşünüyorum” dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/nuri-sahinden-emre-belozoglu-yorumu-beklentiyi-karsilamaya-calisiyor-43403078"
+          "title": "AEK - Galatasaray maçının hakemi açıklandı",
+          "summary": "Galatasaray'ın UEFA Şampiyonlar Ligi'nin lig aşamasında 6. hafta maçında AEK ile oynayacağı karşılaşmanın hakemi belli oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/aek-galatasaray-macinin-hakemi-aciklandi-43403453"
         },
         {
-          "title": "Mason Greenwood, kariyerinin en uzun serisini Fenerbahçe'de yakaladı!",
-          "summary": "Fenerbahçe'nin yıldız oyuncusu Mason Greenwood, son 4 lig maçında rakip fileleri 5 kez sarstı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-kariyerinin-en-uzun-serisini-fenerbahcede-yakaladi-43403073"
+          "title": "Trabzonspor'un borcu açıklandı",
+          "summary": "Trabzonspor'un güncel borcu 5 milyar 838 milyon 717 bin 845 TL olarak açıklandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonsporun-borcu-aciklandi-43403446"
         },
         {
-          "title": "Emre Belözoğlu cezalı duruma düştü! Trabzonspor maçında yok",
-          "summary": "Emre Belözoğlu, Başakşehir müsabakasında gördüğü sarı kartla cezalı duruma düştü ve Trabzonspor karşısında saha kenarında olmayacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/emre-belozoglu-cezali-duruma-dustu-trabzonspor-macinda-yok-43403065"
+          "title": "Ergin Ataman'dan Alperen Şengün sözleri!",
+          "summary": "A Milli Basketbol Takımı Başantrenörü Ergin Ataman, Sırp basınına verdiği röportajda Alperen Şengün ile Nikola Jokic'i karşılaştırdı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ergin-atamandan-alperen-sengun-sozleri-43403392"
         },
         {
-          "title": "Emre Belözoğlu: 'Vazgeçmeden devam etmek zorundayız'",
-          "summary": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, Başakşehir ile 2-2 berabere kaldıkları maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/emre-belozoglu-vazgecmeden-devam-etmek-zorundayiz-43403059"
+          "title": "Gaziantep FK, Süper Lig'de 10 maçtır galibiyete hasret",
+          "summary": "Süper Lig'in 14. haftasında deplasmanda Konyaspor'a 2-0 mağlup olan Gaziantep FK'nin galibiyet hasreti 10 maça çıktı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/gaziantep-fk-super-ligde-10-mactir-galibiyete-hasret-43403402"
         },
         {
-          "title": "Mason Greenwood: 'Emre Belözoğlu'na ve takıma güveniyorum!'",
-          "summary": "Fenerbahçe'de Mason Greenwood, Nene ve Nathan Ake, 2-2 beraberlikle sona eren Başakşehir mücadelesinin ardından açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-emre-belozogluna-ve-takima-guveniyorum-43403057"
+          "title": "Jose Mourinho'dan Arda Güler sorusuna yanıt: 'Benim yorumlarıma ihtiyacı yok!'",
+          "summary": "Real Madrid Teknik Direktörü Jose Mourinho, Athletic Bilbao maçı öncesi Arda Güler ile ilgili açıklamada bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/jose-mourinhodan-arda-guler-sorusuna-yanit-benim-yorumlarima-ihtiyaci-yok-43403292"
         },
         {
-          "title": "Manchester United olaylı Coventry maçında hasreti bitirdi! Evinde 3 golle güldü",
-          "summary": "Manchester United, taraftar protestosu nedeniyle 1 saat 35 dakika gecikmeli başlayan maçta Coventry City'yi evinde 3-1 mağlup etti ve ligde 11 maç sonra kazandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/manchester-united-olayli-coventry-macinda-hasreti-bitirdi-evinde-3-golle-guldu-43403051"
+          "title": "Trabzonspor, Çorum FK’yi ağırlayacak! Maçın heyecanı canlı sohbet ile Misli'de",
+          "summary": "Süper Lig'in 14. haftasında Trabzonspor, bu akşam sahasında Çorum FK ile karşılaşacak. Maçın heyecanı canlı sohbet ile Misli'de yaşanacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-corum-fkyi-agirlayacak-macin-heyecani-canli-sohbet-ile-mislide-43403265"
         },
         {
-          "title": "Fenerbahçe'de maç sonu protesto: Taraftar ıslıkladı, Emre Belözoğlu özür diledi!",
-          "summary": "Başakşehir deplasmanında 2 puan bırakan Fenerbahçe'de futbolcular, maç sonunda taraftarın protestosuyla karşılaştı. Teknik Direktör Emre Belözoğlu, takımını taraftarların yanına götürerek özür diledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-mac-sonu-protesto-taraftar-islikladi-emre-belozoglu-ozur-diledi-43403035"
+          "title": "Nihat Kahveci'den Fenerbahçe için flaş sözler: 'Allah sabır versin, işleri çok zor!'",
+          "summary": "Fenerbahçe, Süper Lig 14. haftasında deplasmanda Başakşehir ile 2-2 berabere kaldı. Nihat Kahveci, maçın ardından değerlendirmelerde bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/nihat-kahveciden-fenerbahce-icin-flas-sozler-allah-sabir-versin-isleri-cok-zor-43403207"
         }
       ]
     },
