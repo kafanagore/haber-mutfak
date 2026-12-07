@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-07T10:00:04.035Z",
+  "generatedAt": "2026-12-07T16:00:04.823Z",
   "categories": {
     "gundem": {
-      "text": "İstanbul'da yarın okullar tatil mi, hangi illerde okullar tatil edildi? 8 Aralık tatil olan iller. Şeb-i Arûs haftasında Konya’dan dünyaya! Mevlânâ Dergâhı’nın 3 bin 988 yazma eseri erişime açıldı. Yakınları haber alamayınca acı gerçekle karşılaştı: Tamir atölyesinde araçta ölü bulundu. Yılbaşı ne zaman, hangi güne denk geliyor? 1 Ocak resmi tatil mi? 2027 resmi tatil takvimi. İstanbul'da sürücülerin zor anları: Kar nedeniyle bazı araçlar yolda kaldı. Rize’de cinayet şüphelisi için geniş çaplı arama: İHA, dron ve iz takip köpekleri devrede. Dışişleri Bakanı Hakan Fidan Irak'a gidiyor.",
+      "text": "Cumhurbaşkanı Erdoğan: Önümüzdeki dönemde sürecin biraz daha ivme kazanacağına inanıyorum. Genelkurmay Başkanı Bayraktaroğlu, Katar Hava Kuvvetleri Komutanı'nı kabul etti. Son dakika... Cumhurbaşkanı Erdoğan'dan önemli açıklamalar. Seferihisar Belediyesi operasyonunda 78 şüpheli hakkında iddianame! İşte istenen cezalar. Kocaeli'de lojistik deposunda yangın!. Başörtüsü makineye sıkışınca 4 gün yoğun bakımda yaşam savaşı verdi, 7 seansta yeniden adım attı. TOGEM-DER’in Erzurum’da 2 okulda yaptırdığı kütüphaneler açıldı.",
       "items": [
         {
-          "title": "İstanbul'da yarın okullar tatil mi, hangi illerde okullar tatil edildi? 8 Aralık tatil olan iller",
-          "summary": "İstanbul'da kar yağışı kentin bazı ilçelerinde etkisini sürdürmeye devam ederken, gözler kar tatili haberlerine çevrildi. Öğrenciler ve veliler valilikten tatil açıklaması bekliyor. İstanbul'da yarın okullar tatil mi? Sorusunun yanıtı, milyonlarca öğrencinin gündeminde yer almaya başladı. Meteoroloji Genel Müdürlüğünün tahminleri doğrultusunda İstanbul'da dün başlayan kar yağışı, sabah saatlerinden itibaren aralıklarla etkili olmaya devam ediyor.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-yarin-okullar-tatil-mi-hangi-illerde-okullar-tatil-edildi-8-aralik-tatil-olan-iller-1754332"
+          "title": "Cumhurbaşkanı Erdoğan: Önümüzdeki dönemde sürecin biraz daha ivme kazanacağına inanıyorum",
+          "summary": "Cumhurbaşkanı Erdoğan, Terörsüz Türkiye sürecine ilişkin ''Önümüzdeki dönemde sürecin biraz daha ivme kazanacağına inanıyorum.'' dedi. Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığındaki Cumhurbaşkanlığı Kabinesi toplantısı yaklaşık 2 saat 20 dakika sürdü. Cumhurbaşkanı Erdoğan, kabine toplantısı sonrası açıklamalarda bulunuyor. Cumhurbaşkanı Erdoğan, toplantıda ekonomideki gelişmeleri ve Terörsüz Türkiye sürecini değerlendirdiklerini söyledi.",
+          "source": "https://www.ntv.com.tr/turkiye/kabine-toplantisi-sonra-erdi-cumhurbaskani-erdogan-konusuyor-1754393"
         },
         {
-          "title": "Şeb-i Arûs haftasında Konya’dan dünyaya! Mevlânâ Dergâhı’nın 3 bin 988 yazma eseri erişime açıldı",
-          "summary": "Şeb-i Arûs haftasında Mevlânâ Dergâhı Yazma Eser Koleksiyonu’ndaki 3 bin 988 eserin tamamı, katalog kayıtları ve dijital görüntüleriyle erişime açıldı. Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Hz. Mevlânâ’yı rahmetle yâd ederek Konya’dan dünyaya yayılan irfan geleneğinin yazılı mirasını herkesin erişimine açtıklarını duyurdu. Selçuklu döneminden 20. yüzyıla uzanan koleksiyonda 1177 tarihli bir yazma, 1215 tarihli bir Kur’ân-ı Kerîm nüshası, Hz.",
-          "source": "https://www.hurriyet.com.tr/gundem/seb-i-arus-haftasinda-konyadan-dunyaya-mevlana-dergahinin-3-bin-988-yazma-eseri-erisime-acildi-43404651"
+          "title": "Genelkurmay Başkanı Bayraktaroğlu, Katar Hava Kuvvetleri Komutanı'nı kabul etti",
+          "summary": "Genelkurmay Başkanı Orgeneral Selçuk Bayraktaroğlu, Katar Hava Kuvvetleri Komutanı Tümgeneral Faysal Bin Halid Al Ghanim’i kabul etti.",
+          "source": "https://www.hurriyet.com.tr/gundem/genelkurmay-baskani-bayraktaroglu-katar-hava-kuvvetleri-komutanini-kabul-etti-43405336"
         },
         {
-          "title": "Yakınları haber alamayınca acı gerçekle karşılaştı: Tamir atölyesinde araçta ölü bulundu",
-          "summary": "Ordu’da kendisine ait tamir atölyesine giden Ali Bolluk’tan uzun süre haber alamayan yakınları, kapalı olan iş yerinin kepengini kırarak içeri girdi. Araç içerisinde hareketsiz bulunan Bolluk’un hayatını kaybettiği belirlendi.",
-          "source": "https://www.hurriyet.com.tr/gundem/yakinlari-haber-alamayinca-aci-gercekle-karsilasti-tamir-atolyesinde-aracta-olu-bulundu-43404623"
+          "title": "Son dakika... Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında gerçekleştirilen Kabine Toplantısı sona erdi. Cumhurbaşkanı Erdoğan ana gündem maddeleri arasında Terörsüz Türkiye, bölgesel ve küresel konular ve fonların tasfiyesi toplantı sonrası açıklamalarda bulunuyor.",
+          "source": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-onemli-aciklamalar-43405315"
         },
         {
-          "title": "Yılbaşı ne zaman, hangi güne denk geliyor? 1 Ocak resmi tatil mi? 2027 resmi tatil takvimi",
-          "summary": "2026 yılının son ayına girilmesiyle birlikte yeni yıl planları yapmak isteyen milyonlarca çalışan ve öğrenci gözünü yılbaşı takvimine çevirdi. Yılbaşı öncesi seyahat, konaklama ve izin programlarını netleştirmek isteyen vatandaşlar, \"2027 yılbaşı ne zaman, hangi güne denk geliyor, 1 Ocak 2027 resmi tatil mi?\" sorularına yanıt arıyor. İşte 2027 yılbaşı tatil takvimi. 2027 YILBAŞI NE ZAMAN, HANGİ GÜN? Yılbaşı tatilinin hangi güne denk geldiği, 2027 yılı resmi tatil takviminin netleşmesiyle birlikte belli oldu.",
-          "source": "https://www.ntv.com.tr/turkiye/yilbasi-ne-zaman-hangi-gune-denk-geliyor-1-ocak-resmi-tatil-mi-2027-resmi-tatil-takvimi-1754329"
+          "title": "Seferihisar Belediyesi operasyonunda 78 şüpheli hakkında iddianame! İşte istenen cezalar",
+          "summary": "İzmir'in Seferihisar Belediyesi'ne yönelik yolsuzluk ve rüşvet soruşturma kapsamında iddianame hazırlandı. Görevden uzaklaştıran tutuklu sanık eski Seferihisar Belediye Başkanı İsmail Yetişkin hakkında birçok suçtan dolayı 77 yıl 6 ay hapis cezası istemiyle dava açıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/seferihisar-belediyesi-operasyonunda-78-supheli-hakkinda-iddianame-iste-istenen-cezalar-43405324"
         },
         {
-          "title": "İstanbul'da sürücülerin zor anları: Kar nedeniyle bazı araçlar yolda kaldı",
-          "summary": "Sultangazi'de sabah saatlerinde etkisini artıran kar yağışı nedeniyle bazı araçlar yokuşu çıkamayarak yolda kaldı. İstanbul'u etkisi altına alan kar yağışı, haftanın ilk iş gününde sürücülere zor anlar yaşattı. Eski Edirne Asfaltı Caddesi'nde TEM Otoyolu istikametindeki alt geçidin çıkışında bazı araçlar yokuşu çıkamadı. Yokuşta ilerleyemeyen sürücüler, araçlarını iterek çıkarmak zorunda kaldı. Yolda kalan araçlar nedeniyle bölgede yoğun trafik oluştu.",
-          "source": "https://www.ntv.com.tr/turkiye/video-istanbulda-suruculerin-zor-anlari-kar-nedeniyle-bazi-araclar-yolda-kaldi-1754328"
+          "title": "Kocaeli'de lojistik deposunda yangın!",
+          "summary": "Kocaeli'nin Çayırova ilçesinde bulunan bir lojistik deposunda yangın çıktı. İhbar üzerine bölgeye çok sayıda ekip sevk edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/kocaelide-lojistik-deposunda-yangin-43405257"
         },
         {
-          "title": "Rize’de cinayet şüphelisi için geniş çaplı arama: İHA, dron ve iz takip köpekleri devrede",
-          "summary": "Rize’de belediye çalışanı Onur Hızır’ı öldürdüğü ve otomobilini gasbettiği iddia edilen firari şüpheli Ali Apar’ın yakalanması için başlatılan çalışmalar sürüyor. Polis ve jandarma ekipleri, il genelinde geniş çaplı operasyon yürütürken, son ihbarın geldiği Pazar ilçesine bağlı Yücehisar köyü çevresinde aramalar yoğunlaştırıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/rizede-cinayet-suphelisi-icin-genis-capli-arama-iha-dron-ve-iz-takip-kopekleri-devrede-43404547"
+          "title": "Başörtüsü makineye sıkışınca 4 gün yoğun bakımda yaşam savaşı verdi, 7 seansta yeniden adım attı",
+          "summary": "28 Kasım’da çalıştığı fabrikada başörtüsünün makineye dolanması sonucu boğazı sıkışan Ayşegül Timagur, mesai arkadaşlarının müdahalesiyle kurtarıldı. Uzun süre oksijensiz kalması nedeniyle kol ve bacaklarındaki gücünü yitiren genç kız, robotik yürüme tedavisiyle sekelsiz iyileşerek 9 günde hastaneden yürüyerek çıktı.",
+          "source": "https://www.hurriyet.com.tr/gundem/basortusu-makineye-sikisinca-4-gun-yogun-bakimda-yasam-savasi-verdi-7-seansta-yeniden-adim-atti-43405240"
         },
         {
-          "title": "Dışişleri Bakanı Hakan Fidan Irak'a gidiyor",
-          "summary": "Dışişleri Bakanı Hakan Fidan, 7-8 Aralık'ta Irak'a ziyarette bulunacak. Dışişleri Bakanı Fidan, Irak'ı ziyaret edecek. Dışişleri Bakanlığından yapılan açıklamada, Fidan'ın 7-8 Aralık'ta Irak'ı ziyaret edeceği bildirildi. Hakan Fidan'ın Irak ziyareti kapsamında ilk durağı başkent Bağdat olacak. Fidan'ın Bağdat temasları kapsamında Irak Başbakanı Ali Zeydi, Yüksek Yargı Konseyi Başkanı Faik Zeydan ve Parlamento Başkanı Heybet Halbusi ile görüşecek.",
-          "source": "https://www.ntv.com.tr/turkiye/disisleri-bakani-hakan-fidan-iraka-gidiyor-1754305"
+          "title": "TOGEM-DER’in Erzurum’da 2 okulda yaptırdığı kütüphaneler açıldı",
+          "summary": "TOPLUMSAL Gelişim Eğitim ve Sosyal Yardımlaşma Derneği (TOGEM-DER) tarafından 'Yaşayan Kütüphane' projesi kapsamında Erzurum'da 2 okulda yapımı tamamlanan kütüphaneler açıldı. TOGEM-DER Yönetim Kurulu Başkanı Mihrimah Belma Sekmen, bugüne kadar 50 kütüphaneyi hayata geçirdiklerini belirterek, \"Çocukların hoşuna gidebilecek, kitap okumayı cazip hale getirecek mekanlar yaratmaya çalışıyoruz. Gezdiğinizde göreceksiniz, kütüphanelerimizin duvar kağıtlarını bile özel yaptırıyoruz.",
+          "source": "https://www.hurriyet.com.tr/gundem/togem-derin-erzurumda-2-okulda-yaptirdigi-kutuphaneler-acildi-43405213"
         }
       ]
     },
     "dunya": {
-      "text": "Yunanistan Savunma Bakanı Dendias övgüyle bahsetmişti! Yunan basınından Türkiye itirafı: Gerçek tehdit F-35 değil. ABD'de hortum felaketi: Çok sayıda kişi yaralandı! Onlarca bina hasar gördü. Yunan vatandaşlarına devlet sisteminde kullanılan şifreleri değiştirme çağrısı. Fransız milyarder hakim karşısında. 10 yıl hapsi istendi. Dehşet evi polis kamerasıyla görüntülendi: 13 çocuk korkunç koşullarda tutulmuş. Netanyahu döneminin sonu. Hükümeti kuran Eisenkot, İsrail'in ilk Mizrahi başbakanı olma yolunda. ABD ordusu kabul etti. Hürmüz'de F-16'yı dost ateşi düşürdü.",
+      "text": "İran’da 4.3 büyüklüğündeki deprem. Van'da da hissedildi. Suudi Arabistan'a yönelik İHA saldırısı engellendi. İran'da 4.3 büyüklüğünde deprem. İngiltere'den çocukların sosyal medya hesapları için yeni güvenlik tedbirleri. 30 yıl hapis cezası almıştı. 15 yaşındaki kızıyla yer değiştirerek cezaevinden kaçtı. Ankara ile Atina arasında Siyasi Diyalog toplantılarının altıncısı Ankara'da gerçekleştirildi. Dışişleri Bakanı Hakan Fidan'dan Irak'ta peş peşe üst düzey temaslar.",
       "items": [
         {
-          "title": "Yunanistan Savunma Bakanı Dendias övgüyle bahsetmişti! Yunan basınından Türkiye itirafı: Gerçek tehdit F-35 değil",
-          "summary": "Yunanistan Savunma Bakanı Nikos Dendias'ın övgüyle bahsetmesinin ardından Yunan basını, Türkiye'nin savunma sanayisindeki yükselişini mercek altına aldı. SIPRI raporunun aktarıldığı analizde, beş Türk şirketinin dünyanın en büyük 100 savunma sanayisi kuruluşu arasına girmesine dikkat çekildi. Yunanistan merkezli Militaire'de yer alan haberde, Türkiye'nin savunma sanayisindeki yükselişine ilişkin \"Türkiye’den gelen gerçek tehdit F-35’ler değil, savunma sanayisidir\" başlığı kullanıldı.",
-          "source": "https://www.hurriyet.com.tr/dunya/yunanistan-savunma-bakani-dendias-ovguyle-bahsetmisti-yunan-basinindan-turkiye-itirafi-gercek-tehdit-f-35-degil-43404645"
+          "title": "İran’da 4.3 büyüklüğündeki deprem. Van'da da hissedildi",
+          "summary": "İran'ın Batı Azerbaycan eyaletine bağlı Hoy kentinde 4.3 büyüklüğünde deprem meydana geldi. Deprem, Van’ın Özalp ilçesinin İran sınırına yakın kırsal mahallelerde de hissedildi. Afet ve Acil Durum Yönetimi Başkanlığı’nın (AFAD) verilerine göre deprem, İran’ın Batı Azerbaycan eyaletine bağlı Hoy kentinde saat 17.24.’te meydana geldi. Richter ölçeğine göre 4.3 büyüklüğündeki deprem, yerin 7 kilometre derinliğinde kaydedildi.",
+          "source": "https://www.ntv.com.tr/dunya/iranda-43-buyuklugundeki-deprem-vanda-da-hissedildi-1754391"
         },
         {
-          "title": "ABD'de hortum felaketi: Çok sayıda kişi yaralandı! Onlarca bina hasar gördü",
-          "summary": "ABD'nin Arkansas eyaletini vuran şiddetli fırtınanın yol açtığı hortumlar nedeniyle ilk belirlemelere göre 25 kişi yaralandı, 200'den fazla bina hasar aldı. Eyalet genelinde 38 bini aşkın konut ve iş yeri elektriksiz kalırken Vali Sarah Huckabee Sanders acil durum ilan etti.",
-          "source": "https://www.hurriyet.com.tr/dunya/abdde-hortum-felaketi-cok-sayida-kisi-yaralandi-onlarca-bina-hasar-gordu-43404666"
+          "title": "Suudi Arabistan'a yönelik İHA saldırısı engellendi",
+          "summary": "Suudi Arabistan öncülüğündeki Arap Koalisyonu, Husilerin Garbiyye bölgesini hedef alan insansız hava aracı (İHA) saldırısının önlendiğini kaydetti. Husiler ise Yemen'in Marib ilindeki askeri noktalara yönelik üç hava saldırısı düzenlendiğini bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/suudi-arabistana-yonelik-iha-saldirisi-engellendi-43405287"
         },
         {
-          "title": "Yunan vatandaşlarına devlet sisteminde kullanılan şifreleri değiştirme çağrısı",
-          "summary": "Yunanistan'da Enformasyon Sistemleri Genel Sekreterliği'nin geçen hafta siber saldırıya maruz kalmasının ardından vatandaşlara şifre değiştirme uyarısı yapıldı. Dijital kamu hizmetlerinden yararlanan kullanıcılara, platforma erişim için kullandıkları şifreleri düzenli aralıklarla yenilemeleri önerildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/yunan-vatandaslarina-devlet-sisteminde-kullanilan-sifreleri-degistirme-cagrisi-43404644"
+          "title": "İran'da 4.3 büyüklüğünde deprem",
+          "summary": "İran'ın Batı Azerbaycan bölgesinde 4.3 büyüklüğünde deprem meydana geldiği kaydedildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/iranda-4-3-buyuklugunde-deprem-43405274"
         },
         {
-          "title": "Fransız milyarder hakim karşısında. 10 yıl hapsi istendi",
-          "summary": "Fransız milyarder Vincent Bolloré, Togo Cumhurbaşkanı Faure Gnassingbé'ye 2009-2011 yılları arasında usulsüz seçim desteği sağlayarak liman ihaleleri aldığı suçlamasıyla yargılanıyor. Fransız medya ve lojistik patronu Vincent Bolloré, 2009-2011 yılları arasında Togo'da yürüttüğü faaliyetlere ilişkin yolsuzluk ve güveni kötüye kullanma suçlamalarıyla bugün Paris'te hakim karşısına çıkıyor.",
-          "source": "https://www.ntv.com.tr/dunya/fransiz-milyarder-hakim-karsisinda-10-yil-hapsi-istendi-1754325"
+          "title": "İngiltere'den çocukların sosyal medya hesapları için yeni güvenlik tedbirleri",
+          "summary": "İngiltere'de çocukların sosyal medyada yabancı kişilerle iletişim kurma riskini azaltmak amacıyla Facebook ve Instagram'a yönelik yeni güvenlik tedbirleri uygulanacak. Şubat ayına kadar devreye alınacak düzenlemelerle 13-17 yaş grubundaki kullanıcıların hesapları arkadaş önerilerinden çıkarılacak, takipçi ve arkadaş listelerinin görünürlüğü kısıtlanacak.",
+          "source": "https://www.hurriyet.com.tr/dunya/ingiltereden-cocuklarin-sosyal-medya-hesaplari-icin-yeni-guvenlik-tedbirleri-43405268"
         },
         {
-          "title": "Dehşet evi polis kamerasıyla görüntülendi: 13 çocuk korkunç koşullarda tutulmuş",
-          "summary": "Bir çocuğun gönderdiği e-posta, 13 kardeşin maruz kaldığı istismarı ortaya çıkardı. Polis kameralarına yansıyan görüntüler, yaşları 1 ile 15 arasında değişen çocukların yaşam mücadelesi verdiği korkunç koşulları gözler önüne serdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/dehset-evi-polis-kamerasiyla-goruntulendi-13-cocuk-korkunc-kosullarda-tutulmus-43404578"
+          "title": "30 yıl hapis cezası almıştı. 15 yaşındaki kızıyla yer değiştirerek cezaevinden kaçtı",
+          "summary": "Belçika'da cinayet suçundan 30 yıl hapis cezasına çarptırılan Jessica Lancini, 15 yaşındaki kızıyla kıyafet değiştirerek cezaevinden kaçtı. Belçika'nın başkenti Brüksel yakınlarındaki Haren Cezaevi'nde 30 yıl hapis cezası infaz edilen Jessica Lancini, cumartesi günü 15 yaşındaki kızıyla yer değiştirerek cezaevinden kaçtı. Belçika medyasında yer alan haberlere göre eski bir psikiyatrist olan 44 yaşındaki Lancini, cezaevindeki denetimsiz ve özel görüşme sırasında kızının kıyafetlerini giyerek dışarı çıktı.",
+          "source": "https://www.ntv.com.tr/dunya/30-yil-hapis-cezasi-almisti-15-yasindaki-kiziyla-yer-degistirerek-cezaevinden-kacti-1754384"
         },
         {
-          "title": "Netanyahu döneminin sonu. Hükümeti kuran Eisenkot, İsrail'in ilk Mizrahi başbakanı olma yolunda",
-          "summary": "İsrail'de muhalefet lideri Gadi Eisenkot, Netanyahu yönetimini sonlandıracak koalisyon hükümetini kurduğunu duyurdu. Fas kökenli Eisenkot, ülkenin ilk Mizrahi başbakanı olmaya çok yaklaştı. YENİ BAŞBAKAN OLMASI İÇİN ÖNÜNDE SADECE MECLİS GÜVENOYU ADIMI KALDI İsrail'de 27 Ekim'deki genel seçimlerin ardından, İsrail Cumhurbaşkanı Isaac Herzog'un 8 Kasım'da hükümeti kurma görevini tevdi ettiği Yashar Partisi lideri Gadi Eisenkot, kendisine tanınan 28 günlük sürenin dolmasına saatler kala dün hükümeti kurduğunu ve bunu",
-          "source": "https://www.ntv.com.tr/dunya/galeri-netanyahu-doneminin-sonu-hukumeti-kuran-eisenkot-israilin-ilk-mizrahi-basbakani-olma-yolunda-1754311"
+          "title": "Ankara ile Atina arasında Siyasi Diyalog toplantılarının altıncısı Ankara'da gerçekleştirildi",
+          "summary": "Türkiye ile Yunanistan arasında 2023 yılında başlatılan Siyasi Diyalog sürecinin altıncı turu, iki ülkenin dışişleri bakan yardımcılarının katılımıyla Ankara'da düzenlendi. Dışişleri Bakan Yardımcısı ve Avrupa Birliği (AB) Başkanı Büyükelçi Mehmet Kemal Bozay ile Yunanistan Dışişleri Bakan Yardımcısı Büyükelçi Aleksandra Papadopoulou, Ankara'da bir araya gelerek Siyasi Diyalog çerçevesindeki ikili istişarelerin 6. tur toplantısında bir araya geldi.",
+          "source": "https://www.hurriyet.com.tr/dunya/ankara-ile-atina-arasinda-siyasi-diyalog-toplantilarinin-altincisi-ankarada-gerceklestirildi-43405201"
         },
         {
-          "title": "ABD ordusu kabul etti. Hürmüz'de F-16'yı dost ateşi düşürdü",
-          "summary": "ABD Merkez Kuvvetler Komutanlığı CENTCOM , Hürmüz Boğazı yakınlarında düşen F-16'sının, başka bir Amerikan savaş uçağının \"yanlış hedefleme\" yapması sonucu düştüğünü kabul etti. ABD Merkez Kuvvetler Komutanlığı (CENTCOM), yazılı bir açıklama yaparak, 4 Aralık'ta Hürmüz Boğazı'nda düşen Amerikan F-16 savaş uçağına ilişkin soruşturmada elde edilen ilk bulguları paylaştı.",
-          "source": "https://www.ntv.com.tr/dunya/abd-ordusu-kabul-etti-hurmuzde-f-16yi-dost-atesi-dusurdu-1754271"
+          "title": "Dışişleri Bakanı Hakan Fidan'dan Irak'ta peş peşe üst düzey temaslar",
+          "summary": "Dışişleri Bakanı Hakan Fidan, Irak Cumhurbaşkanı Nizar Amedi ve Irak Başbakanı Ali ez-Zeydi ve Irak Dışişleri Bakanı Fuad Hüseyin ile ayrı görüşmeler gerçekleştirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/disisleri-bakani-hakan-fidandan-irakta-pes-pese-ust-duzey-temaslar-43405180"
         }
       ]
     },
@@ -124,48 +124,53 @@
       ]
     },
     "spor": {
-      "text": "Jhon Duran'a sert sözler: 'Parasıyla herkesi manipüle edebileceğini düşünüyor!'. Alperen Şengün, 35 sayı attı: Rockets, Suns'ı mağlup etti. Beşiktaş ve Bayer Leverkusen'den sosyal medyada Miretti atışması!. Beşiktaş'ta Fabio Miretti İtalyan basınında gündem oldu: 'Gol yağmuru yaşattı, sansasyonel performans!'. Turgutluspor-Horozköy maçında olay çıktı! Zeynep Mestan: Takımımıza ve şahsıma ağır şiddet uygulandı. Puan kaybı Aziz Yıldırım'ı çileden çıkarttı, soyunma odasına indi: 'Hepinizi kovarım! Burası Fenerbahçe, kendinize gelin'. Osimhen'siz Galatasaray, Atina'da galibiyet peşinde! İşte Okan Buruk'un maç planı.",
+      "text": "Fenerbahçe Tarfin'de Talen Horton-Tucker'dan Jasikevicius sözleri!. UEFA'dan Fatih Terim'e görev!. Fransa'da şaşırtan olay: Kylian Mbappe'yi kaçırma planı yapan çete yakalandı! Yaşları 15-18 arasında... Galatasaray'ın AEK maçı kamp kadrosu belli oldu. Sinem Üstüner: 'Süper Kupa'ya talibiz!'. Beşiktaş'tan Vlahovic ve Murillo için sakatlık açıklaması!. Gözde Atasoy: 'Umuyorum ki sonunda kupayı Trabzonspor kazansın!'.",
       "items": [
         {
-          "title": "Jhon Duran'a sert sözler: 'Parasıyla herkesi manipüle edebileceğini düşünüyor!'",
-          "summary": "Eski Kolombiyalı millî futbolcu Hamilton Ricard'dan Benfica oyuncusu Jhon Duran'a sert eleştirilerde bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/jhon-durana-sert-sozler-parasiyla-herkesi-manipule-edebilecegini-dusunuyor-43404721"
+          "title": "Fenerbahçe Tarfin'de Talen Horton-Tucker'dan Jasikevicius sözleri!",
+          "summary": "Fenerbahçe Tarfin'in başarılı oyuncusu Talen Horton-Tucker Sırp basınına verdiği röportajda Sarunas Jasikevicius ile çalışmanın kendisine kattıklarını anlattı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfinde-talen-horton-tuckerdan-jasikevicius-sozleri-43405202"
         },
         {
-          "title": "Alperen Şengün, 35 sayı attı: Rockets, Suns'ı mağlup etti",
-          "summary": "NBA'de Houston Rockets, milli oyuncu Alperen Şengün'ün 35 sayı katkı verdiği maçta Phoenix Suns'ı 121-110 mağlup etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengun-35-sayi-atti-rockets-sunsi-maglup-etti-43404650"
+          "title": "UEFA'dan Fatih Terim'e görev!",
+          "summary": "Türk futbolunun efsane teknik direktörlerinden Fatih Terim, UEFA Şampiyonlar Ligi'nde İtalya ekibi Como ile Fransa temsilcisi Paris Saint-Germain (PSG) arasında oynanacak maçta teknik gözlemci olarak görev alacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/uefadan-fatih-terime-gorev-43405178"
         },
         {
-          "title": "Beşiktaş ve Bayer Leverkusen'den sosyal medyada Miretti atışması!",
-          "summary": "Süper Lig'de Samsunspor'u 6-2 mağlup eden Beşiktaş'ta Fabio Miretti'nin hat-trick performansının ardından sosyal medyada Bayer Leverkusen ile ilginç bir diyalog yaşandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-ve-bayer-leverkusenden-sosyal-medyada-miretti-atismasi-43404556"
+          "title": "Fransa'da şaşırtan olay: Kylian Mbappe'yi kaçırma planı yapan çete yakalandı! Yaşları 15-18 arasında...",
+          "summary": "Geçen Pazartesi günü Fransa’da yaşları 15 ile 18 arasında 6 kişi gözaltına alındı. Bu gençlerin üç ayrı “home jacking” denilen ev soygun ve insan kaçırma girişimine karıştığı iddia ediliyor. Söz konusu şahısların, Fransız dünya yıldızı Kylian Mbapbe’yi de kaçırmayı planladığı iddia edilen ve cezaevinde bulunan 18 yaşındaki Clément L.’nin emirlerini yerine getirdiği ortaya çıktı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fransada-sasirtan-olay-kylian-mbappeyi-kacirma-plani-yapan-cete-yakalandi-yaslari-15-18-arasinda-43405105"
         },
         {
-          "title": "Beşiktaş'ta Fabio Miretti İtalyan basınında gündem oldu: 'Gol yağmuru yaşattı, sansasyonel performans!'",
-          "summary": "Süper Lig'in 14. haftasında Beşiktaş, Samsunspor'u 6-2 mağlup etti. İtalyan basını 18 dakika içinde attığı 3 gol ile maça damga vuran Fabio Miretti'nin performansına övgü yağdırdı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-fabio-miretti-italyan-basininda-gundem-oldu-gol-yagmuru-yasatti-sansasyonel-performans-43404423"
+          "title": "Galatasaray'ın AEK maçı kamp kadrosu belli oldu",
+          "summary": "UEFA Şampiyonlar Ligi 6. haftasında yarın deplasmanda Yunanistan ekibi AEK ile karşı karşıya gelecek olan Galatasaray'ın kamp kadrosu belli oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayin-aek-maci-kamp-kadrosu-belli-oldu-43405134"
         },
         {
-          "title": "Turgutluspor-Horozköy maçında olay çıktı! Zeynep Mestan: Takımımıza ve şahsıma ağır şiddet uygulandı",
-          "summary": "Manisa Süper Amatör Lig B Grubu'nda oynanan Horozköy Gençlik İhtisasspor - Turgutluspor maçında kavga çıktı. Turgutluspor Teknik Direktörü Zeynep Mestan arbede sırasında yere düşerken olaylar sonrası iki cepheden birbirlerini suçlayan sert açıklamalar yapıldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/turgutluspor-horozkoy-macinda-olay-cikti-zeynep-mestan-takimimiza-ve-sahsima-agir-siddet-uygulandi-43404388"
+          "title": "Sinem Üstüner: 'Süper Kupa'ya talibiz!'",
+          "summary": "Galatasaray İdari Direktör Yardımcısı Sinem Üstüner, Süper Kupa 2026'da Konyaspor ile Adana'da oynayacakları yarı final müsabakasına ilişkin, \"En çok Süper Kupa'yı kazanan takım olarak kupaya talibiz\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/sinem-ustuner-super-kupaya-talibiz-43405052"
         },
         {
-          "title": "Puan kaybı Aziz Yıldırım'ı çileden çıkarttı, soyunma odasına indi: 'Hepinizi kovarım! Burası Fenerbahçe, kendinize gelin'",
-          "summary": "Başakşehir deplasmanında 2 puan bırakan ve şampiyonluk yarışında lider Galatasaray'ın 11 puan gerisine düşen Fenerbahçe'de Başkan Aziz Yıldırım soyunma odasına inerek sarı-lacivertli futbolculara sert tepki gösterdi ve ültimatom verdi. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/puan-kaybi-aziz-yildirimi-cileden-cikartti-soyunma-odasina-indi-hepinizi-kovarim-burasi-fenerbahce-kendinize-gelin-43404233"
+          "title": "Beşiktaş'tan Vlahovic ve Murillo için sakatlık açıklaması!",
+          "summary": "Beşiktaş, Dusan Vlahovic ve Amir Murillo'nun sol uyluk iç adalesinde gerilme ve ödem tespit edildiğini açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktastan-vlahovic-ve-murillo-icin-sakatlik-aciklamasi-43405057"
         },
         {
-          "title": "Osimhen'siz Galatasaray, Atina'da galibiyet peşinde! İşte Okan Buruk'un maç planı",
-          "summary": "Şampiyonlar Ligi'nde yarın deplasmanda Yunanistan ekibi AEK ile karşılaşacak Galatasaray'da Victor Osimhen'in yokluğunda teknik direktör Okan Buruk'un forvet ve kanat tercihi belirginleşiyor. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/osimhensiz-galatasaray-atinada-galibiyet-pesinde-iste-okan-burukun-mac-plani-43404342"
+          "title": "Gözde Atasoy: 'Umuyorum ki sonunda kupayı Trabzonspor kazansın!'",
+          "summary": "Trabzonspor Yönetim Kurulu Üyesi Gözde Atasoy, Süper Kupa 2026'da Fenerbahçe ile İzmir'de oynayacakları yarı final karşılaşmasıyla ilgili, \"Umuyorum ki keyifli mücadeleler izleyelim ama sonunda da kupayı Trabzonspor kazansın\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/gozde-atasoy-umuyorum-ki-sonunda-kupayi-trabzonspor-kazansin-43405040"
         }
       ]
     },
     "teknoloji": {
-      "text": "Washington endişeli. \"Çin, uzay savaşının önünü açtı\". Yapay zekada rekabet kızışıyor. Amazon'dan Greenlight ve Ergo adımı. T3 Vakfı'ndan nükleer enerji teknolojilerine 15 milyon TL’lik teşvik desteği. Yapay zeka destekli SAFER projesinde yüzde 95 tahmin başarısı. Bilim Podujeva Kosova’da açılıyor. ABD'nin yeni endişesi kuantum bilgisayarlar. Spotify Wrapped 2026 yayınlandı: Wrapped 2026'ya nereden bakılır?.",
+      "text": "Sandisk’ten Yılbaşı Hediyesi Önerileri: Yeni Yılın Anıları İçin Depolama Çözümleri. Washington endişeli. \"Çin, uzay savaşının önünü açtı\". Yapay zekada rekabet kızışıyor. Amazon'dan Greenlight ve Ergo adımı. T3 Vakfı'ndan nükleer enerji teknolojilerine 15 milyon TL’lik teşvik desteği. Yapay zeka destekli SAFER projesinde yüzde 95 tahmin başarısı. Bilim Podujeva Kosova’da açılıyor. ABD'nin yeni endişesi kuantum bilgisayarlar.",
       "items": [
+        {
+          "title": "Sandisk’ten Yılbaşı Hediyesi Önerileri: Yeni Yılın Anıları İçin Depolama Çözümleri",
+          "summary": "Sandisk, yılbaşı öncesinde hediye arayanlar için oyunculardan teknoloji tutkunlarına, içerik üreticilerinden hobi fotoğrafçılarına ve günlük teknoloji meraklılarına kadar her kullanıcıya hitap eden depolama çözümlerini bir araya getirdi.",
+          "source": "https://www.hurriyet.com.tr/advertorial/sandiskten-yilbasi-hediyesi-onerileri-yeni-yilin-anilari-icin-depolama-cozumleri-43405195"
+        },
         {
           "title": "Washington endişeli. \"Çin, uzay savaşının önünü açtı\"",
           "summary": "Çin'in yörüngedeki uydudan yeryüzünden fırlatılan füzeyi engellemesi, Washington'u endişelendirdi. ABD'li amiral tarihi test için \"Uzay savaşının önündeki perdeyi kaldıran gelişme.\" dedi. ABD'nin uzay araştırmaları alanındaki işbirliğini yasaklaması ve Uluslararası Uzay İstasyonu (ISS) programına katılımını engellemesi nedeniyle kendi uzay istasyonu Tiangong'u kuran Çin, yörüngedeki çalışmalarını bir adım ileri taşıdı. Pekin yönetimi Dünya yörüngesinde diğer uydulara saldırabilecek bir silahı test etti.",
@@ -195,11 +200,6 @@
           "title": "ABD'nin yeni endişesi kuantum bilgisayarlar",
           "summary": "Yeni nesil kuantum bilgisayarların tehlikesine dikkat çeken Amerikan Ulusal Güvenlik Ajansı NSA, yeni nesil şifreleme teknolojilerine geçişin hızlandırılmasını istedi. Askeri haberleşmeden bankacılık işlemlerine kadar birçok alanda kullanılan şifreleme teknolojileri, yeni tehditlerle karşı karşıya. Yapay zeka ve kuantum bilgisayarlar alanındaki gelişmeler, devletlerin gizli bilgilerini korumak için kullandığı şifreleme sistemlerinin geleceğini de tartışmaya açtı.",
           "source": "https://www.ntv.com.tr/teknoloji/abdnin-yeni-endisesi-kuantum-bilgisayarlar-1753680"
-        },
-        {
-          "title": "Spotify Wrapped 2026 yayınlandı: Wrapped 2026'ya nereden bakılır?",
-          "summary": "Spotify yıl sonunda geleneksel hale gelen Wrapped özelliğini 2026 için kullanıcılarına sundu. Milyonlarca müzik tutkununun merakla beklediği Spotify Wrapped 2026 kullanıcılarla buluştu. Popüler müzik uygulaması Spotify, yıl boyunca dinlediğiniz en sevilen şarkıları, albümleri ve podcastleri bir araya getirerek kullanıcılarına bir müzik yolculuğu sundu. Kişisel özet, geride kalan yılın favori anılarını hatırlamanıza ve müzik zevkinizi yeniden keşfetmenize olanak sağlıyor SPOTIFY WRAPPED 2026'YA NASIL BAKILIR?",
-          "source": "https://www.ntv.com.tr/teknoloji/galeri-spotify-wrapped-2026-yayinlandi-wrapped-2026ya-nereden-bakilir-1753648"
         }
       ]
     },
