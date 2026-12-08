@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-08T10:00:03.905Z",
+  "generatedAt": "2026-12-08T16:00:03.371Z",
   "categories": {
     "gundem": {
-      "text": "Rojin Kabaiş için \"feth-i kabir\" başvurusu: Kabaiş ailesi diatom testi istedi. Sabiha Gökçen Havalimanı'nda usulsüzlük iddiası. Dikkat çeken veriler sonrası yeniden gündemde! Marmara'daki büyük deprem riski düştü mü. Sarıgül soruşturması. Özgür Özel ve iki milletvekiline dokunulmazlık fezlekesi. Test yapmadan \"temiz\" raporu vermişler. 3 veteriner açığa alındı. Yapay zeka ile hazırlanan fotoğraf köyü birbirine düşürdü. Bartın'da maden ocağındaki patlamada bir işçi yaşamını yitirdi.",
+      "text": "CHP lideri Kılıçdaroğlu: Seçimle gelen hiç kimsenin tutuklanıp hapse atılmasını istemem. Van-Bitlis yolunda yolcu otobüsü şarampole yuvarlandı: 2 ölü, 15 yaralı. Özel halk otobüsünün çarptığı kadın hayatını kaybetti. Cumhurbaşkanı Erdoğan, Şara ile telefonda görüştü. Bir anlık dalgınlık faciayla sonuçlandı: 5 aylık bebek hayatını kaybetti. Manavgat rüşvet davasında flaş karar: Eski başkan Niyazi Nefi Kara'nın cezası istinafta onandı. Bakımevinde hayatını kaybetmişti. Umut Erol'un yeni görüntüleri ortaya çıktı.",
       "items": [
         {
-          "title": "Rojin Kabaiş için \"feth-i kabir\" başvurusu: Kabaiş ailesi diatom testi istedi",
-          "summary": "Van'da kaybolduktan sonra cansız bedeni bulunan Rojin Kabaiş'in ailesi, diatom testi yapılabilmesi için feth-i kabir başvurusunda bulundu. Van'da kaybolduktan 19 gün sonra cansız bedeni bulunan üniversite öğrencisi Rojin Kabaiş'in ölümüyle ilgili soruşturmada yeni bir adım atıldı. Kabaiş ailesi; Rojin'in ölüm nedeninin aydınlatılması için, ölümün boğulma mı yoksa cinayet mi olduğuna ilişkin ipuçları veren diatom testi yapılmasını talep etti.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-rojin-kabais-icin-feth-i-kabir-basvurusu-kabais-ailesi-diatom-testi-istedi-1754496"
+          "title": "CHP lideri Kılıçdaroğlu: Seçimle gelen hiç kimsenin tutuklanıp hapse atılmasını istemem",
+          "summary": "CHP Genel Başkanı Kemal Kılıçdaroğlu, \"Ben seçimle gelen hiç kimsenin tutuklanıp hapse atılmasını istemem. Bunu da açık yüreklilikle ifade edeyim.\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/chp-lideri-kilicdaroglu-secimle-gelen-hic-kimsenin-tutuklanip-hapse-atilmasini-istemem-43406891"
         },
         {
-          "title": "Sabiha Gökçen Havalimanı'nda usulsüzlük iddiası",
-          "summary": "Ticaret Bakanlığı, Sabiha Gökçen Havalimanı'nda usulsüz işlemler gerçekleştirildiği iddialarına ilişkin inceleme başlattı. İstanbul Sabiha Gökçen Havalimanı'nda çeşitli yöntemlerle usulsüz işlemler yapıldığı ve bazı kamu görevlilerinin de bu işlemlere dahil olduğu öne sürüldü. İddiaların ardından Ticaret Bakanlığı harekete geçti.",
-          "source": "https://www.ntv.com.tr/turkiye/sabiha-gokcen-havalimaninda-usulsuzluk-iddiasi-1754517"
+          "title": "Van-Bitlis yolunda yolcu otobüsü şarampole yuvarlandı: 2 ölü, 15 yaralı",
+          "summary": "Batman'dan Van’a giden yolcu otobüsü, Bitlis’in Tatvan ilçesine bağlı Köprücük Köyü yakınlarında yağış nedeniyle kayganlaşan yolda kontrolden çıkarak şarampole yuvarlandı. Kazada ilk belirlemelere göre 2 kişi hayatını kaybetti, 15 kişi yaralandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-43406875"
         },
         {
-          "title": "Dikkat çeken veriler sonrası yeniden gündemde! Marmara'daki büyük deprem riski düştü mü",
-          "summary": "Alman bilim insanlarının yaptığı çalışmalara göre Marmara'da 7'den büyük deprem olma olasılığı yüzde 64'ten yüzde 50'ye düştü. Prof. Dr. Şener Üşümezsoy, CNN TÜRK ekranlarında bu çalışmaya ilişkin değerlendirmelerde bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/dikkat-ceken-veriler-sonrasi-yeniden-gundemde-marmaradaki-buyuk-deprem-riski-dustu-mu-43406281"
+          "title": "Özel halk otobüsünün çarptığı kadın hayatını kaybetti",
+          "summary": "MANİSA'nın Şehzadeler ilçesinde yolun karşısına geçmeye çalışırken özel halk otobüsünün çarptığı Mahmure Pırtı (86), kaldırıldığı hastanede hayatını kaybetti.",
+          "source": "https://www.hurriyet.com.tr/gundem/ozel-halk-otobusunun-carptigi-kadin-hayatini-kaybetti-43406864"
         },
         {
-          "title": "Sarıgül soruşturması. Özgür Özel ve iki milletvekiline dokunulmazlık fezlekesi",
-          "summary": "Erzincan Milletvekili Mustafa Sarıgül'e yönelik soruşturmada adı geçen Yeni Parti Genel Başkanı Özgür Özel ve iki milletvekili hakkında hazırlanan fezlekeler Adalet Bakanlığına gönderildi. Bağımsız Erzincan Milletvekili Mustafa Sarıgül ve ailesinin adının geçtiği kara para aklama iddiasıyla başlatılan soruşturmada yeni bir gelişme daha yaşandı. Soruşturmada adı geçen Yeni Parti Genel Başkanı Özgür Özel, Veli Ağbaba ve Umut Akdoğan hakkında fezleke hazırlandı.",
-          "source": "https://www.ntv.com.tr/turkiye/sarigul-sorusturmasi-ozgur-ozel-ve-iki-milletvekiline-dokunulmazlik-fezlekesi-1754510"
+          "title": "Cumhurbaşkanı Erdoğan, Şara ile telefonda görüştü",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile telefonda görüştü. Cumhurbaşkanı Recep Tayyip Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile telefon görüşmesi gerçekleştirdi. Cumhurbaşkanlığı İletişim Başkanlığından yapılan açıklamaya göre Erdoğan, görüşmede Suriye'de Beşar Esad yönetiminin devrilmesinin ikinci yıl dönümünü tebrik etti. Erdoğan, Türkiye'nin geçmişte olduğu gibi gelecekte de ülkelerine sahip çıkan Suriye halkının yanında yer almayı sürdüreceğini belirtti.",
+          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-sara-ile-telefonda-gorustu-1754560"
         },
         {
-          "title": "Test yapmadan \"temiz\" raporu vermişler. 3 veteriner açığa alındı",
-          "summary": "Bursa'da büyükbaş hayvan tesislerine yönelik denetimde 24 işletmenin ari belgesi iptal edildi. Ayrıca müfettiş raporunun ardından 3 veteriner açığa alındı, 17 kişi hakkında suç duyurusunda bulunuldu. Bursa'da bazı işletmelerin kayıtları incelenirken Tarım İl Müdürlüğü'nde görevli üç veterinerin adımları da mercek altına alınmıştı. Bu incelemelerin ardından hazırlanan 227 sayfalık teftiş raporu savcılığa sunuldu.",
-          "source": "https://www.ntv.com.tr/turkiye/test-yapmadan-temiz-raporu-vermisler-3-veteriner-aciga-alindi-1754502"
+          "title": "Bir anlık dalgınlık faciayla sonuçlandı: 5 aylık bebek hayatını kaybetti",
+          "summary": "Silivri’de kar manzarasını izletmek için bebeğiyle balkona çıkan annenin yaşadığı talihsiz olay ölümle sonuçlandı. Üçüncü kattan düşen 5 aylık bebek, hastanede verilen tüm çabalara rağmen yaşamını yitirdi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bir-anlik-dalginlik-faciayla-sonuclandi-5-aylik-bebek-hayatini-kaybetti-43406808"
         },
         {
-          "title": "Yapay zeka ile hazırlanan fotoğraf köyü birbirine düşürdü",
-          "summary": "Çanakkale'de yapay zeka kullanılarak hazırlanan fotoğraflar köyde kavga çıkardı. Çanakkale'nin Ezine ilçesinde yapay zeka kullanılarak oluşturulduğu belirtilen fotoğraflar iki grubun birbirine girmesine neden oldu. Olay, 5 Aralık günü Sarısöğüt köyünde meydana geldi. Köyde yaşayan bazı kadınların yapay zeka kullanarak hazırladığı fotoğrafların birbirinin yakınlarına gönderilmesi üzerine iki grup arasında tartışma çıktı. ÇEVREDEKİLER MÜDAHALEDE ZORLANDI Kısa sürede büyüyen tartışma, kavgaya dönüştü.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-yapay-zeka-ile-hazirlanan-fotograf-koyu-birbirine-dusurdu-birbirlerine-girdiler-1754513"
+          "title": "Manavgat rüşvet davasında flaş karar: Eski başkan Niyazi Nefi Kara'nın cezası istinafta onandı",
+          "summary": "Zirai depolarda külçe altınların ve baklava kutularında dövizlerin ele geçirildiği Manavgat Belediyesi yolsuzluk davasında üst mahkeme kararını verdi; Antalya BAM 3'üncü Ceza Dairesi, suç örgütü kurmak ve zincirleme rüşvet suçlarından ceza alan Niyazi Nefi Kara ve yöneticilerin hapis kararlarını hukuka uygun buldu.",
+          "source": "https://www.hurriyet.com.tr/gundem/manavgat-rusvet-davasinda-flas-karar-eski-baskan-niyazi-nefi-karanin-cezasi-istinafta-onandi-43406795"
         },
         {
-          "title": "Bartın'da maden ocağındaki patlamada bir işçi yaşamını yitirdi",
-          "summary": "Bartın'ın Amasra ilçesindeki maden ocağında meydana gelen patlamada yaralanan 16 işçiden biri hayatını kaybetti. Bartın'ın Amasra ilçesine bağlı Tarlaağzı köyü mevkisinde HEMA'ya ait kömür ocağında dün saat 19.00 sıralarında patlama meydana geldi. Metan gazından kaynaklandığı belirtilen patlamanın ardından göçük oluştu. Patlamada 16 işçi yaralandı. Yaralılardan Bilkent Şehir Hastanesi'nde tedaviye alınan 27 yaşındaki Emre Doğan kurtarılamadı. 15 işçinin tedavisi sürüyor. NE OLMUŞTU?",
-          "source": "https://www.ntv.com.tr/turkiye/bartinda-maden-ocagindaki-patlamada-aci-haber-bir-isci-yasamini-yitirdi-1754507"
+          "title": "Bakımevinde hayatını kaybetmişti. Umut Erol'un yeni görüntüleri ortaya çıktı",
+          "summary": "Konya'da bir bakımevinde özel gereksinimli Umut Erol'un hayatını kaybetmeden önce annesini son kez gördüğü anların videosu ortaya çıktı. Konya'da özel bakıma gereksinim duyan 16 yaşındaki Umut Erol, bakım merkezinde kötü muameleye maruz bırakıldı ve yaşamını yitirdi. Bugün toprağa verilen Umut Erol'un annesiyle son kez kucaklaştığı anların videosu sosyal medyada paylaşıldı. Görüntülerde çocuğun annesine sarılıp güldüğü, annesinin de oğlunu öptüğü anlar yer aldı.",
+          "source": "https://www.ntv.com.tr/turkiye/bakimevinde-hayatini-kaybetmisti-umut-erolun-yeni-goruntuleri-ortaya-cikti-1754558"
         }
       ]
     },
     "dunya": {
-      "text": "Alman ordusunda yeni dönem: 14 yıl önce lağvedilen birlik yeniden kuruldu. Dışişleri Bakanı Hakan Fidan, KDP lideri Barzani ile bir araya geldi. Kolombiya Cumhurbaşkanı, helikopterden keskin nişancı tüfeğiyle atış talimi yaptı. Husiler Suudi Arabistan'ın Kızıldeniz kıyısını vurduğunu duyurdu. Tesla ve SpaceX görüşmeleri sonlandırdı. Tarihin en büyük kurumsal birleşmesi neden çöktü?. Türk matematikçi Levent Alpöge'den bilim dünyasını heyecanlandıran iddia: En önemli problemler yapay zekayla çözüldü. Yunan ve Yahudi lobilerinden Türkiye'nin F-35 alımını engellemek için yeni hamle.",
+      "text": "ABD'den İran’ın petrol sevkiyatı ve ticaretine yönelik yaptırım. Ankara'da Türkiye-Yunanistan zirvesi: İşbirliği alanlarının değerlendirilmesi konusunda mutabakat sağlandı. İngiltere'de sosyal medyaya 16 yaş sınırı. II. Dünya Savaşı'ndan beri ilk. Almanya'da aşırı sağ depremi, 44 oyla eyalet başbakanlığı kazandılar. Suriye'de devrimin ikinci yıl dönümü: Dışişleri Bakanlığı'ndan kutlama mesajı! Halk meydanları doldurdu. AB'den Suriye'ye destek mesajı: Yeni bir sayfa açıldı. NYT'den SpaceX'in yapay zeka birimine telif hakkı davası.",
       "items": [
         {
-          "title": "Alman ordusunda yeni dönem: 14 yıl önce lağvedilen birlik yeniden kuruldu",
-          "summary": "Almanya, kara kuvvetlerini İHA ve füze saldırılarına karşı korumak amacıyla 2012 yılında lağvedilen Kara Hava Savunma Birliği'ni 14 yıl sonra yeniden faaliyete geçirdi. Lüneburg kentinde düzenlenen törenle göreve başlayan birliğin Skyranger 30 ve IRIS-T hava savunma sistemleriyle donatılması planlanıyor.",
-          "source": "https://www.hurriyet.com.tr/dunya/alman-ordusunda-yeni-donem-14-yil-once-lagvedilen-birlik-yeniden-kuruldu-43406283"
+          "title": "ABD'den İran’ın petrol sevkiyatı ve ticaretine yönelik yaptırım",
+          "summary": "ABD Hazine Bakanlığı, İran petrolünün sevkiyatını ve ticaretini sağlayan ağdaki 11 kişi, 22 kuruluş ve 2 gemiye yaptırım uyguladı. ABD’nin İran’a yönelik yaptırımları devam ediyor. ABD Hazine Bakanlığı, İran petrolünün sevkiyatını ve ticaretini sağlayan bir ağa yönelik yeni yaptırımlar açıkladı. İran’ın petrol ticaretini sağlayan 11 kişi, 22 kuruluş ve 2 gemi yaptırım listesine alındı.",
+          "source": "https://www.hurriyet.com.tr/dunya/abdden-iranin-petrol-sevkiyati-ve-ticaretine-yonelik-yaptirim-43406884"
         },
         {
-          "title": "Dışişleri Bakanı Hakan Fidan, KDP lideri Barzani ile bir araya geldi",
-          "summary": "Dışişleri Bakanı Hakan Fidan, Kürdistan Demokrat Partisi (KDP) lideri Mesud Barzani ile bir görüşme gerçekleştirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/disisleri-bakani-hakan-fidan-kdp-lideri-barzani-ile-bir-araya-geldi-43406237"
+          "title": "Ankara'da Türkiye-Yunanistan zirvesi: İşbirliği alanlarının değerlendirilmesi konusunda mutabakat sağlandı",
+          "summary": "Türkiye ile Yunanistan arasında Pozitif Gündem Ortak Eylem Planı kapsamındaki 10. tur görüşmeleri Ankara'da gerçekleştirildi. Taraflar, mevcut işbirliği projelerinde kaydedilen ilerlemeden duydukları memnuniyeti dile getirerek yeni işbirliği alanlarının değerlendirilmesi konusunda mutabakata vardı.",
+          "source": "https://www.hurriyet.com.tr/dunya/ankarada-turkiye-yunanistan-zirvesi-isbirligi-alanlarinin-degerlendirilmesi-konusunda-mutabakat-saglandi-43406814"
         },
         {
-          "title": "Kolombiya Cumhurbaşkanı, helikopterden keskin nişancı tüfeğiyle atış talimi yaptı",
-          "summary": "Kolombiya Cumhurbaşkanı Abelardo de la Espriella, Black Hawk tipi askeri helikopterden 50 kalibrelik keskin nişancı tüfeğiyle gerçek mermi kullanılarak yapılan atış eğitimine katıldı. Kolombiya Cumhurbaşkanı Abelardo de la Espriella, X hesabından Cundinamarca yönetim bölgesindeki Puerto Salgar kasabasında bulunan Palanquero Hava Üssü'nde düzenlenen tatbikata ait görüntüleri paylaştı.",
-          "source": "https://www.ntv.com.tr/dunya/kolombiya-cumhurbaskani-helikopterden-keskin-nisanci-tufegiyle-atis-talimi-yapti-1754508"
+          "title": "İngiltere'de sosyal medyaya 16 yaş sınırı",
+          "summary": "İngiltere hükümeti, 26 Mayıs 2027'den itibaren 16 yaşından küçüklerin sosyal medya hesabı açmasını engelleyecek düzenlemeyi parlamentoya sundu. Çocukları zararlı içeriklerden ve dijital bağımlılıktan korumayı amaçlayan düzenleme kapsamında, yaş doğrulama şartlarına uymayan teknoloji şirketlerine ağır para cezaları uygulanabilecek.",
+          "source": "https://www.hurriyet.com.tr/dunya/ingilterede-sosyal-medyaya-16-yas-siniri-43406780"
         },
         {
-          "title": "Husiler Suudi Arabistan'ın Kızıldeniz kıyısını vurduğunu duyurdu",
-          "summary": "Yemen'deki İran destekli Husiler, Suudi Arabistan güçlerinin Kızıldeniz kıyısındaki Hudeyde kentinde bulunan Ras İsa Gaz İstasyonu'nu hedef aldığını iddia etti. Saldırının yol açtığı can kaybı veya hasara ilişkin bilgi paylaşılmazken Riyad yönetiminden henüz açıklama gelmedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/husiler-suudi-arabistanin-kizildeniz-kiyisini-vurdugunu-duyurdu-43406213"
+          "title": "II. Dünya Savaşı'ndan beri ilk. Almanya'da aşırı sağ depremi, 44 oyla eyalet başbakanlığı kazandılar",
+          "summary": "Almanya'nın doğusundaki Saksonya-Anhalt eyaletinde yapılan parlamento oylamasında aşırı sağcı AfD partisinin adayı Ulrich Siegmund, ikinci turda salt çoğunluğu sağlayarak eyalet başbakanı seçildi. Almanya için Alternatif (AfD) partisinin 36 yaşındaki adayı Ulrich Siegmund, bugün Saksonya-Anhalt Eyalet Parlamentosu'nda ikinci tur oylamada 44 oyla eyalet başbakanı seçildi.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-ii-dunya-savasindan-beri-ilk-almanyada-asiri-sag-depremi-44-oyla-eyalet-basbakanligi-kazandilar-1754548"
         },
         {
-          "title": "Tesla ve SpaceX görüşmeleri sonlandırdı. Tarihin en büyük kurumsal birleşmesi neden çöktü?",
-          "summary": "Elon Musk'ın iki büyük şirketi Tesla ve SpaceX, değerleme başta olmak üzere koşullarda uzlaşamayınca aylardır süren birleşme görüşmelerini dün sonlandırdı. Milyarder Elon Musk'ın liderliğindeki elektrikli araç üreticisi Tesla ile uzay ve havacılık şirketi SpaceX, tarihin en büyük kurumsal birleşmesi olabilecek görüşmeleri dün sonlandırdı.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-tesla-ve-spacex-gorusmeleri-sonlandirdi-tarihin-en-buyuk-kurumsal-birlesmesi-neden-coktu-1754505"
+          "title": "Suriye'de devrimin ikinci yıl dönümü: Dışişleri Bakanlığı'ndan kutlama mesajı! Halk meydanları doldurdu",
+          "summary": "Suriye'de 61 yıllık Baas rejiminin devrilmesinin ikinci yıl dönümü dolayısıyla başkent Şam'da kutlamalar düzenlendi. Suriye, geride kalan iki yılda Türkiye'nin de desteğiyle güvenlik, ekonomi ve diplomasi alanlarında önemli adımlar attı. Dışişleri Bakanlığı, devrimin ikinci yıl dönümü dolayısıyla kutlama mesajı paylaştı.",
+          "source": "https://www.hurriyet.com.tr/dunya/suriyede-devrimin-ikinci-yil-donumu-disisleri-bakanligindan-kutlama-mesaji-halk-meydanlari-doldurdu-43406673"
         },
         {
-          "title": "Türk matematikçi Levent Alpöge'den bilim dünyasını heyecanlandıran iddia: En önemli problemler yapay zekayla çözüldü",
-          "summary": "ABD'li yapay zeka şirketi Anthropic'te görev yapan matematikçi Levent Alpöge, Claude'un desteğiyle matematik dünyasının yıllardır üzerinde çalıştığı bazı önemli problemleri çözdüklerini öne sürdü.",
-          "source": "https://www.hurriyet.com.tr/dunya/turk-matematikci-levent-alpogeden-bilim-dunyasini-heyecanlandiran-iddia-en-onemli-problemler-yapay-zekayla-cozuldu-43406181"
+          "title": "AB'den Suriye'ye destek mesajı: Yeni bir sayfa açıldı",
+          "summary": "Avrupa Birliği (AB) Dış İlişkiler ve Güvenlik Politikası Yüksek Temsilcisi Kaja Kallas ile AB Komisyonu üyeleri Dubravka Suica ve Hadja Lahbib, Suriye'de 61 yıllık Baas rejiminin devrilmesinin 2. yılında halkın ülke tarihinde yeni sayfa açtığını belirterek Birliğin bu ülkeyle siyasi ve ekonomik bağlarını derinleştirmede kararlı olduğunu bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/abden-suriyeye-destek-mesaji-yeni-bir-sayfa-acildi-43406671"
         },
         {
-          "title": "Yunan ve Yahudi lobilerinden Türkiye'nin F-35 alımını engellemek için yeni hamle",
-          "summary": "Türkiye'nin F-35 programına dönüşüne ilişkin Washington'dan gelen olumlu mesajlar, ABD'deki Yunan ve Yahudi lobilerini harekete geçirdi. Trump yönetimine ortak mektup gönderen iki kuruluş, Türkiye'nin S-400'leri elden çıkarmasının yeterli görülmemesini ve Ankara'ya yönelik yaptırımların sürdürülmesini talep etti. Öte yandan, Birleşik Krallık'ta eğitim alan Türk pilotunun Eurofighter Typhoon ile ilk solo uçuşunu gerçekleştirmesi İsrail basınında geniş yankı uyandırdı.",
-          "source": "https://www.hurriyet.com.tr/dunya/yunan-ve-yahudi-lobilerinden-turkiyenin-f-35-alimini-engellemek-icin-yeni-hamle-43406079"
+          "title": "NYT'den SpaceX'in yapay zeka birimine telif hakkı davası",
+          "summary": "ABD'de The New York Times (NYT) gazetesi, haber meti ve makalelerini yapay zeka modellerinin eğitilmesinde izinsiz kullandığı gerekçesiyle Elon Musk'ın SpaceX şirketinin yapay zeka birimini dava etti. Dünyanın en zengin iş insanlarından Elon Musk'ın sahibi olduğu SpaceX şirketinin yapay zeka birimi \"SpaceX Super Intelligence\" (SpaceXSI), şirketin gelirlerinden yarısından fazlasını oluşturuyor ve Grok yapay zeka asistanının çalışmasını sağlıyor.",
+          "source": "https://www.ntv.com.tr/dunya/nytden-spacexin-yapay-zeka-birimine-telif-hakki-davasi-1754555"
         }
       ]
     },
     "ekonomi": {
-      "text": "Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler. Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?. Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur.",
+      "text": "Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler. Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?.",
       "items": [
+        {
+          "title": "Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede",
+          "summary": "İstanbul'da \"Tarladan markete fiyat yolculuğu\" soruşturması kapsamında 41 sanık hakkında hazırlanan iddianamede, sebze ve meyve fiyatlarını manipüle eden firmaların vefat etmiş kişiler, paketleme işçileri ve aşçılar adına milyonlarca liralık sahte müstahsil makbuzu kestiği belirlendi; sanıklar hakkında 34 yıl 6'şar aya kadar hapis istendi.",
+          "source": "https://www.hurriyet.com.tr/gundem/mezardaki-vatandasa-ve-asciya-milyonluk-makbuz-kesmisler-tarladan-markete-fahis-fiyat-tezgahi-iddianamede-43406466"
+        },
         {
           "title": "Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz",
           "summary": "‘2’nci Palandöken Ekonomi Forumu’na bir video mesaj gönderen Cumhurbaşkanı Erdoğan, “Türkiye Yüzyılı vizyonumuz doğrultusunda ülkemizi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz” dedi.",
@@ -115,51 +120,46 @@
           "title": "Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?",
           "summary": "Türkiye ile Rusya arasındaki ticarette dengeleri değiştirebilecek yeni bir dönem başlıyor. 100 milyar dolarlık hedefin konuşulduğu bu süreçte, Türkiye’de ilk kez üretilecek bir sanayi ürünü, milyarlarca dolarlık enerji projeleri ve dikkat çeken yatırım hamleleri öne çıkıyor. İki ülke arasındaki ortaklığın bilinmeyen boyutu ise ortaya çıkan rakamlarda gizli. Peki, bu iş birliği Türkiye’ye neler kazandıracak? İşte detaylar…",
           "source": "https://www.hurriyet.com.tr/gundem/rusya-ile-yeni-ekonomik-denklem-100-milyar-dolarlik-hedef-turkiyeyi-neler-bekliyor-hangi-firsatlar-kapida-43396281"
-        },
-        {
-          "title": "Özgür Özel’den Ekrem İmamoğlu açıklaması: Adaylığının önünde engel yoktur",
-          "summary": "YENİ Parti Genel Başkanı Özgür Özel, İstanbul Büyükşehir Belediye Başkanlığı görevinden uzaklaştırılan tutuklu Ekrem İmamoğlu'nun Brüksel Özgür Üniversitesi’ne 10 Eylül 2025’te başvurduğunu ve 2 Temmuz 2026'da mezun olduğunu söyleyerek, \"Bugün Ekrem Başkan’ın adaylığının önünde bir engel yoktur\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/ozgur-ozelden-ekrem-imamoglu-aciklamasi-adayliginin-onunde-engel-yoktur-43396545"
         }
       ]
     },
     "spor": {
-      "text": "Beşiktaş'ta Agbadou şoku! 'Evinde geçirdiği kaza sonucu ayak bileğinde kırık tespit edildi. Galatasaray Yunanistan deplasmanında kazanır, Barça dev maçta City’yi mağlup eder! İşte Misli’de günün en çok oynanan maçları. Beşiktaş'ın eski yıldızı Rafa Silva, Fenerbahçe'ye önerildi! Sarı-lacivertlilerden sürpriz yanıt. Şampiyonlar Ligi’nde dev karşılaşma! Barcelona-Manchester City maçının heyecanı canlı sohbet ile Misli’de. Galatasaray Devler Ligi'nde AEK deplasmanında! Maçın heyecanı canlı sohbet ile Misli'de. Alperen Şengün, 'Batı'nın en iyisi!. Toronto'da Scottie Barnes'ın gecesi: Tam 54 sayı attı!.",
+      "text": "Dietmar Kühbauer'den Mason Greenwood açıklaması: 'Oyununu bozmaya çalışacağız!'. Galatasaray'dan TFF'ye Muş maçı için zemin başvurusu. Türk sporunun acı kaybı: Hikmet Kandeydi vefat etti. Fenerbahçe'nin LASK maçının kamp kadrosu belli oldu. Richarlison'un menajeri, Süper Lig deviyle görüşmek için İstanbul'a geldi!. TFF açıkladı: Bir grup fanatik tesisleri basıp, personelimize saldırdı! İstanbul Emniyet Müdürlüğü: 58 şahıs yakalandı. Trabzonspor-Jablonec maçına İngiliz hakem.",
       "items": [
         {
-          "title": "Beşiktaş'ta Agbadou şoku! 'Evinde geçirdiği kaza sonucu ayak bileğinde kırık tespit edildi",
-          "summary": "Beşiktaş, futbolcusu Emmanuel Agbadou'nun evinde geçirdiği kaza sonrası ayak bileğinde kırık tespit edildiğini açıkladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-agbadou-soku-evinde-gecirdigi-kaza-sonucu-ayak-bileginde-kirik-tespit-edildi-43406295"
+          "title": "Dietmar Kühbauer'den Mason Greenwood açıklaması: 'Oyununu bozmaya çalışacağız!'",
+          "summary": "UEFA Şampiyonlar Ligi'nin altıncı haftasındaki LASK-Fenerbahçe mücadelesi öncesinde LASK Teknik Direktörü Dietmar Kühbauer, yarın oynanacak maçta galibiyet hedeflediklerini söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/dietmar-kuhbauerden-mason-greenwood-aciklamasi-oyununu-bozmaya-calisacagiz-43406853"
         },
         {
-          "title": "Galatasaray Yunanistan deplasmanında kazanır, Barça dev maçta City’yi mağlup eder! İşte Misli’de günün en çok oynanan maçları",
-          "summary": "İddaa programı içerisinde yer alan günün en çok oynanan bahislerini ve Misli yazarlarının bu maçlar için yaptığı yorumları sizler için derledik.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-yunanistan-deplasmaninda-kazanir-barca-dev-macta-cityyi-maglup-eder-iste-mislide-gunun-en-cok-oynanan-maclari-43406214"
+          "title": "Galatasaray'dan TFF'ye Muş maçı için zemin başvurusu",
+          "summary": "Galatasaray, RAMS Park zemininde başlayacak bakım çalışmaları için TFF'den Muşspor ile oynanacak maçın tarihinin değişmesini talep etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-tffye-mus-maci-icin-zemin-basvurusu-43406740"
         },
         {
-          "title": "Beşiktaş'ın eski yıldızı Rafa Silva, Fenerbahçe'ye önerildi! Sarı-lacivertlilerden sürpriz yanıt",
-          "summary": "Marco Asensio'dan ocak ayının ortasına dek faydalanamayacak olan Fenerbahçe'ye sürpriz bir öneri geldi. Beşiktaş'ın eski yıldızı Rafa Silva, menajerler aracılığıyla sarı-lacivertlilere önerildi. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasin-eski-yildizi-rafa-silva-fenerbahceye-onerildi-sari-lacivertlilerden-surpriz-karar-43406078"
+          "title": "Türk sporunun acı kaybı: Hikmet Kandeydi vefat etti",
+          "summary": "Veteranlar yaş grubunda Avrupa ve dünya şampiyonlukları bulunan eski milli atlet ve antrenör Hikmet Kandeydi, 94 yaşında hayatını kaybetti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/turk-sporunun-aci-kaybi-hikmet-kandeydi-vefat-etti-43406607"
         },
         {
-          "title": "Şampiyonlar Ligi’nde dev karşılaşma! Barcelona-Manchester City maçının heyecanı canlı sohbet ile Misli’de",
-          "summary": "UEFA Şampiyonlar Ligi'nin 6. haftasında İspanya La Liga devi Barcelona evinde İngiliz devi Manchester City’yi ağırlıyor. Maçın heyecanı canlı sohbet ile Misli'de yaşanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/sampiyonlar-liginde-dev-karsilasma-barcelona-manchester-city-macinin-heyecani-canli-sohbet-ile-mislide-43406038"
+          "title": "Fenerbahçe'nin LASK maçının kamp kadrosu belli oldu",
+          "summary": "Fenerbahçe, UEFA Şampiyonlar Ligi'nde deplasmanda oynayacağı LASK Linz karşılaşmasının kamp kadrosunu açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-lask-macinin-kamp-kadrosu-belli-oldu-43406591"
         },
         {
-          "title": "Galatasaray Devler Ligi'nde AEK deplasmanında! Maçın heyecanı canlı sohbet ile Misli'de",
-          "summary": "Galatasaray, UEFA Şampiyonlar Ligi'nin 6. haftasında deplasmanda Yunan ekibi AEK ile karşılaşıyor. Maçın heyecanı canlı sohbet ile Misli'de yaşanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-devler-liginde-aek-deplasmaninda-macin-heyecani-canli-sohbet-ile-mislide-43405993"
+          "title": "Richarlison'un menajeri, Süper Lig deviyle görüşmek için İstanbul'a geldi!",
+          "summary": "Premier Lig ekibi Tottenham'da gözden çıkarılan Brezilyalı forvet oyuncusu Richarlison'un temsilcisi, transfer görüşmeleri yapmak üzere İstanbul'a geldi. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/richarlisonun-menajeri-super-lig-deviyle-gorusmek-icin-istanbula-geldi-43406426"
         },
         {
-          "title": "Alperen Şengün, 'Batı'nın en iyisi!",
-          "summary": "Houston Rockets forması giyen milli oyuncu Alperen Şengün, NBA Batı Konferansı'nda \"haftanın oyuncusu\" seçildi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengun-batinin-en-iyisi-43405954"
+          "title": "TFF açıkladı: Bir grup fanatik tesisleri basıp, personelimize saldırdı! İstanbul Emniyet Müdürlüğü: 58 şahıs yakalandı",
+          "summary": "Türkiye Futbol Federasyonu, Sakaryaspor – İnegölspor maçındaki tartışmalı pozisyonları öne sürerek Riva tesislerine izinsiz şekilde giren bir grup fanatiğin olay çıkardığını ve personele fiziksel saldırıda bulunduğunu açıkladı. Olay sonrası İstanbul Emniyet Müdürlüğü darp olayının tespit edilmesi üzerine 58 şahsın yakalandığını açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/tffden-aciklama-tesislerimize-izinsiz-sekilde-giren-bir-grup-fanatik-personelimize-fiziksel-saldirida-bulundu-43406457"
         },
         {
-          "title": "Toronto'da Scottie Barnes'ın gecesi: Tam 54 sayı attı!",
-          "summary": "NBA'de Toronto Raptors, konuk ettiği Charlotte Hornets'ı Scottie Barnes'ın 54 sayısıyla 117-111 yendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/torontoda-scottie-barnesin-gecesi-tam-54-sayi-atti-43405947"
+          "title": "Trabzonspor-Jablonec maçına İngiliz hakem",
+          "summary": "Trabzonspor'un Konferans Ligi'nde oynayacağı Jablonec maçını İngiliz hakem John Brooks'un yöneteceği açıklandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-jablonec-macina-ingiliz-hakem-43406414"
         }
       ]
     },
