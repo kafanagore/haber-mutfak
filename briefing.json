@@ -1,90 +1,90 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-09T10:00:03.322Z",
+  "generatedAt": "2026-12-09T16:00:03.364Z",
   "categories": {
     "gundem": {
-      "text": "10 katlı binayı duman sardı: Mahsur kalanlara itfaiyeden zamanında müdahale. BEDAŞ duyurdu, bu gece başlıyor. İstanbul'un 21 ilçesinde elektrik kesintisi yaşanacak. Ameliyathaneye eşiyle helalleşerek girdi, çifte mucizeyle uyandı: Önce anne oldu, sonra kalbi yenilendi. Ünlü oyuncudan çocuğa kar topu dayağı: Kafa attı, yetmedi yerdeyken gözünü tekmeledi. Anayasa Mahkemesi'nin yeni başkanı belli oldu. Muhterem İnce'den ilk mesaj. Gizli bölmeye zulalarken gökyüzünden yakalandılar: Hatay polisinden suçüstü operasyonu. Aksaray'da iki aracın çarpıştığı kazada 5 kişi hastanelik oldu.",
+      "text": "CHP Sözcüsü Sarı'dan kongre ve kurultay açıklaması. Borsa günü yükselişle kapadı. Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti. Bakan Fidan, Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi. Ali Tıp raporundaki detayla belirlendi | İntihar etti denilen kadının katili aileden çıktı. Bartın'daki maden faciasından bir acı haber daha! Can kaybı 2'ye çıktı. Cumhurbaşkanı Yardımcısı Cevdet Yılmaz: Uluslararası toplum artık Gazze'de insanlığın ortak vicdanının sınandığını görmek zorunda.",
       "items": [
         {
-          "title": "10 katlı binayı duman sardı: Mahsur kalanlara itfaiyeden zamanında müdahale",
-          "summary": "Bağcılar'da giriş kattaki dükkanda başlayan yangın kısa sürede üst katlara sirayet eden yoğun duman nedeniyle paniğe neden oldu; itfaiye ekipleri dairelerinde kapana kısılan bina sakinlerini güvenli şekilde dışarı çıkardı.",
-          "source": "https://www.hurriyet.com.tr/gundem/10-katli-binayi-duman-sardi-mahsur-kalanlara-itfaiyeden-zamaninda-mudahale-43407691"
+          "title": "CHP Sözcüsü Sarı'dan kongre ve kurultay açıklaması",
+          "summary": "CHP Genel Başkan Yardımcısı ve Parti Sözcüsü Müslim Sarı, Yargıtay'ın CHP kurultay davasındaki mutlak butlana ilişkin kararına yönelik, \"CHP'nin kongrelerinin ve kurultayının yapılması önünde bir engel kalmamıştır.\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/chp-sozcusu-saridan-kongre-ve-kurultay-aciklamasi-43408209"
         },
         {
-          "title": "BEDAŞ duyurdu, bu gece başlıyor. İstanbul'un 21 ilçesinde elektrik kesintisi yaşanacak",
-          "summary": "Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından 10 Aralık tarihli planlı kesinti programı yayınlandı. İstanbul Avrupa Yakası'nda bulunan 21 ilçede 8 saatlik elektrik kesintisi yaşanacak. İstanbul Avrupa Yakası'nda yaşayan vatandaşlar, BEDAŞ tarafından yayınlanan planlı kesinti programını sorguluyor. İstanbul'un 21 ilçesinde yapılacak olan kesintiler 8 saate kadar sürecek. Bu gece yarısı itibarıyla ise Zeytinburnu, Bayrampaşa ve Esenyurt'ta toplam 3 ilçede kesintiler başlayacak.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-bedas-duyurdu-bu-gece-basliyor-istanbulun-21-ilcesinde-elektrik-kesintisi-yasanacak-1754683"
+          "title": "Borsa günü yükselişle kapadı",
+          "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,38 değer kazanarak 10.812,17 puandan tamamladı.",
+          "source": "https://www.hurriyet.com.tr/gundem/borsa-gunu-yukselisle-kapadi-43408204"
         },
         {
-          "title": "Ameliyathaneye eşiyle helalleşerek girdi, çifte mucizeyle uyandı: Önce anne oldu, sonra kalbi yenilendi",
-          "summary": "İzmir'de satürasyonu 50'ye kadar düşen ve akciğer ödemiyle yaşam savaşı veren anne adayı için doktorlar zamana karşı yarıştı; yarım saat içinde bebeği sezaryenle alınan genç kadın, ardından yapılan 8 saatlik kritik kalp operasyonunun ardından oğlu Timur'u kucağına aldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/ameliyathaneye-esiyle-helalleserek-girdi-cifte-mucizeyle-uyandi-once-anne-oldu-sonra-kalbi-yenilendi-43407661"
+          "title": "Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti",
+          "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Jean-Christophe Carret'i kabul etti.",
+          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-dunya-bankasi-turkiye-ulke-direktoru-carreti-kabul-etti-43408199"
         },
         {
-          "title": "Ünlü oyuncudan çocuğa kar topu dayağı: Kafa attı, yetmedi yerdeyken gözünü tekmeledi",
-          "summary": "Oyuncu Reha Beyoğlu, site bahçesinde oynayan çocukların attığı kar topu evinin camına denk gelince dehşet saçtı. Beyoğlu, pencereden atlayıp yakaladığı A.F.Ö'ye kafa attı. Oyuncu Beyoğlu’nun oğlu, darp sırasında babasına ‘Baba artık yeter’ diyerek engel olmaya çalıştı. Öfkesi dinmeyen Beyoğlu, bu kez de yerdeki çocuğun gözüne sert bir tekme daha attı.",
-          "source": "https://www.hurriyet.com.tr/gundem/unlu-oyuncudan-cocuga-kar-topu-dayagi-kafa-atti-yetmedi-yerdeyken-gozunu-tekmeledi-43407640"
+          "title": "Bakan Fidan, Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi",
+          "summary": "Dışişleri Bakanı Hakan Fidan, Ankara'daki Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-fidan-golbasi-polis-akademisinde-polis-adaylari-ile-bir-araya-geldi-43408196"
         },
         {
-          "title": "Anayasa Mahkemesi'nin yeni başkanı belli oldu. Muhterem İnce'den ilk mesaj",
-          "summary": "Anayasa Mahkemesi'nde (AYM) Kadir Özkaya'nın görev süresinin dolması nedeniyle bugün başkanlık seçimi yapıldı. Muhterem İnce yeni başkan olarak seçildi. Yüksek Mahkeme'de başkanlık seçimi bugün gerçekleşti. Anayasa Mahkemesi Başkanlığına Muhterem İnce seçildi. Anayasa Mahkemesi Genel Kurulu başkanlık seçimi için bugün toplandı. 12 yıllık görev süresi 22 Aralık'ta dolacak Kadir Özkaya'nın yerine AYM Başkanlığına Muhterem İnce seçildi.",
-          "source": "https://www.ntv.com.tr/turkiye/anayasa-mahkemesinin-yeni-baskani-belli-oldu-muhterem-inceden-ilk-mesaj-1754602"
+          "title": "Ali Tıp raporundaki detayla belirlendi | İntihar etti denilen kadının katili aileden çıktı",
+          "summary": "Eskişehir’de aile bireylerinin intihar ettiğini iddia ettiği Emine Kaya’nın (52) ölümünde sır perdesi aralandı. Adli Tıp raporundaki ‘bitişik atış’ detayı cinayeti ortaya çıkardı. Torun Mustafa Kaya, tutuklu yargılandığı mahkemede müebbet hapis cezasına çarptırıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/ali-tip-raporundaki-detayla-belirlendi-intihar-etti-denilen-kadinin-katili-aileden-cikti-43408165"
         },
         {
-          "title": "Gizli bölmeye zulalarken gökyüzünden yakalandılar: Hatay polisinden suçüstü operasyonu",
-          "summary": "Kırıkhan'da aracın gizli bölmelerine metamfetamin saklama telaşındaki zehir tacirleri dron kamerasına takıldı; polis ekiplerinin anında baskınıyla kıskıvrak yakalanan şüpheliler ve diğer operasyonda yakalanan 1 kişi cezaevine gönderildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/gizli-bolmeye-zulalarken-gokyuzunden-yakalandilar-hatay-polisinden-sucustu-operasyonu-43407649"
+          "title": "Bartın'daki maden faciasından bir acı haber daha! Can kaybı 2'ye çıktı",
+          "summary": "Bartın'ın Amasra ilçesinde yerin 410 metre altında meydana gelen metan gazı parlamasının ardından bir madenci daha yaşamını yitirdi. Kocaeli Şehir Hastanesi'nde tedavi gören, evli ve bir çocuk babası Ferdi Karga tüm müdahalelere rağmen kurtarılamadı. Olayda hayatını kaybedenlerin sayısı 2'ye yükseldi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bartindaki-maden-faciasindan-bir-aci-haber-daha-can-kaybi-2ye-cikti-43408156"
         },
         {
-          "title": "Aksaray'da iki aracın çarpıştığı kazada 5 kişi hastanelik oldu",
-          "summary": "Aksaray'ın Bağlıkaya beldesinde otomobil ile kamyonetin karıştığı trafik kazasında 5 kişi yaralandı. Hastaneye kaldırılan yaralılardan 3'ünün hayati tehlikesinin bulunduğu öğrenildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/aksarayda-iki-aracin-carpistigi-kazada-5-kisi-hastanelik-oldu-43407563"
+          "title": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz: Uluslararası toplum artık Gazze'de insanlığın ortak vicdanının sınandığını görmek zorunda",
+          "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Gazze halkının içinde bulunduğu şartların sürmesi kabul edilemez ve uluslararası toplum artık Gazze'de insan haklarının, insanlığın ortak vicdanının sınandığını görmek zorundadır. Gazze'de bu insanlık utancı yaşanırken sessiz kalanların, insan hakları konusunda söyledikleri hiçbir sözün, tavrın inandırıcılığı olamaz\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-cevdet-yilmaz-uluslararasi-toplum-artik-gazzede-insanligin-ortak-vicdaninin-sinandigini-gormek-zorunda-43408073"
         }
       ]
     },
     "dunya": {
-      "text": "Avustralya'da okullarda akıllı gözlük kullanımına yasak geliyor. ABD'den Suriye'ye yeşil ışık! 47 yıllık yasak kaldırıldı. İsrail ile iş birliği maddesi ABD'nin 2027 savunma bütçesi taslağından düşürüldü. 'Türkiye dünyaya örnek oluyor!' IATA'dan dikkat çeken değerlendirme. Ettiği hakaretlerle biliniyordu. Beyaz Saray'da bir üst düzey ayrılık daha. Muhalefet lideri hükümeti kurduğunu duyurmuştu! Netanyahu'dan ilk açıklama: Yıkım hükümeti. NATO'ya kritik uyarı: 2028'e hazır olun.",
+      "text": "Almanya Başbakanı Merz'e mecliste şok protesto. Yemen ordusundan Husilerin komuta kademesine operasyon. İran'dan Eisenkot'a: Netanyahu ve Trump'tan ders çıkar. Dışişleri Bakanı Hakan Fidan, Köklerden Geleceğe Kürsü Buluşmaları programına katıldı. KKTC'de seçim sonrası gözler koalisyon görüşmelerinde: TDP'den CTP'ye yeşil ışık. Nepal'de okul otobüsü devrildi: 2 kişi yaşamını yitirdi. Siber saldırı dalgası Avustralya'ya ulaştı: Milyonlarca kişinin verileri sızdırıldı.",
       "items": [
         {
-          "title": "Avustralya'da okullarda akıllı gözlük kullanımına yasak geliyor",
-          "summary": "Avustralya'nın Yeni Güney Galler eyaleti, öğrencilerin ve okul personelinin güvenliğini tehdit edebileceği gerekçesiyle akıllı gözlüklerin devlet okullarında kullanımını yasaklayacak. Giyilebilir teknoloji ürünlerinin kullanımına yönelik güvenlik ve mahremiyet tartışmaları sürerken, Avustralya'da okullardaki akıllı gözlük kullanımına ilişkin yeni bir karar alındı. Yeni Güney Galler eyalet yönetimi, akıllı gözlüklerin devlet okullarında kullanımını 2027 eğitim-öğretim yılından itibaren yasaklayacağını duyurdu.",
-          "source": "https://www.ntv.com.tr/dunya/avustralyada-okullarda-akilli-gozluk-kullanimina-yasak-geliyor-1754677"
+          "title": "Almanya Başbakanı Merz'e mecliste şok protesto",
+          "summary": "Almanya Başbakanı Friedrich Merz, Saksonya-Anhalt eyalet başbakanlığına Almanya için Alternatif (AfD) Partili Ulrich Siegmund'un seçilmesinin ardından gerçekleşen ilk meclis oturumunda Sol Parti milletvekilleri tarafından protesto edildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/almanya-basbakani-merze-mecliste-sok-protesto-43408200"
         },
         {
-          "title": "ABD'den Suriye'ye yeşil ışık! 47 yıllık yasak kaldırıldı",
-          "summary": "ABD Ticaret Bakanlığı, silah ambargosuyla ilgili ihracat kontrolleri içeren listeden Suriye'yi çıkardı. ABD'nin Ankara Büyükelçisi ve Suriye ile Irak Özel Temsilcisi Tom Barrack, bu kararı, \"ABD-Suriye ilişkilerinin normalleşmesi için önemli bir kilometre taşı\" olarak nitelendirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/abdden-suriyeye-yesil-isik-47-yillik-yasak-kaldirildi-43407580"
+          "title": "Yemen ordusundan Husilerin komuta kademesine operasyon",
+          "summary": "Yemen hükümetine bağlı ordu, ülkenin güneybatısındaki Taiz ilinde İran destekli Husilere yönelik düzenlenen hava saldırılarında aralarında komuta kademesinden isimlerin de bulunduğu 52 unsurun etkisiz hale getirildiğini duyurdu. Husiler ise Sana, Sada ve Taiz illerine yönelik saldırılarda sivil kayıpların yaşandığını bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/yemen-ordusundan-husilerin-komuta-kademesine-operasyon-43408177"
         },
         {
-          "title": "İsrail ile iş birliği maddesi ABD'nin 2027 savunma bütçesi taslağından düşürüldü",
-          "summary": "ABD'de 2027 Mali Yılı Ulusal Savunma Yetki Yasası (NDAA) düzenlemesindeki İsrail ile savunma iş birliğini ve istihbarat paylaşımını derinleştirmeye yönelik madde, taslağın son metninden çıkarıldı. ABD Temsilciler Meclisindeki Cumhuriyetçiler, 1,15 trilyon dolarlık 2027 Mali Yılı Ulusal Savunma Yetki Yasası 'nın (NDAA) son halini kamuoyuyla paylaştı.",
-          "source": "https://www.ntv.com.tr/dunya/israil-ile-is-birligi-maddesi-abdnin-2027-savunma-butcesi-taslagindan-dusuruldu-1754671"
+          "title": "İran'dan Eisenkot'a: Netanyahu ve Trump'tan ders çıkar",
+          "summary": "İran Meclisi Ulusal Güvenlik ve Dış Politika Komisyonu Başkanı İbrahim Azizi, İsrail'de başbakanlık görevini üstlenmeye hazırlanan Gadi Eisenkot'un İran'a yönelik olası bir ABD-İsrail saldırısını desteklemesine tepki gösterdi. Azizi, Eisenkot'u İran'a karşı adım atmadan önce Netanyahu ve Trump'ın \"başarısızlıklarından ders çıkarmaya\" çağırdı.",
+          "source": "https://www.hurriyet.com.tr/dunya/irandan-eisenkota-netanyahu-ve-trumptan-ders-cikar-43408173"
         },
         {
-          "title": "'Türkiye dünyaya örnek oluyor!' IATA'dan dikkat çeken değerlendirme",
-          "summary": "Uluslararası Hava Taşımacılığı Birliği (IATA) Başekonomisti Marie Owens Thomsen, Türkiye'nin havacılık sektörüne yönelik stratejik yaklaşımıyla dünyaya örnek olduğunu belirtti. Hava taşımacılığının ekonomik büyüme ve toplumsal refah açısından önemini vurgulayan Thomsen, artan enerji maliyetleri ve jeopolitik gerilimlerin küresel havacılık sektörü üzerindeki risklere de dikkat çekti.",
-          "source": "https://www.hurriyet.com.tr/dunya/turkiye-dunyaya-ornek-oluyor-iatadan-dikkat-ceken-degerlendirme-43407522"
+          "title": "Dışişleri Bakanı Hakan Fidan, Köklerden Geleceğe Kürsü Buluşmaları programına katıldı",
+          "summary": "Dışişleri Bakanı Hakan Fidan, Gölbaşı Polis Akademisi'nde düzenlenen program kapsamında polis adaylarıyla bir araya geldi. Emniyet teşkilatının önemine vurgu yapan Fidan, mesleğe hazırlanan polis adaylarına başarılar diledi.",
+          "source": "https://www.hurriyet.com.tr/dunya/disisleri-bakani-hakan-fidan-koklerden-gelecege-kursu-bulusmalari-programina-katildi-43408169"
         },
         {
-          "title": "Ettiği hakaretlerle biliniyordu. Beyaz Saray'da bir üst düzey ayrılık daha",
-          "summary": "Sosyal medyada ABD Başkanı Donald Trump'ı eleştirenlere yönelik hakarete varan yanıtlarıyla tanınan Beyaz Saray İletişim Direktörü Steven Cheung görevi bırakacağını açıkladı. ABD'de geçen ay yapılan Kongre seçimlerinde Cumhuriyetçilerin, Demokratlar karşısında hezimete uğramasının ardından Beyaz Saray'daki üst düzey ayrılıklara bir yenisi daha eklendi. Son olarak, 10 yıldır Trump'ın yanındaki en dikkat çekici isimlerden biri olan Beyaz Saray İletişim Direktörü Steven Cheung, görevden ayrılacağını duyurdu.",
-          "source": "https://www.ntv.com.tr/dunya/ettigi-hakaretlerle-biliniyordu-beyaz-sarayda-bir-ust-duzey-ayrilik-daha-1754655"
+          "title": "KKTC'de seçim sonrası gözler koalisyon görüşmelerinde: TDP'den CTP'ye yeşil ışık",
+          "summary": "KKTC'de erken genel seçimlerin ardından hükümet kurma çalışmaları sürerken Toplumcu Demokrasi Partisi (TDP) Genel Başkanı Zeki Çeler, Cumhuriyetçi Türk Partisi (CTP) ile olası koalisyon görüşmelerine hazır olduklarını belirtti. Mevcut Meclis aritmetiğinin iki partinin hükümet ortaklığına imkan tanıdığını belirten Çeler, nihai kararın partisinin yetkili organları tarafından verileceğini kaydetti.",
+          "source": "https://www.hurriyet.com.tr/dunya/kktcde-secim-sonrasi-gozler-koalisyon-gorusmelerinde-tdpden-ctpye-yesil-isik-43408159"
         },
         {
-          "title": "Muhalefet lideri hükümeti kurduğunu duyurmuştu! Netanyahu'dan ilk açıklama: Yıkım hükümeti",
-          "summary": "İsrail'in geçici Başbakanı Binyamin Netanyahu, muhalefet lideri Gadi Eisenkot'un hükümeti kurduğunu açıklamasına tepki gösterdi. Netanyahu, eni koalisyonu \"yıkım hükümeti\" ve \"ulusal felaket\" olarak nitelendirdi ve siyaset hayatını muhalefete liderlik ederek sürdüreceğini söyledi",
-          "source": "https://www.hurriyet.com.tr/dunya/muhalefet-lideri-hukumeti-kurdugunu-duyurmustu-netanyahudan-ilk-aciklama-yikim-hukumeti-43407457"
+          "title": "Nepal'de okul otobüsü devrildi: 2 kişi yaşamını yitirdi",
+          "summary": "Nepal'de pikniğe giden öğrencileri taşıyan okul otobüsü, yoldan çıkarak yaklaşık 70 metre aşağı yuvarlandı. Kazada 3 kişi hayatını kaybetti, 40'tan fazla kişi yaralandı.",
+          "source": "https://www.hurriyet.com.tr/dunya/nepalde-okul-otobusu-devrildi-2-kisi-yasamini-yitirdi-43408133"
         },
         {
-          "title": "NATO'ya kritik uyarı: 2028'e hazır olun",
-          "summary": "Estonya Savunma Bakanı Martin Herem, Rusya ile NATO arasında 2028'de savaş çıkabileceğini belirterek ittifakın mevcut savunma hazırlığı takviminin yetersiz kalabileceğini belirtti. Herem, Rusya'nın Ukrayna'dakine benzer yoğunlukta hava saldırıları düzenlemesi halinde Avrupa ülkelerinin mevcut hava savunma mühimmatının bir hafta içinde tükenebileceğini savundu.",
-          "source": "https://www.hurriyet.com.tr/dunya/natoya-kritik-uyari-2028e-hazir-olun-43407332"
+          "title": "Siber saldırı dalgası Avustralya'ya ulaştı: Milyonlarca kişinin verileri sızdırıldı",
+          "summary": "Avustralya'da bankalar, perakende zincirleri ve posta hizmetlerini hedef alan siber saldırılar milyonlarca müşteriyi etkiledi. Ülkenin en büyük süpermarket zinciri Woolworths'te 14 milyon müşteri saldırılardan etkilenirken, devletin posta ve kargo kuruluşu Australia Post'ta 5 milyon müşterinin kişisel verileri açığa çıktı.",
+          "source": "https://www.hurriyet.com.tr/dunya/siber-saldiri-dalgasi-avustralyaya-ulasti-milyonlarca-kisinin-verileri-sizdirildi-43408121"
         }
       ]
     },
     "ekonomi": {
-      "text": "Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler.",
+      "text": "Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?.",
       "items": [
         {
           "title": "Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı",
@@ -117,55 +117,70 @@
           "source": "https://www.hurriyet.com.tr/dunya/milyarder-yatirimci-warren-buffett-yasamini-yitirdi-43398016"
         },
         {
-          "title": "Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler",
-          "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,79 değer kazanarak 11.140,63 puandan tamamladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/borsa-gunu-yukselisle-tamamladi-iste-en-cok-kazandiran-sektorler-43397774"
+          "title": "Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?",
+          "summary": "Türkiye ile Rusya arasındaki ticarette dengeleri değiştirebilecek yeni bir dönem başlıyor. 100 milyar dolarlık hedefin konuşulduğu bu süreçte, Türkiye’de ilk kez üretilecek bir sanayi ürünü, milyarlarca dolarlık enerji projeleri ve dikkat çeken yatırım hamleleri öne çıkıyor. İki ülke arasındaki ortaklığın bilinmeyen boyutu ise ortaya çıkan rakamlarda gizli. Peki, bu iş birliği Türkiye’ye neler kazandıracak? İşte detaylar…",
+          "source": "https://www.hurriyet.com.tr/gundem/rusya-ile-yeni-ekonomik-denklem-100-milyar-dolarlik-hedef-turkiyeyi-neler-bekliyor-hangi-firsatlar-kapida-43396281"
         }
       ]
     },
     "spor": {
-      "text": "Fenerbahçe'de karar! Sözleşmesi feshedilebilir. Fransa Ligue 1 yayın hakları 2032'ye kadar beIN SPORTS'un oldu. Serdal Adalı'dan Agbadou, Vlahovic ve Galatasaray transfer iddiası açıklaması: Çıkış maddesi var diye gidecek değil. Bakan Bak: “Okul sporlarındaki başarı bizleri gelecek adına umutlandırıyor”. Devler Ligi’nde Arsenal, Real Madrid’i ağırlıyor! Maçın heyecanı canlı sohbet ile Misli’de. AEK-Galatasaray maçı sonrası ülke puanı güncellendi! Beraberlik ile son durum. Galatasaray'da Osimhen krizi! Ayrılık için temas başladı.",
+      "text": "Eyüpspor - Galatasaray maçı Recep Tayyip Erdoğan Stadyumu’nda oynanacak. Hakem oyuncunun ağzındaki kırmızı ışığı görünce oyundan çıkardı! Peki neden?. Arda Güler, Arda Gülmez'e imzalı Real Madrid forması gönderdi. Beşiktaş'ta karar zamanı! Spalletti'nin gözü onda. Beşiktaş'ın Leverkusen maçı kamp kadrosu belli oldu! 3 eksik. Galatasaray Başkanı Dursun Özbek: 'Hakem maçı çığırından çıkarmak için elinden geleni yaptı!'. İki Misli üyesinden toplam 3 milyon 753 bin TL kazanç!.",
       "items": [
         {
-          "title": "Fenerbahçe'de karar! Sözleşmesi feshedilebilir",
-          "summary": "Fenerbahçe yönetimi, sezon başında kadrosuna kattığı Romelu Lukaku konusunda ara transfer sezonunda yeni bir karar alabilir.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-karar-sozlesmesi-feshedilebilir-43407618"
+          "title": "Eyüpspor - Galatasaray maçı Recep Tayyip Erdoğan Stadyumu’nda oynanacak",
+          "summary": "SÜPER Lig’in 15’inci haftasındaki Eyüpspor - Galatasaray karşılaşması Kasımpaşa Recep Tayyip Erdoğan Stadyumu’nda oynanacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/eyupspor-galatasaray-maci-recep-tayyip-erdogan-stadyumunda-oynanacak-43408132"
         },
         {
-          "title": "Fransa Ligue 1 yayın hakları 2032'ye kadar beIN SPORTS'un oldu",
-          "summary": "beIN SPORTS, Fransa Ligue 1'in yayın hakları konusunda kritik bir anlaşmaya imza attı. 2012 yılından bu yana ligin köklü iş ortaklarından biri olan yayıncı kuruluş, 2027-2032 dönemini kapsayan yeni süreçte Ligue 1'in tüm yayın haklarını tek başına bünyesine kattı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fransa-ligue-1-yayin-haklari-2032ye-kadar-bein-sportsun-oldu-43407589"
+          "title": "Hakem oyuncunun ağzındaki kırmızı ışığı görünce oyundan çıkardı! Peki neden?",
+          "summary": "Avustralya'da oynanan bir ragbi maçında hakem oyuncunun ağzında yanan kırmızı ışığı görünce oyuncuyu maçtan çıkardı. Peki neden? Hakemin bunu yapmasının çok önemli bir nedeni var. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/hakem-oyuncunun-agzindaki-kirmizi-isigi-gorunce-oyundan-cikardi-peki-neden-43408041"
         },
         {
-          "title": "Serdal Adalı'dan Agbadou, Vlahovic ve Galatasaray transfer iddiası açıklaması: Çıkış maddesi var diye gidecek değil",
-          "summary": "Beşiktaş Başkanı Serdal Adalı, Agbadou'nun sakatlığı, Dusan Vlahovic için çıkan Galatasaray transfer iddiasını ve gündemdeki konulara ilişkin açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/serdal-adalidan-agbadou-vlahovic-ve-galatasaray-transfer-iddiasi-aciklamasi-cikis-maddesi-var-diye-gidecek-degil-43407560"
+          "title": "Arda Güler, Arda Gülmez'e imzalı Real Madrid forması gönderdi",
+          "summary": "Real Madrid'in yıldız futbolcusu Arda Güler ile aynı yıl doğan ve aynı adı taşıyan Arda Gülmez, adaşının gönderdiği formayı özenle saklıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/arda-guler-arda-gulmeze-imzali-real-madrid-formasi-gonderdi-43408003"
         },
         {
-          "title": "Bakan Bak: “Okul sporlarındaki başarı bizleri gelecek adına umutlandırıyor”",
-          "summary": "Gençlik ve Spor Bakanı Dr. Osman Aşkın Bak, Brezilya’da düzenlenen 2026 Dünya Okul Sporları Oyunları’nda toplam 21 madalya kazanan milli sporcuları tebrik etti. Bakan Bak, genç sporcuların kazandığı madalyaların sevindirici olduğunu vurgulayarak, “Okul sporlarındaki başarı bizleri gelecek adına umutlandırıyor. Türk sporunun her geçen gün artan başarısının temelini; güçlü tesis altyapısı, erişilebilirlik, güçlü bir koordinasyon ve sporcu eğitimi oluşturuyor.” dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/bakan-bak-okul-sporlarindaki-basari-bizleri-gelecek-adina-umutlandiriyor-43407569"
+          "title": "Beşiktaş'ta karar zamanı! Spalletti'nin gözü onda",
+          "summary": "Beşiktaş'ın sezon başında Juventus'tan kiraladığı Fabio Miretti için ocak transfer sezonu hareketli geçebilir.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-karar-zamani-spallettinin-gozu-onda-43407964"
         },
         {
-          "title": "Devler Ligi’nde Arsenal, Real Madrid’i ağırlıyor! Maçın heyecanı canlı sohbet ile Misli’de",
-          "summary": "Şampiyonlar Ligi'nin 6. haftasında Arsenal, Real Madrid'i konuk ediyor. Maçın heyecanı canlı sohbet ile Misli'de yaşanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/devler-liginde-arsenal-real-madridi-agirliyor-macin-heyecani-canli-sohbet-ile-mislide-43407485"
+          "title": "Beşiktaş'ın Leverkusen maçı kamp kadrosu belli oldu! 3 eksik",
+          "summary": "Beşiktaş, UEFA Avrupa Ligi'nde oynayacağı Leverkuen maçının kadrosunu açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktasin-leverkusen-maci-kamp-kadrosu-belli-oldu-3-eksik-43407884"
         },
         {
-          "title": "AEK-Galatasaray maçı sonrası ülke puanı güncellendi! Beraberlik ile son durum",
-          "summary": "Galatasaray'ın AEK deplasmanından 3-3'lük beraberlikle dönmesi sonrası Türkiye'nin ülke puanı sıralamasındaki son durumu belli oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/aek-galatasaray-maci-sonrasi-ulke-puani-guncellendi-beraberlik-ile-son-durum-43407333"
+          "title": "Galatasaray Başkanı Dursun Özbek: 'Hakem maçı çığırından çıkarmak için elinden geleni yaptı!'",
+          "summary": "Galatasaray Başkanı Dursun Özbek, AEK maçında yaşananlar ve mücadele hakemiyle ilgili açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-baskani-dursun-ozbek-hakem-maci-cigirindan-cikarmak-icin-elinden-geleni-yapti-43407820"
         },
         {
-          "title": "Galatasaray'da Osimhen krizi! Ayrılık için temas başladı",
-          "summary": "Galatasaray'ın Nijeryalı golcüsü Victor Osimhen, 3-3 berabere kalınan AEK maçında da oynamamıştı. Golcü futbolcu için yeni iddia ortaya atıldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-osimhen-krizi-ayrilik-icin-temas-basladi-43407310"
+          "title": "İki Misli üyesinden toplam 3 milyon 753 bin TL kazanç!",
+          "summary": "Misli Arena'da paylaşılan iki farklı kupon, elde edilen yüksek kazançlarla dikkat çekti. Yaptığı kupona Misli Arena’da da yer veren üyeler, diğer Misli üyeleriyle de kuponunu paylaştı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/iki-misli-uyesinden-toplam-3-milyon-753-bin-tl-kazanc-43407753"
         }
       ]
     },
     "teknoloji": {
-      "text": "İnsansı robot asker eğitiminde: Hedef küçülterek sürünebiliyor. Microsoft yöneticisi uyardı: Yapay zeka kontrolden çıkıyor. AgenMerce ile yapay zekâ yanıtları markalar için yeni bir keşif alanı açıyor. WhatsApp'tan dolandırıcılık amaçlı mesajlara karşı yeni uyarı özelliği. Rus şirketi kuşları dron yapmış. Sandisk’ten Yılbaşı Hediyesi Önerileri: Yeni Yılın Anıları İçin Depolama Çözümleri. Washington endişeli. \"Çin, uzay savaşının önünü açtı\".",
+      "text": "Meta geri adım attı, WhatsApp'ta yeni dönem başladı. Tarihin en büyüğü. Samsung'dan 14,5 milyar dolarlık veri merkezi adımı. TEKNOFEST Mavi Vatan 2027 için geri sayım başladı. İnsansı robot asker eğitiminde: Hedef küçülterek sürünebiliyor. Microsoft yöneticisi uyardı: Yapay zeka kontrolden çıkıyor. AgenMerce ile yapay zekâ yanıtları markalar için yeni bir keşif alanı açıyor. WhatsApp'tan dolandırıcılık amaçlı mesajlara karşı yeni uyarı özelliği.",
       "items": [
+        {
+          "title": "Meta geri adım attı, WhatsApp'ta yeni dönem başladı",
+          "summary": "Rekabet Kurulu, WhatsApp'ta üçüncü taraf yapay zeka sohbet uygulamalarının yeniden faaliyet gösterebilmesine ilişkin geçici tedbir kararına uyum sağladığını açıkladı. Rekabet Kurulu, Meta Platforms, Inc., Meta Platforms Ireland Limited, WhatsApp LLC ve Meta Platforms İstanbul Bilişim Hizmetleri Ltd Şti.'den oluşan ekonomik bütünlüğünün WhatsApp'ta üçüncü taraf üretken yapay zeka sohbet robotlarının/asistanlarının yeniden faaliyet gösterebilmesine ilişkin geçici tedbir kararına uyum sağladığını kararlaştırdı.",
+          "source": "https://www.ntv.com.tr/teknoloji/galeri-meta-geri-adim-atti-whatsappta-yeni-donem-basladi-1754720"
+        },
+        {
+          "title": "Tarihin en büyüğü. Samsung'dan 14,5 milyar dolarlık veri merkezi adımı",
+          "summary": "Güney Koreli teknoloji devi Samsung, yapay zeka veri merkezlerine yönelik soğutma çözümlerini güçlendirmek amacıyla Modexus Solutions şirketini yaklaşık 14,5 milyar dolara satın alacağını duyurdu. Güney Koreli teknoloji ve çip üreticisi Samsung Electronics, bugün ABD merkezli veri merkezi soğutma sistemleri şirketi Modexus Solutions'ı yaklaşık 14,5 milyar dolara satın alacağını duyurdu. Anlaşma, Güney Koreli bir şirketin bugüne kadar gerçekleştirdiği en büyük yurt dışı satın alma olma özelliğini taşıyor.",
+          "source": "https://www.ntv.com.tr/teknoloji/tarihin-en-buyugu-samsungdan-145-milyar-dolarlik-veri-merkezi-adimi-1754692"
+        },
+        {
+          "title": "TEKNOFEST Mavi Vatan 2027 için geri sayım başladı",
+          "summary": "Milli Teknoloji Hamlesi vizyonunun denizlerdeki yansıması, “Mavi Vatan” temasıyla tekrar hayat buluyor. TEKNOFEST 2027 kapsamında 1-4 Temmuz 2027 tarihlerinde İzmir Tersanesi Komutanlığı’nda gerçekleşecek dünyanın en büyük Denizcilik, Havacılık, Uzay ve Teknoloji Festivali TEKNOFEST Mavi Vatan, denizcilik ve su altı teknolojilerinin ön plana çıkacağı özel bir etkinlik olarak teknoloji tutkunlarını yeniden bir araya getirecek. Teknoloji yarışmalarına son başvuru tarihi ise 10 Ocak!",
+          "source": "https://www.hurriyet.com.tr/teknoloji/teknofest-mavi-vatan-2027-icin-geri-sayim-basladi-43407706"
+        },
         {
           "title": "İnsansı robot asker eğitiminde: Hedef küçülterek sürünebiliyor",
           "summary": "Çin’deki Uluslararası Havacılık ve Uzay Fuarı’nda yeni nesil insansı robotlar tanıtıldı. En çok dikkat çeken ise zırhlı asker robot oldu.",
@@ -185,21 +200,6 @@
           "title": "WhatsApp'tan dolandırıcılık amaçlı mesajlara karşı yeni uyarı özelliği",
           "summary": "WhatsApp, tanınmayan numaralardan gelen dolandırıcılık amaçlı mesajlara karşı kullanıcıları uyarmak için \"Dolandırıcılık Uyarısı\" adlı yeni bir özelliği kullanıma sunmaya başladığını duyurdu. WhatsApp'ın internet sitesinden yapılan açıklamada, isteğe bağlı özelliğin tanınmayan kişilerden gelen mesajların dolandırıcılık amacı taşıyabileceğine ilişkin kullanıcıları uyardığı belirtildi.",
           "source": "https://www.ntv.com.tr/teknoloji/whatsapptan-dolandiricilik-amacli-mesajlara-karsi-yeni-uyari-ozelligi-1754484"
-        },
-        {
-          "title": "Rus şirketi kuşları dron yapmış",
-          "summary": "RUSYA merkezli nöroteknoloji şirketi Neiry, güvercinlerin beyinlerine yerleştirdiği sinir arayüzleri sayesinde kuşları uzaktan yönlendirilebilen “biyodronlara” dönüştürdüğünü öne sürdü.",
-          "source": "https://www.hurriyet.com.tr/dunya/rus-sirketi-kuslari-dron-yapmis-43405710"
-        },
-        {
-          "title": "Sandisk’ten Yılbaşı Hediyesi Önerileri: Yeni Yılın Anıları İçin Depolama Çözümleri",
-          "summary": "Sandisk, yılbaşı öncesinde hediye arayanlar için oyunculardan teknoloji tutkunlarına, içerik üreticilerinden hobi fotoğrafçılarına ve günlük teknoloji meraklılarına kadar her kullanıcıya hitap eden depolama çözümlerini bir araya getirdi.",
-          "source": "https://www.hurriyet.com.tr/advertorial/sandiskten-yilbasi-hediyesi-onerileri-yeni-yilin-anilari-icin-depolama-cozumleri-43405195"
-        },
-        {
-          "title": "Washington endişeli. \"Çin, uzay savaşının önünü açtı\"",
-          "summary": "Çin'in yörüngedeki uydudan yeryüzünden fırlatılan füzeyi engellemesi, Washington'u endişelendirdi. ABD'li amiral tarihi test için \"Uzay savaşının önündeki perdeyi kaldıran gelişme.\" dedi. ABD'nin uzay araştırmaları alanındaki işbirliğini yasaklaması ve Uluslararası Uzay İstasyonu (ISS) programına katılımını engellemesi nedeniyle kendi uzay istasyonu Tiangong'u kuran Çin, yörüngedeki çalışmalarını bir adım ileri taşıdı. Pekin yönetimi Dünya yörüngesinde diğer uydulara saldırabilecek bir silahı test etti.",
-          "source": "https://www.ntv.com.tr/teknoloji/washington-endiseli-cin-uzay-savasinin-onunu-acti-1754136"
         }
       ]
     },
