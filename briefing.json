@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-08T16:00:03.371Z",
+  "generatedAt": "2026-12-09T04:00:03.282Z",
   "categories": {
     "gundem": {
-      "text": "CHP lideri Kılıçdaroğlu: Seçimle gelen hiç kimsenin tutuklanıp hapse atılmasını istemem. Van-Bitlis yolunda yolcu otobüsü şarampole yuvarlandı: 2 ölü, 15 yaralı. Özel halk otobüsünün çarptığı kadın hayatını kaybetti. Cumhurbaşkanı Erdoğan, Şara ile telefonda görüştü. Bir anlık dalgınlık faciayla sonuçlandı: 5 aylık bebek hayatını kaybetti. Manavgat rüşvet davasında flaş karar: Eski başkan Niyazi Nefi Kara'nın cezası istinafta onandı. Bakımevinde hayatını kaybetmişti. Umut Erol'un yeni görüntüleri ortaya çıktı.",
+      "text": "Kadıköy’de 14 katlı binada yangın: 23 kişi tahliye edildi. Marmara'da fırtına uyarısı: İDO ve BUDO’dan sefer iptalleri. Birçok ilde eğitime kar engeli: Hangi il ve ilçelerde okullar tatil?. Dışişleri Bakanlığı’ndan Husilerin, Suudi Arabistan’daki saldırılarına kınama. TBMM'nin ve Enerji ve Tabii Kaynaklar ile Milli Savunma bakanlıklarının 2027 yılı bütçeleri kabul edildi. DMM'den 'doğal gaz' iddialarına yalanlama. Mersin'de 270 kişiyi dolandıran şebekeye operasyon: 11 gözaltı.",
       "items": [
         {
-          "title": "CHP lideri Kılıçdaroğlu: Seçimle gelen hiç kimsenin tutuklanıp hapse atılmasını istemem",
-          "summary": "CHP Genel Başkanı Kemal Kılıçdaroğlu, \"Ben seçimle gelen hiç kimsenin tutuklanıp hapse atılmasını istemem. Bunu da açık yüreklilikle ifade edeyim.\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/chp-lideri-kilicdaroglu-secimle-gelen-hic-kimsenin-tutuklanip-hapse-atilmasini-istemem-43406891"
+          "title": "Kadıköy’de 14 katlı binada yangın: 23 kişi tahliye edildi",
+          "summary": "Kadıköy’de bir sitedeki 14 katlı binanın 8’inci katında yangın çıktı. Yangına müdahale eden itfaiye ekipleri, binada mahsur kalan 23 kişiyi tahliye etti. Dumandan etkilenen 2 kişiye ambulansta müdahale edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/kadikoyde-14-katli-binada-yangin-23-kisi-tahliye-edildi-43407190"
         },
         {
-          "title": "Van-Bitlis yolunda yolcu otobüsü şarampole yuvarlandı: 2 ölü, 15 yaralı",
-          "summary": "Batman'dan Van’a giden yolcu otobüsü, Bitlis’in Tatvan ilçesine bağlı Köprücük Köyü yakınlarında yağış nedeniyle kayganlaşan yolda kontrolden çıkarak şarampole yuvarlandı. Kazada ilk belirlemelere göre 2 kişi hayatını kaybetti, 15 kişi yaralandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/van-bitlis-yolunda-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-43406875"
+          "title": "Marmara'da fırtına uyarısı: İDO ve BUDO’dan sefer iptalleri",
+          "summary": "Bursa Deniz Otobüslerinin (BUDO) ve İstanbul Deniz Otobüslerinin (İDO) bazı seferleri olumsuz hava koşulları nedeniyle iptal edildi. BUDO'nun internet sitesindeki duyuruya göre, saat 07.00 Bursa (Mudanya) - İstanbul (Kabataş), 08.00 İstanbul (Kabataş) - Bursa (Mudanya), 09.30 Bursa (Mudanya) - İstanbul (Kabataş) ile Bursa (Mudanya) - Armutlu (İhlas), 10.00 Armutlu (İhlas) - İstanbul (Kabataş), 11.30 İstanbul (Kabataş) - Bursa (Mudanya), 11.30 İstanbul (Kabataş) - Armutlu (İhlas), 13.00 Armutlu (İhlas) – Bursa (Muda",
+          "source": "https://www.ntv.com.tr/turkiye/marmarada-firtina-uyarisi-budonun-8-seferi-iptal-edildi-1754580"
         },
         {
-          "title": "Özel halk otobüsünün çarptığı kadın hayatını kaybetti",
-          "summary": "MANİSA'nın Şehzadeler ilçesinde yolun karşısına geçmeye çalışırken özel halk otobüsünün çarptığı Mahmure Pırtı (86), kaldırıldığı hastanede hayatını kaybetti.",
-          "source": "https://www.hurriyet.com.tr/gundem/ozel-halk-otobusunun-carptigi-kadin-hayatini-kaybetti-43406864"
+          "title": "Birçok ilde eğitime kar engeli: Hangi il ve ilçelerde okullar tatil?",
+          "summary": "Türkiye'nin birçok bölgesinde etkili olan kar yağışı, buzlanma ve dondurucu soğuklar nedeniyle eğitime ara verildi. Türkiye'nin birçok bölgesinde etkisini sürdüren kar yağışı ve olumsuz hava koşulları eğitimde aksamalara neden oluyor. Hava sıcaklıklarının düşmesiyle birlikte artan don ve buzlanma riski nedeniyle valilikler ve kaymakamlıklar, öğrencilerin güvenliği ve ulaşımda yaşanabilecek aksaklıkların önüne geçilmesi amacıyla tatil kararları aldı.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-bircok-ilde-egitime-kar-engeli-hangi-il-ve-ilcelerde-okullar-tatil-1754572"
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan, Şara ile telefonda görüştü",
-          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile telefonda görüştü. Cumhurbaşkanı Recep Tayyip Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile telefon görüşmesi gerçekleştirdi. Cumhurbaşkanlığı İletişim Başkanlığından yapılan açıklamaya göre Erdoğan, görüşmede Suriye'de Beşar Esad yönetiminin devrilmesinin ikinci yıl dönümünü tebrik etti. Erdoğan, Türkiye'nin geçmişte olduğu gibi gelecekte de ülkelerine sahip çıkan Suriye halkının yanında yer almayı sürdüreceğini belirtti.",
-          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-sara-ile-telefonda-gorustu-1754560"
+          "title": "Dışişleri Bakanlığı’ndan Husilerin, Suudi Arabistan’daki saldırılarına kınama",
+          "summary": "Dışişleri Bakanlığı, \"Husilerin son dönemde Suudi Arabistan’ın çeşitli bölgelerine gerçekleştirdiği saldırıları en güçlü şekilde kınıyor, yaralılara acil şifalar diliyoruz\" açıklamasında bulundu.",
+          "source": "https://www.hurriyet.com.tr/gundem/disisleri-bakanligindan-husilerin-suudi-arabistandaki-saldirilarina-kinama-43407112"
         },
         {
-          "title": "Bir anlık dalgınlık faciayla sonuçlandı: 5 aylık bebek hayatını kaybetti",
-          "summary": "Silivri’de kar manzarasını izletmek için bebeğiyle balkona çıkan annenin yaşadığı talihsiz olay ölümle sonuçlandı. Üçüncü kattan düşen 5 aylık bebek, hastanede verilen tüm çabalara rağmen yaşamını yitirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bir-anlik-dalginlik-faciayla-sonuclandi-5-aylik-bebek-hayatini-kaybetti-43406808"
+          "title": "TBMM'nin ve Enerji ve Tabii Kaynaklar ile Milli Savunma bakanlıklarının 2027 yılı bütçeleri kabul edildi",
+          "summary": "TBMM Genel Kurulunda, Meclisin, Enerji ve Tabii Kaynaklar ile Milli Savunma bakanlıklarının 2027 yılı bütçeleri kabul edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/tbmmnin-ve-enerji-ve-tabii-kaynaklar-ile-milli-savunma-bakanliklarinin-2027-yili-butceleri-kabul-edildi-43407096"
         },
         {
-          "title": "Manavgat rüşvet davasında flaş karar: Eski başkan Niyazi Nefi Kara'nın cezası istinafta onandı",
-          "summary": "Zirai depolarda külçe altınların ve baklava kutularında dövizlerin ele geçirildiği Manavgat Belediyesi yolsuzluk davasında üst mahkeme kararını verdi; Antalya BAM 3'üncü Ceza Dairesi, suç örgütü kurmak ve zincirleme rüşvet suçlarından ceza alan Niyazi Nefi Kara ve yöneticilerin hapis kararlarını hukuka uygun buldu.",
-          "source": "https://www.hurriyet.com.tr/gundem/manavgat-rusvet-davasinda-flas-karar-eski-baskan-niyazi-nefi-karanin-cezasi-istinafta-onandi-43406795"
+          "title": "DMM'den 'doğal gaz' iddialarına yalanlama",
+          "summary": "İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), 'Türkiye’de kullanıma sunulan doğal gazın kalitesinin, içeriğinin ve miktarının düşürüldüğü veya değiştirildiği' yönündeki iddiaların gerçeği yansıtmadığını duyurdu.",
+          "source": "https://www.hurriyet.com.tr/gundem/dmmden-dogal-gaz-iddialarina-yalanlama-43407050"
         },
         {
-          "title": "Bakımevinde hayatını kaybetmişti. Umut Erol'un yeni görüntüleri ortaya çıktı",
-          "summary": "Konya'da bir bakımevinde özel gereksinimli Umut Erol'un hayatını kaybetmeden önce annesini son kez gördüğü anların videosu ortaya çıktı. Konya'da özel bakıma gereksinim duyan 16 yaşındaki Umut Erol, bakım merkezinde kötü muameleye maruz bırakıldı ve yaşamını yitirdi. Bugün toprağa verilen Umut Erol'un annesiyle son kez kucaklaştığı anların videosu sosyal medyada paylaşıldı. Görüntülerde çocuğun annesine sarılıp güldüğü, annesinin de oğlunu öptüğü anlar yer aldı.",
-          "source": "https://www.ntv.com.tr/turkiye/bakimevinde-hayatini-kaybetmisti-umut-erolun-yeni-goruntuleri-ortaya-cikti-1754558"
+          "title": "Mersin'de 270 kişiyi dolandıran şebekeye operasyon: 11 gözaltı",
+          "summary": "Mersin Cumhuriyet Başsavcılığı koordinesinde polisin düzenlediği eş zamanlı operasyonda 270 kişiyi dolandıran 11 şüpheli gözaltına alındı.",
+          "source": "https://www.hurriyet.com.tr/gundem/mersinde-270-kisiyi-dolandiran-sebekeye-operasyon-11-gozalti-43407042"
         }
       ]
     },
     "dunya": {
-      "text": "ABD'den İran’ın petrol sevkiyatı ve ticaretine yönelik yaptırım. Ankara'da Türkiye-Yunanistan zirvesi: İşbirliği alanlarının değerlendirilmesi konusunda mutabakat sağlandı. İngiltere'de sosyal medyaya 16 yaş sınırı. II. Dünya Savaşı'ndan beri ilk. Almanya'da aşırı sağ depremi, 44 oyla eyalet başbakanlığı kazandılar. Suriye'de devrimin ikinci yıl dönümü: Dışişleri Bakanlığı'ndan kutlama mesajı! Halk meydanları doldurdu. AB'den Suriye'ye destek mesajı: Yeni bir sayfa açıldı. NYT'den SpaceX'in yapay zeka birimine telif hakkı davası.",
+      "text": "Kongo'da 13 bin 200 Ebola vakası doğrulanırken, 6 bin 200'den fazla kişi hayatını kaybetti. ABD'den Suriye'ye yönelik ihracat kontrollerini gevşetme adımı. Dışişleri Bakanı Fidan, ABD'li mevkidaşı Rubio ile telefonda görüştü. Dışişleri Bakanı Fidan: Irak'ta taraflar, sorunu barışçıl şekilde çözmek istiyor. ABD'de 3 kişi Nvidia teknolojisi içeren sunucuları yasa dışı yollarla Çin'e aktarmakla suçlandı. İran Devrim Muhafızları: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi. Eski Yunan bakan: Türkiye, Avrupa'nın güvenliğinin bir parçasıdır.",
       "items": [
         {
-          "title": "ABD'den İran’ın petrol sevkiyatı ve ticaretine yönelik yaptırım",
-          "summary": "ABD Hazine Bakanlığı, İran petrolünün sevkiyatını ve ticaretini sağlayan ağdaki 11 kişi, 22 kuruluş ve 2 gemiye yaptırım uyguladı. ABD’nin İran’a yönelik yaptırımları devam ediyor. ABD Hazine Bakanlığı, İran petrolünün sevkiyatını ve ticaretini sağlayan bir ağa yönelik yeni yaptırımlar açıkladı. İran’ın petrol ticaretini sağlayan 11 kişi, 22 kuruluş ve 2 gemi yaptırım listesine alındı.",
-          "source": "https://www.hurriyet.com.tr/dunya/abdden-iranin-petrol-sevkiyati-ve-ticaretine-yonelik-yaptirim-43406884"
+          "title": "Kongo'da 13 bin 200 Ebola vakası doğrulanırken, 6 bin 200'den fazla kişi hayatını kaybetti",
+          "summary": "Dünya Sağlık Örgütü (DSÖ) Kongo'da 15 Mayıs'tan bu yana 13 bin 200 Ebola vakasının doğrulandığını ve 6 bin 200'den fazla kişinin salgın nedeniyle hayatını kaybettiğini bildirdi. Smallwood, Birleşmiş Milletler (BM) Cenevre Ofisi'nin haftalık basın toplantısına çevrim içi katılarak değerlendirmelerde bulundu.",
+          "source": "https://www.ntv.com.tr/dunya/kongoda-13-bin-200-ebola-vakasi-dogrulanirken-6-bin-200den-fazla-kisi-hayatini-kaybetti-1754596"
         },
         {
-          "title": "Ankara'da Türkiye-Yunanistan zirvesi: İşbirliği alanlarının değerlendirilmesi konusunda mutabakat sağlandı",
-          "summary": "Türkiye ile Yunanistan arasında Pozitif Gündem Ortak Eylem Planı kapsamındaki 10. tur görüşmeleri Ankara'da gerçekleştirildi. Taraflar, mevcut işbirliği projelerinde kaydedilen ilerlemeden duydukları memnuniyeti dile getirerek yeni işbirliği alanlarının değerlendirilmesi konusunda mutabakata vardı.",
-          "source": "https://www.hurriyet.com.tr/dunya/ankarada-turkiye-yunanistan-zirvesi-isbirligi-alanlarinin-degerlendirilmesi-konusunda-mutabakat-saglandi-43406814"
+          "title": "ABD'den Suriye'ye yönelik ihracat kontrollerini gevşetme adımı",
+          "summary": "ABD Ticaret Bakanlığı, Suriye'ye yönelik ihracat kontrollerini gevşeten nihai düzenlemeyi yayımladı. Bakanlığın ABD Resmi Gazetesi'nde (Federal Register) yayımladığı bildirimde, ABD ile Suriye arasındaki ilişkilerde yaşanan değişiklikler doğrultusunda, ABD'nin ekonomik ve stratejik çıkarlarını desteklemek amacıyla Suriye ile ticari ilişkilerin geliştirilmesini kolaylaştırmak üzere ihracat kontrollerinin gevşetildiği belirtildi.",
+          "source": "https://www.ntv.com.tr/dunya/abdden-suriyeye-yonelik-ihracat-kontrollerini-gevsetme-adimi-1754575"
         },
         {
-          "title": "İngiltere'de sosyal medyaya 16 yaş sınırı",
-          "summary": "İngiltere hükümeti, 26 Mayıs 2027'den itibaren 16 yaşından küçüklerin sosyal medya hesabı açmasını engelleyecek düzenlemeyi parlamentoya sundu. Çocukları zararlı içeriklerden ve dijital bağımlılıktan korumayı amaçlayan düzenleme kapsamında, yaş doğrulama şartlarına uymayan teknoloji şirketlerine ağır para cezaları uygulanabilecek.",
-          "source": "https://www.hurriyet.com.tr/dunya/ingilterede-sosyal-medyaya-16-yas-siniri-43406780"
+          "title": "Dışişleri Bakanı Fidan, ABD'li mevkidaşı Rubio ile telefonda görüştü",
+          "summary": "Dışişleri Bakanı Hakan Fidan, ABD Dışişleri Bakanı Marco Rubio ile telefonda görüştü. Görüşmede bölgesel gelişmeler ele alındı. Dışişleri Bakanı Hakan Fidan, ABD Dışişleri Bakanı Marco Rubio ile telefon görüşmesi gerçekleştirdi. Dışişleri Bakanlığı kaynaklarından edinilen bilgiye göre, Fidan ile Rubio'nun görüşmesinde bölgesel gelişmeler ele alındı. Görüşme, Fidan'ın 7-8 Aralık tarihlerinde Irak'a gerçekleştirdiği ziyaretin ardından geldi.",
+          "source": "https://www.ntv.com.tr/dunya/disisleri-bakani-fidan-abdli-mevkidasi-rubio-ile-telefonda-gorustu-1754564"
         },
         {
-          "title": "II. Dünya Savaşı'ndan beri ilk. Almanya'da aşırı sağ depremi, 44 oyla eyalet başbakanlığı kazandılar",
-          "summary": "Almanya'nın doğusundaki Saksonya-Anhalt eyaletinde yapılan parlamento oylamasında aşırı sağcı AfD partisinin adayı Ulrich Siegmund, ikinci turda salt çoğunluğu sağlayarak eyalet başbakanı seçildi. Almanya için Alternatif (AfD) partisinin 36 yaşındaki adayı Ulrich Siegmund, bugün Saksonya-Anhalt Eyalet Parlamentosu'nda ikinci tur oylamada 44 oyla eyalet başbakanı seçildi.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-ii-dunya-savasindan-beri-ilk-almanyada-asiri-sag-depremi-44-oyla-eyalet-basbakanligi-kazandilar-1754548"
+          "title": "Dışişleri Bakanı Fidan: Irak'ta taraflar, sorunu barışçıl şekilde çözmek istiyor",
+          "summary": "Dışişleri Bakanı Hakan Fidan, Irak'a yaptığı ziyaret kapsamında, Bağdat ve Erbil'deki yönetimlerle yaptığı görüşmelerde, taraflara, anlaşmazlıkları diyalog ve müzakereyle çözme mesajını ilettiğini söyledi.",
+          "source": "https://www.hurriyet.com.tr/dunya/disisleri-bakani-fidan-irakta-taraflar-sorunu-bariscil-sekilde-cozmek-istiyor-43407014"
         },
         {
-          "title": "Suriye'de devrimin ikinci yıl dönümü: Dışişleri Bakanlığı'ndan kutlama mesajı! Halk meydanları doldurdu",
-          "summary": "Suriye'de 61 yıllık Baas rejiminin devrilmesinin ikinci yıl dönümü dolayısıyla başkent Şam'da kutlamalar düzenlendi. Suriye, geride kalan iki yılda Türkiye'nin de desteğiyle güvenlik, ekonomi ve diplomasi alanlarında önemli adımlar attı. Dışişleri Bakanlığı, devrimin ikinci yıl dönümü dolayısıyla kutlama mesajı paylaştı.",
-          "source": "https://www.hurriyet.com.tr/dunya/suriyede-devrimin-ikinci-yil-donumu-disisleri-bakanligindan-kutlama-mesaji-halk-meydanlari-doldurdu-43406673"
+          "title": "ABD'de 3 kişi Nvidia teknolojisi içeren sunucuları yasa dışı yollarla Çin'e aktarmakla suçlandı",
+          "summary": "ABD Adalet Bakanlığı, aralarında Singapur merkezli Megaspeed şirketiyle bağlantılı bir kişinin de bulunduğu 3 kişinin, Nvidia çiplerini içeren yüksek performanslı bilgisayar sunucularını ABD'nin ihracat kontrolü yasalarını ihlal ederek Çin'e aktarmak için komplo kurmakla suçlandığını bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/abdde-3-kisi-nvidia-teknolojisi-iceren-sunuculari-yasa-disi-yollarla-cine-aktarmakla-suclandi-43406992"
         },
         {
-          "title": "AB'den Suriye'ye destek mesajı: Yeni bir sayfa açıldı",
-          "summary": "Avrupa Birliği (AB) Dış İlişkiler ve Güvenlik Politikası Yüksek Temsilcisi Kaja Kallas ile AB Komisyonu üyeleri Dubravka Suica ve Hadja Lahbib, Suriye'de 61 yıllık Baas rejiminin devrilmesinin 2. yılında halkın ülke tarihinde yeni sayfa açtığını belirterek Birliğin bu ülkeyle siyasi ve ekonomik bağlarını derinleştirmede kararlı olduğunu bildirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/abden-suriyeye-destek-mesaji-yeni-bir-sayfa-acildi-43406671"
+          "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
+          "summary": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda izinsiz güzergahı kullanarak geçiş yapmaya çalışan 2 petrol tankerinin deniz mayınlarına çarptığını ve gemilerde patlama ile yangın meydana geldiğini duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-43406984"
         },
         {
-          "title": "NYT'den SpaceX'in yapay zeka birimine telif hakkı davası",
-          "summary": "ABD'de The New York Times (NYT) gazetesi, haber meti ve makalelerini yapay zeka modellerinin eğitilmesinde izinsiz kullandığı gerekçesiyle Elon Musk'ın SpaceX şirketinin yapay zeka birimini dava etti. Dünyanın en zengin iş insanlarından Elon Musk'ın sahibi olduğu SpaceX şirketinin yapay zeka birimi \"SpaceX Super Intelligence\" (SpaceXSI), şirketin gelirlerinden yarısından fazlasını oluşturuyor ve Grok yapay zeka asistanının çalışmasını sağlıyor.",
-          "source": "https://www.ntv.com.tr/dunya/nytden-spacexin-yapay-zeka-birimine-telif-hakki-davasi-1754555"
+          "title": "Eski Yunan bakan: Türkiye, Avrupa'nın güvenliğinin bir parçasıdır",
+          "summary": "Yunanistan'ın başkenti Atina'da düzenlenen \"Türkiye, Avrupa güvenlik mimarisinin bir parçası mı yoksa bir dış sorun mu?\" konulu panelde, Türkiye'nin Avrupa güvenliğindeki yeri ele alındı. Eski Yunanistan Dışişleri Bakanı Venizelos \"Türkiye tarihi ve kurumsal olarak Avrupa'nın güvenliğinin bir parçasıdır\" dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/eski-yunan-bakan-turkiye-avrupanin-guvenliginin-bir-parcasidir-43406970"
         }
       ]
     },
     "ekonomi": {
-      "text": "Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler. Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?.",
+      "text": "Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler.",
       "items": [
+        {
+          "title": "Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı",
+          "summary": "Küresel borç, bu yılın üçüncü çeyreği itibarıyla 372 trilyon dolarla rekor seviyeye yükseldi.",
+          "source": "https://www.hurriyet.com.tr/dunya/kuresel-borc-372-trilyon-dolarla-rekor-seviyeye-ulasti-43406899"
+        },
         {
           "title": "Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede",
           "summary": "İstanbul'da \"Tarladan markete fiyat yolculuğu\" soruşturması kapsamında 41 sanık hakkında hazırlanan iddianamede, sebze ve meyve fiyatlarını manipüle eden firmaların vefat etmiş kişiler, paketleme işçileri ve aşçılar adına milyonlarca liralık sahte müstahsil makbuzu kestiği belirlendi; sanıklar hakkında 34 yıl 6'şar aya kadar hapis istendi.",
@@ -115,57 +120,57 @@
           "title": "Borsa günü yükselişle tamamladı... İşte en çok kazandıran sektörler",
           "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,79 değer kazanarak 11.140,63 puandan tamamladı.",
           "source": "https://www.hurriyet.com.tr/gundem/borsa-gunu-yukselisle-tamamladi-iste-en-cok-kazandiran-sektorler-43397774"
-        },
-        {
-          "title": "Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?",
-          "summary": "Türkiye ile Rusya arasındaki ticarette dengeleri değiştirebilecek yeni bir dönem başlıyor. 100 milyar dolarlık hedefin konuşulduğu bu süreçte, Türkiye’de ilk kez üretilecek bir sanayi ürünü, milyarlarca dolarlık enerji projeleri ve dikkat çeken yatırım hamleleri öne çıkıyor. İki ülke arasındaki ortaklığın bilinmeyen boyutu ise ortaya çıkan rakamlarda gizli. Peki, bu iş birliği Türkiye’ye neler kazandıracak? İşte detaylar…",
-          "source": "https://www.hurriyet.com.tr/gundem/rusya-ile-yeni-ekonomik-denklem-100-milyar-dolarlik-hedef-turkiyeyi-neler-bekliyor-hangi-firsatlar-kapida-43396281"
         }
       ]
     },
     "spor": {
-      "text": "Dietmar Kühbauer'den Mason Greenwood açıklaması: 'Oyununu bozmaya çalışacağız!'. Galatasaray'dan TFF'ye Muş maçı için zemin başvurusu. Türk sporunun acı kaybı: Hikmet Kandeydi vefat etti. Fenerbahçe'nin LASK maçının kamp kadrosu belli oldu. Richarlison'un menajeri, Süper Lig deviyle görüşmek için İstanbul'a geldi!. TFF açıkladı: Bir grup fanatik tesisleri basıp, personelimize saldırdı! İstanbul Emniyet Müdürlüğü: 58 şahıs yakalandı. Trabzonspor-Jablonec maçına İngiliz hakem.",
+      "text": "Marko Nikolic: 'Kariyerimde daha önce böyle bir şey görmedim'. Uğurcan Çakır: 'Maçı kazanmayı hak etmiştik!'. Lucas Torreira: 'Sinirimi anlatmak çok zor!'. Okan Buruk'tan sert hakem tepkisi: 'Şampiyonlar Ligi'nde miyiz, köy liginde miyiz belli değil!'. Barış Alper Yılmaz, Atina'da coştu! Galatasaray tarihine geçti. Galatasaray - AEK maçında ortalık karıştı! Okan Buruk'u yere düşürdü, iki kırmızı kart çıktı. Jose Mourinho: 'İlk kez ayrıcalıklı konumdayız!'.",
       "items": [
         {
-          "title": "Dietmar Kühbauer'den Mason Greenwood açıklaması: 'Oyununu bozmaya çalışacağız!'",
-          "summary": "UEFA Şampiyonlar Ligi'nin altıncı haftasındaki LASK-Fenerbahçe mücadelesi öncesinde LASK Teknik Direktörü Dietmar Kühbauer, yarın oynanacak maçta galibiyet hedeflediklerini söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/dietmar-kuhbauerden-mason-greenwood-aciklamasi-oyununu-bozmaya-calisacagiz-43406853"
+          "title": "Marko Nikolic: 'Kariyerimde daha önce böyle bir şey görmedim'",
+          "summary": "AEK Teknik Direktörü Marko Nikolic, UEFA Şampiyonlar Ligi'nin 6. haftasında Galatasaray ile 3-3 berabere kaldıkları maçın ardından açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/marko-nikolic-kariyerimde-daha-once-boyle-bir-sey-gormedim-43407186"
         },
         {
-          "title": "Galatasaray'dan TFF'ye Muş maçı için zemin başvurusu",
-          "summary": "Galatasaray, RAMS Park zemininde başlayacak bakım çalışmaları için TFF'den Muşspor ile oynanacak maçın tarihinin değişmesini talep etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-tffye-mus-maci-icin-zemin-basvurusu-43406740"
+          "title": "Uğurcan Çakır: 'Maçı kazanmayı hak etmiştik!'",
+          "summary": "Galatasaray, UEFA Şampiyonlar Ligi'nin 6. haftasında Yunanistan temsilcisi AEK ile 3-3 berabere kaldı. Uğurcan Çakır, karşılaşma sonrası açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ugurcan-cakir-maci-kazanmayi-hak-etmistik-43407173"
         },
         {
-          "title": "Türk sporunun acı kaybı: Hikmet Kandeydi vefat etti",
-          "summary": "Veteranlar yaş grubunda Avrupa ve dünya şampiyonlukları bulunan eski milli atlet ve antrenör Hikmet Kandeydi, 94 yaşında hayatını kaybetti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/turk-sporunun-aci-kaybi-hikmet-kandeydi-vefat-etti-43406607"
+          "title": "Lucas Torreira: 'Sinirimi anlatmak çok zor!'",
+          "summary": "Şampiyonlar Ligi'nde Galatasaray deplasmanda AEK ile 3-3 berabere kaldı. Karşılaşma sonrası Lucas Torreira açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/lucas-torreira-sinirimi-anlatmak-cok-zor-43407165"
         },
         {
-          "title": "Fenerbahçe'nin LASK maçının kamp kadrosu belli oldu",
-          "summary": "Fenerbahçe, UEFA Şampiyonlar Ligi'nde deplasmanda oynayacağı LASK Linz karşılaşmasının kamp kadrosunu açıkladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-lask-macinin-kamp-kadrosu-belli-oldu-43406591"
+          "title": "Okan Buruk'tan sert hakem tepkisi: 'Şampiyonlar Ligi'nde miyiz, köy liginde miyiz belli değil!'",
+          "summary": "Galatasaray Teknik Direktörü Okan Buruk, 3-3 beraberlikle sona eren AEK maçının ardından açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/okan-buruktan-sert-hakem-tepkisi-sampiyonlar-liginde-miyiz-koy-liginde-miyiz-belli-degil-43407167"
         },
         {
-          "title": "Richarlison'un menajeri, Süper Lig deviyle görüşmek için İstanbul'a geldi!",
-          "summary": "Premier Lig ekibi Tottenham'da gözden çıkarılan Brezilyalı forvet oyuncusu Richarlison'un temsilcisi, transfer görüşmeleri yapmak üzere İstanbul'a geldi. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/richarlisonun-menajeri-super-lig-deviyle-gorusmek-icin-istanbula-geldi-43406426"
+          "title": "Barış Alper Yılmaz, Atina'da coştu! Galatasaray tarihine geçti",
+          "summary": "Galatasaray'ın milli futbolcusu Barış Alper Yılmaz, Şampiyonlar Ligi'nde bu sezon ilk kez AEK karşısında ağları havalandırdı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/baris-alper-yilmaz-atinada-costu-galatasaray-tarihine-gecti-43407164"
         },
         {
-          "title": "TFF açıkladı: Bir grup fanatik tesisleri basıp, personelimize saldırdı! İstanbul Emniyet Müdürlüğü: 58 şahıs yakalandı",
-          "summary": "Türkiye Futbol Federasyonu, Sakaryaspor – İnegölspor maçındaki tartışmalı pozisyonları öne sürerek Riva tesislerine izinsiz şekilde giren bir grup fanatiğin olay çıkardığını ve personele fiziksel saldırıda bulunduğunu açıkladı. Olay sonrası İstanbul Emniyet Müdürlüğü darp olayının tespit edilmesi üzerine 58 şahsın yakalandığını açıkladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/tffden-aciklama-tesislerimize-izinsiz-sekilde-giren-bir-grup-fanatik-personelimize-fiziksel-saldirida-bulundu-43406457"
+          "title": "Galatasaray - AEK maçında ortalık karıştı! Okan Buruk'u yere düşürdü, iki kırmızı kart çıktı",
+          "summary": "Temsilcimiz Galatasaray'ın AEK ile Atina'da 3-3 berabere kaldığı UEFA Şampiyonlar Ligi maçının son bölümünde ortalık karıştı. Rakip takım oyuncusu Rota'nın Okan Buruk'u itmesi sonucu çıkan olaylarda iki kırmızı kart çıktı. İşte yaşananlar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-aek-macinda-ortalik-karisti-okan-buruku-yere-dusurdu-iki-kirmizi-kart-cikti-43407145"
         },
         {
-          "title": "Trabzonspor-Jablonec maçına İngiliz hakem",
-          "summary": "Trabzonspor'un Konferans Ligi'nde oynayacağı Jablonec maçını İngiliz hakem John Brooks'un yöneteceği açıklandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-jablonec-macina-ingiliz-hakem-43406414"
+          "title": "Jose Mourinho: 'İlk kez ayrıcalıklı konumdayız!'",
+          "summary": "UEFA Şampiyonlar Ligi'nin altıncı haftasında deplasmanda Arsenal ile karşılaşacak Real Madrid'de teknik direktör Jose Mourinho, 15 puanla ilk kez play-off'tan kaçınmak için ayrıcalıklı bir konumda olduklarını söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/jose-mourinho-ilk-kez-ayricalikli-konumdayiz-43407131"
         }
       ]
     },
     "teknoloji": {
-      "text": "AgenMerce ile yapay zekâ yanıtları markalar için yeni bir keşif alanı açıyor. WhatsApp'tan dolandırıcılık amaçlı mesajlara karşı yeni uyarı özelliği. Rus şirketi kuşları dron yapmış. Sandisk’ten Yılbaşı Hediyesi Önerileri: Yeni Yılın Anıları İçin Depolama Çözümleri. Washington endişeli. \"Çin, uzay savaşının önünü açtı\". Yapay zekada rekabet kızışıyor. Amazon'dan Greenlight ve Ergo adımı. T3 Vakfı'ndan nükleer enerji teknolojilerine 15 milyon TL’lik teşvik desteği.",
+      "text": "Microsoft yöneticisi uyardı: Yapay zeka kontrolden çıkıyor. AgenMerce ile yapay zekâ yanıtları markalar için yeni bir keşif alanı açıyor. WhatsApp'tan dolandırıcılık amaçlı mesajlara karşı yeni uyarı özelliği. Rus şirketi kuşları dron yapmış. Sandisk’ten Yılbaşı Hediyesi Önerileri: Yeni Yılın Anıları İçin Depolama Çözümleri. Washington endişeli. \"Çin, uzay savaşının önünü açtı\". Yapay zekada rekabet kızışıyor. Amazon'dan Greenlight ve Ergo adımı.",
       "items": [
+        {
+          "title": "Microsoft yöneticisi uyardı: Yapay zeka kontrolden çıkıyor",
+          "summary": "Microsoft yöneticisi Brad Smith, yapay zekanın kontrolden çıktığına işaret ederek, yapay zeka ajanlarının insanların anlamadığı bir dilde iletişim kurmaya başladığı uyarısında bulundu. Microsoft Yönetim Kurulu Başkan Yardımcısı ve Şirket Başkanı Brad Smith Smith, şirketin blog sayfası üzerinden, \"Yapay zeka güvenliği bekleyemez, halkı korumak için şimdi cesur adımlar atmalıyız.\" başlıklı yazı yayımladı.",
+          "source": "https://www.ntv.com.tr/teknoloji/microsoft-yoneticisi-uyardi-yapay-zeka-kontrolden-cikiyor-1754576"
+        },
         {
           "title": "AgenMerce ile yapay zekâ yanıtları markalar için yeni bir keşif alanı açıyor",
           "summary": "Related Digital, 3 Aralık Perşembe günü düzenlediği lansmanda, markaların yapay zekâ yanıtlarında görünürlük kazanmasına yardımcı olmak için geliştirdiği AgenMerce’yi tanıttı. (İlandır) Related Digital CSO ve COO’su Emre Avcı, açılış konuşmasında değişen tüketici alışkanlıklarını ve şirketin bu dönüşüme yaklaşımını anlattı. Tüketici artık bir ürünü nasıl kullanacağını, hangi özelliklere önem verdiğini ve bütçesini tek bir soruda tarif edebiliyor.",
@@ -195,11 +200,6 @@
           "title": "Yapay zekada rekabet kızışıyor. Amazon'dan Greenlight ve Ergo adımı",
           "summary": "Dünyanın önde gelen bulut sağlayıcısı Amazon, Microsoft ve Google'ın arayı kapattığı pazarda şirketleri ikna etmek için yeni güvenlik yazılımı Greenlight ile açık ağırlıklı dil modeli Ergo'yu tanıttı. Dünyanın önde gelen bulut sağlayıcısı Amazon Web Services (AWS) CEO'su Matt Garman, şirketin Las Vegas'ta düzenlenen yıllık konferansında yaptığı konuşmada şirketlerin yapay zeka ajanlarına duyduğu güven sorununa dikkat çekti.",
           "source": "https://www.ntv.com.tr/teknoloji/yapay-zekada-rekabet-kizisiyor-amazondan-greenlight-ve-ergo-adimi-1754099"
-        },
-        {
-          "title": "T3 Vakfı'ndan nükleer enerji teknolojilerine 15 milyon TL’lik teşvik desteği",
-          "summary": "Türkiye’nin milli teknoloji yolculuğunda bilimsel üretimi ve akademik birikimi güçlendirmek amacıyla önemli bir destek daha hayata geçirildi. T3 Vakfı tarafından, TEKNOFEST 2026 Nükleer Enerji Teknolojileri Tasarım Yarışması kapsamında nükleer enerji teknolojilerine yön verecek bilimsel çalışmalara katkı sunmak üzere Sinop Üniversitesi’ne 15 milyon TL akademik teşvik desteği sağlandı.",
-          "source": "https://www.hurriyet.com.tr/teknoloji/t3-vakfindan-nukleer-enerji-teknolojilerine-15-milyon-tllik-tesvik-destegi-43401704"
         }
       ]
     },
