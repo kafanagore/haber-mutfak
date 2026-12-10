@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-09T16:00:03.364Z",
+  "generatedAt": "2026-12-10T04:00:03.549Z",
   "categories": {
     "gundem": {
-      "text": "CHP Sözcüsü Sarı'dan kongre ve kurultay açıklaması. Borsa günü yükselişle kapadı. Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti. Bakan Fidan, Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi. Ali Tıp raporundaki detayla belirlendi | İntihar etti denilen kadının katili aileden çıktı. Bartın'daki maden faciasından bir acı haber daha! Can kaybı 2'ye çıktı. Cumhurbaşkanı Yardımcısı Cevdet Yılmaz: Uluslararası toplum artık Gazze'de insanlığın ortak vicdanının sınandığını görmek zorunda.",
+      "text": "Sağlık Bakanlığı'nın 2027 yılı bütçesi kabul edildi: Memişoğlu'ndan paylaşım. İçişleri Bakanı Çiftçi'den Bakanlığın 2027 yılı bütçesinin kabulüne ilişkin paylaşım. Ankara'da kereste palet fabrikasında yangın. Dondurucu soğuklar sürüyor: Hangi il ve ilçelerde okullar tatil?. Erzincan’da kar ulaşımı vurdu: Tır ve çekicilere yol kapandı. Anayasa Mahkemesi Başkanlığına Muhterem İnce'nin seçilmesine ilişkin karar Resmi Gazete'de. Bakan Memişoğlu: Toplumun sağlık hizmetlerinde memnuniyeti yüzde 70.",
       "items": [
         {
-          "title": "CHP Sözcüsü Sarı'dan kongre ve kurultay açıklaması",
-          "summary": "CHP Genel Başkan Yardımcısı ve Parti Sözcüsü Müslim Sarı, Yargıtay'ın CHP kurultay davasındaki mutlak butlana ilişkin kararına yönelik, \"CHP'nin kongrelerinin ve kurultayının yapılması önünde bir engel kalmamıştır.\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/chp-sozcusu-saridan-kongre-ve-kurultay-aciklamasi-43408209"
+          "title": "Sağlık Bakanlığı'nın 2027 yılı bütçesi kabul edildi: Memişoğlu'ndan paylaşım",
+          "summary": "Sağlık Bakanı Kemal Memişoğlu, \"Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan'ın liderliğinde, hayata geçirdiğimiz 'Koruyan, Geliştiren ve Üreten Sağlık Modeli' doğrultusunda, Sağlıklı Türkiye Yüzyılı hedeflerimize ulaşmak için kararlılıkla çalışmaya devam edeceğiz.\" ifadesini kullandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/saglik-bakanliginin-2027-yili-butcesi-kabul-edildi-memisoglundan-paylasim-43408522"
         },
         {
-          "title": "Borsa günü yükselişle kapadı",
-          "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,38 değer kazanarak 10.812,17 puandan tamamladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/borsa-gunu-yukselisle-kapadi-43408204"
+          "title": "İçişleri Bakanı Çiftçi'den Bakanlığın 2027 yılı bütçesinin kabulüne ilişkin paylaşım",
+          "summary": "İçişleri Bakanı Mustafa Çiftçi, TBMM Genel Kurulunda kabul edilen 2027 yılı İçişleri Bakanlığı bütçesinin hayırlı olmasını diledi. Çiftçi, \"Gazi Meclisimizin kabul ettiği 2027 yılı İçişleri Bakanlığı bütçemiz, teşkilatımıza ve aziz milletimize hayırlı olsun\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-bakanligin-2027-yili-butcesinin-kabulune-iliskin-paylasim-43408521"
         },
+        {
+          "title": "Ankara'da kereste palet fabrikasında yangın",
+          "summary": "Ankara'nın Altındağ ilçesinde faaliyet gösteren bir kereste palet fabrikasında çıkan yangın, itfaiye ekiplerinin müdahalesiyle kontrol altına alındı. Yangında yaralanan olmadı.",
+          "source": "https://www.hurriyet.com.tr/gundem/ankarada-kereste-palet-fabrikasinda-yangin-43408517"
+        },
+        {
+          "title": "Dondurucu soğuklar sürüyor: Hangi il ve ilçelerde okullar tatil?",
+          "summary": "Türkiye genelinde etkili olan kar yağışı ve dondurucu soğuklar nedeniyle birçok il ve ilçede eğitime ara verildi. Türkiye'nin birçok bölgesinde etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle peş peşe kar tatili açıklamaları geldi. Bolu, Kastamonu, Karabük, Van, Çankırı, Afyonkarahisar, Ordu, Rize, Samsun ve Düzce'de kar yağışı, don ve buzlanma nedeniyle 10 Aralık Perşembe günü bazı ilçelerde eğitime, bazı ilçelerde ise yalnızca taşımalı eğitime ara verildi.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-dondurucu-soguklar-suruyor-hangi-il-ve-ilcelerde-okullar-tatil-1754749"
+        },
+        {
+          "title": "Erzincan’da kar ulaşımı vurdu: Tır ve çekicilere yol kapandı",
+          "summary": "Erzincan’da etkili olan yoğun kar yağışı nedeniyle Erzincan-Gümüşhane kara yolu tır ve çekicilerin geçişine kapatıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/erzincanda-kar-ulasimi-vurdu-tir-ve-cekicilere-yol-kapandi-43408455"
+        },
+        {
+          "title": "Anayasa Mahkemesi Başkanlığına Muhterem İnce'nin seçilmesine ilişkin karar Resmi Gazete'de",
+          "summary": "Anayasa Mahkemesi Başkanlığına Muhterem İnce'nin seçilmesine ilişkin karar Resmi Gazete'de yayımlandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/anayasa-mahkemesi-baskanligina-muhterem-incenin-secilmesine-iliskin-karar-resmi-gazetede-43408451"
+        },
+        {
+          "title": "Bakan Memişoğlu: Toplumun sağlık hizmetlerinde memnuniyeti yüzde 70",
+          "summary": "Sağlık Bakanı Kemal Memişoğlu, \"Vatandaşların sağlık hizmetlerinde memnuniyet oranı son bir yılda 6,2 puan artarak yüzde 69,4'e yükseldi. Yani şu anda bütün toplumun sağlık hizmetlerinde memnuniyeti yüzde 70. Bunu 2003'teki yüzde 39,5'la kıyaslamak istemiyoruz. Biz bunu Avrupa'yla kıyaslıyoruz\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-memisoglu-toplumun-saglik-hizmetlerinde-memnuniyeti-yuzde-70-43408449"
+        }
+      ]
+    },
+    "dunya": {
+      "text": "Akdeniz'de 4.3 büyüklüğünde deprem. İsrail'de Netanyahu dönemi kapanıyor. Eisenkot, çoğunluğu sağladı. ABD'de Çin otomobillerine yasak. Rubio'dan Ukrayna Devlet Başkanı Zelenskiy’e 'nankörlük' suçlaması. Trump’tan İran’a Kazma Dağı’na saldırı uyarısı. Rusya: NATO, bizimle doğrudan savaş için hazırlanmaya devam ediyor. ABD Dışişleri Bakanı Rubio’dan İran'a yönelik yaptırımlarla ilgili açıklama.",
+      "items": [
+        {
+          "title": "Akdeniz'de 4.3 büyüklüğünde deprem",
+          "summary": "Akdeniz'de, Girit Adası'nın güney açıklarında 4.3 büyüklüğünde deprem oldu. Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) Deprem Dairesi'nin verilerine göre saat 03.17'de Akdeniz'de 4.3 büyüklüğünde deprem meydana geldi. Girit Adası açıklarındaki depremin derinliği 4.98 kilometre olarak kayıtlara geçti.",
+          "source": "https://www.ntv.com.tr/dunya/akdenizde-43-buyuklugunde-deprem-1754762"
+        },
+        {
+          "title": "İsrail'de Netanyahu dönemi kapanıyor. Eisenkot, çoğunluğu sağladı",
+          "summary": "İsrail'de yeni hükümet için bugün güvenoyu oturumu yapılacak. Seçimin galibi Gadi Eisenkot'un partisi oylamaya 24 saat kala güvenoyu çoğunluğuna ulaştı. Koalisyonda bakanlıkların dağılımı da netleşti. İsrail'de seçimden birinci çıkan ancak tek başına hükümeti kuracak çoğunluğa ulaşamayan Yashar Partisi lideri Gadi Eisenkot, parlamentodaki güvenoyu oturumuna 24 saat kala aradığı desteği buldu. Yashar Partisi ile Netanyahu'nun müttefiki \"Birleşik Tevrat Yahudiliği\" partisi arasında koalisyon anlaşması imzalandı.",
+          "source": "https://www.ntv.com.tr/dunya/israilde-netanyahu-donemi-kapaniyor-eisenkot-cogunlugu-sagladi-1754761"
+        },
+        {
+          "title": "ABD'de Çin otomobillerine yasak",
+          "summary": "ABD Temsilciler Meclisi, Çin menşeli araçların ithalatı ve ülkede üretilmesini yasaklayan tasarıyı kabul etti. Tasarının yasalaşması için Senato'da onaylanması ve Başkan Trump'ın imzalaması gerekiyor. ABD otomotiv sektöründe son yılların en kapsamlı yasal düzenlemesi için kritik adım atıldı. ABD Temsilciler Meclisi, Çin veya diğer belirlenmiş ülke menşeli bağlantılı araçların, araç yazılımlarının ve donanımlarının ülkeye ithalatını, ABD'de üretimini ve satışını yasaklamayı öngören tasarıyı onayladı.",
+          "source": "https://www.ntv.com.tr/dunya/abdde-cin-otomobillerine-yasak-1754760"
+        },
+        {
+          "title": "Rubio'dan Ukrayna Devlet Başkanı Zelenskiy’e 'nankörlük' suçlaması",
+          "summary": "ABD Dışişleri Bakanı Marco Rubio, Ukrayna Devlet Başkanı Vladimir Zelenskiy’nin ABD’nin Ukrayna’nın savaşı kazanmasını istemediği yönündeki sözlerine tepki gösterdi. Bu açıklamaların \"nankörlük\" olduğunu söyleyen Rubio, \"ABD'nin desteği olmasa, Ukrayna egemen bir devlet olarak varlığını sürdüremezdi\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/dunya/rubiodan-ukrayna-devlet-baskani-zelenskiye-nankorluk-suclamasi-43408520"
+        },
+        {
+          "title": "Trump’tan İran’a Kazma Dağı’na saldırı uyarısı",
+          "summary": "ABD Başkanı Donald Trump, İran’ın nükleer programını tamamen yok ettiklerini öne sürerek \"Silahlarını ortadan kaldırdık. Kimsenin erişilebileceğini düşünmediği tesisleri vurduk. Ve onlar artık yok. Muhtemelen halletmemiz gereken bir yer daha var: Kazma Dağı\" dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/trumptan-irana-kazma-dagina-saldiri-uyarisi-43408518"
+        },
+        {
+          "title": "Rusya: NATO, bizimle doğrudan savaş için hazırlanmaya devam ediyor",
+          "summary": "Rusya Dışişleri Bakanlığı Sözcüsü Mariya Zaharova, NATO ülkelerine saldırma niyetinde olmadıklarını belirterek, \"NATO, ülkemizle doğrudan savaş için hazırlanmaya devam ediyor.\" dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/rusya-nato-bizimle-dogrudan-savas-icin-hazirlanmaya-devam-ediyor-43408448"
+        },
+        {
+          "title": "ABD Dışişleri Bakanı Rubio’dan İran'a yönelik yaptırımlarla ilgili açıklama",
+          "summary": "ABD Dışişleri Bakanı Marco Rubio, İran’a yönelik ekonomik baskı politikasının ve Tahran yönetiminin enerji ihracatını engellemeye yönelik adımların \"öngörülebilir gelecekte\" devam edeceğini bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/abd-disisleri-bakani-rubiodan-irana-yonelik-yaptirimlarla-ilgili-aciklama-43408337"
+        }
+      ]
+    },
+    "ekonomi": {
+      "text": "Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti. Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi.",
+      "items": [
         {
           "title": "Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti",
           "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Jean-Christophe Carret'i kabul etti.",
           "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-dunya-bankasi-turkiye-ulke-direktoru-carreti-kabul-etti-43408199"
         },
-        {
-          "title": "Bakan Fidan, Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi",
-          "summary": "Dışişleri Bakanı Hakan Fidan, Ankara'daki Gölbaşı Polis Akademisi'nde polis adayları ile bir araya geldi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-fidan-golbasi-polis-akademisinde-polis-adaylari-ile-bir-araya-geldi-43408196"
-        },
-        {
-          "title": "Ali Tıp raporundaki detayla belirlendi | İntihar etti denilen kadının katili aileden çıktı",
-          "summary": "Eskişehir’de aile bireylerinin intihar ettiğini iddia ettiği Emine Kaya’nın (52) ölümünde sır perdesi aralandı. Adli Tıp raporundaki ‘bitişik atış’ detayı cinayeti ortaya çıkardı. Torun Mustafa Kaya, tutuklu yargılandığı mahkemede müebbet hapis cezasına çarptırıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/ali-tip-raporundaki-detayla-belirlendi-intihar-etti-denilen-kadinin-katili-aileden-cikti-43408165"
-        },
-        {
-          "title": "Bartın'daki maden faciasından bir acı haber daha! Can kaybı 2'ye çıktı",
-          "summary": "Bartın'ın Amasra ilçesinde yerin 410 metre altında meydana gelen metan gazı parlamasının ardından bir madenci daha yaşamını yitirdi. Kocaeli Şehir Hastanesi'nde tedavi gören, evli ve bir çocuk babası Ferdi Karga tüm müdahalelere rağmen kurtarılamadı. Olayda hayatını kaybedenlerin sayısı 2'ye yükseldi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bartindaki-maden-faciasindan-bir-aci-haber-daha-can-kaybi-2ye-cikti-43408156"
-        },
-        {
-          "title": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz: Uluslararası toplum artık Gazze'de insanlığın ortak vicdanının sınandığını görmek zorunda",
-          "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Gazze halkının içinde bulunduğu şartların sürmesi kabul edilemez ve uluslararası toplum artık Gazze'de insan haklarının, insanlığın ortak vicdanının sınandığını görmek zorundadır. Gazze'de bu insanlık utancı yaşanırken sessiz kalanların, insan hakları konusunda söyledikleri hiçbir sözün, tavrın inandırıcılığı olamaz\" ifadelerini kullandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-cevdet-yilmaz-uluslararasi-toplum-artik-gazzede-insanligin-ortak-vicdaninin-sinandigini-gormek-zorunda-43408073"
-        }
-      ]
-    },
-    "dunya": {
-      "text": "Almanya Başbakanı Merz'e mecliste şok protesto. Yemen ordusundan Husilerin komuta kademesine operasyon. İran'dan Eisenkot'a: Netanyahu ve Trump'tan ders çıkar. Dışişleri Bakanı Hakan Fidan, Köklerden Geleceğe Kürsü Buluşmaları programına katıldı. KKTC'de seçim sonrası gözler koalisyon görüşmelerinde: TDP'den CTP'ye yeşil ışık. Nepal'de okul otobüsü devrildi: 2 kişi yaşamını yitirdi. Siber saldırı dalgası Avustralya'ya ulaştı: Milyonlarca kişinin verileri sızdırıldı.",
-      "items": [
-        {
-          "title": "Almanya Başbakanı Merz'e mecliste şok protesto",
-          "summary": "Almanya Başbakanı Friedrich Merz, Saksonya-Anhalt eyalet başbakanlığına Almanya için Alternatif (AfD) Partili Ulrich Siegmund'un seçilmesinin ardından gerçekleşen ilk meclis oturumunda Sol Parti milletvekilleri tarafından protesto edildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/almanya-basbakani-merze-mecliste-sok-protesto-43408200"
-        },
-        {
-          "title": "Yemen ordusundan Husilerin komuta kademesine operasyon",
-          "summary": "Yemen hükümetine bağlı ordu, ülkenin güneybatısındaki Taiz ilinde İran destekli Husilere yönelik düzenlenen hava saldırılarında aralarında komuta kademesinden isimlerin de bulunduğu 52 unsurun etkisiz hale getirildiğini duyurdu. Husiler ise Sana, Sada ve Taiz illerine yönelik saldırılarda sivil kayıpların yaşandığını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/yemen-ordusundan-husilerin-komuta-kademesine-operasyon-43408177"
-        },
-        {
-          "title": "İran'dan Eisenkot'a: Netanyahu ve Trump'tan ders çıkar",
-          "summary": "İran Meclisi Ulusal Güvenlik ve Dış Politika Komisyonu Başkanı İbrahim Azizi, İsrail'de başbakanlık görevini üstlenmeye hazırlanan Gadi Eisenkot'un İran'a yönelik olası bir ABD-İsrail saldırısını desteklemesine tepki gösterdi. Azizi, Eisenkot'u İran'a karşı adım atmadan önce Netanyahu ve Trump'ın \"başarısızlıklarından ders çıkarmaya\" çağırdı.",
-          "source": "https://www.hurriyet.com.tr/dunya/irandan-eisenkota-netanyahu-ve-trumptan-ders-cikar-43408173"
-        },
-        {
-          "title": "Dışişleri Bakanı Hakan Fidan, Köklerden Geleceğe Kürsü Buluşmaları programına katıldı",
-          "summary": "Dışişleri Bakanı Hakan Fidan, Gölbaşı Polis Akademisi'nde düzenlenen program kapsamında polis adaylarıyla bir araya geldi. Emniyet teşkilatının önemine vurgu yapan Fidan, mesleğe hazırlanan polis adaylarına başarılar diledi.",
-          "source": "https://www.hurriyet.com.tr/dunya/disisleri-bakani-hakan-fidan-koklerden-gelecege-kursu-bulusmalari-programina-katildi-43408169"
-        },
-        {
-          "title": "KKTC'de seçim sonrası gözler koalisyon görüşmelerinde: TDP'den CTP'ye yeşil ışık",
-          "summary": "KKTC'de erken genel seçimlerin ardından hükümet kurma çalışmaları sürerken Toplumcu Demokrasi Partisi (TDP) Genel Başkanı Zeki Çeler, Cumhuriyetçi Türk Partisi (CTP) ile olası koalisyon görüşmelerine hazır olduklarını belirtti. Mevcut Meclis aritmetiğinin iki partinin hükümet ortaklığına imkan tanıdığını belirten Çeler, nihai kararın partisinin yetkili organları tarafından verileceğini kaydetti.",
-          "source": "https://www.hurriyet.com.tr/dunya/kktcde-secim-sonrasi-gozler-koalisyon-gorusmelerinde-tdpden-ctpye-yesil-isik-43408159"
-        },
-        {
-          "title": "Nepal'de okul otobüsü devrildi: 2 kişi yaşamını yitirdi",
-          "summary": "Nepal'de pikniğe giden öğrencileri taşıyan okul otobüsü, yoldan çıkarak yaklaşık 70 metre aşağı yuvarlandı. Kazada 3 kişi hayatını kaybetti, 40'tan fazla kişi yaralandı.",
-          "source": "https://www.hurriyet.com.tr/dunya/nepalde-okul-otobusu-devrildi-2-kisi-yasamini-yitirdi-43408133"
-        },
-        {
-          "title": "Siber saldırı dalgası Avustralya'ya ulaştı: Milyonlarca kişinin verileri sızdırıldı",
-          "summary": "Avustralya'da bankalar, perakende zincirleri ve posta hizmetlerini hedef alan siber saldırılar milyonlarca müşteriyi etkiledi. Ülkenin en büyük süpermarket zinciri Woolworths'te 14 milyon müşteri saldırılardan etkilenirken, devletin posta ve kargo kuruluşu Australia Post'ta 5 milyon müşterinin kişisel verileri açığa çıktı.",
-          "source": "https://www.hurriyet.com.tr/dunya/siber-saldiri-dalgasi-avustralyaya-ulasti-milyonlarca-kisinin-verileri-sizdirildi-43408121"
-        }
-      ]
-    },
-    "ekonomi": {
-      "text": "Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi. Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?.",
-      "items": [
         {
           "title": "Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı",
           "summary": "Küresel borç, bu yılın üçüncü çeyreği itibarıyla 372 trilyon dolarla rekor seviyeye yükseldi.",
@@ -115,51 +120,46 @@
           "title": "Milyarder yatırımcı Warren Buffett yaşamını yitirdi",
           "summary": "Dünyanın önde gelen yatırımcılarından Berkshire Hathaway'in Onursal Yönetim Kurulu Başkanı Warren Buffett, 96 yaşında hayatını kaybetti.",
           "source": "https://www.hurriyet.com.tr/dunya/milyarder-yatirimci-warren-buffett-yasamini-yitirdi-43398016"
-        },
-        {
-          "title": "Rusya ile yeni ekonomik denklem: 100 milyar dolarlık hedef! Türkiye’yi neler bekliyor? Hangi fırsatlar kapıda?",
-          "summary": "Türkiye ile Rusya arasındaki ticarette dengeleri değiştirebilecek yeni bir dönem başlıyor. 100 milyar dolarlık hedefin konuşulduğu bu süreçte, Türkiye’de ilk kez üretilecek bir sanayi ürünü, milyarlarca dolarlık enerji projeleri ve dikkat çeken yatırım hamleleri öne çıkıyor. İki ülke arasındaki ortaklığın bilinmeyen boyutu ise ortaya çıkan rakamlarda gizli. Peki, bu iş birliği Türkiye’ye neler kazandıracak? İşte detaylar…",
-          "source": "https://www.hurriyet.com.tr/gundem/rusya-ile-yeni-ekonomik-denklem-100-milyar-dolarlik-hedef-turkiyeyi-neler-bekliyor-hangi-firsatlar-kapida-43396281"
         }
       ]
     },
     "spor": {
-      "text": "Eyüpspor - Galatasaray maçı Recep Tayyip Erdoğan Stadyumu’nda oynanacak. Hakem oyuncunun ağzındaki kırmızı ışığı görünce oyundan çıkardı! Peki neden?. Arda Güler, Arda Gülmez'e imzalı Real Madrid forması gönderdi. Beşiktaş'ta karar zamanı! Spalletti'nin gözü onda. Beşiktaş'ın Leverkusen maçı kamp kadrosu belli oldu! 3 eksik. Galatasaray Başkanı Dursun Özbek: 'Hakem maçı çığırından çıkarmak için elinden geleni yaptı!'. İki Misli üyesinden toplam 3 milyon 753 bin TL kazanç!.",
+      "text": "Emre Belözoğlu: 'Fırsat varken değerlendiremedik!'. Mason Greenwood: 'kazanacak kadar ürettik ama rakibin hücumcuları sıkıntı yarattı!'. Kante Fenerbahçe tarihine geçti! Guendouzi bir ilki yaşadı. Arda Turan'ın Shakhtar'ı Şampiyonlar Ligi'nde kazandı!. Italiano'dan Leverkusen maçı değerlendirmesi: 'Yarın zor olacak, süper bir performans sergilememiz gerekiyor!'. 31. Cumhurbaşkanlığı Kupası Fenerbahçe'nin!. Beşiktaş'ta Agbadou, ameliyat edildi!.",
       "items": [
         {
-          "title": "Eyüpspor - Galatasaray maçı Recep Tayyip Erdoğan Stadyumu’nda oynanacak",
-          "summary": "SÜPER Lig’in 15’inci haftasındaki Eyüpspor - Galatasaray karşılaşması Kasımpaşa Recep Tayyip Erdoğan Stadyumu’nda oynanacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/eyupspor-galatasaray-maci-recep-tayyip-erdogan-stadyumunda-oynanacak-43408132"
+          "title": "Emre Belözoğlu: 'Fırsat varken değerlendiremedik!'",
+          "summary": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, 2-2 beraberlikle sona eren LASK maçının ardından değerlendirmelerde bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/emre-belozoglu-firsat-varken-degerlendiremedik-43408493"
         },
         {
-          "title": "Hakem oyuncunun ağzındaki kırmızı ışığı görünce oyundan çıkardı! Peki neden?",
-          "summary": "Avustralya'da oynanan bir ragbi maçında hakem oyuncunun ağzında yanan kırmızı ışığı görünce oyuncuyu maçtan çıkardı. Peki neden? Hakemin bunu yapmasının çok önemli bir nedeni var. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/hakem-oyuncunun-agzindaki-kirmizi-isigi-gorunce-oyundan-cikardi-peki-neden-43408041"
+          "title": "Mason Greenwood: 'kazanacak kadar ürettik ama rakibin hücumcuları sıkıntı yarattı!'",
+          "summary": "Fenerbahçe'de Mason Greenwood ve Archie Brown 2-2 beraberlikle sona eren LASK maçının ardından açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-kazanacak-kadar-urettik-ama-rakibin-hucumculari-sikinti-yaratti-43408461"
         },
         {
-          "title": "Arda Güler, Arda Gülmez'e imzalı Real Madrid forması gönderdi",
-          "summary": "Real Madrid'in yıldız futbolcusu Arda Güler ile aynı yıl doğan ve aynı adı taşıyan Arda Gülmez, adaşının gönderdiği formayı özenle saklıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/arda-guler-arda-gulmeze-imzali-real-madrid-formasi-gonderdi-43408003"
+          "title": "Kante Fenerbahçe tarihine geçti! Guendouzi bir ilki yaşadı",
+          "summary": "UEFA Şampiyonlar Ligi'nin 6. haftasında Avusturya'da LASK Linz ile 2-2 berabere kalan Fenerbahçe'de N'Golo Kante, sarı-lacivertli kulübün tarihine geçti. Matteo Guendouzi ise bu sezon bir ilki yaşadı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/kante-fenerbahce-tarihine-gecti-guendouzi-bir-ilki-yasadi-43408415"
         },
         {
-          "title": "Beşiktaş'ta karar zamanı! Spalletti'nin gözü onda",
-          "summary": "Beşiktaş'ın sezon başında Juventus'tan kiraladığı Fabio Miretti için ocak transfer sezonu hareketli geçebilir.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-karar-zamani-spallettinin-gozu-onda-43407964"
+          "title": "Arda Turan'ın Shakhtar'ı Şampiyonlar Ligi'nde kazandı!",
+          "summary": "Shakhtar Donetsk, Şampiyonlar Ligi'nde Slovan Bratislava'yı 3 golle geçti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/arda-turanin-shakhtari-sampiyonlar-liginde-kazandi-43408401"
         },
         {
-          "title": "Beşiktaş'ın Leverkusen maçı kamp kadrosu belli oldu! 3 eksik",
-          "summary": "Beşiktaş, UEFA Avrupa Ligi'nde oynayacağı Leverkuen maçının kadrosunu açıkladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasin-leverkusen-maci-kamp-kadrosu-belli-oldu-3-eksik-43407884"
+          "title": "Italiano'dan Leverkusen maçı değerlendirmesi: 'Yarın zor olacak, süper bir performans sergilememiz gerekiyor!'",
+          "summary": "Beşiktaş teknik direktörü Vincenzo Italiano, yarın Avrupa Ligi'nde deplasmanda oynayacakları Bayer Leverkusen maçı için, \"Ofansif ve organize oynayan bir takım. Kazanmayı biliyorlar. Kaliteli oyuncuları var. Savunmada iyi işler yapmamız gerekiyor, zor bir maç olacak.\" değerlendirmesinde bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/italianodan-leverkusen-maci-degerlendirmesi-yarin-zor-olacak-super-bir-performans-sergilememiz-gerekiyor-43408309"
         },
         {
-          "title": "Galatasaray Başkanı Dursun Özbek: 'Hakem maçı çığırından çıkarmak için elinden geleni yaptı!'",
-          "summary": "Galatasaray Başkanı Dursun Özbek, AEK maçında yaşananlar ve mücadele hakemiyle ilgili açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-baskani-dursun-ozbek-hakem-maci-cigirindan-cikarmak-icin-elinden-geleni-yapti-43407820"
+          "title": "31. Cumhurbaşkanlığı Kupası Fenerbahçe'nin!",
+          "summary": "Kadın basketbolunda 31. Cumhurbaşkanlığı Kupası'nın sahibi Galatasaray Çağdaş Faktoring'i 76-72 mağlup eden Fenerbahçe Tarfin oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/31-cumhurbaskanligi-kupasi-fenerbahcenin-43408280"
         },
         {
-          "title": "İki Misli üyesinden toplam 3 milyon 753 bin TL kazanç!",
-          "summary": "Misli Arena'da paylaşılan iki farklı kupon, elde edilen yüksek kazançlarla dikkat çekti. Yaptığı kupona Misli Arena’da da yer veren üyeler, diğer Misli üyeleriyle de kuponunu paylaştı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/iki-misli-uyesinden-toplam-3-milyon-753-bin-tl-kazanc-43407753"
+          "title": "Beşiktaş'ta Agbadou, ameliyat edildi!",
+          "summary": "Beşiktaş'ın savunma oyuncusu Agbadou, ameliyat edildi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-agbadou-ameliyat-edildi-43408278"
         }
       ]
     },
