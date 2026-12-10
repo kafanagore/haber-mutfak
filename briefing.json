@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-10T10:00:03.693Z",
+  "generatedAt": "2026-12-10T16:00:03.364Z",
   "categories": {
     "gundem": {
-      "text": "Evde eşiyle birlikte yakaladığı adama nacakla saldırdı! Korkunç olay kamerada. Sabiha Gökçen Havalimanı'ndaki uçak kazasında pilotlara istenen ceza belli oldu. Bakan Gürlek'ten Batı'ya sert tepki: İnsan haklarında çifte standart var. İBB soruşturmasında kripto para iddiası: Murat Gülibrahimoğlu hakkında kırmızı bülten talebi. Cumhurbaşkanı Erdoğan'ın 25 yıllık dönemde Türk dünyasına katkıları ve çalışmaları kitaplaştırıldı. Her şey bir ödevle başladı. Ferda Salık dünyanın en iyi 50 öğretmeninden biri oldu. MSB'den F-35 ve S-400 açıklaması. \"Çalışmalarımız sürüyor\".",
+      "text": "Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi. Bakan Şimşek açıkladı: 2027'de enflasyon hedefi yüzde 20-23 aralığı. Ankara'da eğitime kar engeli. CHP Aydın Milletvekili Yıldız, kalp krizi şüphesiyle hastaneye kaldırıldı. Umut-Sen Örgütlenme Koordinatörü Başaran Aksu tutuklandı. Cumhurbaşkanı Erdoğan'dan Dünya İnsan Hakları Günü mesajı. 112’yi arayıp 'Dereye düştüm” diyen şahıs kurtarılamadı.",
       "items": [
         {
-          "title": "Evde eşiyle birlikte yakaladığı adama nacakla saldırdı! Korkunç olay kamerada",
-          "summary": "Kahramanmaraş’ta yasak aşk iddiasıyla kan donduran bir olay yaşandı. M.T., evde eşiyle birlikte gördüğü B.T.’yi nacakla ağır yaraladı. M.T. gözaltına alınırken, olay, güvenlik kamerasına yansıdı.",
-          "source": "https://www.hurriyet.com.tr/gundem/evde-esiyle-birlikte-yakaladigi-adama-nacakla-saldirdi-korkunc-olay-kamerada-43409029"
+          "title": "Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi",
+          "summary": "Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi.",
+          "source": "https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900"
         },
         {
-          "title": "Sabiha Gökçen Havalimanı'ndaki uçak kazasında pilotlara istenen ceza belli oldu",
-          "summary": "Sabiha Gökçen Havalimanı'nda 2020 yılında üç kişinin öldüğü uçak kazasına ilişkin soruşturma tamamlandı. Hazırlanan iddianamede pilotlar ile hava trafik kontrolörlerine hapis cezası talep edildi. Sabiha Gökçen Havalimanı'na inişi sırasında pisten çıkan İzmir-İstanbul uçağının yaptığı kaza ile ilgili soruşturma tamamlandı. Olay 5 Şubat 2020'de yaşanmıştı. Pegasus Hava Yolları'na ait yolcu uçağı, Sabiha Gökçen Havalimanı'na inişi sırasında pistten çıkarak toprak alana savrulmuş ve parçalanmıştı.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-sabiha-gokcen-havalimanindaki-ucak-kazasinda-pilotlara-istenen-ceza-belli-oldu-1754859"
+          "title": "Bakan Şimşek açıkladı: 2027'de enflasyon hedefi yüzde 20-23 aralığı",
+          "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomi gündemine ilişkin önemli açıklamalarda bulundu. 2027'de enflasyon hedefini açıklayan Şimşek, \"Eğer ilave bir tedbir almasak dahi ilave bir şok yaşanmazsa enflasyon önümüzdeki sene sonunda yüzde 20-23 aralığına iner.\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-simsek-acikladi-2027de-enflasyon-hedefi-yuzde-20-23-araligi-43409594"
         },
         {
-          "title": "Bakan Gürlek'ten Batı'ya sert tepki: İnsan haklarında çifte standart var",
-          "summary": "Adalet Bakanı Akın Gürlek, 10 Aralık İnsan Hakları Günü dolayısıyla düzenlenen programda Batı'nın insan hakları politikalarını eleştirdi. Bosna, Irak, Myanmar, Gazze ve İran'da yaşananları örnek gösteren Gürlek, Batı'nın insan hakları konusunda çifte standart uyguladığını savundu. Türkiye'nin kendi kriterleri doğrultusunda hareket ettiğini belirten Gürlek, \"Bizim medeniyetimizin Batı'nın geçmişinden ders çıkarmaya, demokrasi anlayışından öğüt almaya ihtiyacı yoktur\" ifadelerini kullandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-gurlekten-batiya-sert-tepki-insan-haklarinda-cifte-standart-var-43409003"
+          "title": "Ankara'da eğitime kar engeli",
+          "summary": "Ankara'da kar yağışı nedeniyle eğitime 1 gün ara verildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/ankarada-egitime-kar-engeli-43409596"
         },
         {
-          "title": "İBB soruşturmasında kripto para iddiası: Murat Gülibrahimoğlu hakkında kırmızı bülten talebi",
-          "summary": "İstanbul Büyükşehir Belediyesi'ne (İBB) yönelik kripto para iddiasıyla başlatılan soruşturmada firari iş insanı Murat Gülibrahimoğlu hakkında kırmızı bülten talep edildi. İstanbul Büyükşehir Belediyesi'ne yönelik yolsuzluk suçlamasıyla yürütülen soruşturmada gündeme gelen kripto para iddiasıyla ilgili yeni bir gelişme yaşandı. İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturmada, suçtan elde edilen gelirin kripto para platformları aracılığıyla yurt dışına aktarıldığı öne sürülmüştü.",
-          "source": "https://www.ntv.com.tr/turkiye/ibb-sorusturmasinda-kripto-para-iddiasi-murat-gulibrahimoglu-hakkinda-kirmizi-bulten-talebi-1754855"
+          "title": "CHP Aydın Milletvekili Yıldız, kalp krizi şüphesiyle hastaneye kaldırıldı",
+          "summary": "CHP Aydın Milletvekili Hüseyin Yıldız'ın kalp krizi şüphesiyle hastaneye kaldırıldığı bildirildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/chp-aydin-milletvekili-yildiz-kalp-krizi-suphesiyle-hastaneye-kaldirildi-43409598"
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan'ın 25 yıllık dönemde Türk dünyasına katkıları ve çalışmaları kitaplaştırıldı",
-          "summary": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Kürşad Zorlu, \"Kardeşliğe Adanmış Bir Ömür; Gündüz Oturmadan, Gece Uyumadan Recep Tayyip Erdoğan\" isimli kitabın, yarın düzenlenecek programda kamuoyuna tanıtılacağını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdoganin-25-yillik-donemde-turk-dunyasina-katkilari-ve-calismalari-kitaplastirildi-43408991"
+          "title": "Umut-Sen Örgütlenme Koordinatörü Başaran Aksu tutuklandı",
+          "summary": "Umut-Sen Örgütlenme Koordinatörü Başaran Aksu, katıldığı bir programda kullandığı ifadeler nedeniyle hakkında başlatılan \"suç işlemeye alenen tahrik\" soruşturması kapsamında tutuklandı. Umut-Sen Örgütlenme Koordinatörü Başaran Aksu hakkında, katıldığı bir programda sarf ettiği \"Devlete el koymadan işçinin, emekçinin sorunu çözülemez\" sözleri nedeniyle soruşturma başlatıldı.",
+          "source": "https://www.ntv.com.tr/turkiye/umut-sen-orgutlenme-koordinatoru-basaran-aksu-tutuklandi-1754895"
         },
         {
-          "title": "Her şey bir ödevle başladı. Ferda Salık dünyanın en iyi 50 öğretmeninden biri oldu",
-          "summary": "Diyarbakır'da 24 yıllık öğretmen Ferda Salık Yılın Öğretmeni seçildikten sonra dünyaya açıldı. Projeleri sayesinde Global Teacher Prize'da ilk 50'ye giren öğretmene öğrencileri de tam destek veriyor. Diyarbakır'ın Silvan ilçesinde doğan Ferda Salık okuma hayaline 15 yaşında veda etmişti. Büyük üzüntü yaşayan Ferda Salık, hemşire olan ablasından gördüğü destekle eğitimini tamamlayıp öğretmen oldu.",
-          "source": "https://www.ntv.com.tr/turkiye/her-sey-bir-odevle-basladi-ferda-salik-dunyanin-en-iyi-50-ogretmeninden-biri-oldu-1754839"
+          "title": "Cumhurbaşkanı Erdoğan'dan Dünya İnsan Hakları Günü mesajı",
+          "summary": "Cumhurbaşkanı Erdoğan, 10 Aralık Dünya İnsan Hakları Günü mesajında, başta Filistinliler olmak üzere temel hakları ihlal edilen tüm insanlar için yeni bir dönemin başlaması temennisinde bulundu. Cumhurbaşkanı Recep Tayyip Erdoğan, 10 Aralık Dünya İnsan Hakları Günü dolayısıyla sosyal medya hesabından bir mesaj yayımladı. Birleşmiş Milletler (BM) İnsan Hakları Evrensel Beyannamesi'nin kabulünün 78'inci yıl dönümü olduğunu hatırlatan Erdoğan, Türk milletinin ve tüm insanlığın İnsan Hakları Günü'nü kutladı.",
+          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-dunya-insan-haklari-gunu-mesaji-1754897"
         },
         {
-          "title": "MSB'den F-35 ve S-400 açıklaması. \"Çalışmalarımız sürüyor\"",
-          "summary": "Milli Savunma Bakanlığı (MSB), F-35 tedarikine yönelik girişimlerle F-16 modernizasyon ve tedarik faaliyetlerinin Türkiye'nin milli güvenlik ihtiyaçları doğrultusunda sürdüğünü bildirdi. Milli Savunma Bakanlığı'nda (MSB) bugün haftalık basın bilgilendirme toplantısı düzenlendi. Bakanlık Sözcüsü Tuğamiral Zeki Aktürk, Bakanlıkta düzenlenen haftalık basın bilgilendirme toplantısında konuştu.",
-          "source": "https://www.ntv.com.tr/turkiye/msbden-f-35-ve-s-400-aciklamasi-calismalarimiz-suruyor-1754849"
+          "title": "112’yi arayıp 'Dereye düştüm” diyen şahıs kurtarılamadı",
+          "summary": "BURSA'da yaklaşık 50 metre yükseklikten dere yatağına düşen Veli Öğünç (77), cep telefonuyla 112 Acil Çağrı Merkezi’ni arayarak yardım istedi. Bölgeye sevk edilen ekiplerin müdahale ettiği Öğünç, kurtarılamadı.",
+          "source": "https://www.hurriyet.com.tr/gundem/112yi-arayip-dereye-dustum-diyen-sahis-kurtarilamadi-43409568"
         }
       ]
     },
     "dunya": {
-      "text": "İsrail'de yeni dönem için geri sayım! Netanyahu'yu koltuğundan edecek ittifak tamamlandı. Üniversitelerde sözlü sınavlara dönüş başladı. Nicky Hilton'ın \"ıstakoz salatası\" anısı sosyal medyada infial yarattı. Bal tuzağı cebini vurdu! Maaşı 1.5 milyondan dolardan 1 dolara düştü. Yahudi kökenli ABD'li senatörden İsrail'e sert tepki. KKTC'de yeni meclis 19 Aralık'ta göreve başlayacak. Auschwitz'den sağ kurtulan Ginette Kolinka 101 yaşında hayatını kaybetti.",
+      "text": "Putin’den Akkuyu Nükleer Güç Santrali açıklaması: Planlandığı gibi açılacak. ABD Başkanı Trump: 'Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın hayranıyım! S-400'ler için yaptırım muafiyeti uygulanacak'. Hava kirliliği Alzheimer riskini artırabilir!. Sadece tuvalet kağıdı kullanmak yeterli mi? Üroloji uzmanı açıkladı. Sahte pilota hapis cezası: Akılalmaz dolandırıcılık! Dünyayı bedavaya gezdi. Putin: Cumhurbaşkanı Erdoğan'ın Akkuyu için koyduğu hedefler yerine getiriliyor. İsrail'de kurulması beklenen yeni koalisyon hükümetinde kim kimdir?.",
       "items": [
         {
-          "title": "İsrail'de yeni dönem için geri sayım! Netanyahu'yu koltuğundan edecek ittifak tamamlandı",
-          "summary": "İsrail'de Binyamin Netanyahu'nun iktidarını sona erdirmesi beklenen Gadi Eisenkot liderliğindeki koalisyon, kritik güven oylaması öncesinde gerekli desteği sağladı. Bakanlıkların partiler arasındaki dağılımı netleşirken, yeni hükümetin bugün Meclisten güvenoyu alarak göreve başlaması bekleniyor.",
-          "source": "https://www.hurriyet.com.tr/dunya/israilde-yeni-donem-icin-geri-sayim-netanyahuyu-koltugundan-edecek-ittifak-tamamlandi-43409006"
+          "title": "Putin’den Akkuyu Nükleer Güç Santrali açıklaması: Planlandığı gibi açılacak",
+          "summary": "Rusya Devlet Başkanı Vladimir Putin, geleneksel hale gelen yılsonu toplantısında yaptığı açıklamalarda inşa süreci devam eden Akkuyu Nükleer Güç Santrali’ne ilişkin, \"Türkiye ile bu konuda beraber çalıştığımız için çok mutluyuz ve Türk ortaklarımızla başarılı olacağımıza inanıyorum. Akkuyu projesi plana uygun ilerliyor ve umarım planlandığı gibi açılacak\" dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/putinden-akkuyu-nukleer-guc-santrali-aciklamasi-planlandigi-gibi-acilacak-43409584"
         },
         {
-          "title": "Üniversitelerde sözlü sınavlara dönüş başladı",
-          "summary": "İngiltere'de üniversiteler, öğrencilerin ödev ve sınavlarda yapay zeka kullanması nedeniyle diplomaların değer kaybetmesi riskiyle karşı karşıya. İngiltere'de yükseköğretim kurumları, öğrencilerin değerlendirme süreçlerinde yapay zeka araçlarına yönelmesiyle diplomaların güvenilirliğini koruma mücadelesi veriyor. Akademisyenler, derecelerin değer kaybetme riskine karşı yüz yüze sınavlara dönülmesi gerektiğini savunuyor.",
-          "source": "https://www.ntv.com.tr/dunya/universitelerde-sozlu-sinavlara-donus-basladi-1754848"
+          "title": "ABD Başkanı Trump: 'Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın hayranıyım! S-400'ler için yaptırım muafiyeti uygulanacak'",
+          "summary": "ABD Başkanı Trump, G20 Liderler Zirvesi kapsamında ABD'yi ziyaret edecek olan Cumhurbaşkanı Recep Tayyip Erdoğan ile görüşeceğini bildirdi. Trump, \"Ben Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın büyük hayranıyım. Erdoğan pazartesi günü Miami'ye gelecek. Miami'de görüşeceğiz\" açıklamasını yaptı. Trump, Türkiye'nin elindeki S-400 hava savunma sistemlerini alacak ülkeye yaptırım muafiyeti uygulayacaklarını kaydetti.",
+          "source": "https://www.hurriyet.com.tr/dunya/abd-baskani-trump-turkiyenin-ve-cumhurbaskani-erdoganin-hayraniyim-s-400ler-icin-yaptirim-muafiyeti-uygulanacak-43409516"
         },
         {
-          "title": "Nicky Hilton'ın \"ıstakoz salatası\" anısı sosyal medyada infial yarattı",
-          "summary": "Hilton ailesinin milyarder varisi Nicky Hilton Rothschild, \"Restorandan ne istersin?\" diye sorduğu dadının ıstakoz salatası istemesini “utanılacak bir şey” gibi anlatınca eleştirilerin hedefi oldu. Hilton ailesinin milyardar varisi, Paris Hilton'un kız kardeşi Nicky Hilton Rothschild (43) katıldığı bir podcast yayınında, aile terbiyesi ve görgü kuralları ile ilgili bir konuyu anlatırken, şu an 10 yaşında olan kızı Lily-Grace'in bebekliğindeki dadısı ile yaşadığı bir anıyı aktarınca sosyal medyada fırtına koptu.",
-          "source": "https://www.ntv.com.tr/dunya/nicky-hiltonin-istakoz-salatasi-anisi-sosyal-medyada-infial-yaratti-1754850"
+          "title": "Hava kirliliği Alzheimer riskini artırabilir!",
+          "summary": "ABD'de yapılan yeni bir araştırma, hava kirliliğinin yalnızca akciğer ve kalp sağlığını değil, beyin sağlığını da olumsuz etkileyebileceğini ortaya koydu. Araştırmada, hava kirliliğinin en yoğun olduğu bölgelerde yaşayan kişilerin Alzheimer ve ilişkili demans türlerine yakalanma riskinin yüzde 25 daha yüksek olduğu tespit edildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/hava-kirliligi-alzheimer-riskini-artirabilir-43409512"
         },
         {
-          "title": "Bal tuzağı cebini vurdu! Maaşı 1.5 milyondan dolardan 1 dolara düştü",
-          "summary": "Dünyanın önde gelen çip üreticilerinde Nvidia'nın CEO'su Jensen Huang hakkında alınan yeni kararlar açıklandı. Nvidia'nın kurucu ortaklarından Jensen Huang'ın, bal tuzağı ve casusluk iddialarıyla gündeme gelen skandalın ardından maaşının 1 dolara düşürüldüğü belirtildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/bal-tuzagi-cebini-vurdu-maasi-1-5-milyondan-dolardan-1-dolara-dustu-43408959"
+          "title": "Sadece tuvalet kağıdı kullanmak yeterli mi? Üroloji uzmanı açıkladı",
+          "summary": "ABD'de sosyal medyada başlayan tuvalet kağıdı ve suyla temizlik tartışması, hijyen alışkanlıklarını yeniden gündeme taşıdı. Uzmanlar, yalnızca tuvalet kağıdıyla yapılan temizliğin yetersiz kalabileceğini belirtirken suyla temizlikte de kullanılan yöntemin önemine dikkat çekti.",
+          "source": "https://www.hurriyet.com.tr/dunya/sadece-tuvalet-kagidi-kullanmak-yeterli-mi-uroloji-uzmani-acikladi-43409501"
         },
         {
-          "title": "Yahudi kökenli ABD'li senatörden İsrail'e sert tepki",
-          "summary": "ABD'li Senatör Bernie Sanders, İsrail hükümetinin Gazze'deki sel felaketine rağmen insani yardımların bölgeye girişini engellediğini belirtti. Washington yönetiminin İsrail politikasına tepki gösteren Sanders, \"Hükümetimiz artık soykırıma ortak olmamalı\" dedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/yahudi-kokenli-abdli-senatorden-israile-sert-tepki-43408969"
+          "title": "Sahte pilota hapis cezası: Akılalmaz dolandırıcılık! Dünyayı bedavaya gezdi",
+          "summary": "Kendisini pilot ve kabin görevlisi olarak tanıtarak yüzlerce kez ücretsiz seyahat eden Kanada vatandaşı Dallas Pokornik, 6 ay hapis cezasına çarptırıldı. Pokornik'in dört yılı aşkın süre boyunca üç ABD merkezli hava yolu şirketini dolandırdığı ortaya çıktı.",
+          "source": "https://www.hurriyet.com.tr/dunya/sahte-pilota-hapis-cezasi-akilalmaz-dolandiricilik-dunyayi-bedavaya-gezdi-43409476"
         },
         {
-          "title": "KKTC'de yeni meclis 19 Aralık'ta göreve başlayacak",
-          "summary": "KKTC'de erken genel seçimlerin kesin sonuçlarının Resmi Gazete'de yayımlanmasının ardından 50 milletvekili, 19 Aralık'ta ant içerek görevlerine başlayacak. Seçimden birinci çıkan Cumhuriyetçi Türk Partisi'nin (CTP) mecliste salt çoğunluğu sağlayamaması nedeniyle gözler koalisyon görüşmelerine çevrildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/kktcde-yeni-meclis-19-aralikta-goreve-baslayacak-43408955"
+          "title": "Putin: Cumhurbaşkanı Erdoğan'ın Akkuyu için koyduğu hedefler yerine getiriliyor",
+          "summary": "Rusya Devlet Başkanı Vladimir Putin, Cumhurbaşkanı Recep Tayyip Erdoğan'ın Akkuyu Nükleer Güç Santrali'nin (NGS) inşası için koyduğu hedeflerin yerine getirilmekte olduğunu söyledi. Rusya Devlet Başkanı Vladimir Putin, başkent Moskova'daki \"Gostinıy Dvor\" merkezinde düzenlenen, yıllık basın toplantısını ve halkla soru-cevap oturumunu bir araya getiren \"Yılın Sonuçları\" programında, Akkuyu NGS'nin devreye alınması ve Türkiye ile nükleer enerji alanındaki işbirliğine ilişkin soruyu yanıtladı.",
+          "source": "https://www.ntv.com.tr/dunya/putin-cumhurbaskani-erdoganin-akkuyu-icin-koydugu-hedefler-yerine-getiriliyor-1754890"
         },
         {
-          "title": "Auschwitz'den sağ kurtulan Ginette Kolinka 101 yaşında hayatını kaybetti",
-          "summary": "Nazi Almanyası'nın Auschwitz-Birkenau toplama ve imha kampından sağ kurtulan son isimlerden biri olan Fransız Ginette Kolinka, 101 yaşında yaşamını yitirdi. Fransa Cumhurbaşkanı Emmanuel Macron, Kolinka'nın ölümünü duyurduğu açıklamasında onu \"yüzyılın vicdanı\" diye niteledi.",
-          "source": "https://www.hurriyet.com.tr/dunya/auschwitzden-sag-kurtulan-ginette-kolinka-101-yasinda-hayatini-kaybetti-43408929"
+          "title": "İsrail'de kurulması beklenen yeni koalisyon hükümetinde kim kimdir?",
+          "summary": "İsrail Meclisi'nde bugün güvenoyu alıp yemin ederek göreve başlaması beklenen Yashar Partisi lideri Gadi Eisenkot liderliğindeki hükümette yer alacak bakanlardan bazıları belli oldu. NETANYAHU HÜKÜMETİNİN KÖTÜ MİRASINI DEVRALIYORLAR Güvenoyu yoklamasının ardından göreve başlaması beklenen beklenen Yashar Partisi lideri Gadi Eisenkot başbakanlığındaki koalisyonun liderleri, 4 yıllık aşırı sağcı Binyamin Netanyahu hükümetinin kötü mirasını devralacak.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-israilde-kurulmasi-beklenen-yeni-koalisyon-hukumetinde-kim-kimdir-1754877"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Trabzonspor Reis’la fırtına gibi esmeye devam ediyor, Kara Kartal’ın Avrupa macerası bol gollü… İşte Misli’den günün tüyoları!. Temsilcilerimizin karşılaşmalarında taraf tercihleri ağır basıyor. İşte Misli’de günün en çok oynanan maçları…. LOLAN BEAUTY’i tek attı… 86.783 TL kazandırdı! İşte Misli’de günün kazanan altılısı…. Fenerbahçe - Trabzonspor derbisinin hakemi belli oldu!. Beşiktaş Fuzul, Avrupa Ligi'nde Dubai Basketbol'a konuk olacak. Alexander Nübel, Alman basınına konuştu! Beşiktaş taraftarına övgü, Süper Lig'i eleştirenlere cevap. EuroLeague'de Türk derbisi heyecanı! Fenerbahçe-Anadolu Efes maçı canlı yayın ile Misli'de.",
+      "text": "Arda Turan’dan Yaya Toure’ye destek: Aksini düşünen biriyle futbol konuşmam. Süper Lig'de 17, 18 ve 19. hafta programları açıklandı. Galatasaray yönetiminde istifa! KAP'a bildirildi. Galatasaray, UEFA'ya gidiyor: Hem kırmızı karta itiraz edilecek, hem AEK Başkanı şikayet edilecek!. Aston Villa, Unai Emery ile sözleşme uzattı. Samsunspor'da hedef ilk yarıda 16 puan. Beşiktaş'ta 2016 yılındaki terör saldırısında şehit olanlar anıldı.",
       "items": [
         {
-          "title": "Trabzonspor Reis’la fırtına gibi esmeye devam ediyor, Kara Kartal’ın Avrupa macerası bol gollü… İşte Misli’den günün tüyoları!",
-          "summary": "Golcü takımlar, sağlam savunmalar ve seri galibiyetler… Misli editörlerinin hazırladığı günün tüyolarıyla bahis keyfi zirveye çıkıyor. Karşılaşmaların heyecanı Misli’de yaşanıyor!",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-reisla-firtina-gibi-esmeye-devam-ediyor-kara-kartalin-avrupa-macerasi-bol-gollu-iste-misliden-gunun-tuyolari-43409001"
+          "title": "Arda Turan’dan Yaya Toure’ye destek: Aksini düşünen biriyle futbol konuşmam",
+          "summary": "Shakhtar Donetsk Teknik Direktörü Arda Turan, takımının 3-0 galip geldiği Sloven Bratislava maçı sonrası konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/arda-turandan-yaya-toureye-destek-aksini-dusunen-biriyle-futbol-konusmam-43409551"
         },
         {
-          "title": "Temsilcilerimizin karşılaşmalarında taraf tercihleri ağır basıyor. İşte Misli’de günün en çok oynanan maçları…",
-          "summary": "Misli’de günün iddaa programı içerisinde en çok oynanan bahisleri ve Misli yazarlarının bu maçlar için yaptığı yorumları sizler için derledik. Birçok ligin heyecanını Şampiyon Oranlar ile Misli’de yaşayabilirsiniz.",
-          "source": "https://www.hurriyet.com.tr/sporarena/temsilcilerimizin-karsilasmalarinda-taraf-tercihleri-agir-basiyor-iste-mislide-gunun-en-cok-oynanan-maclari-43409000"
+          "title": "Süper Lig'de 17, 18 ve 19. hafta programları açıklandı",
+          "summary": "Süper Lig'de 17, 18 ve 19. hafta müsabakalarının programı belli oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/super-ligde-17-18-ve-19-hafta-programlari-aciklandi-43409545"
         },
         {
-          "title": "LOLAN BEAUTY’i tek attı… 86.783 TL kazandırdı! İşte Misli’de günün kazanan altılısı…",
-          "summary": "At yarışı tutkusu Misli’de yaşanıyor, Misli yazarları kuponlarıyla şov yapıyor! Adana 1. Altılısında Misli yazarı İlkem Tunçer, hazırladığı kuponla 86.783 TL kazandırdı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/lolan-beautyi-tek-atti-86-783-tl-kazandirdi-iste-mislide-gunun-kazanan-altilisi-43408997"
+          "title": "Galatasaray yönetiminde istifa! KAP'a bildirildi",
+          "summary": "Galatasaray Yönetim Kurulu Üyesi Niyazi Yelkencioğlu görevinden istifa etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-yonetiminde-istifa-kapa-bildirildi-43409493"
         },
         {
-          "title": "Fenerbahçe - Trabzonspor derbisinin hakemi belli oldu!",
-          "summary": "Fenerbahçe ile Trabzonspor arasındaki derbi mücadelesini Abdullah Buğra Taşkınsoy yönetecek.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-trabzonspor-macinin-hakemi-belli-oldu-43408970"
+          "title": "Galatasaray, UEFA'ya gidiyor: Hem kırmızı karta itiraz edilecek, hem AEK Başkanı şikayet edilecek!",
+          "summary": "Galatasaray, AEK ile oynadığı maçın son bölümünde saha içinde, karşılaşmanın ardından ise soyunma odası koridorlarında yaşanan olaylar nedeniyle UEFA'ya başvuruda bulunmaya hazırlanıyor. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-uefaya-gidiyor-hem-kirmizi-karta-itiraz-edilecek-hem-aek-baskani-sikayet-edilecek-43409394"
         },
         {
-          "title": "Beşiktaş Fuzul, Avrupa Ligi'nde Dubai Basketbol'a konuk olacak",
-          "summary": "Beşiktaş Fuzul, Avrupa Ligi'nde yarın Dubai Basketbol'a konuk olacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-fuzul-avrupa-liginde-dubai-basketbola-konuk-olacak-43408789"
+          "title": "Aston Villa, Unai Emery ile sözleşme uzattı",
+          "summary": "İngiltere Premier Lig ekiplerinden Aston Villa, 55 yaşındaki İspanyol teknik direktörü Unai Emery ile 2031 yılına kadar geçerli yeni sözleşme imzaladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/aston-villa-unai-emery-ile-sozlesme-uzatti-43409346"
         },
         {
-          "title": "Alexander Nübel, Alman basınına konuştu! Beşiktaş taraftarına övgü, Süper Lig'i eleştirenlere cevap",
-          "summary": "Alexander Nübel, İstanbul'da RTL/Sky Sport'a verdiği özel röportajda Beşiktaş'a transferi, Türkiye'deki yeni hayatı ve Süper Lig hakkında konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/alexander-nubel-alman-basinina-konustu-besiktas-taraftarina-ovgu-super-ligi-elestirenlere-cevap-43408706"
+          "title": "Samsunspor'da hedef ilk yarıda 16 puan",
+          "summary": "Süper Lig ekiplerinden Samsunspor'un teknik direktörü Nenad Bjelica, sezonun ilk yarısını 16 puanla bitirmeyi hedeflediklerini belirtti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/samsunsporda-hedef-ilk-yarida-16-puan-43409320"
         },
         {
-          "title": "EuroLeague'de Türk derbisi heyecanı! Fenerbahçe-Anadolu Efes maçı canlı yayın ile Misli'de",
-          "summary": "EuroLeague'in 16. haftasında Fenerbahçe, Anadolu Efes'i konuk ediyor. Türk derbisinin heyecanı canlı yayın ve canlı sohbet ile Misli'de yaşanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/euroleaguede-turk-derbisi-heyecani-fenerbahce-anadolu-efes-maci-canli-yayin-ile-mislide-43408643"
+          "title": "Beşiktaş'ta 2016 yılındaki terör saldırısında şehit olanlar anıldı",
+          "summary": "İstanbul'da, 10 Aralık 2016'da Vodafone Park'ta oynanan Beşiktaş-Bursaspor maçının ardından gerçekleştirilen terör saldırısında şehit olan 40'ı emniyet mensubu 47 kişi için anma töreni düzenlendi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-2016-yilindaki-teror-saldirisinda-sehit-olanlar-anildi-43409305"
         }
       ]
     },
