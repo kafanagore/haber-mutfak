@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-10T16:00:03.364Z",
+  "generatedAt": "2026-12-13T16:00:04.131Z",
   "categories": {
     "gundem": {
-      "text": "Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi. Bakan Şimşek açıkladı: 2027'de enflasyon hedefi yüzde 20-23 aralığı. Ankara'da eğitime kar engeli. CHP Aydın Milletvekili Yıldız, kalp krizi şüphesiyle hastaneye kaldırıldı. Umut-Sen Örgütlenme Koordinatörü Başaran Aksu tutuklandı. Cumhurbaşkanı Erdoğan'dan Dünya İnsan Hakları Günü mesajı. 112’yi arayıp 'Dereye düştüm” diyen şahıs kurtarılamadı.",
+      "text": "4 faili meçhul dosya aydınlatıldı. Hatay'da evden kaçan 17 yaşındaki hala-yeğen, Bursa'da bulundu. Soluk borusuna anne sütü kaçtı: 1,5 aylık bebeğin kahreden ölümü. Kurtulmuş'tan \"Kadim Dostlar\" buluşmasında küresel rol vurgusu: Türkiye yeni dünya düzeninde önemli bir aktör. Yeni Parti lideri Özgür Özel'den 'Besim Dutlulu' açıklaması. Meclis'te korkutan anlar! İYİ Partili Selçuk Türkoğlu kalp spazmı geçirdi. Çimento fabrikasında feci ölüm! Genç işçi vinç ile duvar arasında sıkıştı.",
       "items": [
         {
-          "title": "Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi",
-          "summary": "Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi Ankara'da beklenen kar yağışı nedeniyle okullar tatil edildi.",
-          "source": "https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900"
+          "title": "4 faili meçhul dosya aydınlatıldı",
+          "summary": "Adalet Bakanı Akın Gürlek, 5 ila 14 yıllık 4 faili meçhul cinayet ve kayıp dosyalarının aydınlatıldığını açıkladı. Bakan Gürlek, sosyal medya hesabından yaptığı açıklamada, adaletin tecellisi için zamanın aşılmaz bir engel, yılların ise gerçeğin üzerini örten bir perde olamayacağını belirtti.",
+          "source": "https://www.ntv.com.tr/turkiye/4-faili-mechul-cinayet-aydinlatildi-1755358"
         },
         {
-          "title": "Bakan Şimşek açıkladı: 2027'de enflasyon hedefi yüzde 20-23 aralığı",
-          "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomi gündemine ilişkin önemli açıklamalarda bulundu. 2027'de enflasyon hedefini açıklayan Şimşek, \"Eğer ilave bir tedbir almasak dahi ilave bir şok yaşanmazsa enflasyon önümüzdeki sene sonunda yüzde 20-23 aralığına iner.\" ifadelerini kullandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-simsek-acikladi-2027de-enflasyon-hedefi-yuzde-20-23-araligi-43409594"
+          "title": "Hatay'da evden kaçan 17 yaşındaki hala-yeğen, Bursa'da bulundu",
+          "summary": "Hatay’da ailelerinden habersiz evlerinden ayrılan Elanur B. (17) ile halası olduğu belirtilen Zilan B. (17) , Bursa’da polis ekipleri tarafından şehirlerarası otobüste bulundu.",
+          "source": "https://www.hurriyet.com.tr/gundem/hatayda-evden-kacan-17-yasindaki-hala-yegen-bursada-bulundu-43413075"
         },
         {
-          "title": "Ankara'da eğitime kar engeli",
-          "summary": "Ankara'da kar yağışı nedeniyle eğitime 1 gün ara verildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/ankarada-egitime-kar-engeli-43409596"
+          "title": "Soluk borusuna anne sütü kaçtı: 1,5 aylık bebeğin kahreden ölümü",
+          "summary": "Bursa'nın İnegöl ilçesinde yürekleri dağlayan bir olay yaşandı. Annesinin emzirdikten uyuttuğu 1,5 aylık Yüsra P. adlı bebek, beşiğinde hareketsiz halde bulundu. Hastaneye kaldırılan bebek, doktorların tüm müdahalelerine rağmen kurtarılamadı. Bebeğin soluk borusuna anne sütü kaçtığı değerlendirildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/soluk-borusuna-anne-sutu-kacti-1-5-aylik-bebegin-kahreden-olumu-43413032"
         },
         {
-          "title": "CHP Aydın Milletvekili Yıldız, kalp krizi şüphesiyle hastaneye kaldırıldı",
-          "summary": "CHP Aydın Milletvekili Hüseyin Yıldız'ın kalp krizi şüphesiyle hastaneye kaldırıldığı bildirildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/chp-aydin-milletvekili-yildiz-kalp-krizi-suphesiyle-hastaneye-kaldirildi-43409598"
+          "title": "Kurtulmuş'tan \"Kadim Dostlar\" buluşmasında küresel rol vurgusu: Türkiye yeni dünya düzeninde önemli bir aktör",
+          "summary": "Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, Göztepe'deki TBMM Filizi Köşk Sosyal Tesisi'nde Kadim Dostlar Derneği üyeleriyle bir araya gelerek dernek çalışmaları hakkında bilgi aldı ve Türkiye'nin uluslararası alandaki yükselen konumuna ilişkin değerlendirmelerde bulundu.",
+          "source": "https://www.hurriyet.com.tr/gundem/kurtulmustan-kadim-dostlar-bulusmasinda-kuresel-rol-vurgusu-turkiye-yeni-dunya-duzeninde-onemli-bir-aktor-43413033"
         },
         {
-          "title": "Umut-Sen Örgütlenme Koordinatörü Başaran Aksu tutuklandı",
-          "summary": "Umut-Sen Örgütlenme Koordinatörü Başaran Aksu, katıldığı bir programda kullandığı ifadeler nedeniyle hakkında başlatılan \"suç işlemeye alenen tahrik\" soruşturması kapsamında tutuklandı. Umut-Sen Örgütlenme Koordinatörü Başaran Aksu hakkında, katıldığı bir programda sarf ettiği \"Devlete el koymadan işçinin, emekçinin sorunu çözülemez\" sözleri nedeniyle soruşturma başlatıldı.",
-          "source": "https://www.ntv.com.tr/turkiye/umut-sen-orgutlenme-koordinatoru-basaran-aksu-tutuklandi-1754895"
+          "title": "Yeni Parti lideri Özgür Özel'den 'Besim Dutlulu' açıklaması",
+          "summary": "Manisa'da geçen yıl hayatını kaybeden eski Şehzadeler Belediye Başkanı Gülşah Durbay için anma töreni düzenlendi.",
+          "source": "https://www.hurriyet.com.tr/gundem/yeni-parti-lideri-ozgur-ozelden-besim-dutlulu-aciklamasi-43413000"
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan'dan Dünya İnsan Hakları Günü mesajı",
-          "summary": "Cumhurbaşkanı Erdoğan, 10 Aralık Dünya İnsan Hakları Günü mesajında, başta Filistinliler olmak üzere temel hakları ihlal edilen tüm insanlar için yeni bir dönemin başlaması temennisinde bulundu. Cumhurbaşkanı Recep Tayyip Erdoğan, 10 Aralık Dünya İnsan Hakları Günü dolayısıyla sosyal medya hesabından bir mesaj yayımladı. Birleşmiş Milletler (BM) İnsan Hakları Evrensel Beyannamesi'nin kabulünün 78'inci yıl dönümü olduğunu hatırlatan Erdoğan, Türk milletinin ve tüm insanlığın İnsan Hakları Günü'nü kutladı.",
-          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-dunya-insan-haklari-gunu-mesaji-1754897"
+          "title": "Meclis'te korkutan anlar! İYİ Partili Selçuk Türkoğlu kalp spazmı geçirdi",
+          "summary": "İYİ Parti Bursa Milletvekili Selçuk Türkoğlu, TBMM'deki konuşmasının ardından kalp spazmı geçirdi. Anjiyoya alınan Türkoğlu'nun hayati tehlikesi bulunmuyor.",
+          "source": "https://www.hurriyet.com.tr/gundem/mecliste-korkutan-anlar-iyi-partili-selcuk-turkoglu-kalp-spazmi-gecirdi-43413003"
         },
         {
-          "title": "112’yi arayıp 'Dereye düştüm” diyen şahıs kurtarılamadı",
-          "summary": "BURSA'da yaklaşık 50 metre yükseklikten dere yatağına düşen Veli Öğünç (77), cep telefonuyla 112 Acil Çağrı Merkezi’ni arayarak yardım istedi. Bölgeye sevk edilen ekiplerin müdahale ettiği Öğünç, kurtarılamadı.",
-          "source": "https://www.hurriyet.com.tr/gundem/112yi-arayip-dereye-dustum-diyen-sahis-kurtarilamadi-43409568"
+          "title": "Çimento fabrikasında feci ölüm! Genç işçi vinç ile duvar arasında sıkıştı",
+          "summary": "Adana'nın Yüreğir ilçesinde çimento fabrikasında bakım yapan 23 yaşındaki işçi, vinç ile duvar arasında sıkışarak hayatını kaybetti. Soruşturma başlatıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/cimento-fabrikasinda-feci-olum-genc-isci-vinc-ile-duvar-arasinda-sikisti-43412986"
         }
       ]
     },
     "dunya": {
-      "text": "Putin’den Akkuyu Nükleer Güç Santrali açıklaması: Planlandığı gibi açılacak. ABD Başkanı Trump: 'Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın hayranıyım! S-400'ler için yaptırım muafiyeti uygulanacak'. Hava kirliliği Alzheimer riskini artırabilir!. Sadece tuvalet kağıdı kullanmak yeterli mi? Üroloji uzmanı açıkladı. Sahte pilota hapis cezası: Akılalmaz dolandırıcılık! Dünyayı bedavaya gezdi. Putin: Cumhurbaşkanı Erdoğan'ın Akkuyu için koyduğu hedefler yerine getiriliyor. İsrail'de kurulması beklenen yeni koalisyon hükümetinde kim kimdir?.",
+      "text": "İsrail Başbakanı Eisenkot, Başbakanlık Askeri Sekreterini değiştirdi. Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi. İsrail’den Gazze'ye saldırı: Biri çocuk 4 kişi yaşamını yitirdi. Zelenski rakamları paylaştı! Ukrayna'nın enerji altyapısı hedefte. İsrail saldırılarında 830 Filistinli öğretmen yaşamını yitirdi. Halep'te DEAŞ'a terör operasyonu sırasında patlama: Suriye askeri hayatını kaybetti. Türkiye'nin S-400'leri Endonezya'ya satacağı iddia edildi. İddia henüz doğrulanmadı.",
       "items": [
         {
-          "title": "Putin’den Akkuyu Nükleer Güç Santrali açıklaması: Planlandığı gibi açılacak",
-          "summary": "Rusya Devlet Başkanı Vladimir Putin, geleneksel hale gelen yılsonu toplantısında yaptığı açıklamalarda inşa süreci devam eden Akkuyu Nükleer Güç Santrali’ne ilişkin, \"Türkiye ile bu konuda beraber çalıştığımız için çok mutluyuz ve Türk ortaklarımızla başarılı olacağımıza inanıyorum. Akkuyu projesi plana uygun ilerliyor ve umarım planlandığı gibi açılacak\" dedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/putinden-akkuyu-nukleer-guc-santrali-aciklamasi-planlandigi-gibi-acilacak-43409584"
+          "title": "İsrail Başbakanı Eisenkot, Başbakanlık Askeri Sekreterini değiştirdi",
+          "summary": "İsrail Başbakanı Gadi Eisenkot, Binyamin Netanyahu'nun atadığı Başbakanlık Askeri Sekreteri Tümgeneral Guy Markizeno'yu görevden alarak yerine Tuğgeneral Amir Farhi'yi atadı.",
+          "source": "https://www.hurriyet.com.tr/dunya/israil-basbakani-eisenkot-basbakanlik-askeri-sekreterini-degistirdi-43413088"
         },
         {
-          "title": "ABD Başkanı Trump: 'Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın hayranıyım! S-400'ler için yaptırım muafiyeti uygulanacak'",
-          "summary": "ABD Başkanı Trump, G20 Liderler Zirvesi kapsamında ABD'yi ziyaret edecek olan Cumhurbaşkanı Recep Tayyip Erdoğan ile görüşeceğini bildirdi. Trump, \"Ben Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın büyük hayranıyım. Erdoğan pazartesi günü Miami'ye gelecek. Miami'de görüşeceğiz\" açıklamasını yaptı. Trump, Türkiye'nin elindeki S-400 hava savunma sistemlerini alacak ülkeye yaptırım muafiyeti uygulayacaklarını kaydetti.",
-          "source": "https://www.hurriyet.com.tr/dunya/abd-baskani-trump-turkiyenin-ve-cumhurbaskani-erdoganin-hayraniyim-s-400ler-icin-yaptirim-muafiyeti-uygulanacak-43409516"
+          "title": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
+          "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-43413082"
         },
         {
-          "title": "Hava kirliliği Alzheimer riskini artırabilir!",
-          "summary": "ABD'de yapılan yeni bir araştırma, hava kirliliğinin yalnızca akciğer ve kalp sağlığını değil, beyin sağlığını da olumsuz etkileyebileceğini ortaya koydu. Araştırmada, hava kirliliğinin en yoğun olduğu bölgelerde yaşayan kişilerin Alzheimer ve ilişkili demans türlerine yakalanma riskinin yüzde 25 daha yüksek olduğu tespit edildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/hava-kirliligi-alzheimer-riskini-artirabilir-43409512"
+          "title": "İsrail’den Gazze'ye saldırı: Biri çocuk 4 kişi yaşamını yitirdi",
+          "summary": "İsrail ordusunun Gazze Şeridi'ne bugün düzenlediği saldırılarda biri 6 yaşında kız çocuğu olmak üzere 4 kişi yaşamını yitirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/israilden-gazzeye-saldiri-biri-cocuk-4-kisi-yasamini-yitirdi-43413062"
         },
         {
-          "title": "Sadece tuvalet kağıdı kullanmak yeterli mi? Üroloji uzmanı açıkladı",
-          "summary": "ABD'de sosyal medyada başlayan tuvalet kağıdı ve suyla temizlik tartışması, hijyen alışkanlıklarını yeniden gündeme taşıdı. Uzmanlar, yalnızca tuvalet kağıdıyla yapılan temizliğin yetersiz kalabileceğini belirtirken suyla temizlikte de kullanılan yöntemin önemine dikkat çekti.",
-          "source": "https://www.hurriyet.com.tr/dunya/sadece-tuvalet-kagidi-kullanmak-yeterli-mi-uroloji-uzmani-acikladi-43409501"
+          "title": "Zelenski rakamları paylaştı! Ukrayna'nın enerji altyapısı hedefte",
+          "summary": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rus ordusunun son bir haftada ülkesine yönelik saldırılarında 3 bin 300'den fazla füze, İHA ve güdümlü bomba kullandığını açıkladı. Enerji tesisleri ve sivil altyapının hedef alındığını belirten Zelenski, müttefiklerin hava savunma desteğini artırmalarını istedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/zelenski-rakamlari-paylasti-ukraynanin-enerji-altyapisi-hedefte-43413040"
         },
         {
-          "title": "Sahte pilota hapis cezası: Akılalmaz dolandırıcılık! Dünyayı bedavaya gezdi",
-          "summary": "Kendisini pilot ve kabin görevlisi olarak tanıtarak yüzlerce kez ücretsiz seyahat eden Kanada vatandaşı Dallas Pokornik, 6 ay hapis cezasına çarptırıldı. Pokornik'in dört yılı aşkın süre boyunca üç ABD merkezli hava yolu şirketini dolandırdığı ortaya çıktı.",
-          "source": "https://www.hurriyet.com.tr/dunya/sahte-pilota-hapis-cezasi-akilalmaz-dolandiricilik-dunyayi-bedavaya-gezdi-43409476"
+          "title": "İsrail saldırılarında 830 Filistinli öğretmen yaşamını yitirdi",
+          "summary": "Filistin yönetimi, İsrail'in 7 Ekim 2023'ten bu yana Gazze Şeridi'nde düzenlediği saldırılarda 830'dan fazla Filistinli öğretmenin hayatını kaybettiğini, 43'ünün ise alıkonulduğunu bildirdi. Filistin Öğretmenler Günü dolayısıyla yapılan açıklamada, yıkılan okullara ve ağır yaşam koşullarına rağmen eğitim faaliyetlerini sürdüren öğretmenlerin haklarının korunması için uluslararası topluma çağrı yapıldı.",
+          "source": "https://www.hurriyet.com.tr/dunya/israil-saldirilarinda-830-filistinli-ogretmen-yasamini-yitirdi-43413025"
         },
         {
-          "title": "Putin: Cumhurbaşkanı Erdoğan'ın Akkuyu için koyduğu hedefler yerine getiriliyor",
-          "summary": "Rusya Devlet Başkanı Vladimir Putin, Cumhurbaşkanı Recep Tayyip Erdoğan'ın Akkuyu Nükleer Güç Santrali'nin (NGS) inşası için koyduğu hedeflerin yerine getirilmekte olduğunu söyledi. Rusya Devlet Başkanı Vladimir Putin, başkent Moskova'daki \"Gostinıy Dvor\" merkezinde düzenlenen, yıllık basın toplantısını ve halkla soru-cevap oturumunu bir araya getiren \"Yılın Sonuçları\" programında, Akkuyu NGS'nin devreye alınması ve Türkiye ile nükleer enerji alanındaki işbirliğine ilişkin soruyu yanıtladı.",
-          "source": "https://www.ntv.com.tr/dunya/putin-cumhurbaskani-erdoganin-akkuyu-icin-koydugu-hedefler-yerine-getiriliyor-1754890"
+          "title": "Halep'te DEAŞ'a terör operasyonu sırasında patlama: Suriye askeri hayatını kaybetti",
+          "summary": "Suriye güçlerinin Halep'te düzenlediği terör operasyonu sırasında terör örgütü DEAŞ'e mensup bir kişinin üzerindeki patlayıcı mekanizmayı infilak ettirdiği bildirildi. Meydana gelen patlamada bir Suriye askeri yaşamını yitirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/halepte-deasa-teror-operasyonu-sirasinda-patlama-suriye-askeri-hayatini-kaybetti-43413001"
         },
         {
-          "title": "İsrail'de kurulması beklenen yeni koalisyon hükümetinde kim kimdir?",
-          "summary": "İsrail Meclisi'nde bugün güvenoyu alıp yemin ederek göreve başlaması beklenen Yashar Partisi lideri Gadi Eisenkot liderliğindeki hükümette yer alacak bakanlardan bazıları belli oldu. NETANYAHU HÜKÜMETİNİN KÖTÜ MİRASINI DEVRALIYORLAR Güvenoyu yoklamasının ardından göreve başlaması beklenen beklenen Yashar Partisi lideri Gadi Eisenkot başbakanlığındaki koalisyonun liderleri, 4 yıllık aşırı sağcı Binyamin Netanyahu hükümetinin kötü mirasını devralacak.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-israilde-kurulmasi-beklenen-yeni-koalisyon-hukumetinde-kim-kimdir-1754877"
+          "title": "Türkiye'nin S-400'leri Endonezya'ya satacağı iddia edildi. İddia henüz doğrulanmadı",
+          "summary": "Türkiye'nin, elindeki Rus yapımı S-400 hava savunma sistemlerini Endonezya'ya satacağı iddia edildi. İddia Endonezya tarafından doğrulanmadı. ABD Başkanı Donald Trump, bu ayın başında yaptığı açıklamada, Türkiye'nin S-400 hava savunma sistemlerinden vazgeçmeyi kabul ettiğini belirterek, \"Eğer ellerinde S-400 olursa Türkiye'ye F-35 satamayız. Türkiye, S-400'leri elden çıkarmayı kabul etti. Onlara F-35 vereceğiz.\" demişti.",
+          "source": "https://www.ntv.com.tr/dunya/turkiyenin-s-400leri-endonezyaya-satacagi-iddia-edildi-iddia-henuz-dogrulanmadi-1755290"
         }
       ]
     },
     "ekonomi": {
-      "text": "Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti. Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor. Milyarder yatırımcı Warren Buffett yaşamını yitirdi.",
+      "text": "SPK'den 3 kişiye geçici işlem yasağı. Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti. Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor.",
       "items": [
+        {
+          "title": "SPK'den 3 kişiye geçici işlem yasağı",
+          "summary": "Sermaye Piyasası Kurulu (SPK), 3 kişi hakkında 6 ay süreyle geçici işlem yasağı uygulanmasına karar verdi.",
+          "source": "https://www.hurriyet.com.tr/gundem/spkden-3-kisiye-gecici-islem-yasagi-43409763"
+        },
         {
           "title": "Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti",
           "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Jean-Christophe Carret'i kabul etti.",
@@ -115,97 +120,102 @@
           "title": "Orta ölçekli işletmelerde iyimserlik artıyor",
           "summary": "Almanya'da orta ölçekli işletmelerin ekonomiye bakışı üç çeyrektir üst üste iyileşiyor. DZ Bank ve Alman Kooperatif Bankaları Birliği (BVR) tarafından binden fazla şirketle yapılan ankete göre, işletmelerin yüzde 74'ü mevcut durumlarını \"iyi\" veya \"çok iyi\" olarak değerlendirdi. Bu oran bahar aylarında yüzde 71 seviyesindeydi.",
           "source": "https://www.hurriyet.com.tr/avrupa/orta-olcekli-isletmelerde-iyimserlik-artiyor-43398227"
-        },
-        {
-          "title": "Milyarder yatırımcı Warren Buffett yaşamını yitirdi",
-          "summary": "Dünyanın önde gelen yatırımcılarından Berkshire Hathaway'in Onursal Yönetim Kurulu Başkanı Warren Buffett, 96 yaşında hayatını kaybetti.",
-          "source": "https://www.hurriyet.com.tr/dunya/milyarder-yatirimci-warren-buffett-yasamini-yitirdi-43398016"
         }
       ]
     },
     "spor": {
-      "text": "Arda Turan’dan Yaya Toure’ye destek: Aksini düşünen biriyle futbol konuşmam. Süper Lig'de 17, 18 ve 19. hafta programları açıklandı. Galatasaray yönetiminde istifa! KAP'a bildirildi. Galatasaray, UEFA'ya gidiyor: Hem kırmızı karta itiraz edilecek, hem AEK Başkanı şikayet edilecek!. Aston Villa, Unai Emery ile sözleşme uzattı. Samsunspor'da hedef ilk yarıda 16 puan. Beşiktaş'ta 2016 yılındaki terör saldırısında şehit olanlar anıldı.",
+      "text": "Çağdaş Atan: 'Kirli bir ortam var!'. Selçuk İnan: 'Her şeyiyle memnun olduğum maçtı!'. Kadınlar derbisinde kazanan Galatasaray!. Fenerbahçe Medicana deplasmanda galip!. Süleyman Seba’nın mirası Akaretler’de yaşatılacak. At Yarışı Tutkusu Adana’da Yükseliyor… VEKOMA LIGHT ve ATEŞ AYAZ AGF’de Lider! İşte Misli’den Günün Altılı Analizi…. Fenerbahçe'de Lukaku kararı! Çalışmalar başladı.",
       "items": [
         {
-          "title": "Arda Turan’dan Yaya Toure’ye destek: Aksini düşünen biriyle futbol konuşmam",
-          "summary": "Shakhtar Donetsk Teknik Direktörü Arda Turan, takımının 3-0 galip geldiği Sloven Bratislava maçı sonrası konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/arda-turandan-yaya-toureye-destek-aksini-dusunen-biriyle-futbol-konusmam-43409551"
+          "title": "Çağdaş Atan: 'Kirli bir ortam var!'",
+          "summary": "Gençlerbirliği Teknik Direktörü Çağdaş Atan, ülke futbolunda kirli ortamın olduğunu belirterek, \"Kirli bir ortam var. Biz sadece futbola ve sahaya odaklanmaya çalışıyoruz\" diye konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/cagdas-atan-kirli-bir-ortam-var-43413044"
         },
         {
-          "title": "Süper Lig'de 17, 18 ve 19. hafta programları açıklandı",
-          "summary": "Süper Lig'de 17, 18 ve 19. hafta müsabakalarının programı belli oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/super-ligde-17-18-ve-19-hafta-programlari-aciklandi-43409545"
+          "title": "Selçuk İnan: 'Her şeyiyle memnun olduğum maçtı!'",
+          "summary": "Kocaelispor Teknik Direktörü Selçuk İnan, memnun olduğu bir maç oynadıklarını belirterek, \"Adil olmaya, kimsenin hakkını yememeye çalışıyorum. Öte yandan taraftarımız son zamanlarda bizi yalnız bırakıyor. Stada gelerek destek vermelerini istiyorum\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/selcuk-inan-her-seyiyle-memnun-oldugum-macti-43413034"
         },
         {
-          "title": "Galatasaray yönetiminde istifa! KAP'a bildirildi",
-          "summary": "Galatasaray Yönetim Kurulu Üyesi Niyazi Yelkencioğlu görevinden istifa etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-yonetiminde-istifa-kapa-bildirildi-43409493"
+          "title": "Kadınlar derbisinde kazanan Galatasaray!",
+          "summary": "Suwen Kadın Futbol Süper Ligi'nin 13. haftasında Galatasaray, konuk ettiği Beşiktaş'ı 2-0 yendi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/kadinlar-derbisinde-kazanan-galatasaray-43413030"
         },
         {
-          "title": "Galatasaray, UEFA'ya gidiyor: Hem kırmızı karta itiraz edilecek, hem AEK Başkanı şikayet edilecek!",
-          "summary": "Galatasaray, AEK ile oynadığı maçın son bölümünde saha içinde, karşılaşmanın ardından ise soyunma odası koridorlarında yaşanan olaylar nedeniyle UEFA'ya başvuruda bulunmaya hazırlanıyor. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-uefaya-gidiyor-hem-kirmizi-karta-itiraz-edilecek-hem-aek-baskani-sikayet-edilecek-43409394"
+          "title": "Fenerbahçe Medicana deplasmanda galip!",
+          "summary": "Sultanlar Ligi'nin 13. hafta mücadelesinde Fenerbahçe Medicana, deplasmanda Kuzeyboru'yu 3-1 yendi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-medicana-deplasmanda-galip-43413009"
         },
         {
-          "title": "Aston Villa, Unai Emery ile sözleşme uzattı",
-          "summary": "İngiltere Premier Lig ekiplerinden Aston Villa, 55 yaşındaki İspanyol teknik direktörü Unai Emery ile 2031 yılına kadar geçerli yeni sözleşme imzaladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/aston-villa-unai-emery-ile-sozlesme-uzatti-43409346"
+          "title": "Süleyman Seba’nın mirası Akaretler’de yaşatılacak",
+          "summary": "Promat Yönetim Kurulu Başkanı ve Beşiktaş Divan Kurulu Başkanı Ahmet Ürkmezgil, sanayicilik faaliyetlerinin yanı sıra kültürel mirasın korunmasına yönelik çalışmalarını sürdürüyor. Promat Matbaa Müzesi’nin ardından Süleyman Seba Hatıra Merkezi’nin hayata geçirilmesine öncülük eden Ürkmezgil, kültürel ve toplumsal değerlerin gelecek kuşaklara aktarılmasını amaçlıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/suleyman-sebanin-mirasi-akaretlerde-yasatilacak-43412941"
         },
         {
-          "title": "Samsunspor'da hedef ilk yarıda 16 puan",
-          "summary": "Süper Lig ekiplerinden Samsunspor'un teknik direktörü Nenad Bjelica, sezonun ilk yarısını 16 puanla bitirmeyi hedeflediklerini belirtti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/samsunsporda-hedef-ilk-yarida-16-puan-43409320"
+          "title": "At Yarışı Tutkusu Adana’da Yükseliyor… VEKOMA LIGHT ve ATEŞ AYAZ AGF’de Lider! İşte Misli’den Günün Altılı Analizi…",
+          "summary": "Misli’de heyecan hiç bitmiyor, at yarışıyla beraber katlanarak devam ediyor. Spor bahisleri başta olmak üzere birçok oyunla fark yaratan Misli, şimdi at yarışıyla da kullanıcılarına yeni bir deneyim sunuyor. Misli üyeleri hem yurt içi hem de yurt dışı koşularında kazanmanın tutkusunu yaşıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/at-yarisi-tutkusu-adanada-yukseliyor-vekoma-light-ve-ates-ayaz-agfde-lider-iste-misliden-gunun-altili-analizi-43412900"
         },
         {
-          "title": "Beşiktaş'ta 2016 yılındaki terör saldırısında şehit olanlar anıldı",
-          "summary": "İstanbul'da, 10 Aralık 2016'da Vodafone Park'ta oynanan Beşiktaş-Bursaspor maçının ardından gerçekleştirilen terör saldırısında şehit olan 40'ı emniyet mensubu 47 kişi için anma töreni düzenlendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-2016-yilindaki-teror-saldirisinda-sehit-olanlar-anildi-43409305"
+          "title": "Fenerbahçe'de Lukaku kararı! Çalışmalar başladı",
+          "summary": "Fenerbahçe, sezon başında büyük umutlarla transfer ettiği ancak verim alamadığı Romelu Lukaku konusunda ayrılık kararı aldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-lukaku-karari-calismalar-basladi-43412797"
         }
       ]
     },
     "teknoloji": {
-      "text": "Meta geri adım attı, WhatsApp'ta yeni dönem başladı. Tarihin en büyüğü. Samsung'dan 14,5 milyar dolarlık veri merkezi adımı. TEKNOFEST Mavi Vatan 2027 için geri sayım başladı. İnsansı robot asker eğitiminde: Hedef küçülterek sürünebiliyor. Microsoft yöneticisi uyardı: Yapay zeka kontrolden çıkıyor. AgenMerce ile yapay zekâ yanıtları markalar için yeni bir keşif alanı açıyor. WhatsApp'tan dolandırıcılık amaçlı mesajlara karşı yeni uyarı özelliği.",
+      "text": "Makineler asırlık bilmeceleri tek tek çözüyor. Matematik dünyasında insan aklı devri kapanıyor mu?. 4 milyar dolarlık anlaşma. Netflix, Dünya Kupası'nın yayın haklarını satın aldı. BioNTech kurucularının yeni şirketine teknoloji transferi gerçekleşmeyecek. OpenAI yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı. Türk yapay zekası BİLGE kullanıma sunuldu: ChatGPT ve Claude'dan farkı ne?. İlk 24 saatte 3,8 milyar dolar kazandıran GTA 6, yılın oyunu oldu. Aşk skandalının faturası kesildi… 1.5 miLyonluk maaş 1 dolara düştü.",
       "items": [
         {
-          "title": "Meta geri adım attı, WhatsApp'ta yeni dönem başladı",
-          "summary": "Rekabet Kurulu, WhatsApp'ta üçüncü taraf yapay zeka sohbet uygulamalarının yeniden faaliyet gösterebilmesine ilişkin geçici tedbir kararına uyum sağladığını açıkladı. Rekabet Kurulu, Meta Platforms, Inc., Meta Platforms Ireland Limited, WhatsApp LLC ve Meta Platforms İstanbul Bilişim Hizmetleri Ltd Şti.'den oluşan ekonomik bütünlüğünün WhatsApp'ta üçüncü taraf üretken yapay zeka sohbet robotlarının/asistanlarının yeniden faaliyet gösterebilmesine ilişkin geçici tedbir kararına uyum sağladığını kararlaştırdı.",
-          "source": "https://www.ntv.com.tr/teknoloji/galeri-meta-geri-adim-atti-whatsappta-yeni-donem-basladi-1754720"
+          "title": "Makineler asırlık bilmeceleri tek tek çözüyor. Matematik dünyasında insan aklı devri kapanıyor mu?",
+          "summary": "Yapay zeka modellerinin asırlık matematik problemlerini ve 1 milyon dolar ödüllü Milenyum bilmecelerini art arda çözmesi, akademi camiasında krize neden oluyor. Yapay zeka teknolojilerinin asırlık matematik problemlerini aylar içinde çözüme kavuşturması, insan zekasının en soyut kalelerinden biri sayılan matematik dünyasında köklü bir kırılmaya yol açtı.",
+          "source": "https://www.ntv.com.tr/teknoloji/galeri-makineler-asirlik-bilmeceleri-tek-tek-cozuyor-matematik-dunyasinda-insan-akli-devri-kapaniyor-mu-1755195"
         },
         {
-          "title": "Tarihin en büyüğü. Samsung'dan 14,5 milyar dolarlık veri merkezi adımı",
-          "summary": "Güney Koreli teknoloji devi Samsung, yapay zeka veri merkezlerine yönelik soğutma çözümlerini güçlendirmek amacıyla Modexus Solutions şirketini yaklaşık 14,5 milyar dolara satın alacağını duyurdu. Güney Koreli teknoloji ve çip üreticisi Samsung Electronics, bugün ABD merkezli veri merkezi soğutma sistemleri şirketi Modexus Solutions'ı yaklaşık 14,5 milyar dolara satın alacağını duyurdu. Anlaşma, Güney Koreli bir şirketin bugüne kadar gerçekleştirdiği en büyük yurt dışı satın alma olma özelliğini taşıyor.",
-          "source": "https://www.ntv.com.tr/teknoloji/tarihin-en-buyugu-samsungdan-145-milyar-dolarlik-veri-merkezi-adimi-1754692"
+          "title": "4 milyar dolarlık anlaşma. Netflix, Dünya Kupası'nın yayın haklarını satın aldı",
+          "summary": "Dijital yayın platformu Netflix, 2030 ve 2034 FIFA Erkekler Dünya Kupası'nın ABD'deki yayın haklarını 3,5 ile 4 milyar dolar arasında olduğu bildirilen anlaşmayla kazandı. Dijital yayın platformu Netflix, 2030 ve 2034 FIFA Erkekler Dünya Kupası'nın ABD'deki münhasır yayın haklarını 3,5 ile 4 milyar dolar arasında olduğu bildirilen anlaşmayla kazandı.",
+          "source": "https://www.ntv.com.tr/teknoloji/4-milyar-dolarlik-anlasma-netflix-dunya-kupasinin-yayin-haklarini-satin-aldi-1755161"
         },
         {
-          "title": "TEKNOFEST Mavi Vatan 2027 için geri sayım başladı",
-          "summary": "Milli Teknoloji Hamlesi vizyonunun denizlerdeki yansıması, “Mavi Vatan” temasıyla tekrar hayat buluyor. TEKNOFEST 2027 kapsamında 1-4 Temmuz 2027 tarihlerinde İzmir Tersanesi Komutanlığı’nda gerçekleşecek dünyanın en büyük Denizcilik, Havacılık, Uzay ve Teknoloji Festivali TEKNOFEST Mavi Vatan, denizcilik ve su altı teknolojilerinin ön plana çıkacağı özel bir etkinlik olarak teknoloji tutkunlarını yeniden bir araya getirecek. Teknoloji yarışmalarına son başvuru tarihi ise 10 Ocak!",
-          "source": "https://www.hurriyet.com.tr/teknoloji/teknofest-mavi-vatan-2027-icin-geri-sayim-basladi-43407706"
+          "title": "BioNTech kurucularının yeni şirketine teknoloji transferi gerçekleşmeyecek",
+          "summary": "BioNTech’in kurucuları Prof. Dr. Uğur Şahin ve Prof. Dr. Özlem Türeci’nin kurmayı planladığı Arife şirketine, BioNTech’in mRNA teknolojileri ve fikrî mülkiyet haklarının devredilmesinden karşılıklı anlaşmayla vazgeçildi.",
+          "source": "https://www.hurriyet.com.tr/avrupa/biontech-kurucularinin-yeni-sirketine-teknoloji-transferi-gerceklesmeyecek-43411362"
         },
         {
-          "title": "İnsansı robot asker eğitiminde: Hedef küçülterek sürünebiliyor",
-          "summary": "Çin’deki Uluslararası Havacılık ve Uzay Fuarı’nda yeni nesil insansı robotlar tanıtıldı. En çok dikkat çeken ise zırhlı asker robot oldu.",
-          "source": "https://www.ntv.com.tr/teknoloji/video-insansi-robot-asker-egitiminde-hedef-kuculterek-surunebiliyor-1754618"
+          "title": "OpenAI yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı",
+          "summary": "OpenAI, bugüne kadarki en gelişmiş yapay zeka modeli GPT-6.3 Astra'yı tanıttı. Model, ses ve videoları doğrudan analiz edip, insan müdahalesi olmadan bir görev üzerinde 24 saatten fazla çalışabiliyor. OpenAI, bugüne kadarki en gelişmiş yapay zeka modeli GPT-6.3 Astra'yı tanıttı. Ses ve videoları doğrudan analiz edebilen yeni model, insan müdahalesi olmadan bir görev üzerinde 24 saatten uzun süre çalışabiliyor.",
+          "source": "https://www.ntv.com.tr/teknoloji/openai-yeni-yapay-zeka-modeli-gpt-63-astrayi-tanitti-1755073"
         },
         {
-          "title": "Microsoft yöneticisi uyardı: Yapay zeka kontrolden çıkıyor",
-          "summary": "Microsoft yöneticisi Brad Smith, yapay zekanın kontrolden çıktığına işaret ederek, yapay zeka ajanlarının insanların anlamadığı bir dilde iletişim kurmaya başladığı uyarısında bulundu. Microsoft Yönetim Kurulu Başkan Yardımcısı ve Şirket Başkanı Brad Smith Smith, şirketin blog sayfası üzerinden, \"Yapay zeka güvenliği bekleyemez, halkı korumak için şimdi cesur adımlar atmalıyız.\" başlıklı yazı yayımladı.",
-          "source": "https://www.ntv.com.tr/teknoloji/microsoft-yoneticisi-uyardi-yapay-zeka-kontrolden-cikiyor-1754576"
+          "title": "Türk yapay zekası BİLGE kullanıma sunuldu: ChatGPT ve Claude'dan farkı ne?",
+          "summary": "Türk yapay zeka uygulaması BİLGE, kullanıma sunuldu. BİLGE; ChatGPT, Claude gibi modellerden farklı olarak kullanıcıların kendi sisteminde çalışıyor. TÜBİTAK Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi (BİLGEM) tarafından geliştirilen Türkçe büyük dil modeli ailesi BİLGE, vatandaşların kullanımına sunuldu.",
+          "source": "https://www.ntv.com.tr/teknoloji/turk-yapay-zekasi-bilge-kullanima-sunuldu-chatgpt-ve-claudedan-farki-ne-1755010"
         },
         {
-          "title": "AgenMerce ile yapay zekâ yanıtları markalar için yeni bir keşif alanı açıyor",
-          "summary": "Related Digital, 3 Aralık Perşembe günü düzenlediği lansmanda, markaların yapay zekâ yanıtlarında görünürlük kazanmasına yardımcı olmak için geliştirdiği AgenMerce’yi tanıttı. (İlandır) Related Digital CSO ve COO’su Emre Avcı, açılış konuşmasında değişen tüketici alışkanlıklarını ve şirketin bu dönüşüme yaklaşımını anlattı. Tüketici artık bir ürünü nasıl kullanacağını, hangi özelliklere önem verdiğini ve bütçesini tek bir soruda tarif edebiliyor.",
-          "source": "https://www.ntv.com.tr/teknoloji/agenmerce-ile-yapay-zeka-yanitlari-markalar-icin-yeni-bir-kesif-alani-aciyor-1754506"
+          "title": "İlk 24 saatte 3,8 milyar dolar kazandıran GTA 6, yılın oyunu oldu",
+          "summary": "Rockstar Games imzalı GTA 6, Los Angeles'ta düzenlenen Game Awards gecesinde Yılın Oyunu dahil sekiz kategoride ödüle uzandı. Rockstar Games tarafından geliştirilip yayınlanan Grand Theft Auto VI (GTA 6), ABD'nin Los Angeles kentinde dün yapılan Game Awards töreninde gecenin en büyük ödülü olan Yılın Oyunu ödülünü kazandı.",
+          "source": "https://www.ntv.com.tr/teknoloji/galeri-ilk-24-saatte-38-milyar-dolar-kazandiran-gta-6-yilin-oyunu-oldu-1755008"
         },
         {
-          "title": "WhatsApp'tan dolandırıcılık amaçlı mesajlara karşı yeni uyarı özelliği",
-          "summary": "WhatsApp, tanınmayan numaralardan gelen dolandırıcılık amaçlı mesajlara karşı kullanıcıları uyarmak için \"Dolandırıcılık Uyarısı\" adlı yeni bir özelliği kullanıma sunmaya başladığını duyurdu. WhatsApp'ın internet sitesinden yapılan açıklamada, isteğe bağlı özelliğin tanınmayan kişilerden gelen mesajların dolandırıcılık amacı taşıyabileceğine ilişkin kullanıcıları uyardığı belirtildi.",
-          "source": "https://www.ntv.com.tr/teknoloji/whatsapptan-dolandiricilik-amacli-mesajlara-karsi-yeni-uyari-ozelligi-1754484"
+          "title": "Aşk skandalının faturası kesildi… 1.5 miLyonluk maaş 1 dolara düştü",
+          "summary": "Aşk ve çıkar çatışması kriziyle sarsılan Teknoloji devi Nvidia’da CEO Jensen Huang’ın yıllık baz maaşı 1.5 milyon dolardan 1 dolara indirildi. 2028 mali yılı sonuna kadar prim ve yeni hisse ödülü de yok.",
+          "source": "https://www.hurriyet.com.tr/dunya/ask-skandalinin-faturasi-kesildi-1-5-milyonluk-maas-1-dolara-dustu-43409897"
         }
       ]
     },
     "saglik": {
-      "text": "Grip vakaları pik noktasına yaklaştı. Telegram'da zayıflama iğnesi skandalı. Sahte ilaçları Türkiye'ye getirip satıyorlar. Zayıflama ilaçlarında meme kanseri umudu. Kanser araştırmalarında önemli adım. Google CellGemma'yı duyurdu. Şifa deposu \"Keloğlan çorbası\". Antibiyotik gibi... Bir kaşığı gribe karşı iyi geliyor. Kış geldi, talep arttı. Bilinçsiz tüketimi sağlığı tehdit ediyor. Kışın bardak bardak içiliyor ama dikkat. Ölçülü tüketin uyarısı.",
+      "text": "İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\". Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor. Grip vakaları pik noktasına yaklaştı. Telegram'da zayıflama iğnesi skandalı. Sahte ilaçları Türkiye'ye getirip satıyorlar. Zayıflama ilaçlarında meme kanseri umudu. Kanser araştırmalarında önemli adım. Google CellGemma'yı duyurdu. Şifa deposu \"Keloğlan çorbası\". Antibiyotik gibi... Bir kaşığı gribe karşı iyi geliyor.",
       "items": [
+        {
+          "title": "İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\"",
+          "summary": "Kocaeli'de kış aylarının gelmesi ve salgın hastalıkların artmasıyla birlikte vatandaşlar, çözümü doğal yollarda aramaya başladı. Havaların soğumasıyla birlikte piyasada hareketlilik arttı. Özellikle salgın hastalıklardan korunmak isteyen vatandaşlar soluğu turşu tezgahlarında aldı. Hem lezzet hem de sağlık açısından sofraların vazgeçilmezi olan turşuya artan talep, esnafı da memnun etti.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-ilac-icmek-istemeyen-solugu-orada-aliyorbir-bardak-veriyoruz-iyilestiriyoruz-1755288"
+        },
+        {
+          "title": "Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor",
+          "summary": "Kış mevsiminin gelmesiyle birlikte soğuk havadan korunmak amacıyla kapı ve pencerelerin kapatılması, kapalı alanlarda grip, COVID-19 ve diğer solunum yolu virüslerinin bulaşma riskini artırıyor. Havaların soğumasıyla birlikte hastalıklardan ve soğuk havadan korunmak amacıyla kapı ve pencereler kapalı tutuluyor. Ancak bu durum sandığınız gibi sizi hastalıklardan korumuyor olabilir. Göğüs Hastalıkları Uzmanı Prof. Dr.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-uzmani-saatte-en-az-5-kez-dis-ortam-havasiyla-degismelidiyerek-uyardiviruslere-davetiye-cikariyor-1755280"
+        },
         {
           "title": "Grip vakaları pik noktasına yaklaştı",
           "summary": "Grip vakaları beklenenden erken zirveye yaklaşırken, hastalık özellikle ileri yaştakiler ve kronik rahatsızlığı bulunanlar için risk oluşturuyor.",
@@ -230,16 +240,6 @@
           "title": "Şifa deposu \"Keloğlan çorbası\". Antibiyotik gibi... Bir kaşığı gribe karşı iyi geliyor",
           "summary": "Çankırı'da \"Keloğlan çorbası\" olarak da adlandırılan tarhana çorbası, soğuk havaların da etkisiyle sofraların vazgeçilmezi haline geldi. Çankırı'da, havaların soğumasıyla birlikte gribal enfeksiyon ve soğuk algınlıklarına karşı korunmak isteyen vatandaşlar, bağışıklıklarını güçlendirmek amacıyla ‘şifa deposu' olarak adlandırılan tarhana çorbasına yöneliyor.",
           "source": "https://www.ntv.com.tr/saglik/galeri-sifa-deposu-keloglan-corbasi-antibiyotik-gibi-bir-kasigi-gribe-karsi-iyi-geliyor-1753467"
-        },
-        {
-          "title": "Kış geldi, talep arttı. Bilinçsiz tüketimi sağlığı tehdit ediyor",
-          "summary": "Kışın gelmesiyle soğuk algınlığı ve gripten korunmak isteyen vatandaşlar aktarlara yönelirken, bitki çayları ile gıda takviyelerine talep arttı. Kışın gelmesiyle birlikte soğuk algınlığı ve gripten korunmak isteyen vatandaşlar aktarlara yönelirken, bitki çayları ile gıda takviyelerine talep arttı. Bağışıklığını güçlendirmek isteyenlerin bir kısmı sosyal medya tarifleri, yapay zeka önerileri ve çevre tavsiyeleriyle takviye kullanırken, bazıları da içeriğini bilmeden açık bitki karışımlarına yöneliyor.",
-          "source": "https://www.ntv.com.tr/saglik/galeri-kis-geldi-talep-artti-bilincsiz-tuketimi-sagligi-tehdit-ediyor-1753421"
-        },
-        {
-          "title": "Kışın bardak bardak içiliyor ama dikkat. Ölçülü tüketin uyarısı",
-          "summary": "Havaların soğumasıyla birlikte aktarlara olan ilgi de arttı. Hastalıklardan korunmak isteyenler bitki çaylarına yöneldi. Ancak bitki çaylarını tüketirken ölçülü olmak gerekiyor. Kış yüzünü gösterdi, hastalıklardan korunmak isteyenler ve bağışıklığını güçlü tutmak isteyenler aktarların yolunu tutmaya başladı.",
-          "source": "https://www.ntv.com.tr/saglik/galeri-kisin-bardak-bardak-iciliyor-ama-dikkat-olculu-tuketin-uyarisi-1753251"
         }
       ]
     },
