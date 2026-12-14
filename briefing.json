@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-13T16:00:04.131Z",
+  "generatedAt": "2026-12-14T04:00:06.594Z",
   "categories": {
     "gundem": {
-      "text": "4 faili meçhul dosya aydınlatıldı. Hatay'da evden kaçan 17 yaşındaki hala-yeğen, Bursa'da bulundu. Soluk borusuna anne sütü kaçtı: 1,5 aylık bebeğin kahreden ölümü. Kurtulmuş'tan \"Kadim Dostlar\" buluşmasında küresel rol vurgusu: Türkiye yeni dünya düzeninde önemli bir aktör. Yeni Parti lideri Özgür Özel'den 'Besim Dutlulu' açıklaması. Meclis'te korkutan anlar! İYİ Partili Selçuk Türkoğlu kalp spazmı geçirdi. Çimento fabrikasında feci ölüm! Genç işçi vinç ile duvar arasında sıkıştı.",
+      "text": "Dört ilde eğitime kar engeli. Bodrum'da yangın: 1 kişi hayatını kaybetti. Feci kaza… Tekirdağ'da otomobil TIR'a çarptı: 4 ölü, 1 yaralı. Cumhurbaşkanı Erdoğan ABD'de. Gözler Trump görüşmesinde. Düzce’de toprak kayması sebebiyle 10 katlı bina tahlile edildi. Azerbaycan ile Özbekistan, Zengezur Koridoru'na ilişkin mutabakat zaptı imzaladı. Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak.",
       "items": [
         {
-          "title": "4 faili meçhul dosya aydınlatıldı",
-          "summary": "Adalet Bakanı Akın Gürlek, 5 ila 14 yıllık 4 faili meçhul cinayet ve kayıp dosyalarının aydınlatıldığını açıkladı. Bakan Gürlek, sosyal medya hesabından yaptığı açıklamada, adaletin tecellisi için zamanın aşılmaz bir engel, yılların ise gerçeğin üzerini örten bir perde olamayacağını belirtti.",
-          "source": "https://www.ntv.com.tr/turkiye/4-faili-mechul-cinayet-aydinlatildi-1755358"
+          "title": "Dört ilde eğitime kar engeli",
+          "summary": "Beklenen yoğun kar yağışı ile buzlanma nedeniyle dört ilde eğitime ara verildiği açıklandı. Sinop Valiliğinden yapılan açıklamada, meteorolojik verilere göre kentte etkili olan kar yağışının devam etmesinin beklendiği belirtildi.",
+          "source": "https://www.ntv.com.tr/turkiye/uc-ilde-egitime-kar-engeli-1755376"
         },
         {
-          "title": "Hatay'da evden kaçan 17 yaşındaki hala-yeğen, Bursa'da bulundu",
-          "summary": "Hatay’da ailelerinden habersiz evlerinden ayrılan Elanur B. (17) ile halası olduğu belirtilen Zilan B. (17) , Bursa’da polis ekipleri tarafından şehirlerarası otobüste bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/hatayda-evden-kacan-17-yasindaki-hala-yegen-bursada-bulundu-43413075"
+          "title": "Bodrum'da yangın: 1 kişi hayatını kaybetti",
+          "summary": "Muğla'nın Bodrum ilçesinde tek katlı müstakil evde çıkan yangında 1 kişi yaşamını yitirdi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bodrumda-yangin-1-kisi-hayatini-kaybetti-43413354"
         },
         {
-          "title": "Soluk borusuna anne sütü kaçtı: 1,5 aylık bebeğin kahreden ölümü",
-          "summary": "Bursa'nın İnegöl ilçesinde yürekleri dağlayan bir olay yaşandı. Annesinin emzirdikten uyuttuğu 1,5 aylık Yüsra P. adlı bebek, beşiğinde hareketsiz halde bulundu. Hastaneye kaldırılan bebek, doktorların tüm müdahalelerine rağmen kurtarılamadı. Bebeğin soluk borusuna anne sütü kaçtığı değerlendirildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/soluk-borusuna-anne-sutu-kacti-1-5-aylik-bebegin-kahreden-olumu-43413032"
+          "title": "Feci kaza… Tekirdağ'da otomobil TIR'a çarptı: 4 ölü, 1 yaralı",
+          "summary": "TEKİRDAĞ'da otomobilin park halindeki TIR'ın dorsesine çarptığı kazada 4 kişi öldü, 1 kişi ağır yaralandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/feci-kaza-tekirdagda-otomobil-tira-carpti-4-olu-1-yarali-43413353"
         },
         {
-          "title": "Kurtulmuş'tan \"Kadim Dostlar\" buluşmasında küresel rol vurgusu: Türkiye yeni dünya düzeninde önemli bir aktör",
-          "summary": "Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, Göztepe'deki TBMM Filizi Köşk Sosyal Tesisi'nde Kadim Dostlar Derneği üyeleriyle bir araya gelerek dernek çalışmaları hakkında bilgi aldı ve Türkiye'nin uluslararası alandaki yükselen konumuna ilişkin değerlendirmelerde bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/kurtulmustan-kadim-dostlar-bulusmasinda-kuresel-rol-vurgusu-turkiye-yeni-dunya-duzeninde-onemli-bir-aktor-43413033"
+          "title": "Cumhurbaşkanı Erdoğan ABD'de. Gözler Trump görüşmesinde",
+          "summary": "Cumhurbaşkanı Erdoğan Miami'de düzenlenecek 21'inci G20 Liderler Zirvesi'ne katılmak üzere ABD'ye gitti. Erdoğan'ın bugün ABD Başkanı Donald Trump ile bir görüşme yapması bekleniyor. Cumhurbaşkanı Recep Tayyip Erdoğan, bugün G20 Liderler Zirvesi için Amerika Birleşik Devletleri'ne (ABD) gitti. Cumhurbaşkanı Erdoğan ve beraberindeki heyeti taşıyan \"TUR\" uçağı, Türkiye saatiyle (TSİ) 00.30'da Miami Uluslararası Havalimanı'na indi.",
+          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-abdde-gozler-trump-gorusmesinde-1755298"
         },
         {
-          "title": "Yeni Parti lideri Özgür Özel'den 'Besim Dutlulu' açıklaması",
-          "summary": "Manisa'da geçen yıl hayatını kaybeden eski Şehzadeler Belediye Başkanı Gülşah Durbay için anma töreni düzenlendi.",
-          "source": "https://www.hurriyet.com.tr/gundem/yeni-parti-lideri-ozgur-ozelden-besim-dutlulu-aciklamasi-43413000"
+          "title": "Düzce’de toprak kayması sebebiyle 10 katlı bina tahlile edildi",
+          "summary": "DÜZCE’de meydana gelen toprak kayması nedeniyle 56 daireli, 10 katlı apartmanda oturan çoğunluğu üniversite öğrencisi 70 kişi, 2 saatlik çalışmayla tahliye edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/duzcede-toprak-kaymasi-sebebiyle-10-katli-bina-tahlile-edildi-43413344"
         },
         {
-          "title": "Meclis'te korkutan anlar! İYİ Partili Selçuk Türkoğlu kalp spazmı geçirdi",
-          "summary": "İYİ Parti Bursa Milletvekili Selçuk Türkoğlu, TBMM'deki konuşmasının ardından kalp spazmı geçirdi. Anjiyoya alınan Türkoğlu'nun hayati tehlikesi bulunmuyor.",
-          "source": "https://www.hurriyet.com.tr/gundem/mecliste-korkutan-anlar-iyi-partili-selcuk-turkoglu-kalp-spazmi-gecirdi-43413003"
+          "title": "Azerbaycan ile Özbekistan, Zengezur Koridoru'na ilişkin mutabakat zaptı imzaladı",
+          "summary": "Azerbaycan ile Özbekistan, Zengezur Koridoru'nun altyapı projelerinde işbirliğine ilişkin mutabakat zaptı imzaladı.",
+          "source": "https://www.hurriyet.com.tr/gundem/azerbaycan-ile-ozbekistan-zengezur-koridoruna-iliskin-mutabakat-zapti-imzaladi-43413343"
         },
         {
-          "title": "Çimento fabrikasında feci ölüm! Genç işçi vinç ile duvar arasında sıkıştı",
-          "summary": "Adana'nın Yüreğir ilçesinde çimento fabrikasında bakım yapan 23 yaşındaki işçi, vinç ile duvar arasında sıkışarak hayatını kaybetti. Soruşturma başlatıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/cimento-fabrikasinda-feci-olum-genc-isci-vinc-ile-duvar-arasinda-sikisti-43412986"
+          "title": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
+          "summary": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, Ankara ve İstanbul'da görevlendirilmek üzere 255 sözleşmeli personel alımı yapacak. Resmi Gazete'de yayımlanan ilana göre, çeşitli kadrolardaki alımların 251'i Ankara'daki merkez teşkilat için 4'ü ise İstanbul İl Temsilciliği için yapılacak. İlan kapsamında avukat, mühendis, diyetisyen, büro personeli, teknisyen, koruma ve güvenlik görevlisi ve destek personeli istihdamı sağlanacak.",
+          "source": "https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak-1755381"
         }
       ]
     },
     "dunya": {
-      "text": "İsrail Başbakanı Eisenkot, Başbakanlık Askeri Sekreterini değiştirdi. Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi. İsrail’den Gazze'ye saldırı: Biri çocuk 4 kişi yaşamını yitirdi. Zelenski rakamları paylaştı! Ukrayna'nın enerji altyapısı hedefte. İsrail saldırılarında 830 Filistinli öğretmen yaşamını yitirdi. Halep'te DEAŞ'a terör operasyonu sırasında patlama: Suriye askeri hayatını kaybetti. Türkiye'nin S-400'leri Endonezya'ya satacağı iddia edildi. İddia henüz doğrulanmadı.",
+      "text": "Çin'de deprem. En az 39 ölü. Trump'tan İran tehdidi. \"Saldırıya geçebiliriz\". Cumhurbaşkanı Erdoğan, Endonezyalı mevkidaşı Subianto ile bir araya geldi. İsrail'in yeni başbakanı ABD'ye gidecek. Eisenkot, Trump ile görüşecek. Sırbistan'daki facia kaza mı sabotaj mı? Bilanço ağırlaşıyor. Türkiye dahil 8 ülkeden İsrail'e kınama. Endonezya'da askeri helikopter düştü: 6 personel öldü.",
       "items": [
         {
-          "title": "İsrail Başbakanı Eisenkot, Başbakanlık Askeri Sekreterini değiştirdi",
-          "summary": "İsrail Başbakanı Gadi Eisenkot, Binyamin Netanyahu'nun atadığı Başbakanlık Askeri Sekreteri Tümgeneral Guy Markizeno'yu görevden alarak yerine Tuğgeneral Amir Farhi'yi atadı.",
-          "source": "https://www.hurriyet.com.tr/dunya/israil-basbakani-eisenkot-basbakanlik-askeri-sekreterini-degistirdi-43413088"
+          "title": "Çin'de deprem. En az 39 ölü",
+          "summary": "Çin'in kuzeybatısındaki Gansu eyaletinde meydana gelen 5.8 büyüklüğündeki depremde en az 39 kişi hayatını kaybetti. İlk belirlemelere göre 100'den fazla yaralı var. Çin Deprem Ağları Merkezi'ne göre, Gansu'nun kırsal ve engebeli bir bölgesinde meydana gelen 5.8 büyüklüğündeki deprem, yerel saatle 05.13'te, 10 kilometre derinlikte kaydedildi. Devlet medyası ilk belirlemelere göre 39 kişi hayatını kaybettiğini, 100'ün üzerinde kişinin de yaralandığını bildirdi.",
+          "source": "https://www.ntv.com.tr/dunya/cinde-deprem-en-az-39-olu-1755385"
         },
         {
-          "title": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
-          "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
-          "source": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-43413082"
+          "title": "Trump'tan İran tehdidi. \"Saldırıya geçebiliriz\"",
+          "summary": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi için gittiği Miami'de İran Savaşı'na ilişkin konuştu. Trump \"İran'da her şeyi bitirmek için saldırıya geçebiliriz.\" dedi. ABD Başkanı Donald Trump, İran'a yönelik tehditlerini yineledi. G20 Liderler Zirvesi için Florida eyaletine bağlı Miami şehrine giden Trump, gazetecilere yaptığı açıklamada \"İran'da her şeyi bitirmek için saldırıya geçebiliriz.\" ifadelerini kullandı.",
+          "source": "https://www.ntv.com.tr/dunya/trumptan-iran-tehdidi-saldiriya-gecebiliriz-1755384"
         },
         {
-          "title": "İsrail’den Gazze'ye saldırı: Biri çocuk 4 kişi yaşamını yitirdi",
-          "summary": "İsrail ordusunun Gazze Şeridi'ne bugün düzenlediği saldırılarda biri 6 yaşında kız çocuğu olmak üzere 4 kişi yaşamını yitirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/israilden-gazzeye-saldiri-biri-cocuk-4-kisi-yasamini-yitirdi-43413062"
+          "title": "Cumhurbaşkanı Erdoğan, Endonezyalı mevkidaşı Subianto ile bir araya geldi",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, 21. G20 Liderler Zirvesi'ne katılmak üzere geldiği ABD’de Endonezya Cumhurbaşkanı Prabowo Subianto ile görüştü.",
+          "source": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogan-endonezyali-mevkidasi-subianto-ile-bir-araya-geldi-43413350"
         },
         {
-          "title": "Zelenski rakamları paylaştı! Ukrayna'nın enerji altyapısı hedefte",
-          "summary": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rus ordusunun son bir haftada ülkesine yönelik saldırılarında 3 bin 300'den fazla füze, İHA ve güdümlü bomba kullandığını açıkladı. Enerji tesisleri ve sivil altyapının hedef alındığını belirten Zelenski, müttefiklerin hava savunma desteğini artırmalarını istedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/zelenski-rakamlari-paylasti-ukraynanin-enerji-altyapisi-hedefte-43413040"
+          "title": "İsrail'in yeni başbakanı ABD'ye gidecek. Eisenkot, Trump ile görüşecek",
+          "summary": "İsrail'in yeni Başbakanı Gadi Eisenkot ilk yurt dışı gezisini gelecek hafta ABD'ye yapacak. Eisenkot'un ABD Başkanı Donald Trump ile görüşeceği belirtiliyor. İsrail devlet televizyonu KAN, Eisenkot'un gelecek hafta Florida'daki Mar-a-Lago Malikanesi'nde Trump ile görüşmeye hazırlandığını aktardı. Görüşmenin yapılacağını İsrail ve Beyaz Saray kaynaklarının doğruladığı belirtildi.",
+          "source": "https://www.ntv.com.tr/dunya/israilin-yeni-basbakani-abdye-gidecek-eisenkot-trump-ile-gorusecek-1755378"
         },
         {
-          "title": "İsrail saldırılarında 830 Filistinli öğretmen yaşamını yitirdi",
-          "summary": "Filistin yönetimi, İsrail'in 7 Ekim 2023'ten bu yana Gazze Şeridi'nde düzenlediği saldırılarda 830'dan fazla Filistinli öğretmenin hayatını kaybettiğini, 43'ünün ise alıkonulduğunu bildirdi. Filistin Öğretmenler Günü dolayısıyla yapılan açıklamada, yıkılan okullara ve ağır yaşam koşullarına rağmen eğitim faaliyetlerini sürdüren öğretmenlerin haklarının korunması için uluslararası topluma çağrı yapıldı.",
-          "source": "https://www.hurriyet.com.tr/dunya/israil-saldirilarinda-830-filistinli-ogretmen-yasamini-yitirdi-43413025"
+          "title": "Sırbistan'daki facia kaza mı sabotaj mı? Bilanço ağırlaşıyor",
+          "summary": "Sırbistan'ın başkenti Belgrad'da 14 kişinin can verdiği, bin 772 kişinin de yaralandığı mühimmat fabrikası faciasının ardından sabotaj şüphesi gündeme geldi ancak bu yönde resmi bir açıklama yok. Belgrad'ın güneybatısındaki Bariç kasabasında bulunan devlete ait mühimmat fabrikasında dün yerel saatle 03.00'te (TSİ 05.00) sıralarında meydana gelen ve 2.8 büyüklüğünde bir sismik hareketliliğe neden olan patlamada, en son bilgilere göre, fabrika yakınındaki evlerin enkazında iki kişinin daha cansız bedeni bulundu.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-sirbistandaki-facia-kaza-mi-sabotaj-mi-bilanco-agirlasiyor-1755296"
         },
         {
-          "title": "Halep'te DEAŞ'a terör operasyonu sırasında patlama: Suriye askeri hayatını kaybetti",
-          "summary": "Suriye güçlerinin Halep'te düzenlediği terör operasyonu sırasında terör örgütü DEAŞ'e mensup bir kişinin üzerindeki patlayıcı mekanizmayı infilak ettirdiği bildirildi. Meydana gelen patlamada bir Suriye askeri yaşamını yitirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/halepte-deasa-teror-operasyonu-sirasinda-patlama-suriye-askeri-hayatini-kaybetti-43413001"
+          "title": "Türkiye dahil 8 ülkeden İsrail'e kınama",
+          "summary": "Türkiye, Birleşik Arap Emirlikleri, Endonezya, Katar, Mısır, Pakistan, Suudi Arabistan ve Ürdün’ün dışişleri bakanları, İsrail’in Gazze’de yaptığı son hava saldırısını en güçlü şekilde kınadı. Türkiye, Birleşik Arap Emirlikleri, Endonezya, Katar, Mısır, Pakistan, Suudi Arabistan ve Ürdün dışişleri bakanları İsrail'in Gazze'deki son hava saldırısına ilişkin ortak açıklama yayımladı.",
+          "source": "https://www.ntv.com.tr/dunya/turkiye-dahil-8-ulkeden-israile-kinama-1755369"
         },
         {
-          "title": "Türkiye'nin S-400'leri Endonezya'ya satacağı iddia edildi. İddia henüz doğrulanmadı",
-          "summary": "Türkiye'nin, elindeki Rus yapımı S-400 hava savunma sistemlerini Endonezya'ya satacağı iddia edildi. İddia Endonezya tarafından doğrulanmadı. ABD Başkanı Donald Trump, bu ayın başında yaptığı açıklamada, Türkiye'nin S-400 hava savunma sistemlerinden vazgeçmeyi kabul ettiğini belirterek, \"Eğer ellerinde S-400 olursa Türkiye'ye F-35 satamayız. Türkiye, S-400'leri elden çıkarmayı kabul etti. Onlara F-35 vereceğiz.\" demişti.",
-          "source": "https://www.ntv.com.tr/dunya/turkiyenin-s-400leri-endonezyaya-satacagi-iddia-edildi-iddia-henuz-dogrulanmadi-1755290"
+          "title": "Endonezya'da askeri helikopter düştü: 6 personel öldü",
+          "summary": "Endonezya ordusuna ait helikopterin Batı Cava eyaletinde düşmesi sonucu 6 personelin hayatını kaybettiği bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/endonezyada-askeri-helikopter-dustu-6-personel-oldu-43413126"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Çağdaş Atan: 'Kirli bir ortam var!'. Selçuk İnan: 'Her şeyiyle memnun olduğum maçtı!'. Kadınlar derbisinde kazanan Galatasaray!. Fenerbahçe Medicana deplasmanda galip!. Süleyman Seba’nın mirası Akaretler’de yaşatılacak. At Yarışı Tutkusu Adana’da Yükseliyor… VEKOMA LIGHT ve ATEŞ AYAZ AGF’de Lider! İşte Misli’den Günün Altılı Analizi…. Fenerbahçe'de Lukaku kararı! Çalışmalar başladı.",
+      "text": "Thomas Reis'ten Fenerbahçe maçı itirafı: 'Golden sonra toparlanamadık'. Fenerbahçe Teknik Sorumlusu İlker Püren: 'Planları daha iyi uyguladık'. Vedat Muriqi'den penaltı yorumu: 'Gol kaçırırım, mücadeleden kaçmam!'. Andre Onana: 'Canımız yanıyor, hakem sonuca etki etti!'. Trabzonspor'un Thomas Reis ile 9'da 9'luk seriye veda etti!. Mason Greenwood, Lamine Yamal'ı yakaladı!. Fenerbahçe'nin penaltı kabusu: 5'te 1! Vedat Muriqi ıslıklı tepki sonrası sahnede.",
       "items": [
         {
-          "title": "Çağdaş Atan: 'Kirli bir ortam var!'",
-          "summary": "Gençlerbirliği Teknik Direktörü Çağdaş Atan, ülke futbolunda kirli ortamın olduğunu belirterek, \"Kirli bir ortam var. Biz sadece futbola ve sahaya odaklanmaya çalışıyoruz\" diye konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/cagdas-atan-kirli-bir-ortam-var-43413044"
+          "title": "Thomas Reis'ten Fenerbahçe maçı itirafı: 'Golden sonra toparlanamadık'",
+          "summary": "Trabzonspor Teknik Direktörü Thomas Reis, Fenerbahçe'ye 3-1 yenildikleri maçın ardından konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/thomas-reisten-fenerbahce-maci-itirafi-golden-sonra-toparlanamadik-43413202"
         },
         {
-          "title": "Selçuk İnan: 'Her şeyiyle memnun olduğum maçtı!'",
-          "summary": "Kocaelispor Teknik Direktörü Selçuk İnan, memnun olduğu bir maç oynadıklarını belirterek, \"Adil olmaya, kimsenin hakkını yememeye çalışıyorum. Öte yandan taraftarımız son zamanlarda bizi yalnız bırakıyor. Stada gelerek destek vermelerini istiyorum\" dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/selcuk-inan-her-seyiyle-memnun-oldugum-macti-43413034"
+          "title": "Fenerbahçe Teknik Sorumlusu İlker Püren: 'Planları daha iyi uyguladık'",
+          "summary": "Fenerbahçe Teknik Sorumlusu İlker Püren, Trabzonspor'u 3-1 mağlup ettikleri maçın ardından konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-teknik-sorumlusu-ilker-puren-planlari-daha-iyi-uyguladik-43413197"
         },
         {
-          "title": "Kadınlar derbisinde kazanan Galatasaray!",
-          "summary": "Suwen Kadın Futbol Süper Ligi'nin 13. haftasında Galatasaray, konuk ettiği Beşiktaş'ı 2-0 yendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/kadinlar-derbisinde-kazanan-galatasaray-43413030"
+          "title": "Vedat Muriqi'den penaltı yorumu: 'Gol kaçırırım, mücadeleden kaçmam!'",
+          "summary": "Fenerbahçe'de N'Golo Kante, Vedat Muriqi ve Milan Skriniar, 3-1 kazanılan Trabzonspor maçının ardından galibiyeti değerlendirdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/vedat-muriqiden-penalti-yorumu-gol-kaciririm-mucadeleden-kacmam-43413194"
         },
         {
-          "title": "Fenerbahçe Medicana deplasmanda galip!",
-          "summary": "Sultanlar Ligi'nin 13. hafta mücadelesinde Fenerbahçe Medicana, deplasmanda Kuzeyboru'yu 3-1 yendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-medicana-deplasmanda-galip-43413009"
+          "title": "Andre Onana: 'Canımız yanıyor, hakem sonuca etki etti!'",
+          "summary": "Trabzonspor'da Stefan Savic ve Andre Onana, Fenerbahçe maçının ardından mağlubiyeti değerlendirdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/andre-onana-canimiz-yaniyor-hakem-sonuca-etki-etti-43413186"
         },
         {
-          "title": "Süleyman Seba’nın mirası Akaretler’de yaşatılacak",
-          "summary": "Promat Yönetim Kurulu Başkanı ve Beşiktaş Divan Kurulu Başkanı Ahmet Ürkmezgil, sanayicilik faaliyetlerinin yanı sıra kültürel mirasın korunmasına yönelik çalışmalarını sürdürüyor. Promat Matbaa Müzesi’nin ardından Süleyman Seba Hatıra Merkezi’nin hayata geçirilmesine öncülük eden Ürkmezgil, kültürel ve toplumsal değerlerin gelecek kuşaklara aktarılmasını amaçlıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/suleyman-sebanin-mirasi-akaretlerde-yasatilacak-43412941"
+          "title": "Trabzonspor'un Thomas Reis ile 9'da 9'luk seriye veda etti!",
+          "summary": "Teknik direktör Reis'in görevde bulunduğu dönemde ligde 9 maçını da kazanan bordo-mavililer, Fenerbahçe'ye 3-1 yenilerek Alman teknik adam yönetiminde ilk kez mağlubiyet yaşadı",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonsporun-thomas-reis-ile-9da-9luk-seriye-veda-etti-43413180"
         },
         {
-          "title": "At Yarışı Tutkusu Adana’da Yükseliyor… VEKOMA LIGHT ve ATEŞ AYAZ AGF’de Lider! İşte Misli’den Günün Altılı Analizi…",
-          "summary": "Misli’de heyecan hiç bitmiyor, at yarışıyla beraber katlanarak devam ediyor. Spor bahisleri başta olmak üzere birçok oyunla fark yaratan Misli, şimdi at yarışıyla da kullanıcılarına yeni bir deneyim sunuyor. Misli üyeleri hem yurt içi hem de yurt dışı koşularında kazanmanın tutkusunu yaşıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/at-yarisi-tutkusu-adanada-yukseliyor-vekoma-light-ve-ates-ayaz-agfde-lider-iste-misliden-gunun-altili-analizi-43412900"
+          "title": "Mason Greenwood, Lamine Yamal'ı yakaladı!",
+          "summary": "Trabzonspor maçında da fileleri sarsmayı başaran Mason Greenwood, Avrupa'da Lamine Yamal ile birlikte zirveye yerleşti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-lamine-yamali-yakaladi-43413174"
         },
         {
-          "title": "Fenerbahçe'de Lukaku kararı! Çalışmalar başladı",
-          "summary": "Fenerbahçe, sezon başında büyük umutlarla transfer ettiği ancak verim alamadığı Romelu Lukaku konusunda ayrılık kararı aldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-lukaku-karari-calismalar-basladi-43412797"
+          "title": "Fenerbahçe'nin penaltı kabusu: 5'te 1! Vedat Muriqi ıslıklı tepki sonrası sahnede",
+          "summary": "Bu sezon penaltı vuruşlarında istediği sonuçları alamayan Fenerbahçe, Trabzonspor karşısında da beyaz noktadan yararlanamadı. Üst üste iki hafta fırsatı değerlendirmeyen Vedat Muriqi, ilk yarıda sarı-lacivertli taraftarların ıslıklı protestosuna maruz kalırken, ikinci yarının başında sahne aldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-penalti-kabusu-5te-1-vedat-muriqi-islikli-tepki-sonrasi-sahnede-43413129"
         }
       ]
     },
