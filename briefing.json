@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-14T10:00:03.970Z",
+  "generatedAt": "2026-12-14T16:00:04.157Z",
   "categories": {
     "gundem": {
-      "text": "Soğukta ağacın altına terk ettiler! Yeni doğan bebeği yürüyüş yapan çift buldu. Bir elinde fırça diğer elinde direksiyon: Sosyal medyanın konuştuğu sürücüye ceza kesildi. Sayıştay'dan İBB'ye Cebeci raporu: 178 bin metreküplük izin verildi, 133 milyon metreküp hafriyat döküldü. Milli Savunma Bakanlığı 120 pilot alacak. Başvuru şartları belli oldu. Cumhurbaşkanı Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü. Trafikte akılalmaz hareket: Hem aracı sürdü hem fırçayla cam sildi. 'Hızım 70-80'di' demişti: İki canın gittiği feci kazada Adli Tıp gerçeği ortaya çıkardı.",
+      "text": "Barbie kaymakamdan torpil iddialarına yanıt. ÖSYM sınav sonucunu paylaştı. Antalya'da 6,8 milyon TL'lik kablo hırsızlığı operasyonunda 6 tutuklama. Küçükçekmece'de 5 katlı binada yangın. Narkotik köpeği otomobildeki gizli bölmeyi buldu! 20 kilo kokain ele geçirildi. 'Barbie kaymakam' olarak tanınan Burdur Vali Yardımcısı Tuğçe Orhan hakkındaki iddialara yanıt verdi. Diyarbakır’da düzenlenen operasyonlarda aranan 112 şüpheli yakalandı. Çıraklarını dövüp tuvalete kilitlediği iddia edilmişti! Berbere tahliye.",
       "items": [
         {
-          "title": "Soğukta ağacın altına terk ettiler! Yeni doğan bebeği yürüyüş yapan çift buldu",
-          "summary": "Şanlıurfa'da yeni doğmuş kız bebek, mesire alanında bir ağacın altında terk edilmiş halde bulundu. Göbek bağı iple bağlanan ve soğuktan üşüdüğü belirlenen bebek, yürüyüş yapan çiftin ihbarıyla hastaneye kaldırıldı. Polis, bebeği terk eden kişi ya da kişileri arıyor.",
-          "source": "https://www.hurriyet.com.tr/gundem/sogukta-agacin-altina-terk-ettiler-yeni-dogan-bebegi-yuruyus-yapan-cift-buldu-43413758"
+          "title": "Barbie kaymakamdan torpil iddialarına yanıt. ÖSYM sınav sonucunu paylaştı",
+          "summary": "Burdur Vali Yardımcısı Tuğçe Orhan, sosyal medyadaki \"torpil\" iddialarına ÖSYM sonuç belgesini paylaşarak yanıt verdi. Samsun'da kaymakam olarak görev yaptığı dönemlerde sosyal medyada “Barbie kaymakam” olarak tanınan ve daha sonra Burdur Vali Yardımcısı olan Tuğçe Orhan, sanal medyada hakkında ortaya atılan torpil iddialarına tepki gösterdi.",
+          "source": "https://www.ntv.com.tr/turkiye/barbie-kaymakamdan-torpil-iddialarina-yanit-osym-sinav-sonucunu-paylasti-1755513"
         },
         {
-          "title": "Bir elinde fırça diğer elinde direksiyon: Sosyal medyanın konuştuğu sürücüye ceza kesildi",
-          "summary": "Bursa’nın İnegöl ilçesinde karayolunda kaydedilen görüntü izleyenleri şaşkına çevirmişti. Elindeki fırçayla hareket halindeki otomobilin ön camını silerken görüntülenen sürücüye 3 bin 719 TL idari para cezası uyguladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/bir-elinde-firca-diger-elinde-direksiyon-sosyal-medyanin-konustugu-surucuye-ceza-kesildi-43413743"
+          "title": "Antalya'da 6,8 milyon TL'lik kablo hırsızlığı operasyonunda 6 tutuklama",
+          "summary": "Antalya'da yol yapım ve inşaat çalışmalarında kullanılan 6,8 milyon TL değerindeki 1,5 ton bakır kabloyu çalarak satan 10 şüpheli, jandarma ekiplerinin 16 noktaya düzenlediği eş zamanlı operasyonla yakalandı. Şüphelilerden 6'sı tutuklanırken, 4'ü adli kontrol şartıyla serbest bırakıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/antalyada-6-8-milyon-tllik-kablo-hirsizligi-operasyonunda-6-tutuklama-43414210"
         },
         {
-          "title": "Sayıştay'dan İBB'ye Cebeci raporu: 178 bin metreküplük izin verildi, 133 milyon metreküp hafriyat döküldü",
-          "summary": "Sayıştay raporunda, İstanbul genelinde taşınan hafriyatın yaklaşık yüzde 44'üne denk gelen 133 milyon metreküpten fazla atığın Cebeci Maden Bölgesi'ne kontrolsüzce boşaltıldığı, İBB'nin denetim yapmayarak kamu zararına yol açtığı belirtildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/sayistaydan-ibbye-cebeci-raporu-178-bin-metrekupluk-izin-verildi-133-milyon-metrekup-hafriyat-dokuldu-43413725"
+          "title": "Küçükçekmece'de 5 katlı binada yangın",
+          "summary": "Küçükçekmece'de 5 katlı binada yangın çıktı. Ekiplerin alevlere müdahalesi sürüyor.",
+          "source": "https://www.hurriyet.com.tr/gundem/kucukcekmecede-5-katli-binada-yangin-43414207"
         },
         {
-          "title": "Milli Savunma Bakanlığı 120 pilot alacak. Başvuru şartları belli oldu",
-          "summary": "Milli Savunma Bakanlığı, 120 muvazzaf pilot subay alımı için duyuru yayımladı. Belirlenen şartları taşıyan adaylar, 28 Aralık'a kadar başvuruda bulunabilecek. Milli Savunma Bakanlığı (MSB), 120 muvazzaf pilot subay alımı için duyuru yayımladı. Adaylar, 28 Aralık'a kadar Bakanlığın Personel Temin Portalı üzerinden başvurularını yapabilecek. BAŞVURU ŞARTLARI NELER? Muvazzaf pilot subay alımı duyurusuna göre, 1 Ocak 2026 tarihi itibarıyla 27 yaşından gün almamış lisans ve lisansüstü mezunları başvuruda bulunabilecek.",
-          "source": "https://www.ntv.com.tr/turkiye/milli-savunma-bakanligi-120-pilot-alacak-basvuru-sartlari-belli-oldu-1755465"
+          "title": "Narkotik köpeği otomobildeki gizli bölmeyi buldu! 20 kilo kokain ele geçirildi",
+          "summary": "Denizli'de uyuşturucu sevkiyatı yapılacağı bilgisi üzerine harekete geçen polis, kent girişinde bir otomobili durdurdu. Narkotik köpeğinin katıldığı aramada, arka koltuğun altına saklanan 17 paket kokain bulundu. Toplam 20 kilogram uyuşturucunun ele geçirildiği operasyonda yakalanan şüpheli tutuklandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/narkotik-kopegi-otomobildeki-gizli-bolmeyi-buldu-20-kilo-kokain-ele-gecirildi-43414177"
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü",
-          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi için bulunduğu ABD'nin Miami kentinde Endonezya Cumhurbaşkanı Prabowo Subianto ile bir araya geldi. Görüşmede iki ülke arasındaki savunma sanayii, ticaret ve yatırım alanlarındaki iş birliğinin geliştirilmesi ile Gazze başta olmak üzere bölgesel ve küresel gelişmeler ele alındı.",
-          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-endonezya-cumhurbaskani-subianto-ile-gorustu-43413720"
+          "title": "'Barbie kaymakam' olarak tanınan Burdur Vali Yardımcısı Tuğçe Orhan hakkındaki iddialara yanıt verdi",
+          "summary": "Samsun'da kaymakam olarak görev yaptığı dönemlerde sosyal medyada 'Barbie kaymakam' olarak tanınan ve şu anda Burdur Vali Yardımcılığı görevinde bulunan Tuğçe Orhan, sosyal medyada hakkında yapılan paylaşımlara yanıt verdi. Kaymakamlık yazılı sınavında Türkiye 14'üncüsü olduğunu belirten Tuğçe Orhan, \"Bu vatanın bir evladının Anadolu'da bir üniversiteden mezun olup Türkiye derecesi yaparak kaymakam olması, itibarsızlaştırılacak değil, bilakis gurur duyulacak bir hikayedir\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/barbie-kaymakam-olarak-taninan-burdur-vali-yardimcisi-tugce-orhan-hakkindaki-iddialara-yanit-verdi-43414152"
         },
         {
-          "title": "Trafikte akılalmaz hareket: Hem aracı sürdü hem fırçayla cam sildi",
-          "summary": "Bursa’nın İnegöl ilçesinde seyir halindeki otomobilin direksiyonu tutarken diğer eliyle fırça kullanarak aracının ön camını silmeye çalışan sürücü 3 bin 719 TL ceza yedi. Olay, Bursa-Ankara karayolu İnegöl girişinde meydana geldi. Edinilen bilgilere göre, karayolunda ilerleyen otomobilin sürücüsü, yolculuk sırasında eline aldığı fırçayla aracının ön camını silmeye başladı. Bir eli direksiyonda, diğer eli fırçada ilerleyen sürücü, hem kendi canını hem de trafikteki diğer sürücüleri tehlikeye attı.",
-          "source": "https://www.ntv.com.tr/turkiye/video-trafikte-akilalmaz-hareket-hem-araci-surdu-hem-fircayla-cam-sildi-1755464"
+          "title": "Diyarbakır’da düzenlenen operasyonlarda aranan 112 şüpheli yakalandı",
+          "summary": "Diyarbakır’da son bir haftada düzenlenen operasyonlarda, haklarında çeşitli suçlardan yakalama kararı bulunan 112 şüpheli yakalandı. Yakalanan şüphelilerden 1’inin 20 yıl ve üzeri, 8’inin 10 ile 20 yıl arası, 20’sinin 5 ile 10 yıl arası, 48’inin 2 ile 5 yıl arası, 35’inin ise 2 yılın altında kesinleşmiş hapis cezası bulunduğu belirtildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/diyarbakirda-duzenlenen-operasyonlarda-aranan-112-supheli-yakalandi-43414122"
         },
         {
-          "title": "'Hızım 70-80'di' demişti: İki canın gittiği feci kazada Adli Tıp gerçeği ortaya çıkardı",
-          "summary": "Bursa'da nöbete giden iki güvenlik görevlisinin hayatını kaybettiği kazada yargılanan alkollü cip sürücüsünün savunması bilirkişi raporuyla çürüdü; hız sınırının 30 olduğu noktada 119 kilometre hız yaptığı tespit edilen tutuklu sanığın tahliye talebi reddedildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/hizim-70-80di-demisti-iki-canin-gittigi-feci-kazada-adli-tip-gercegi-ortaya-cikardi-43413673"
+          "title": "Çıraklarını dövüp tuvalete kilitlediği iddia edilmişti! Berbere tahliye",
+          "summary": "Niğde'de 2 çırağını demir sopa ve süpürge sapıyla darbettiği, ardından tuvalete kilitleyerek temizlik yapmaya zorladığı iddiasıyla tutuklanan berber S.G. hakim karşısına çıktı. Mahkeme, sanığın adli kontrol şartıyla serbest bırakılmasına karar verdi.",
+          "source": "https://www.hurriyet.com.tr/gundem/ciraklarini-dovup-tuvalete-kilitledigi-iddia-edilmisti-berbere-tahliye-43414092"
         }
       ]
     },
     "dunya": {
-      "text": "Epstein'in bilinmeyen suç ağı: Cezaevinden çıktıktan sonra yöntem değiştirmiş. Lavrov, G20 Zirvesi için Miami'ye kot pantolon ve tişörtle geldi. Trump'ın liderlere vereceği hediye ortaya çıktı! G20 zirvesinde alışılmadık hazırlık. Çin'de 5,8 büyüklüğünde deprem. Ölü sayısı artıyor. Irak'ta GTA 6 yasağına büyük tepki. \"Biz bu oyunla büyüdük\". Hizbullah destekçileri geri adım atmıyor! Beyrut'ta tansiyon zirvede. Irkçı açıklamaları tepki çekmişti. Güney Kore'de halkın reddettiği atama muhalefeti ayağa kaldırdı.",
+      "text": "Liderler G20 zirvesi için Miami'de. Masada ticaret ve savaşlar var. İsrail'de yeni hükümete İran suçlaması! Ben-Gvir'den dikkat çeken iddia. Rusya ile Ukrayna arasında geçici ateşkes anlaşması. Cumhurbaşkanı Erdoğan ile Trump Miami'de bir araya geliyor! Masada F-35, S-400 ve CAATSA var. Endonezya'dan Türkiye'nin S-400 satış iddialarına yanıt: Şu anda karar veya plan yok. İsrail'in küresel casusluk ağında ABD izi! Gizli ortaklık deşifre oldu. Bayraktar TB3 İHA Brezilya'nın hedefinde: Brezilyalı General Paiva, sözleşme için tarih verdi.",
       "items": [
         {
-          "title": "Epstein'in bilinmeyen suç ağı: Cezaevinden çıktıktan sonra yöntem değiştirmiş",
-          "summary": "Reşit olmayan kız çocuklarına yönelik fuhuş ağı kurduğu iddiasıyla yargılandığı sırada hapishanede ölü bulunan Jeffrey Epstein'in cinsel istismar mağdurlarını iş dünyasında ve nüfuzlu çevrelerde yeniden güç kazanmak için kullandığı ortaya çıktı. Yaklaşık 27 bin belgenin incelendiği araştırmanın ardından ABD'li Demokratlar, söz konusu suç ağının kapsamlı şekilde soruşturulması çağrısında bulundu.",
-          "source": "https://www.hurriyet.com.tr/dunya/epsteinin-bilinmeyen-suc-agi-cezaevinden-ciktiktan-sonra-yontem-degistirmis-43413773"
+          "title": "Liderler G20 zirvesi için Miami'de. Masada ticaret ve savaşlar var",
+          "summary": "Dünyanın önde gelen ekonomilerinin liderleri, ABD Başkanı Donald Trump'ın Florida'daki golf tesisinde düzenlenen G20 Liderler Zirvesi için bir araya geliyor. Dünya liderleri, G20 Liderler Zirvesi'ne katılmak üzere ABD Başkanı Donald Trump'ın Florida eyaletinin güneyindeki golf tesisine geldi. Trump'ın ticaret, savaş ve barış konularına odaklanacağını açıkladığı zirveye ev sahipliği yapan Trump National Doral Miami tesisinin girişi kırmızı halılar ve rengarenk bayraklarla donatıldı.",
+          "source": "https://www.ntv.com.tr/dunya/liderler-g20-zirvesi-icin-miamide-masada-ticaret-ve-savaslar-var-1755514"
         },
         {
-          "title": "Lavrov, G20 Zirvesi için Miami'ye kot pantolon ve tişörtle geldi",
-          "summary": "Rusya Dışişleri Bakanı Sergey Lavrov, G20 Liderler Zirvesi'ne katılmak üzere geldiği ABD'nin Miami kentinde kıyafet tercihiyle dikkati çekti. Rusya Dışişleri Bakanı Lavrov, G20 Liderler Zirvesi'ne katılmak üzere ABD'nin Miami kentine geldi. Rusya Devlet Başkanı Vladimir Putin'i zirvede temsil edecek olan Lavrov, Miami'ye beraberindeki heyetle ulaştı. Havalimanında ABD'li yetkililer tarafından karşılanan Rus Bakan'ın, resmi takım elbise yerine polo yaka tişört ve kot pantolon tercih etmesi dikkat çekti.",
-          "source": "https://www.ntv.com.tr/dunya/lavrov-g20-zirvesi-icin-miamiye-kot-pantolon-ve-tisortle-geldi-1755471"
+          "title": "İsrail'de yeni hükümete İran suçlaması! Ben-Gvir'den dikkat çeken iddia",
+          "summary": "İsrail'de Binyamin Netanyahu döneminin sona ermesinin ardından muhalefete geçen aşırı sağcı eski Ulusal Güvenlik Bakanı Itamar Ben-Gvir'den yeni hükümete yönelik dikkat çeken bir suçlama geldi. Ben-Gvir, Gadi Eisenkot yönetiminin koalisyonun bütünlüğünü korumak için İran'ın saldırı girişimlerini kamuoyundan sakladığını öne sürdü.",
+          "source": "https://www.hurriyet.com.tr/dunya/israilde-yeni-hukumete-iran-suclamasi-ben-gvirden-dikkat-ceken-iddia-43414154"
         },
         {
-          "title": "Trump'ın liderlere vereceği hediye ortaya çıktı! G20 zirvesinde alışılmadık hazırlık",
-          "summary": "ABD'nin 17 yıl aradan sonra ev sahipliği yapacağı G20 Liderler Zirvesi'nde diplomatik görüşmeler kadar Trump'ın sıra dışı tercihleri de dikkat çekti. Lüks hediyelere olan ilgisiyle bilinen ABD Başkanı Donald Trump, bu kez uluslararası zirvelerin geleneksel hediyeleşme merasimine kendi imzasını atmayı planlıyor.",
-          "source": "https://www.hurriyet.com.tr/dunya/trumpin-liderlere-verecegi-hediye-ortaya-cikti-g20-zirvesinde-alisilmadik-hazirlik-43413727"
+          "title": "Rusya ile Ukrayna arasında geçici ateşkes anlaşması",
+          "summary": "Ukrayna'da Noel ve yılbaşı döneminde çatışmalara ara verilmesine yönelik açıklamaların ardından Rus ordusu da ateşkese uyacağını duyurdu. Moskova yönetimi, söz konusu dönemlerde tüm hava saldırılarının ve topçu atışlarının durdurulacağını bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-anlasmasi-43414099"
         },
         {
-          "title": "Çin'de 5,8 büyüklüğünde deprem. Ölü sayısı artıyor",
-          "summary": "Çin'in kuzeybatısındaki Gansu eyaletinde meydana gelen 5,8 büyüklüğündeki depremde hayatını kaybedenlerin sayısı 61'e yükseldi. 121 kişinin yaralandığı depremde binlerce ev hasar gördü. Çin Deprem Ağları Merkezinden (CENC) yapılan açıklamaya göre, yerel saatle 05.13'te merkez üssü Gansu eyaletinin Baiyin iline bağlı Huining ilçesi olan 5,8 büyüklüğünde sarsıntı kaydedildi. 10 kilometre derinlikte meydana gelen depremde 61 kişi yaşamını yitirdi, 121 kişi yaralandı.",
-          "source": "https://www.ntv.com.tr/dunya/cinde-58-buyuklugunde-deprem-olu-sayisi-artiyor-1755385"
+          "title": "Cumhurbaşkanı Erdoğan ile Trump Miami'de bir araya geliyor! Masada F-35, S-400 ve CAATSA var",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'nin Florida Eyaletindeki Miami kentinde düzenlenen G20 Liderler Ziresi'nin yapılacağı otele giriş yaptı. Cumhurbaşkanı Erdoğan, zirve kapsamında yoğun bir diplomasi trafiği yürütecek. Zirvenin ilk gününde ABD Başkanı Donald Trump ve Almanya Başbakanı Friedrich Merz ile bir araya gelecek Erdoğan'ın temaslarında savunma sanayisi, ticaret, enerji işbirliği ve bölgesel gelişmeler ön plana çıkacak.",
+          "source": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogan-ile-trump-miamide-bir-araya-geliyor-masada-f-35-s-400-ve-caatsa-var-43414061"
         },
         {
-          "title": "Irak'ta GTA 6 yasağına büyük tepki. \"Biz bu oyunla büyüdük\"",
-          "summary": "Irak'ta suç, şiddet ve kamu ahlakına aykırı içerikler barındırdığı gerekçesiyle GTA 6 video oyununun satış ve dağıtımının yasaklanması, ülkedeki oyun tutkunları arasında tepkilere neden oldu. Irak İletişim ve Medya Kurumu, 9 Aralık'ta aldığı kararla, Grand Theft Auto VI'nın (GTA 6) ülkede satışını, dağıtımını ve dolaşımını yasakladığını duyurmuştu. Karara uymayan işletmelere her ihlal için 30 milyon Irak dinarına (yaklaşık 20 bin dolar) kadar para cezası uygulanabileceği bildirilmişti.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-irakta-gta-6-yasagina-buyuk-tepki-biz-bu-oyunla-buyuduk-1755455"
+          "title": "Endonezya'dan Türkiye'nin S-400 satış iddialarına yanıt: Şu anda karar veya plan yok",
+          "summary": "Endonezya, Türkiye'nin elindeki Rus yapımı S-400 hava savunma sistemlerini Cakarta'ya satmak için anlaştığı yönündeki haberler üzerine şu anda alınmış karar veya tedarik planı olmadığını bildirdi. Endonezya Savunma Bakanlığı, Türkiye'nin elindeki Rus yapımı S-400 hava savunma sistemlerini Cakarta'ya satacağına yönelik haberler üzerine mevcut aşamada alınmış karar veya plan olmadığını açıkladı.",
+          "source": "https://www.ntv.com.tr/dunya/endonezyadan-turkiyenin-s-400-satis-iddialarina-yanit-su-anda-karar-veya-plan-yok-1755506"
         },
         {
-          "title": "Hizbullah destekçileri geri adım atmıyor! Beyrut'ta tansiyon zirvede",
-          "summary": "Lübnan'da Hizbullah'a ait patlayıcılara ilişkin dosyanın Adalet Konseyine sevk edilmesine karşı başlayan protestolar 14. gününe girdi. Hükümetin kararından geri adım atmasını isteyen göstericiler, eylemlerini talepleri karşılanana kadar sürdüreceklerini bildirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/hizbullah-destekcileri-geri-adim-atmiyor-beyrutta-tansiyon-zirvede-43413649"
+          "title": "İsrail'in küresel casusluk ağında ABD izi! Gizli ortaklık deşifre oldu",
+          "summary": "İsrail merkezli casus yazılım şirketi Intellexa'nın dünya genelinde gazetecileri ve muhalif siyasetçileri hedef alan faaliyetlerinin arkasındaki uluslararası tedarik ağı deşifre oldu. Haaretz gazetesinin araştırması, ABD'li bir şirketin sağladığı teknolojinin Washington'un yaptırımlarına rağmen casusluk faaliyetlerinde kullanılmaya devam ettiğini ortaya koydu.",
+          "source": "https://www.hurriyet.com.tr/dunya/israilin-kuresel-casusluk-aginda-abd-izi-gizli-ortaklik-desifre-oldu-43414004"
         },
         {
-          "title": "Irkçı açıklamaları tepki çekmişti. Güney Kore'de halkın reddettiği atama muhalefeti ayağa kaldırdı",
-          "summary": "Güney Kore Devlet Başkanı Lee, geçmişte Singapurluları hedef alan ayrımcı ifadeleri ve özgeçmişindeki tutarsızlıklar nedeniyle tepki çeken Han Cun-ho'yu İçişleri ve Güvenlik Bakanı olarak atadı. Güney Kore Devlet Başkanı Lee Jae-myung, geçmişteki ayrımcı ifadeleri ve özgeçmişindeki tutarsızlıklar nedeniyle kamuoyunun ve muhalefetin tepkisini çeken Demokrat Parti milletvekili Han Cun-ho'yu İçişleri ve Güvenlik Bakanı olarak atadı.",
-          "source": "https://www.ntv.com.tr/dunya/irkci-aciklamalari-tepki-cekmisti-guney-korede-halkin-reddettigi-atama-muhalefeti-ayaga-kaldirdi-1755458"
+          "title": "Bayraktar TB3 İHA Brezilya'nın hedefinde: Brezilyalı General Paiva, sözleşme için tarih verdi",
+          "summary": "Türk savunma sanayisinin geliştirdiği insansız hava araçlarına (İHA) yönelik uluslararası ilgi artarken Brezilya da Türkiye'den askeri teknoloji temin etmek için harekete geçti. Brezilya Kara Kuvvetleri Komutanı General Tomas Miguel Paiva, Türk yapımı insansız hava araçlarının satın alınmasına yönelik görüşmelerde ileri aşamaya gelindiğini belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/bayraktar-tb3-iha-brezilyanin-hedefinde-brezilyali-general-paiva-sozlesme-icin-tarih-verdi-43413977"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Trabzonspor, tüm kayıplarını deplasmanda yaşadı. Anadolu Efes EuroLeague'de Partizan'ı konuk edecek. Fenerbahçe Tarfin, EuroLeague'de İsrail ekipleriyle Almanya'da karşılaşacak. Fabio Miretti: 'Tek düşüncem Beşiktaş!'. Lukaku, Fenerbahçe'den ayrılıyor! İlk talibi dünya devi. Spor camiasından Abdullah Kiğılı'ya taziye mesajları. Dünya, Arda Güler'i konuşuyor! 'Taraftarı cebine koydu'.",
+      "text": "Juventus'a Kenan Yıldız müjdesi!. Manchester City'nin kural ihlali davasında temyiz süreci başlıyor. Fenerbahçe'ye teklif geliyor! İspanyollar peşinde. Fenerbahçe, görüşmelere başladı! Emre Belözoğlu'nun ilk transferi geliyor. Galatasaray'da Abdülkerim Bardakcı gelişmesi!. 6 Maçın İlk Yarı Sonuçlarını Bildi, 2.001.36 Oranla 493 bin TL kazandı!. Şanlıurfa'da 8 koşuluk program! İşte Misli'den günün altılı analizi.",
       "items": [
         {
-          "title": "Trabzonspor, tüm kayıplarını deplasmanda yaşadı",
-          "summary": "Süper Lig'in 15. haftasında Fenerbahçe'ye deplasmanda 3-1 mağlup olan Trabzonspor, bu sezon tüm puan kayıplarını dış sahada yaşadı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-tum-kayiplarini-deplasmanda-yasadi-43413760"
+          "title": "Juventus'a Kenan Yıldız müjdesi!",
+          "summary": "Sakatlığını atlayan Kenan Yıldız, 113 gün sonra Juventus'un Monza kadrosuna dahil edildi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/juventusa-kenan-yildiz-mujdesi-43414123"
         },
         {
-          "title": "Anadolu Efes EuroLeague'de Partizan'ı konuk edecek",
-          "summary": "Anadolu Efes, EuroLeague'in 17. haftasında yarın sahasında Sırbistan temsilcisi Partizan ile karşılaşacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/anadolu-efes-euroleaguede-partizani-konuk-edecek-43413757"
+          "title": "Manchester City'nin kural ihlali davasında temyiz süreci başlıyor",
+          "summary": "İngiltere Premier Lig ekibi Manchester City'nin, mali kuralları ihlal etmekten suçlu bulan bağımsız komisyon kararına yaptığı temyiz başvurusunun duruşmaları başkent Londra'da bugün başlıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/manchester-citynin-kural-ihlali-davasinda-temyiz-sureci-basliyor-43414078"
         },
         {
-          "title": "Fenerbahçe Tarfin, EuroLeague'de İsrail ekipleriyle Almanya'da karşılaşacak",
-          "summary": "Fenerbahçe Tarfin, EuroLeague'in 5. çift maç haftasında İsrail ekipleriyle Almanya'da karşı karşıya gelecek.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-euroleaguede-israil-ekipleriyle-almanyada-karsilasacak-43413741"
+          "title": "Fenerbahçe'ye teklif geliyor! İspanyollar peşinde",
+          "summary": "Fenerbahçe’nin Kosovalı futbolcusu Vedat Muriqi için İspanya’dan transfer iddiası gündeme geldi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceye-teklif-geliyor-ispanyollar-pesinde-43413957"
         },
         {
-          "title": "Fabio Miretti: 'Tek düşüncem Beşiktaş!'",
-          "summary": "Beşiktaş'ın İtalyan oyuncusu Fabio Miretti, geleceği hakkında konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fabio-miretti-tek-dusuncem-besiktas-43413681"
+          "title": "Fenerbahçe, görüşmelere başladı! Emre Belözoğlu'nun ilk transferi geliyor",
+          "summary": "Fenerbahçe, ara transfer sezonu öncesi ilk bombasını patlatmaya hazırlanıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-gorusmelere-basladi-emre-belozoglunun-ilk-transferi-geliyor-43413884"
         },
         {
-          "title": "Lukaku, Fenerbahçe'den ayrılıyor! İlk talibi dünya devi",
-          "summary": "Fenerbahçe'nin son olarak oynadığı Trabzonspor maçının kadrosunda yer almayan ve sarı lacivertlilerle yollarını ayırmaya hazırlandığı belirtilen Lukaku'ya ilişkin yeni bir gelişme yaşandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/lukaku-fenerbahceden-ayriliyor-ilk-talibi-dunya-devi-43413704"
+          "title": "Galatasaray'da Abdülkerim Bardakcı gelişmesi!",
+          "summary": "Galatasaray, Süper Lig’den birçok kulübün talip olduğu Abdülkerim Bardakcı için yeni sözleşme görüşmelerine başladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-abdulkerim-bardakci-gelismesi-43413549"
         },
         {
-          "title": "Spor camiasından Abdullah Kiğılı'ya taziye mesajları",
-          "summary": "Türk sporunun ve Fenerbahçe'nin önemli isimlerinden Abdullah Kiğılı'nın vefatı sonrası, spor camiasından taziye mesajları yayımlandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/spor-camiasindan-abdullah-kigiliya-taziye-mesajlari-43413666"
+          "title": "6 Maçın İlk Yarı Sonuçlarını Bildi, 2.001.36 Oranla 493 bin TL kazandı!",
+          "summary": "Misli üyesi, hafta sonu kuponunda 6 karşılaşmaya yer verdiği kuponuyla büyük bir kazanç elde etti. Yaptığı kupona Misli Arena’da da yer veren üye, kuponunu Misli üyeleriyle de paylaştı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/6-macin-ilk-yari-sonuclarini-bildi-2-001-36-oranla-493-bin-tl-kazandi-43413877"
         },
         {
-          "title": "Dünya, Arda Güler'i konuşuyor! 'Taraftarı cebine koydu'",
-          "summary": "Real Madrid'de forma giyen milli yıldızımız Arda Güler, takımının Osasuna galibiyeti sonrası dünyada konuşuldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/dunya-arda-guleri-konusuyor-taraftari-cebine-koydu-43413601"
+          "title": "Şanlıurfa'da 8 koşuluk program! İşte Misli'den günün altılı analizi",
+          "summary": "Şanlıurfa Hipodromu’nda bugün 8 koşudan oluşan birbirinden çekişmeli bir program yarışseverleri bekliyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/sanliurfada-8-kosuluk-program-iste-misliden-gunun-altili-analizi-43413874"
         }
       ]
     },
@@ -168,7 +168,7 @@
       "items": [
         {
           "title": "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu",
-          "summary": "Meta çatısı altındaki sosyal medya platformları Facebook, WhatsApp, Threads ve Instagram'da bir süre küresel erişim sorunu yaşandı. WhatsApp, Facebook, Instagram ve Threads’te bugün geniş çaplı bir kesinti yaşandı, kullanıcılar bir süre medya yükleyemedi. Fotoğraf, video ve sticker gönderiminde yaygın aksaklık bildirildil. Kullanıcılar özellikle görsel ve video paylaşımında sorun yaşadıklarını, metin mesajlarının ise genellikle çalıştığını belirtti. Threads de etkilenen platformlar arasında yer aldı.",
+          "summary": "Meta şirketi çatısı altındaki WhatsApp, Facebook, Instagram ve Threads uygulamalarında dünya genelinde yaşanan kesintinin giderildiği duyuruldu. Meta ise bir açıklamayla özür diledi. ABD merkezli Meta Platforms Inc. teknoloji şirketinin hizmetlerinde kesintiler yaşandığı bildirildi. Kullanıcılar yazılı mesaj göndermede sorun yaşamazken, birkaç saat boyunca fotoğraf, video ve sticker göndermekte sorun yaşadı. Şirketten yapılan açıklamada gerekli düzeltmelerin yapıldığı belirtildi.",
           "source": "https://www.ntv.com.tr/teknoloji/sosyal-medyada-kuresel-kesinti-facebook-whatsapp-ve-instagramda-erisim-sorunlari-yasandi-1755394"
         },
         {
@@ -204,11 +204,16 @@
       ]
     },
     "saglik": {
-      "text": "C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük. İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\". Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor. Grip vakaları pik noktasına yaklaştı. Telegram'da zayıflama iğnesi skandalı. Sahte ilaçları Türkiye'ye getirip satıyorlar. Zayıflama ilaçlarında meme kanseri umudu. Kanser araştırmalarında önemli adım. Google CellGemma'yı duyurdu.",
+      "text": "İyileştim derken yeniden hasta olabilirsiniz. 3 nedeni var. C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük. İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\". Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor. Grip vakaları pik noktasına yaklaştı. Telegram'da zayıflama iğnesi skandalı. Sahte ilaçları Türkiye'ye getirip satıyorlar. Zayıflama ilaçlarında meme kanseri umudu.",
       "items": [
         {
+          "title": "İyileştim derken yeniden hasta olabilirsiniz. 3 nedeni var",
+          "summary": "Havaların soğumasıyla birlikte hastalıklar da arttı. Uzmanlara göre İlk hastalığın belirtileri tamamen geçmeden vücutta ikinci bir enfeksiyon başlayabilir. Kış aylarında farklı solunum yolu virüslerinin eş zamanlı dolaşımı, art arda enfeksiyon geçirme ihtimalini artırırken bazı hastalarda öksürük, enfeksiyonun ardından haftalarca devam edebiliyor. İç Hastalıkları Uzmanı Dr.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-iyilestim-derken-yeniden-hasta-olabilirsiniz-3-nedeni-var-1755477"
+        },
+        {
           "title": "C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük",
-          "summary": "Pazar tezgahında yerini alan C vitamini deposu kamkat meyvesi, farklı aroması ve kabuğuyla birlikte tüketilebilmesi nedeniyle vatandaşların ilgisini çekiyor. Hisarcık ilçe pazarında satışa sunulan kamkat olarak bilinen meyve, son günlerde tüketicilerin dikkatini çekiyor. Sağlığa olan faydalarıyla dikkat çeken meyveye ilgi büyük. Antalya'nın Kumluca ilçesinden getirilen ve kilogramı 100 TL'den satılan kamkat, kendine özgü kokusu ve tadıyla pazar tezgâhlarının ilgi gören ürünleri arasında yer alıyor.",
+          "summary": "Pazar tezgahında yerini alan C vitamini deposu kamkat meyvesi, farklı aroması ve kabuğuyla birlikte tüketilebilmesi nedeniyle vatandaşların ilgisini çekiyor. Hisarcık ilçe pazarında satışa sunulan kamkat olarak bilinen meyve, son günlerde tüketicilerin dikkatini çekiyor. Sağlığa olan faydalarıyla bilinen bu meyveye ilgi büyük. Antalya'nın Kumluca ilçesinden getirilen ve kilogramı 100 TL'den satılan kamkat, kendine özgü kokusu ve tadıyla pazar tezgâhlarının ilgi gören ürünleri arasında yer alıyor.",
           "source": "https://www.ntv.com.tr/saglik/galeri-c-vitamini-deposu-tezgaha-cikti-satislar-yukseldi-kendi-kucuk-ama-faydasi-buyuk-1755437"
         },
         {
@@ -235,17 +240,17 @@
           "title": "Zayıflama ilaçlarında meme kanseri umudu",
           "summary": "Yeni araştırma, GLP-1 grubu zayıflama ilaçlarının meme kanseri vakalarının tekrarlama riskini ve ölüm olasılığını azaltabileceğini ortaya koydu. Son dönemde obezite tedavisinde yaygın olarak kullanılan GLP-1 sınıfı kilo verme ilaçlarına ilişkin endişeler sürerken, yeni keşifler de gelmeye devam ediyor.",
           "source": "https://www.ntv.com.tr/saglik/zayiflama-ilaclari-meme-kanseri-tedavisinde-umudu-1754137"
-        },
-        {
-          "title": "Kanser araştırmalarında önemli adım. Google CellGemma'yı duyurdu",
-          "summary": "Google, kanserli hücrelerin ilaçlara nasıl tepki vereceğini öngörebilen bir yapay zeka modeli geliştirdiğini duyurdu. \"CellGemma\" sayesinde, dirençli tiroit kanseri hücreleri sanal ortamda yok edildi. ABD'li teknoloji devi Google, yapay zeka birimi Google DeepMind'ın, kanserli hücrelerin ilaçlara nasıl tepki vereceğini öngörebilen gelecek nesil açık kaynak modeli CellGemma'yı duyurdu.",
-          "source": "https://www.ntv.com.tr/saglik/kanser-arastirmalarinda-onemli-adim-google-cellgemmayi-duyurdu-1753649"
         }
       ]
     },
     "magazin": {
-      "text": "Oyuncu Açelya Akkoyun vefat eden abisini andı.... Biz kardeş olmaya devam ediyoruz. Şarkıcı Karsu Dönmez:Eşim benim için kariyerine ara verdi. Adam dediğin böyle olur. Kerem Bürsin ve Selin Yağcıoğlu barıştı mı?. Sevgi kuyruğu. Önce sohbet sonra çekim.",
+      "text": "Ali Ağaoğlu 6. kez baba oldu. Oyuncu Açelya Akkoyun vefat eden abisini andı.... Biz kardeş olmaya devam ediyoruz. Şarkıcı Karsu Dönmez:Eşim benim için kariyerine ara verdi. Adam dediğin böyle olur. Kerem Bürsin ve Selin Yağcıoğlu barıştı mı?. Sevgi kuyruğu. Önce sohbet sonra çekim.",
       "items": [
+        {
+          "title": "Ali Ağaoğlu 6. kez baba oldu",
+          "summary": "İş insanı Ali Ağaoğlu ve eşi Bige Yıldırımer, oğulları Ali'yi kucaklarına aldı.",
+          "source": "https://www.hurriyet.com.tr/kelebek/televizyon/ali-agaoglu-6-kez-baba-oldu-43413761"
+        },
         {
           "title": "Oyuncu Açelya Akkoyun vefat eden abisini andı.... Biz kardeş olmaya devam ediyoruz",
           "summary": "Oyuncu Açelya Akkoyun, hayatını kaybeden abi Demokan Akkoyun'u vefatının birinci yıl dönümünde sosyal medya hesabından yaptığı paylaşımla andı.",
