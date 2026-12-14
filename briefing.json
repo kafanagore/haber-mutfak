@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-14T04:00:06.594Z",
+  "generatedAt": "2026-12-14T10:00:03.970Z",
   "categories": {
     "gundem": {
-      "text": "Dört ilde eğitime kar engeli. Bodrum'da yangın: 1 kişi hayatını kaybetti. Feci kaza… Tekirdağ'da otomobil TIR'a çarptı: 4 ölü, 1 yaralı. Cumhurbaşkanı Erdoğan ABD'de. Gözler Trump görüşmesinde. Düzce’de toprak kayması sebebiyle 10 katlı bina tahlile edildi. Azerbaycan ile Özbekistan, Zengezur Koridoru'na ilişkin mutabakat zaptı imzaladı. Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak.",
+      "text": "Soğukta ağacın altına terk ettiler! Yeni doğan bebeği yürüyüş yapan çift buldu. Bir elinde fırça diğer elinde direksiyon: Sosyal medyanın konuştuğu sürücüye ceza kesildi. Sayıştay'dan İBB'ye Cebeci raporu: 178 bin metreküplük izin verildi, 133 milyon metreküp hafriyat döküldü. Milli Savunma Bakanlığı 120 pilot alacak. Başvuru şartları belli oldu. Cumhurbaşkanı Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü. Trafikte akılalmaz hareket: Hem aracı sürdü hem fırçayla cam sildi. 'Hızım 70-80'di' demişti: İki canın gittiği feci kazada Adli Tıp gerçeği ortaya çıkardı.",
       "items": [
         {
-          "title": "Dört ilde eğitime kar engeli",
-          "summary": "Beklenen yoğun kar yağışı ile buzlanma nedeniyle dört ilde eğitime ara verildiği açıklandı. Sinop Valiliğinden yapılan açıklamada, meteorolojik verilere göre kentte etkili olan kar yağışının devam etmesinin beklendiği belirtildi.",
-          "source": "https://www.ntv.com.tr/turkiye/uc-ilde-egitime-kar-engeli-1755376"
+          "title": "Soğukta ağacın altına terk ettiler! Yeni doğan bebeği yürüyüş yapan çift buldu",
+          "summary": "Şanlıurfa'da yeni doğmuş kız bebek, mesire alanında bir ağacın altında terk edilmiş halde bulundu. Göbek bağı iple bağlanan ve soğuktan üşüdüğü belirlenen bebek, yürüyüş yapan çiftin ihbarıyla hastaneye kaldırıldı. Polis, bebeği terk eden kişi ya da kişileri arıyor.",
+          "source": "https://www.hurriyet.com.tr/gundem/sogukta-agacin-altina-terk-ettiler-yeni-dogan-bebegi-yuruyus-yapan-cift-buldu-43413758"
         },
         {
-          "title": "Bodrum'da yangın: 1 kişi hayatını kaybetti",
-          "summary": "Muğla'nın Bodrum ilçesinde tek katlı müstakil evde çıkan yangında 1 kişi yaşamını yitirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bodrumda-yangin-1-kisi-hayatini-kaybetti-43413354"
+          "title": "Bir elinde fırça diğer elinde direksiyon: Sosyal medyanın konuştuğu sürücüye ceza kesildi",
+          "summary": "Bursa’nın İnegöl ilçesinde karayolunda kaydedilen görüntü izleyenleri şaşkına çevirmişti. Elindeki fırçayla hareket halindeki otomobilin ön camını silerken görüntülenen sürücüye 3 bin 719 TL idari para cezası uyguladı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bir-elinde-firca-diger-elinde-direksiyon-sosyal-medyanin-konustugu-surucuye-ceza-kesildi-43413743"
         },
         {
-          "title": "Feci kaza… Tekirdağ'da otomobil TIR'a çarptı: 4 ölü, 1 yaralı",
-          "summary": "TEKİRDAĞ'da otomobilin park halindeki TIR'ın dorsesine çarptığı kazada 4 kişi öldü, 1 kişi ağır yaralandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/feci-kaza-tekirdagda-otomobil-tira-carpti-4-olu-1-yarali-43413353"
+          "title": "Sayıştay'dan İBB'ye Cebeci raporu: 178 bin metreküplük izin verildi, 133 milyon metreküp hafriyat döküldü",
+          "summary": "Sayıştay raporunda, İstanbul genelinde taşınan hafriyatın yaklaşık yüzde 44'üne denk gelen 133 milyon metreküpten fazla atığın Cebeci Maden Bölgesi'ne kontrolsüzce boşaltıldığı, İBB'nin denetim yapmayarak kamu zararına yol açtığı belirtildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/sayistaydan-ibbye-cebeci-raporu-178-bin-metrekupluk-izin-verildi-133-milyon-metrekup-hafriyat-dokuldu-43413725"
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan ABD'de. Gözler Trump görüşmesinde",
-          "summary": "Cumhurbaşkanı Erdoğan Miami'de düzenlenecek 21'inci G20 Liderler Zirvesi'ne katılmak üzere ABD'ye gitti. Erdoğan'ın bugün ABD Başkanı Donald Trump ile bir görüşme yapması bekleniyor. Cumhurbaşkanı Recep Tayyip Erdoğan, bugün G20 Liderler Zirvesi için Amerika Birleşik Devletleri'ne (ABD) gitti. Cumhurbaşkanı Erdoğan ve beraberindeki heyeti taşıyan \"TUR\" uçağı, Türkiye saatiyle (TSİ) 00.30'da Miami Uluslararası Havalimanı'na indi.",
-          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-abdde-gozler-trump-gorusmesinde-1755298"
+          "title": "Milli Savunma Bakanlığı 120 pilot alacak. Başvuru şartları belli oldu",
+          "summary": "Milli Savunma Bakanlığı, 120 muvazzaf pilot subay alımı için duyuru yayımladı. Belirlenen şartları taşıyan adaylar, 28 Aralık'a kadar başvuruda bulunabilecek. Milli Savunma Bakanlığı (MSB), 120 muvazzaf pilot subay alımı için duyuru yayımladı. Adaylar, 28 Aralık'a kadar Bakanlığın Personel Temin Portalı üzerinden başvurularını yapabilecek. BAŞVURU ŞARTLARI NELER? Muvazzaf pilot subay alımı duyurusuna göre, 1 Ocak 2026 tarihi itibarıyla 27 yaşından gün almamış lisans ve lisansüstü mezunları başvuruda bulunabilecek.",
+          "source": "https://www.ntv.com.tr/turkiye/milli-savunma-bakanligi-120-pilot-alacak-basvuru-sartlari-belli-oldu-1755465"
         },
         {
-          "title": "Düzce’de toprak kayması sebebiyle 10 katlı bina tahlile edildi",
-          "summary": "DÜZCE’de meydana gelen toprak kayması nedeniyle 56 daireli, 10 katlı apartmanda oturan çoğunluğu üniversite öğrencisi 70 kişi, 2 saatlik çalışmayla tahliye edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/duzcede-toprak-kaymasi-sebebiyle-10-katli-bina-tahlile-edildi-43413344"
+          "title": "Cumhurbaşkanı Erdoğan, Endonezya Cumhurbaşkanı Subianto ile görüştü",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi için bulunduğu ABD'nin Miami kentinde Endonezya Cumhurbaşkanı Prabowo Subianto ile bir araya geldi. Görüşmede iki ülke arasındaki savunma sanayii, ticaret ve yatırım alanlarındaki iş birliğinin geliştirilmesi ile Gazze başta olmak üzere bölgesel ve küresel gelişmeler ele alındı.",
+          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-endonezya-cumhurbaskani-subianto-ile-gorustu-43413720"
         },
         {
-          "title": "Azerbaycan ile Özbekistan, Zengezur Koridoru'na ilişkin mutabakat zaptı imzaladı",
-          "summary": "Azerbaycan ile Özbekistan, Zengezur Koridoru'nun altyapı projelerinde işbirliğine ilişkin mutabakat zaptı imzaladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/azerbaycan-ile-ozbekistan-zengezur-koridoruna-iliskin-mutabakat-zapti-imzaladi-43413343"
+          "title": "Trafikte akılalmaz hareket: Hem aracı sürdü hem fırçayla cam sildi",
+          "summary": "Bursa’nın İnegöl ilçesinde seyir halindeki otomobilin direksiyonu tutarken diğer eliyle fırça kullanarak aracının ön camını silmeye çalışan sürücü 3 bin 719 TL ceza yedi. Olay, Bursa-Ankara karayolu İnegöl girişinde meydana geldi. Edinilen bilgilere göre, karayolunda ilerleyen otomobilin sürücüsü, yolculuk sırasında eline aldığı fırçayla aracının ön camını silmeye başladı. Bir eli direksiyonda, diğer eli fırçada ilerleyen sürücü, hem kendi canını hem de trafikteki diğer sürücüleri tehlikeye attı.",
+          "source": "https://www.ntv.com.tr/turkiye/video-trafikte-akilalmaz-hareket-hem-araci-surdu-hem-fircayla-cam-sildi-1755464"
         },
         {
-          "title": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
-          "summary": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, Ankara ve İstanbul'da görevlendirilmek üzere 255 sözleşmeli personel alımı yapacak. Resmi Gazete'de yayımlanan ilana göre, çeşitli kadrolardaki alımların 251'i Ankara'daki merkez teşkilat için 4'ü ise İstanbul İl Temsilciliği için yapılacak. İlan kapsamında avukat, mühendis, diyetisyen, büro personeli, teknisyen, koruma ve güvenlik görevlisi ve destek personeli istihdamı sağlanacak.",
-          "source": "https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak-1755381"
+          "title": "'Hızım 70-80'di' demişti: İki canın gittiği feci kazada Adli Tıp gerçeği ortaya çıkardı",
+          "summary": "Bursa'da nöbete giden iki güvenlik görevlisinin hayatını kaybettiği kazada yargılanan alkollü cip sürücüsünün savunması bilirkişi raporuyla çürüdü; hız sınırının 30 olduğu noktada 119 kilometre hız yaptığı tespit edilen tutuklu sanığın tahliye talebi reddedildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/hizim-70-80di-demisti-iki-canin-gittigi-feci-kazada-adli-tip-gercegi-ortaya-cikardi-43413673"
         }
       ]
     },
     "dunya": {
-      "text": "Çin'de deprem. En az 39 ölü. Trump'tan İran tehdidi. \"Saldırıya geçebiliriz\". Cumhurbaşkanı Erdoğan, Endonezyalı mevkidaşı Subianto ile bir araya geldi. İsrail'in yeni başbakanı ABD'ye gidecek. Eisenkot, Trump ile görüşecek. Sırbistan'daki facia kaza mı sabotaj mı? Bilanço ağırlaşıyor. Türkiye dahil 8 ülkeden İsrail'e kınama. Endonezya'da askeri helikopter düştü: 6 personel öldü.",
+      "text": "Epstein'in bilinmeyen suç ağı: Cezaevinden çıktıktan sonra yöntem değiştirmiş. Lavrov, G20 Zirvesi için Miami'ye kot pantolon ve tişörtle geldi. Trump'ın liderlere vereceği hediye ortaya çıktı! G20 zirvesinde alışılmadık hazırlık. Çin'de 5,8 büyüklüğünde deprem. Ölü sayısı artıyor. Irak'ta GTA 6 yasağına büyük tepki. \"Biz bu oyunla büyüdük\". Hizbullah destekçileri geri adım atmıyor! Beyrut'ta tansiyon zirvede. Irkçı açıklamaları tepki çekmişti. Güney Kore'de halkın reddettiği atama muhalefeti ayağa kaldırdı.",
       "items": [
         {
-          "title": "Çin'de deprem. En az 39 ölü",
-          "summary": "Çin'in kuzeybatısındaki Gansu eyaletinde meydana gelen 5.8 büyüklüğündeki depremde en az 39 kişi hayatını kaybetti. İlk belirlemelere göre 100'den fazla yaralı var. Çin Deprem Ağları Merkezi'ne göre, Gansu'nun kırsal ve engebeli bir bölgesinde meydana gelen 5.8 büyüklüğündeki deprem, yerel saatle 05.13'te, 10 kilometre derinlikte kaydedildi. Devlet medyası ilk belirlemelere göre 39 kişi hayatını kaybettiğini, 100'ün üzerinde kişinin de yaralandığını bildirdi.",
-          "source": "https://www.ntv.com.tr/dunya/cinde-deprem-en-az-39-olu-1755385"
+          "title": "Epstein'in bilinmeyen suç ağı: Cezaevinden çıktıktan sonra yöntem değiştirmiş",
+          "summary": "Reşit olmayan kız çocuklarına yönelik fuhuş ağı kurduğu iddiasıyla yargılandığı sırada hapishanede ölü bulunan Jeffrey Epstein'in cinsel istismar mağdurlarını iş dünyasında ve nüfuzlu çevrelerde yeniden güç kazanmak için kullandığı ortaya çıktı. Yaklaşık 27 bin belgenin incelendiği araştırmanın ardından ABD'li Demokratlar, söz konusu suç ağının kapsamlı şekilde soruşturulması çağrısında bulundu.",
+          "source": "https://www.hurriyet.com.tr/dunya/epsteinin-bilinmeyen-suc-agi-cezaevinden-ciktiktan-sonra-yontem-degistirmis-43413773"
         },
         {
-          "title": "Trump'tan İran tehdidi. \"Saldırıya geçebiliriz\"",
-          "summary": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi için gittiği Miami'de İran Savaşı'na ilişkin konuştu. Trump \"İran'da her şeyi bitirmek için saldırıya geçebiliriz.\" dedi. ABD Başkanı Donald Trump, İran'a yönelik tehditlerini yineledi. G20 Liderler Zirvesi için Florida eyaletine bağlı Miami şehrine giden Trump, gazetecilere yaptığı açıklamada \"İran'da her şeyi bitirmek için saldırıya geçebiliriz.\" ifadelerini kullandı.",
-          "source": "https://www.ntv.com.tr/dunya/trumptan-iran-tehdidi-saldiriya-gecebiliriz-1755384"
+          "title": "Lavrov, G20 Zirvesi için Miami'ye kot pantolon ve tişörtle geldi",
+          "summary": "Rusya Dışişleri Bakanı Sergey Lavrov, G20 Liderler Zirvesi'ne katılmak üzere geldiği ABD'nin Miami kentinde kıyafet tercihiyle dikkati çekti. Rusya Dışişleri Bakanı Lavrov, G20 Liderler Zirvesi'ne katılmak üzere ABD'nin Miami kentine geldi. Rusya Devlet Başkanı Vladimir Putin'i zirvede temsil edecek olan Lavrov, Miami'ye beraberindeki heyetle ulaştı. Havalimanında ABD'li yetkililer tarafından karşılanan Rus Bakan'ın, resmi takım elbise yerine polo yaka tişört ve kot pantolon tercih etmesi dikkat çekti.",
+          "source": "https://www.ntv.com.tr/dunya/lavrov-g20-zirvesi-icin-miamiye-kot-pantolon-ve-tisortle-geldi-1755471"
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan, Endonezyalı mevkidaşı Subianto ile bir araya geldi",
-          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, 21. G20 Liderler Zirvesi'ne katılmak üzere geldiği ABD’de Endonezya Cumhurbaşkanı Prabowo Subianto ile görüştü.",
-          "source": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogan-endonezyali-mevkidasi-subianto-ile-bir-araya-geldi-43413350"
+          "title": "Trump'ın liderlere vereceği hediye ortaya çıktı! G20 zirvesinde alışılmadık hazırlık",
+          "summary": "ABD'nin 17 yıl aradan sonra ev sahipliği yapacağı G20 Liderler Zirvesi'nde diplomatik görüşmeler kadar Trump'ın sıra dışı tercihleri de dikkat çekti. Lüks hediyelere olan ilgisiyle bilinen ABD Başkanı Donald Trump, bu kez uluslararası zirvelerin geleneksel hediyeleşme merasimine kendi imzasını atmayı planlıyor.",
+          "source": "https://www.hurriyet.com.tr/dunya/trumpin-liderlere-verecegi-hediye-ortaya-cikti-g20-zirvesinde-alisilmadik-hazirlik-43413727"
         },
         {
-          "title": "İsrail'in yeni başbakanı ABD'ye gidecek. Eisenkot, Trump ile görüşecek",
-          "summary": "İsrail'in yeni Başbakanı Gadi Eisenkot ilk yurt dışı gezisini gelecek hafta ABD'ye yapacak. Eisenkot'un ABD Başkanı Donald Trump ile görüşeceği belirtiliyor. İsrail devlet televizyonu KAN, Eisenkot'un gelecek hafta Florida'daki Mar-a-Lago Malikanesi'nde Trump ile görüşmeye hazırlandığını aktardı. Görüşmenin yapılacağını İsrail ve Beyaz Saray kaynaklarının doğruladığı belirtildi.",
-          "source": "https://www.ntv.com.tr/dunya/israilin-yeni-basbakani-abdye-gidecek-eisenkot-trump-ile-gorusecek-1755378"
+          "title": "Çin'de 5,8 büyüklüğünde deprem. Ölü sayısı artıyor",
+          "summary": "Çin'in kuzeybatısındaki Gansu eyaletinde meydana gelen 5,8 büyüklüğündeki depremde hayatını kaybedenlerin sayısı 61'e yükseldi. 121 kişinin yaralandığı depremde binlerce ev hasar gördü. Çin Deprem Ağları Merkezinden (CENC) yapılan açıklamaya göre, yerel saatle 05.13'te merkez üssü Gansu eyaletinin Baiyin iline bağlı Huining ilçesi olan 5,8 büyüklüğünde sarsıntı kaydedildi. 10 kilometre derinlikte meydana gelen depremde 61 kişi yaşamını yitirdi, 121 kişi yaralandı.",
+          "source": "https://www.ntv.com.tr/dunya/cinde-58-buyuklugunde-deprem-olu-sayisi-artiyor-1755385"
         },
         {
-          "title": "Sırbistan'daki facia kaza mı sabotaj mı? Bilanço ağırlaşıyor",
-          "summary": "Sırbistan'ın başkenti Belgrad'da 14 kişinin can verdiği, bin 772 kişinin de yaralandığı mühimmat fabrikası faciasının ardından sabotaj şüphesi gündeme geldi ancak bu yönde resmi bir açıklama yok. Belgrad'ın güneybatısındaki Bariç kasabasında bulunan devlete ait mühimmat fabrikasında dün yerel saatle 03.00'te (TSİ 05.00) sıralarında meydana gelen ve 2.8 büyüklüğünde bir sismik hareketliliğe neden olan patlamada, en son bilgilere göre, fabrika yakınındaki evlerin enkazında iki kişinin daha cansız bedeni bulundu.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-sirbistandaki-facia-kaza-mi-sabotaj-mi-bilanco-agirlasiyor-1755296"
+          "title": "Irak'ta GTA 6 yasağına büyük tepki. \"Biz bu oyunla büyüdük\"",
+          "summary": "Irak'ta suç, şiddet ve kamu ahlakına aykırı içerikler barındırdığı gerekçesiyle GTA 6 video oyununun satış ve dağıtımının yasaklanması, ülkedeki oyun tutkunları arasında tepkilere neden oldu. Irak İletişim ve Medya Kurumu, 9 Aralık'ta aldığı kararla, Grand Theft Auto VI'nın (GTA 6) ülkede satışını, dağıtımını ve dolaşımını yasakladığını duyurmuştu. Karara uymayan işletmelere her ihlal için 30 milyon Irak dinarına (yaklaşık 20 bin dolar) kadar para cezası uygulanabileceği bildirilmişti.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-irakta-gta-6-yasagina-buyuk-tepki-biz-bu-oyunla-buyuduk-1755455"
         },
         {
-          "title": "Türkiye dahil 8 ülkeden İsrail'e kınama",
-          "summary": "Türkiye, Birleşik Arap Emirlikleri, Endonezya, Katar, Mısır, Pakistan, Suudi Arabistan ve Ürdün’ün dışişleri bakanları, İsrail’in Gazze’de yaptığı son hava saldırısını en güçlü şekilde kınadı. Türkiye, Birleşik Arap Emirlikleri, Endonezya, Katar, Mısır, Pakistan, Suudi Arabistan ve Ürdün dışişleri bakanları İsrail'in Gazze'deki son hava saldırısına ilişkin ortak açıklama yayımladı.",
-          "source": "https://www.ntv.com.tr/dunya/turkiye-dahil-8-ulkeden-israile-kinama-1755369"
+          "title": "Hizbullah destekçileri geri adım atmıyor! Beyrut'ta tansiyon zirvede",
+          "summary": "Lübnan'da Hizbullah'a ait patlayıcılara ilişkin dosyanın Adalet Konseyine sevk edilmesine karşı başlayan protestolar 14. gününe girdi. Hükümetin kararından geri adım atmasını isteyen göstericiler, eylemlerini talepleri karşılanana kadar sürdüreceklerini bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/hizbullah-destekcileri-geri-adim-atmiyor-beyrutta-tansiyon-zirvede-43413649"
         },
         {
-          "title": "Endonezya'da askeri helikopter düştü: 6 personel öldü",
-          "summary": "Endonezya ordusuna ait helikopterin Batı Cava eyaletinde düşmesi sonucu 6 personelin hayatını kaybettiği bildirildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/endonezyada-askeri-helikopter-dustu-6-personel-oldu-43413126"
+          "title": "Irkçı açıklamaları tepki çekmişti. Güney Kore'de halkın reddettiği atama muhalefeti ayağa kaldırdı",
+          "summary": "Güney Kore Devlet Başkanı Lee, geçmişte Singapurluları hedef alan ayrımcı ifadeleri ve özgeçmişindeki tutarsızlıklar nedeniyle tepki çeken Han Cun-ho'yu İçişleri ve Güvenlik Bakanı olarak atadı. Güney Kore Devlet Başkanı Lee Jae-myung, geçmişteki ayrımcı ifadeleri ve özgeçmişindeki tutarsızlıklar nedeniyle kamuoyunun ve muhalefetin tepkisini çeken Demokrat Parti milletvekili Han Cun-ho'yu İçişleri ve Güvenlik Bakanı olarak atadı.",
+          "source": "https://www.ntv.com.tr/dunya/irkci-aciklamalari-tepki-cekmisti-guney-korede-halkin-reddettigi-atama-muhalefeti-ayaga-kaldirdi-1755458"
         }
       ]
     },
@@ -124,48 +124,53 @@
       ]
     },
     "spor": {
-      "text": "Thomas Reis'ten Fenerbahçe maçı itirafı: 'Golden sonra toparlanamadık'. Fenerbahçe Teknik Sorumlusu İlker Püren: 'Planları daha iyi uyguladık'. Vedat Muriqi'den penaltı yorumu: 'Gol kaçırırım, mücadeleden kaçmam!'. Andre Onana: 'Canımız yanıyor, hakem sonuca etki etti!'. Trabzonspor'un Thomas Reis ile 9'da 9'luk seriye veda etti!. Mason Greenwood, Lamine Yamal'ı yakaladı!. Fenerbahçe'nin penaltı kabusu: 5'te 1! Vedat Muriqi ıslıklı tepki sonrası sahnede.",
+      "text": "Trabzonspor, tüm kayıplarını deplasmanda yaşadı. Anadolu Efes EuroLeague'de Partizan'ı konuk edecek. Fenerbahçe Tarfin, EuroLeague'de İsrail ekipleriyle Almanya'da karşılaşacak. Fabio Miretti: 'Tek düşüncem Beşiktaş!'. Lukaku, Fenerbahçe'den ayrılıyor! İlk talibi dünya devi. Spor camiasından Abdullah Kiğılı'ya taziye mesajları. Dünya, Arda Güler'i konuşuyor! 'Taraftarı cebine koydu'.",
       "items": [
         {
-          "title": "Thomas Reis'ten Fenerbahçe maçı itirafı: 'Golden sonra toparlanamadık'",
-          "summary": "Trabzonspor Teknik Direktörü Thomas Reis, Fenerbahçe'ye 3-1 yenildikleri maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/thomas-reisten-fenerbahce-maci-itirafi-golden-sonra-toparlanamadik-43413202"
+          "title": "Trabzonspor, tüm kayıplarını deplasmanda yaşadı",
+          "summary": "Süper Lig'in 15. haftasında Fenerbahçe'ye deplasmanda 3-1 mağlup olan Trabzonspor, bu sezon tüm puan kayıplarını dış sahada yaşadı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-tum-kayiplarini-deplasmanda-yasadi-43413760"
         },
         {
-          "title": "Fenerbahçe Teknik Sorumlusu İlker Püren: 'Planları daha iyi uyguladık'",
-          "summary": "Fenerbahçe Teknik Sorumlusu İlker Püren, Trabzonspor'u 3-1 mağlup ettikleri maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-teknik-sorumlusu-ilker-puren-planlari-daha-iyi-uyguladik-43413197"
+          "title": "Anadolu Efes EuroLeague'de Partizan'ı konuk edecek",
+          "summary": "Anadolu Efes, EuroLeague'in 17. haftasında yarın sahasında Sırbistan temsilcisi Partizan ile karşılaşacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/anadolu-efes-euroleaguede-partizani-konuk-edecek-43413757"
         },
         {
-          "title": "Vedat Muriqi'den penaltı yorumu: 'Gol kaçırırım, mücadeleden kaçmam!'",
-          "summary": "Fenerbahçe'de N'Golo Kante, Vedat Muriqi ve Milan Skriniar, 3-1 kazanılan Trabzonspor maçının ardından galibiyeti değerlendirdi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/vedat-muriqiden-penalti-yorumu-gol-kaciririm-mucadeleden-kacmam-43413194"
+          "title": "Fenerbahçe Tarfin, EuroLeague'de İsrail ekipleriyle Almanya'da karşılaşacak",
+          "summary": "Fenerbahçe Tarfin, EuroLeague'in 5. çift maç haftasında İsrail ekipleriyle Almanya'da karşı karşıya gelecek.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-euroleaguede-israil-ekipleriyle-almanyada-karsilasacak-43413741"
         },
         {
-          "title": "Andre Onana: 'Canımız yanıyor, hakem sonuca etki etti!'",
-          "summary": "Trabzonspor'da Stefan Savic ve Andre Onana, Fenerbahçe maçının ardından mağlubiyeti değerlendirdi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/andre-onana-canimiz-yaniyor-hakem-sonuca-etki-etti-43413186"
+          "title": "Fabio Miretti: 'Tek düşüncem Beşiktaş!'",
+          "summary": "Beşiktaş'ın İtalyan oyuncusu Fabio Miretti, geleceği hakkında konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fabio-miretti-tek-dusuncem-besiktas-43413681"
         },
         {
-          "title": "Trabzonspor'un Thomas Reis ile 9'da 9'luk seriye veda etti!",
-          "summary": "Teknik direktör Reis'in görevde bulunduğu dönemde ligde 9 maçını da kazanan bordo-mavililer, Fenerbahçe'ye 3-1 yenilerek Alman teknik adam yönetiminde ilk kez mağlubiyet yaşadı",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonsporun-thomas-reis-ile-9da-9luk-seriye-veda-etti-43413180"
+          "title": "Lukaku, Fenerbahçe'den ayrılıyor! İlk talibi dünya devi",
+          "summary": "Fenerbahçe'nin son olarak oynadığı Trabzonspor maçının kadrosunda yer almayan ve sarı lacivertlilerle yollarını ayırmaya hazırlandığı belirtilen Lukaku'ya ilişkin yeni bir gelişme yaşandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/lukaku-fenerbahceden-ayriliyor-ilk-talibi-dunya-devi-43413704"
         },
         {
-          "title": "Mason Greenwood, Lamine Yamal'ı yakaladı!",
-          "summary": "Trabzonspor maçında da fileleri sarsmayı başaran Mason Greenwood, Avrupa'da Lamine Yamal ile birlikte zirveye yerleşti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-lamine-yamali-yakaladi-43413174"
+          "title": "Spor camiasından Abdullah Kiğılı'ya taziye mesajları",
+          "summary": "Türk sporunun ve Fenerbahçe'nin önemli isimlerinden Abdullah Kiğılı'nın vefatı sonrası, spor camiasından taziye mesajları yayımlandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/spor-camiasindan-abdullah-kigiliya-taziye-mesajlari-43413666"
         },
         {
-          "title": "Fenerbahçe'nin penaltı kabusu: 5'te 1! Vedat Muriqi ıslıklı tepki sonrası sahnede",
-          "summary": "Bu sezon penaltı vuruşlarında istediği sonuçları alamayan Fenerbahçe, Trabzonspor karşısında da beyaz noktadan yararlanamadı. Üst üste iki hafta fırsatı değerlendirmeyen Vedat Muriqi, ilk yarıda sarı-lacivertli taraftarların ıslıklı protestosuna maruz kalırken, ikinci yarının başında sahne aldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-penalti-kabusu-5te-1-vedat-muriqi-islikli-tepki-sonrasi-sahnede-43413129"
+          "title": "Dünya, Arda Güler'i konuşuyor! 'Taraftarı cebine koydu'",
+          "summary": "Real Madrid'de forma giyen milli yıldızımız Arda Güler, takımının Osasuna galibiyeti sonrası dünyada konuşuldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/dunya-arda-guleri-konusuyor-taraftari-cebine-koydu-43413601"
         }
       ]
     },
     "teknoloji": {
-      "text": "Makineler asırlık bilmeceleri tek tek çözüyor. Matematik dünyasında insan aklı devri kapanıyor mu?. 4 milyar dolarlık anlaşma. Netflix, Dünya Kupası'nın yayın haklarını satın aldı. BioNTech kurucularının yeni şirketine teknoloji transferi gerçekleşmeyecek. OpenAI yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı. Türk yapay zekası BİLGE kullanıma sunuldu: ChatGPT ve Claude'dan farkı ne?. İlk 24 saatte 3,8 milyar dolar kazandıran GTA 6, yılın oyunu oldu. Aşk skandalının faturası kesildi… 1.5 miLyonluk maaş 1 dolara düştü.",
+      "text": "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu. Makineler asırlık bilmeceleri tek tek çözüyor. Matematik dünyasında insan aklı devri kapanıyor mu?. 4 milyar dolarlık anlaşma. Netflix, Dünya Kupası'nın yayın haklarını satın aldı. BioNTech kurucularının yeni şirketine teknoloji transferi gerçekleşmeyecek. OpenAI yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı. Türk yapay zekası BİLGE kullanıma sunuldu: ChatGPT ve Claude'dan farkı ne?. İlk 24 saatte 3,8 milyar dolar kazandıran GTA 6, yılın oyunu oldu.",
       "items": [
+        {
+          "title": "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu",
+          "summary": "Meta çatısı altındaki sosyal medya platformları Facebook, WhatsApp, Threads ve Instagram'da bir süre küresel erişim sorunu yaşandı. WhatsApp, Facebook, Instagram ve Threads’te bugün geniş çaplı bir kesinti yaşandı, kullanıcılar bir süre medya yükleyemedi. Fotoğraf, video ve sticker gönderiminde yaygın aksaklık bildirildil. Kullanıcılar özellikle görsel ve video paylaşımında sorun yaşadıklarını, metin mesajlarının ise genellikle çalıştığını belirtti. Threads de etkilenen platformlar arasında yer aldı.",
+          "source": "https://www.ntv.com.tr/teknoloji/sosyal-medyada-kuresel-kesinti-facebook-whatsapp-ve-instagramda-erisim-sorunlari-yasandi-1755394"
+        },
         {
           "title": "Makineler asırlık bilmeceleri tek tek çözüyor. Matematik dünyasında insan aklı devri kapanıyor mu?",
           "summary": "Yapay zeka modellerinin asırlık matematik problemlerini ve 1 milyon dolar ödüllü Milenyum bilmecelerini art arda çözmesi, akademi camiasında krize neden oluyor. Yapay zeka teknolojilerinin asırlık matematik problemlerini aylar içinde çözüme kavuşturması, insan zekasının en soyut kalelerinden biri sayılan matematik dünyasında köklü bir kırılmaya yol açtı.",
@@ -195,17 +200,17 @@
           "title": "İlk 24 saatte 3,8 milyar dolar kazandıran GTA 6, yılın oyunu oldu",
           "summary": "Rockstar Games imzalı GTA 6, Los Angeles'ta düzenlenen Game Awards gecesinde Yılın Oyunu dahil sekiz kategoride ödüle uzandı. Rockstar Games tarafından geliştirilip yayınlanan Grand Theft Auto VI (GTA 6), ABD'nin Los Angeles kentinde dün yapılan Game Awards töreninde gecenin en büyük ödülü olan Yılın Oyunu ödülünü kazandı.",
           "source": "https://www.ntv.com.tr/teknoloji/galeri-ilk-24-saatte-38-milyar-dolar-kazandiran-gta-6-yilin-oyunu-oldu-1755008"
-        },
-        {
-          "title": "Aşk skandalının faturası kesildi… 1.5 miLyonluk maaş 1 dolara düştü",
-          "summary": "Aşk ve çıkar çatışması kriziyle sarsılan Teknoloji devi Nvidia’da CEO Jensen Huang’ın yıllık baz maaşı 1.5 milyon dolardan 1 dolara indirildi. 2028 mali yılı sonuna kadar prim ve yeni hisse ödülü de yok.",
-          "source": "https://www.hurriyet.com.tr/dunya/ask-skandalinin-faturasi-kesildi-1-5-milyonluk-maas-1-dolara-dustu-43409897"
         }
       ]
     },
     "saglik": {
-      "text": "İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\". Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor. Grip vakaları pik noktasına yaklaştı. Telegram'da zayıflama iğnesi skandalı. Sahte ilaçları Türkiye'ye getirip satıyorlar. Zayıflama ilaçlarında meme kanseri umudu. Kanser araştırmalarında önemli adım. Google CellGemma'yı duyurdu. Şifa deposu \"Keloğlan çorbası\". Antibiyotik gibi... Bir kaşığı gribe karşı iyi geliyor.",
+      "text": "C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük. İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\". Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor. Grip vakaları pik noktasına yaklaştı. Telegram'da zayıflama iğnesi skandalı. Sahte ilaçları Türkiye'ye getirip satıyorlar. Zayıflama ilaçlarında meme kanseri umudu. Kanser araştırmalarında önemli adım. Google CellGemma'yı duyurdu.",
       "items": [
+        {
+          "title": "C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük",
+          "summary": "Pazar tezgahında yerini alan C vitamini deposu kamkat meyvesi, farklı aroması ve kabuğuyla birlikte tüketilebilmesi nedeniyle vatandaşların ilgisini çekiyor. Hisarcık ilçe pazarında satışa sunulan kamkat olarak bilinen meyve, son günlerde tüketicilerin dikkatini çekiyor. Sağlığa olan faydalarıyla dikkat çeken meyveye ilgi büyük. Antalya'nın Kumluca ilçesinden getirilen ve kilogramı 100 TL'den satılan kamkat, kendine özgü kokusu ve tadıyla pazar tezgâhlarının ilgi gören ürünleri arasında yer alıyor.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-c-vitamini-deposu-tezgaha-cikti-satislar-yukseldi-kendi-kucuk-ama-faydasi-buyuk-1755437"
+        },
         {
           "title": "İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\"",
           "summary": "Kocaeli'de kış aylarının gelmesi ve salgın hastalıkların artmasıyla birlikte vatandaşlar, çözümü doğal yollarda aramaya başladı. Havaların soğumasıyla birlikte piyasada hareketlilik arttı. Özellikle salgın hastalıklardan korunmak isteyen vatandaşlar soluğu turşu tezgahlarında aldı. Hem lezzet hem de sağlık açısından sofraların vazgeçilmezi olan turşuya artan talep, esnafı da memnun etti.",
@@ -235,11 +240,6 @@
           "title": "Kanser araştırmalarında önemli adım. Google CellGemma'yı duyurdu",
           "summary": "Google, kanserli hücrelerin ilaçlara nasıl tepki vereceğini öngörebilen bir yapay zeka modeli geliştirdiğini duyurdu. \"CellGemma\" sayesinde, dirençli tiroit kanseri hücreleri sanal ortamda yok edildi. ABD'li teknoloji devi Google, yapay zeka birimi Google DeepMind'ın, kanserli hücrelerin ilaçlara nasıl tepki vereceğini öngörebilen gelecek nesil açık kaynak modeli CellGemma'yı duyurdu.",
           "source": "https://www.ntv.com.tr/saglik/kanser-arastirmalarinda-onemli-adim-google-cellgemmayi-duyurdu-1753649"
-        },
-        {
-          "title": "Şifa deposu \"Keloğlan çorbası\". Antibiyotik gibi... Bir kaşığı gribe karşı iyi geliyor",
-          "summary": "Çankırı'da \"Keloğlan çorbası\" olarak da adlandırılan tarhana çorbası, soğuk havaların da etkisiyle sofraların vazgeçilmezi haline geldi. Çankırı'da, havaların soğumasıyla birlikte gribal enfeksiyon ve soğuk algınlıklarına karşı korunmak isteyen vatandaşlar, bağışıklıklarını güçlendirmek amacıyla ‘şifa deposu' olarak adlandırılan tarhana çorbasına yöneliyor.",
-          "source": "https://www.ntv.com.tr/saglik/galeri-sifa-deposu-keloglan-corbasi-antibiyotik-gibi-bir-kasigi-gribe-karsi-iyi-geliyor-1753467"
         }
       ]
     },
