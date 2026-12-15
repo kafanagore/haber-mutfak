@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-14T16:00:04.157Z",
+  "generatedAt": "2026-12-15T04:00:07.463Z",
   "categories": {
     "gundem": {
-      "text": "Barbie kaymakamdan torpil iddialarına yanıt. ÖSYM sınav sonucunu paylaştı. Antalya'da 6,8 milyon TL'lik kablo hırsızlığı operasyonunda 6 tutuklama. Küçükçekmece'de 5 katlı binada yangın. Narkotik köpeği otomobildeki gizli bölmeyi buldu! 20 kilo kokain ele geçirildi. 'Barbie kaymakam' olarak tanınan Burdur Vali Yardımcısı Tuğçe Orhan hakkındaki iddialara yanıt verdi. Diyarbakır’da düzenlenen operasyonlarda aranan 112 şüpheli yakalandı. Çıraklarını dövüp tuvalete kilitlediği iddia edilmişti! Berbere tahliye.",
+      "text": "Eyüpsultan’da otoparkta patlama: Polis harekete geçirdi. Cumhurbaşkanı Erdoğan, Ford Motor Company Başkanı Farley'i kabul etti. Bakan Yumaklı: Ülkemiz tarımsal hasılada Avrupa'da 1'inci sıradadır. Türkiye, GS1 Avrupa Bölgesi’nin liderliğini üstlendi. Bakan Kurum’dan Yeni Partili Günaydın’a yanıt. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz. Barbie kaymakamdan torpil iddialarına yanıt. ÖSYM sınav sonucunu paylaştı.",
       "items": [
+        {
+          "title": "Eyüpsultan’da otoparkta patlama: Polis harekete geçirdi",
+          "summary": "Eyüpsultan’da, bulunan bir otoparkta gece saatlerinde patlama meydana geldi. Olay yerinde inceleme yapan polis ekipleri, şüphelileri yakalamak için çalışma başlattı.",
+          "source": "https://www.hurriyet.com.tr/gundem/eyupsultanda-otoparkta-patlama-polis-harekete-gecirdi-43414431"
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan, Ford Motor Company Başkanı Farley'i kabul etti",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'nin ev sahipliğinde düzenlenen G20 Liderler Zirvesi'ne katılmak üzere bulunduğu Miami kentinde Ford Motor Company Başkanı ve Üst Yöneticisi (CEO) Jim Farley ve beraberindeki heyeti kabul etti.",
+          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-ford-motor-company-baskani-farleyi-kabul-etti-43414421"
+        },
+        {
+          "title": "Bakan Yumaklı: Ülkemiz tarımsal hasılada Avrupa'da 1'inci sıradadır",
+          "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, \"Ülkemiz, tarımsal hasılada Avrupa'da 1'inci, dünyada 7'nci sırada olmasıyla güçlü konumunu sürdürmektedir. Tarımsal hasılamızı 2002'den bu yana 2,7 kat artırarak bu yıl 90 milyar doların üzerine çıkaracağız\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-yumakli-ulkemiz-tarimsal-hasilada-avrupada-1inci-siradadir-43414380"
+        },
+        {
+          "title": "Türkiye, GS1 Avrupa Bölgesi’nin liderliğini üstlendi",
+          "summary": "Türkiye Odalar ve Borsalar Birliği (TOBB) bünyesinde faaliyet gösteren GS1 Türkiye’nin Genel Müdürü Elif Bilgehan Müftüoğlu, küresel ticaretin ortak dilini oluşturan GS1 organizasyonun Avrupa Bölgesi Başkanı seçildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/turkiye-gs1-avrupa-bolgesinin-liderligini-ustlendi-43414359"
+        },
+        {
+          "title": "Bakan Kurum’dan Yeni Partili Günaydın’a yanıt",
+          "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum TBMM Genel Kurulu'ndaki 2027 bütçe görüşmelerinde, milletvekillerinin sorularını yanıtladı. Kurum, “Bildiğin en iyi şey siyasi ikiyüzlülük. Rantı sorgulayacakmış, hodri meydan! Elinde tek belge, tek kanıt varsa bugün açıklamayan namerttir, namert. İstanbul'daki hırsızlıkları araştır, bana icraat dersi vermeye kalkma! Oturduğunuz koltuktan daha konforlu bir koltuk yok, biraz da oyuna girin.\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-kurumdan-yeni-partili-gunaydina-yanit-43414346"
+        },
+        {
+          "title": "Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti. Cumhurbaşkanı Erdoğan, \"Türkiyesiz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını biliyoruz. Büyümenin lokomotifi olarak gördüğümüz üretim ve ihracat noktasında özellikle yatırımların önündeki engellerin kaldırılmasını destekliyoruz. Bu yönde geliştirdiğimiz politikaları kararlılıkla uyguluyoruz\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-g20-zirvesinde-onemli-aciklamalar-43414332"
+        },
         {
           "title": "Barbie kaymakamdan torpil iddialarına yanıt. ÖSYM sınav sonucunu paylaştı",
           "summary": "Burdur Vali Yardımcısı Tuğçe Orhan, sosyal medyadaki \"torpil\" iddialarına ÖSYM sonuç belgesini paylaşarak yanıt verdi. Samsun'da kaymakam olarak görev yaptığı dönemlerde sosyal medyada “Barbie kaymakam” olarak tanınan ve daha sonra Burdur Vali Yardımcısı olan Tuğçe Orhan, sanal medyada hakkında ortaya atılan torpil iddialarına tepki gösterdi.",
           "source": "https://www.ntv.com.tr/turkiye/barbie-kaymakamdan-torpil-iddialarina-yanit-osym-sinav-sonucunu-paylasti-1755513"
-        },
-        {
-          "title": "Antalya'da 6,8 milyon TL'lik kablo hırsızlığı operasyonunda 6 tutuklama",
-          "summary": "Antalya'da yol yapım ve inşaat çalışmalarında kullanılan 6,8 milyon TL değerindeki 1,5 ton bakır kabloyu çalarak satan 10 şüpheli, jandarma ekiplerinin 16 noktaya düzenlediği eş zamanlı operasyonla yakalandı. Şüphelilerden 6'sı tutuklanırken, 4'ü adli kontrol şartıyla serbest bırakıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/antalyada-6-8-milyon-tllik-kablo-hirsizligi-operasyonunda-6-tutuklama-43414210"
-        },
-        {
-          "title": "Küçükçekmece'de 5 katlı binada yangın",
-          "summary": "Küçükçekmece'de 5 katlı binada yangın çıktı. Ekiplerin alevlere müdahalesi sürüyor.",
-          "source": "https://www.hurriyet.com.tr/gundem/kucukcekmecede-5-katli-binada-yangin-43414207"
-        },
-        {
-          "title": "Narkotik köpeği otomobildeki gizli bölmeyi buldu! 20 kilo kokain ele geçirildi",
-          "summary": "Denizli'de uyuşturucu sevkiyatı yapılacağı bilgisi üzerine harekete geçen polis, kent girişinde bir otomobili durdurdu. Narkotik köpeğinin katıldığı aramada, arka koltuğun altına saklanan 17 paket kokain bulundu. Toplam 20 kilogram uyuşturucunun ele geçirildiği operasyonda yakalanan şüpheli tutuklandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/narkotik-kopegi-otomobildeki-gizli-bolmeyi-buldu-20-kilo-kokain-ele-gecirildi-43414177"
-        },
-        {
-          "title": "'Barbie kaymakam' olarak tanınan Burdur Vali Yardımcısı Tuğçe Orhan hakkındaki iddialara yanıt verdi",
-          "summary": "Samsun'da kaymakam olarak görev yaptığı dönemlerde sosyal medyada 'Barbie kaymakam' olarak tanınan ve şu anda Burdur Vali Yardımcılığı görevinde bulunan Tuğçe Orhan, sosyal medyada hakkında yapılan paylaşımlara yanıt verdi. Kaymakamlık yazılı sınavında Türkiye 14'üncüsü olduğunu belirten Tuğçe Orhan, \"Bu vatanın bir evladının Anadolu'da bir üniversiteden mezun olup Türkiye derecesi yaparak kaymakam olması, itibarsızlaştırılacak değil, bilakis gurur duyulacak bir hikayedir\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/barbie-kaymakam-olarak-taninan-burdur-vali-yardimcisi-tugce-orhan-hakkindaki-iddialara-yanit-verdi-43414152"
-        },
-        {
-          "title": "Diyarbakır’da düzenlenen operasyonlarda aranan 112 şüpheli yakalandı",
-          "summary": "Diyarbakır’da son bir haftada düzenlenen operasyonlarda, haklarında çeşitli suçlardan yakalama kararı bulunan 112 şüpheli yakalandı. Yakalanan şüphelilerden 1’inin 20 yıl ve üzeri, 8’inin 10 ile 20 yıl arası, 20’sinin 5 ile 10 yıl arası, 48’inin 2 ile 5 yıl arası, 35’inin ise 2 yılın altında kesinleşmiş hapis cezası bulunduğu belirtildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/diyarbakirda-duzenlenen-operasyonlarda-aranan-112-supheli-yakalandi-43414122"
-        },
-        {
-          "title": "Çıraklarını dövüp tuvalete kilitlediği iddia edilmişti! Berbere tahliye",
-          "summary": "Niğde'de 2 çırağını demir sopa ve süpürge sapıyla darbettiği, ardından tuvalete kilitleyerek temizlik yapmaya zorladığı iddiasıyla tutuklanan berber S.G. hakim karşısına çıktı. Mahkeme, sanığın adli kontrol şartıyla serbest bırakılmasına karar verdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/ciraklarini-dovup-tuvalete-kilitledigi-iddia-edilmisti-berbere-tahliye-43414092"
         }
       ]
     },
     "dunya": {
-      "text": "Liderler G20 zirvesi için Miami'de. Masada ticaret ve savaşlar var. İsrail'de yeni hükümete İran suçlaması! Ben-Gvir'den dikkat çeken iddia. Rusya ile Ukrayna arasında geçici ateşkes anlaşması. Cumhurbaşkanı Erdoğan ile Trump Miami'de bir araya geliyor! Masada F-35, S-400 ve CAATSA var. Endonezya'dan Türkiye'nin S-400 satış iddialarına yanıt: Şu anda karar veya plan yok. İsrail'in küresel casusluk ağında ABD izi! Gizli ortaklık deşifre oldu. Bayraktar TB3 İHA Brezilya'nın hedefinde: Brezilyalı General Paiva, sözleşme için tarih verdi.",
+      "text": "G20 Liderler Zirvesi'nde diplomasiye renk katan samimi anlar. G20 liderleri ve eşleri akşam yemeğinde buluştu. Aile fotoğrafında yine yan yana. Cumhurbaşkanı Erdoğan, G20 liderleri için düzenlenen resmi akşam yemeğine katıldı. ABD ile Vietnam ticaret anlaşması imzaladı. Aliyev: G20 Zirvesi'ne davet edilmek bizim için büyük bir onur. G20 liderlerinden Putin’e çağrı: Ukrayna ile savaşı bitir. ABD ile Hindistan arasında ticaret anlaşması imzalandı.",
       "items": [
         {
-          "title": "Liderler G20 zirvesi için Miami'de. Masada ticaret ve savaşlar var",
-          "summary": "Dünyanın önde gelen ekonomilerinin liderleri, ABD Başkanı Donald Trump'ın Florida'daki golf tesisinde düzenlenen G20 Liderler Zirvesi için bir araya geliyor. Dünya liderleri, G20 Liderler Zirvesi'ne katılmak üzere ABD Başkanı Donald Trump'ın Florida eyaletinin güneyindeki golf tesisine geldi. Trump'ın ticaret, savaş ve barış konularına odaklanacağını açıkladığı zirveye ev sahipliği yapan Trump National Doral Miami tesisinin girişi kırmızı halılar ve rengarenk bayraklarla donatıldı.",
-          "source": "https://www.ntv.com.tr/dunya/liderler-g20-zirvesi-icin-miamide-masada-ticaret-ve-savaslar-var-1755514"
+          "title": "G20 Liderler Zirvesi'nde diplomasiye renk katan samimi anlar",
+          "summary": "G20 Liderler Zirvesi'nde, Cumhurbaşkanı Recep Tayyip Erdoğan’ın, Azerbaycan Cumhurbaşkanı İlham Aliyev ve Ermenistan Başbakanı Nikol Paşinyan’la yaptığı samimi sohbet kameralara yansıdı. Bu sene 21'incisi düzenlenen G20 Liderler Zirvesi, ABD'nin ev sahipliğinde Miami kentinde düzenleniyor. Zirvede, ekonomik refahın artırılması, uygun fiyatlı ve güvenli enerji tedarikinin sağlanması ile yapay zeka ve yeni teknolojilerde inovasyonun desteklenmesi öncelikli gündem maddeleri olarak öne çıkıyor.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-g20-liderler-zirvesinde-diplomasiye-renk-katan-samimi-anlar-1755532"
         },
         {
-          "title": "İsrail'de yeni hükümete İran suçlaması! Ben-Gvir'den dikkat çeken iddia",
-          "summary": "İsrail'de Binyamin Netanyahu döneminin sona ermesinin ardından muhalefete geçen aşırı sağcı eski Ulusal Güvenlik Bakanı Itamar Ben-Gvir'den yeni hükümete yönelik dikkat çeken bir suçlama geldi. Ben-Gvir, Gadi Eisenkot yönetiminin koalisyonun bütünlüğünü korumak için İran'ın saldırı girişimlerini kamuoyundan sakladığını öne sürdü.",
-          "source": "https://www.hurriyet.com.tr/dunya/israilde-yeni-hukumete-iran-suclamasi-ben-gvirden-dikkat-ceken-iddia-43414154"
+          "title": "G20 liderleri ve eşleri akşam yemeğinde buluştu. Aile fotoğrafında yine yan yana",
+          "summary": "ABD Başkanı Donald Trump, Miami'deki G20 Liderler Zirvesi kapsamında liderleri ve eşlerini akşam yemeğinde ağırlarken, yemeğe Cumhurbaşkanı Recep Tayyip Erdoğan ile eşi Emine Erdoğan da katıldı. Florida'nın Miami kentinde gerçekleştirilen G20 Liderler Zirvesi'nin ilk gününün akşamında ABD Başkanı Trump ile eşi Melania Trump, liderleri ve eşlerini resmi akşam yemeğinde ağırladı. Cumhurbaşkanı Erdoğan, zirveye katılan liderleri bir araya getiren yemeğe eşi Emine Erdoğan ile katıldı.",
+          "source": "https://www.ntv.com.tr/dunya/g20-liderleri-ve-esleri-aksam-yemeginde-bulustu-aile-fotografinda-yine-yan-yana-1755535"
         },
         {
-          "title": "Rusya ile Ukrayna arasında geçici ateşkes anlaşması",
-          "summary": "Ukrayna'da Noel ve yılbaşı döneminde çatışmalara ara verilmesine yönelik açıklamaların ardından Rus ordusu da ateşkese uyacağını duyurdu. Moskova yönetimi, söz konusu dönemlerde tüm hava saldırılarının ve topçu atışlarının durdurulacağını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/rusya-ile-ukrayna-arasinda-gecici-ateskes-anlasmasi-43414099"
+          "title": "Cumhurbaşkanı Erdoğan, G20 liderleri için düzenlenen resmi akşam yemeğine katıldı",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi kapsamında ABD'nin Florida eyaletinde düzenlenen resmi akşam yemeğine katıldı.",
+          "source": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogan-g20-liderleri-icin-duzenlenen-resmi-aksam-yemegine-katildi-43414430"
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan ile Trump Miami'de bir araya geliyor! Masada F-35, S-400 ve CAATSA var",
-          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'nin Florida Eyaletindeki Miami kentinde düzenlenen G20 Liderler Ziresi'nin yapılacağı otele giriş yaptı. Cumhurbaşkanı Erdoğan, zirve kapsamında yoğun bir diplomasi trafiği yürütecek. Zirvenin ilk gününde ABD Başkanı Donald Trump ve Almanya Başbakanı Friedrich Merz ile bir araya gelecek Erdoğan'ın temaslarında savunma sanayisi, ticaret, enerji işbirliği ve bölgesel gelişmeler ön plana çıkacak.",
-          "source": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogan-ile-trump-miamide-bir-araya-geliyor-masada-f-35-s-400-ve-caatsa-var-43414061"
+          "title": "ABD ile Vietnam ticaret anlaşması imzaladı",
+          "summary": "ABD Başkanı Donald Trump, Vietnam ile yapılan ticaret anlaşması kapsamında ülkenin ABD'nin ihracatının neredeyse tamamına uyguladığı gümrük vergilerini kaldıracağını belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/abd-ile-vietnam-ticaret-anlasmasi-imzaladi-43414427"
         },
         {
-          "title": "Endonezya'dan Türkiye'nin S-400 satış iddialarına yanıt: Şu anda karar veya plan yok",
-          "summary": "Endonezya, Türkiye'nin elindeki Rus yapımı S-400 hava savunma sistemlerini Cakarta'ya satmak için anlaştığı yönündeki haberler üzerine şu anda alınmış karar veya tedarik planı olmadığını bildirdi. Endonezya Savunma Bakanlığı, Türkiye'nin elindeki Rus yapımı S-400 hava savunma sistemlerini Cakarta'ya satacağına yönelik haberler üzerine mevcut aşamada alınmış karar veya plan olmadığını açıkladı.",
-          "source": "https://www.ntv.com.tr/dunya/endonezyadan-turkiyenin-s-400-satis-iddialarina-yanit-su-anda-karar-veya-plan-yok-1755506"
+          "title": "Aliyev: G20 Zirvesi'ne davet edilmek bizim için büyük bir onur",
+          "summary": "Azerbaycan Cumhurbaşkanı İlham Aliyev, G20 Liderler Zirvesi'nde yaptığı konuşmada ABD Başkanı Donald Trump'a daveti için teşekkür ederek, \"Başkanın kişisel davetiyle G20 Zirvesi'ne davet edilmek de bizim için büyük bir onur\" dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/aliyev-g20-zirvesine-davet-edilmek-bizim-icin-buyuk-bir-onur-43414426"
         },
         {
-          "title": "İsrail'in küresel casusluk ağında ABD izi! Gizli ortaklık deşifre oldu",
-          "summary": "İsrail merkezli casus yazılım şirketi Intellexa'nın dünya genelinde gazetecileri ve muhalif siyasetçileri hedef alan faaliyetlerinin arkasındaki uluslararası tedarik ağı deşifre oldu. Haaretz gazetesinin araştırması, ABD'li bir şirketin sağladığı teknolojinin Washington'un yaptırımlarına rağmen casusluk faaliyetlerinde kullanılmaya devam ettiğini ortaya koydu.",
-          "source": "https://www.hurriyet.com.tr/dunya/israilin-kuresel-casusluk-aginda-abd-izi-gizli-ortaklik-desifre-oldu-43414004"
+          "title": "G20 liderlerinden Putin’e çağrı: Ukrayna ile savaşı bitir",
+          "summary": "ABD’de düzenlenen G20 Liderler Zirvesi’nde birçok lider, Rusya Devlet Başkanı Vladimir Putin’e Ukrayna ile savaşı sona erdirme çağrısında bulundu. Almanya Başbakanı Friedrich Merz, \"Siyasi liderleri tarafından cepheye gönderilen bir Rus askeri, öldürülmeden önce ortalama yarım saatten az yaşıyor. Bu anlamsız savaş uğruna daha kaç Rus askerini feda etmeyi düşünüyorsunuz?\" dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/g20-liderlerinden-putine-cagri-ukrayna-ile-savasi-bitir-43414425"
         },
         {
-          "title": "Bayraktar TB3 İHA Brezilya'nın hedefinde: Brezilyalı General Paiva, sözleşme için tarih verdi",
-          "summary": "Türk savunma sanayisinin geliştirdiği insansız hava araçlarına (İHA) yönelik uluslararası ilgi artarken Brezilya da Türkiye'den askeri teknoloji temin etmek için harekete geçti. Brezilya Kara Kuvvetleri Komutanı General Tomas Miguel Paiva, Türk yapımı insansız hava araçlarının satın alınmasına yönelik görüşmelerde ileri aşamaya gelindiğini belirtti.",
-          "source": "https://www.hurriyet.com.tr/dunya/bayraktar-tb3-iha-brezilyanin-hedefinde-brezilyali-general-paiva-sozlesme-icin-tarih-verdi-43413977"
+          "title": "ABD ile Hindistan arasında ticaret anlaşması imzalandı",
+          "summary": "ABD Başkanı Donald Trump, Hindistan ile şimdiye kadarki en büyük ticaret anlaşmalarından birini yaptıklarını belirterek, anlaşmanın en az 500 milyar dolar değerinde olduğunu söyledi.",
+          "source": "https://www.hurriyet.com.tr/dunya/abd-ile-hindistan-arasinda-ticaret-anlasmasi-imzalandi-43414424"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Juventus'a Kenan Yıldız müjdesi!. Manchester City'nin kural ihlali davasında temyiz süreci başlıyor. Fenerbahçe'ye teklif geliyor! İspanyollar peşinde. Fenerbahçe, görüşmelere başladı! Emre Belözoğlu'nun ilk transferi geliyor. Galatasaray'da Abdülkerim Bardakcı gelişmesi!. 6 Maçın İlk Yarı Sonuçlarını Bildi, 2.001.36 Oranla 493 bin TL kazandı!. Şanlıurfa'da 8 koşuluk program! İşte Misli'den günün altılı analizi.",
+      "text": "Juventus evinde skoru koruyamadı, teselliyi Kenan Yıldız'da buldu! 4 ay sonra geri döndü. Hull City 2-0 Tottenham (İngiltere Premier Lig). Volkan Demirel: '5-6 transferle lige tutunabiliriz!'. Vincenzo Italiano: 'Böyle devam etmemiz gerekiyor, doğru yoldayız'. Dusan Vlahovic'ten transfer iddialarına yanıt: 'Ben buradayım, Beşiktaş'tayım!'. Hyeon-gyu Oh'tan tarihe geçen çıkış! Cenk Tosun'dan sonra bir ilk. PUBG Mobile Dünya Şampiyonası espor, müzik ve eğlence dünyasını İstanbul’da buluşturdu.",
       "items": [
         {
-          "title": "Juventus'a Kenan Yıldız müjdesi!",
-          "summary": "Sakatlığını atlayan Kenan Yıldız, 113 gün sonra Juventus'un Monza kadrosuna dahil edildi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/juventusa-kenan-yildiz-mujdesi-43414123"
+          "title": "Juventus evinde skoru koruyamadı, teselliyi Kenan Yıldız'da buldu! 4 ay sonra geri döndü",
+          "summary": "İtalya Serie A'nın 15. haftasında Juventus, sahasında konuk ettiği Monza'ya 2-1 mağlup oldu. Karşılaşmanın 86. dakikasında oyuna dahil olan milli futbolcu Kenan Yıldız, 113 gün sonra sahalara geri döndü.",
+          "source": "https://www.hurriyet.com.tr/sporarena/juventus-evinde-skoru-koruyamadi-teselliyi-kenan-yildizda-buldu-4-ay-sonra-geri-dondu-43414415"
         },
         {
-          "title": "Manchester City'nin kural ihlali davasında temyiz süreci başlıyor",
-          "summary": "İngiltere Premier Lig ekibi Manchester City'nin, mali kuralları ihlal etmekten suçlu bulan bağımsız komisyon kararına yaptığı temyiz başvurusunun duruşmaları başkent Londra'da bugün başlıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/manchester-citynin-kural-ihlali-davasinda-temyiz-sureci-basliyor-43414078"
+          "title": "Hull City 2-0 Tottenham (İngiltere Premier Lig)",
+          "summary": "İş insanı Acun Ilıcalı'nın sahibi olduğu Hull City, Premier Lig’in 15. haftasında Tottenham'ı 2-0 mağlup ederek çıkışını sürdürdü ve son 5 maçta 13 puan topladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/hull-city-2-0-tottenham-ingiltere-premier-lig-43414413"
         },
         {
-          "title": "Fenerbahçe'ye teklif geliyor! İspanyollar peşinde",
-          "summary": "Fenerbahçe’nin Kosovalı futbolcusu Vedat Muriqi için İspanya’dan transfer iddiası gündeme geldi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceye-teklif-geliyor-ispanyollar-pesinde-43413957"
+          "title": "Volkan Demirel: '5-6 transferle lige tutunabiliriz!'",
+          "summary": "Gaziantep FK Teknik Direktörü Volkan Demirel, Beşiktaş karşılaşmasının ardından mağlubiyeti değerlendirdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/volkan-demirel-5-6-transferle-lige-tutunabiliriz-43414337"
         },
         {
-          "title": "Fenerbahçe, görüşmelere başladı! Emre Belözoğlu'nun ilk transferi geliyor",
-          "summary": "Fenerbahçe, ara transfer sezonu öncesi ilk bombasını patlatmaya hazırlanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-gorusmelere-basladi-emre-belozoglunun-ilk-transferi-geliyor-43413884"
+          "title": "Vincenzo Italiano: 'Böyle devam etmemiz gerekiyor, doğru yoldayız'",
+          "summary": "Beşiktaş Teknik Direktörü Vincenzo Italiano, Gaziantep FK'yı 3-1 mağlup ettikleri maçın ardından konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/vincenzo-italiano-boyle-devam-etmemiz-gerekiyor-dogru-yoldayiz-43414340"
         },
         {
-          "title": "Galatasaray'da Abdülkerim Bardakcı gelişmesi!",
-          "summary": "Galatasaray, Süper Lig’den birçok kulübün talip olduğu Abdülkerim Bardakcı için yeni sözleşme görüşmelerine başladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-abdulkerim-bardakci-gelismesi-43413549"
+          "title": "Dusan Vlahovic'ten transfer iddialarına yanıt: 'Ben buradayım, Beşiktaş'tayım!'",
+          "summary": "Beşiktaş'ta Hyeon-gyu Oh, Dusan Vlahovic ve Yasin Özcan, 3-1 kazanılan Gaziantep FK maçının ardından değerlendirmelerde bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/dusan-vlahovicten-transfer-iddialarina-yanit-ben-buradayim-besiktastayim-43414334"
         },
         {
-          "title": "6 Maçın İlk Yarı Sonuçlarını Bildi, 2.001.36 Oranla 493 bin TL kazandı!",
-          "summary": "Misli üyesi, hafta sonu kuponunda 6 karşılaşmaya yer verdiği kuponuyla büyük bir kazanç elde etti. Yaptığı kupona Misli Arena’da da yer veren üye, kuponunu Misli üyeleriyle de paylaştı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/6-macin-ilk-yari-sonuclarini-bildi-2-001-36-oranla-493-bin-tl-kazandi-43413877"
+          "title": "Hyeon-gyu Oh'tan tarihe geçen çıkış! Cenk Tosun'dan sonra bir ilk",
+          "summary": "Beşiktaş'ın Gaziantep FK'yı 3-1 mağlup ettiği karşılaşmaya Hyeon-gyu Oh damga vurdu. Oyuna sonradan dahil olan Güney Koreli golcü, 4 dakika içinde attığı iki golle galibiyeti getirdi ve Cenk Tosun'un ardından bir ilki başardı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/hyeon-gyu-ohtan-tarihe-gecen-cikis-cenk-tosundan-sonra-bir-ilk-43414266"
         },
         {
-          "title": "Şanlıurfa'da 8 koşuluk program! İşte Misli'den günün altılı analizi",
-          "summary": "Şanlıurfa Hipodromu’nda bugün 8 koşudan oluşan birbirinden çekişmeli bir program yarışseverleri bekliyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/sanliurfada-8-kosuluk-program-iste-misliden-gunun-altili-analizi-43413874"
+          "title": "PUBG Mobile Dünya Şampiyonası espor, müzik ve eğlence dünyasını İstanbul’da buluşturdu",
+          "summary": "Toplam 3 milyon dolarlık ödül havuzuna sahip 2026 PUBG MOBILE Dünya Şampiyonası (PMGC), 11-13 Aralık tarihlerinde dünyanın en iyi 16 takımını, uluslararası sanatçıları ve içerik üreticilerini İstanbul’da bir araya getirdi. Karşılaşmalar 20’den fazla dilde canlı olarak yayımlanırken Türkiye’nin 11 şehrinde düzenlenen izleme etkinliklerine binlerce oyunsever katıldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/pubg-mobile-dunya-sampiyonasi-espor-muzik-ve-eglence-dunyasini-istanbulda-bulusturdu-43414265"
         }
       ]
     },
