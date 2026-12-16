@@ -1,91 +1,101 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-15T04:00:07.463Z",
+  "generatedAt": "2026-12-16T04:00:06.673Z",
   "categories": {
     "gundem": {
-      "text": "Eyüpsultan’da otoparkta patlama: Polis harekete geçirdi. Cumhurbaşkanı Erdoğan, Ford Motor Company Başkanı Farley'i kabul etti. Bakan Yumaklı: Ülkemiz tarımsal hasılada Avrupa'da 1'inci sıradadır. Türkiye, GS1 Avrupa Bölgesi’nin liderliğini üstlendi. Bakan Kurum’dan Yeni Partili Günaydın’a yanıt. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz. Barbie kaymakamdan torpil iddialarına yanıt. ÖSYM sınav sonucunu paylaştı.",
+      "text": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nin ardından ABD'den ayrıldı. Kar ve buzlanma. İki ilde eğitime ara verildi. Bakan Gürlek'ten fon soruşturması açıklaması: Kimse liste aramasın, iddianamede göreceksiniz. Tartıştığı kocasını bıçaklayarak öldürdü, polise teslim oldu. Akaryakıtta ÖTV tutarları yeniden belirlendi. TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı. Konya'da 6 ilçede eğitime kar engeli.",
       "items": [
         {
-          "title": "Eyüpsultan’da otoparkta patlama: Polis harekete geçirdi",
-          "summary": "Eyüpsultan’da, bulunan bir otoparkta gece saatlerinde patlama meydana geldi. Olay yerinde inceleme yapan polis ekipleri, şüphelileri yakalamak için çalışma başlattı.",
-          "source": "https://www.hurriyet.com.tr/gundem/eyupsultanda-otoparkta-patlama-polis-harekete-gecirdi-43414431"
+          "title": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nin ardından ABD'den ayrıldı",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Miami'de gerçekleştirilen G20 Liderler Zirvesi'ndeki temaslarının ardından ABD'den ayrıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi-43415655"
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan, Ford Motor Company Başkanı Farley'i kabul etti",
-          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD'nin ev sahipliğinde düzenlenen G20 Liderler Zirvesi'ne katılmak üzere bulunduğu Miami kentinde Ford Motor Company Başkanı ve Üst Yöneticisi (CEO) Jim Farley ve beraberindeki heyeti kabul etti.",
-          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-ford-motor-company-baskani-farleyi-kabul-etti-43414421"
+          "title": "Kar ve buzlanma. İki ilde eğitime ara verildi",
+          "summary": "Yoğun kar yağışı ve buzlanma nedeniyle iki ilin birçok ilçesinde eğitime ara verildiği açıklandı. Konya'da kar ve buzlanma nedeniyle 8 ilçede eğitime bir gün ara verildi. İlçe kaymakamlıklarından yapılan açıklamaya göre, ilçelerde kar yağışının ardından olumsuz hava koşulları devam ediyor. Oluşabilecek risklere karşı tedbir amacıyla Sarayönü, Ilgın, Kadınhanı ve Tuzlukçu'da okullar bir gün tatil edilmişti. Cihanbeyli, Altınekin, Emirgazi ve Kulu ilçelerinde de eğitime bir gün ara verildi.",
+          "source": "https://www.ntv.com.tr/turkiye/kar-ve-buzlanma-iki-ilde-egitime-ara-verildi-1755714"
         },
         {
-          "title": "Bakan Yumaklı: Ülkemiz tarımsal hasılada Avrupa'da 1'inci sıradadır",
-          "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, \"Ülkemiz, tarımsal hasılada Avrupa'da 1'inci, dünyada 7'nci sırada olmasıyla güçlü konumunu sürdürmektedir. Tarımsal hasılamızı 2002'den bu yana 2,7 kat artırarak bu yıl 90 milyar doların üzerine çıkaracağız\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-yumakli-ulkemiz-tarimsal-hasilada-avrupada-1inci-siradadir-43414380"
+          "title": "Bakan Gürlek'ten fon soruşturması açıklaması: Kimse liste aramasın, iddianamede göreceksiniz",
+          "summary": "Adalet Bakanı Akın Gürlek, fon soruşturmasında liste tartışmalarına değinerek, \"Soruşturmada 679 şüpheli var. Hiç kimse liste aramasın 679 kişinin içerisinde bunlar var.\" dedi. Adalet Bakanı Akın Gürlek, fon soruşturmalarında vatandaşın hakkının aranacağını belirtti. Soruşturmaya ilişkin son bilgileri de paylaşan Bakan Gürlek, 679 şüphelinin bulunduğunu, bunların 140'nın tutuklu, 332'sinin ise adli kontrol altında olduğunu ifade etti.",
+          "source": "https://www.ntv.com.tr/turkiye/bakan-gurlekten-fon-sorusturmasi-aciklamasi-kimse-liste-aramasin-iddianamede-goreceksiniz-1755713"
         },
         {
-          "title": "Türkiye, GS1 Avrupa Bölgesi’nin liderliğini üstlendi",
-          "summary": "Türkiye Odalar ve Borsalar Birliği (TOBB) bünyesinde faaliyet gösteren GS1 Türkiye’nin Genel Müdürü Elif Bilgehan Müftüoğlu, küresel ticaretin ortak dilini oluşturan GS1 organizasyonun Avrupa Bölgesi Başkanı seçildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/turkiye-gs1-avrupa-bolgesinin-liderligini-ustlendi-43414359"
+          "title": "Tartıştığı kocasını bıçaklayarak öldürdü, polise teslim oldu",
+          "summary": "Muğla’nın Fethiye ilçesinde bir kadın, henüz bilinmeyen bir nedenle tartıştığı eşini bıçaklayarak öldürdükten sonra, polise teslim oldu. Fethiye ilçesi Babataşı Mahallesinde, öğretmen olduğu öğrenilen Y. E. ile eşi Emre Engin arasında henüz bilinmeyen bir nedenle tartışma çıktı. Tartışmanın kavgaya dönüşmesi üzerine Y.E., eline aldığı bıçakla eşi Emre Engin’i bıçakladı. Yaşanan olay sonrası ağır şekilde yaralanan Emre Engin hayatını kaybetti. Olayın ardından öğretmen Y. E.",
+          "source": "https://www.ntv.com.tr/turkiye/tartistigi-kocasini-bicaklayarak-oldurdu-polise-teslim-oldu-1755712"
         },
         {
-          "title": "Bakan Kurum’dan Yeni Partili Günaydın’a yanıt",
-          "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum TBMM Genel Kurulu'ndaki 2027 bütçe görüşmelerinde, milletvekillerinin sorularını yanıtladı. Kurum, “Bildiğin en iyi şey siyasi ikiyüzlülük. Rantı sorgulayacakmış, hodri meydan! Elinde tek belge, tek kanıt varsa bugün açıklamayan namerttir, namert. İstanbul'daki hırsızlıkları araştır, bana icraat dersi vermeye kalkma! Oturduğunuz koltuktan daha konforlu bir koltuk yok, biraz da oyuna girin.\" ifadelerini kullandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-kurumdan-yeni-partili-gunaydina-yanit-43414346"
+          "title": "Akaryakıtta ÖTV tutarları yeniden belirlendi",
+          "summary": "Cumhurbaşkanı Kararı ile benzin ve motorinin litre başına alınan Özel Tüketim Vergisi (ÖTV) tutarları yeniden belirlendi.",
+          "source": "https://www.hurriyet.com.tr/gundem/akaryakitta-otv-tutarlari-yeniden-belirlendi-43415647"
+        },
+        {
+          "title": "TCMB, kredi ve KMH limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
+          "summary": "Türkiye Cumhuriyet Merkez Bankası (TCMB), kredi büyümesi ve kredili mevduat hesabı (KMH) limitlerindeki artışa dayalı zorunlu karşılık uygulamalarının süresini 28 Ocak 2028'e kadar uzattı.",
+          "source": "https://www.hurriyet.com.tr/gundem/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti-43415645"
+        },
+        {
+          "title": "Konya'da 6 ilçede eğitime kar engeli",
+          "summary": "Konya'da yoğun kar yağışı ve buzlanma nedeniyle 6 ilçede eğitim ve öğretime 1 gün ara verildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/konyada-6-ilcede-egitime-kar-engeli-43415611"
+        }
+      ]
+    },
+    "dunya": {
+      "text": "ABD Başkanı Trump, Çin Devlet Başkanı Şi görüştü. Venezuela operasyonunda görevli ABD askeri Maduro'nun devrileceğine dair bahis oynamış. Husiler: Suudi Arabistan'ın hava saldırısında 2 kişi öldü, 8 kişi yaralandı. Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi. ABD Başkanı Trump: Zelenskiy iyi bir başkan değil. ABD'deki G20 Liderler Zirvesi'nin ardından 'Doral Deklarasyonu' yayımlandı. Trump: Sonuçlar açısından en önemli G20 zirvesiydi.",
+      "items": [
+        {
+          "title": "ABD Başkanı Trump, Çin Devlet Başkanı Şi görüştü",
+          "summary": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi dolayısıyla Miami'de bulunan Çin Devlet Başkanı Şi Cinping ile görüşme gerçekleştirdi. ABD Başkanı Trump ile Çin Devlet Başkanı Şi, zirvenin bitiminde Trump National Doral Kulübü'nde akşam yemeğinde bir araya geldi. Beyaz Saray, iki lider arasında basına kapalı olarak gerçekleştirilen görüşme ve akşam yemeğinin yaklaşık 2,5 saat sürdüğünü belirtti.",
+          "source": "https://www.ntv.com.tr/dunya/abd-baskani-trump-cin-devlet-baskani-si-gorustu-1755720"
+        },
+        {
+          "title": "Venezuela operasyonunda görevli ABD askeri Maduro'nun devrileceğine dair bahis oynamış",
+          "summary": "ABD'nin Venezuela operasyonunda görevli olan asker, Nicolas Maduro'nun devrileceğine dair bahis oynayarak 400 bin dolardan fazla para kazandı. Asker hakim karşısına çıkarıldı. ABD'de bir asker gizli askeri bilgileri kullanarak bahislerden binlerce dolar kazanç sağlamakla suçlanıyor.",
+          "source": "https://www.ntv.com.tr/dunya/venezuela-operasyonunda-gorevli-abd-askeri-maduronun-devrilecegine-dair-bahis-oynamis-1755719"
+        },
+        {
+          "title": "Husiler: Suudi Arabistan'ın hava saldırısında 2 kişi öldü, 8 kişi yaralandı",
+          "summary": "Yemen'deki Husiler, Suudi Arabistan'a ait savaş uçaklarının ülkenin batısındaki Muha kentine düzenlediği hava saldırısında 1'i çocuk 2 kişinin hayatını kaybettiğini, 8 kişinin yaralandığını duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/husiler-suudi-arabistanin-hava-saldirisinda-2-kisi-oldu-8-kisi-yaralandi-43415659"
+        },
+        {
+          "title": "Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi",
+          "summary": "Gazze Barış Kurulu, ABD Başkanı Donald Trump'ın Kapsamlı Barış Planı'nın tam olarak uygulanmasına ve Hamas'ın kalıcı olarak silahsızlandırılmasına yönelik kararlılığının sürdüğünü bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi-43415658"
+        },
+        {
+          "title": "ABD Başkanı Trump: Zelenskiy iyi bir başkan değil",
+          "summary": "ABD Başkanı Donald Trump, Ukrayna Devlet Başkanı Vladimir Zelenskiy’i toprak kayıpları ve savaşın ağır bilançosu üzerinden eleştirerek, \"Zelenskiy iyi bir başkan değil\" dedi. Trump, Zelenskiy’in seçime gitmesi gerektiğini savundu.",
+          "source": "https://www.hurriyet.com.tr/dunya/abd-baskani-trump-zelenskiy-iyi-bir-baskan-degil-43415657"
+        },
+        {
+          "title": "ABD'deki G20 Liderler Zirvesi'nin ardından 'Doral Deklarasyonu' yayımlandı",
+          "summary": "ABD'nin ev sahipliğinde Miami'de gerçekleştirilen G20 Liderler Zirvesi sona erdi. Zirvenin ardından yayımlanan 'Doral Deklarasyonu'nda, güçlü ve kalıcı ekonomik büyümenin sağlanması, enerji güvenliğinin artırılması ve yapay zekanın güvenli kullanılması vurgulandı.",
+          "source": "https://www.hurriyet.com.tr/dunya/abddeki-g20-liderler-zirvesinin-ardindan-doral-deklarasyonu-yayimlandi-43415656"
+        },
+        {
+          "title": "Trump: Sonuçlar açısından en önemli G20 zirvesiydi",
+          "summary": "G20 sonrası konuşan ABD Başkanı Donald Trump, \"Sonuçlar açısından en önemli G20 zirvesiydi\" diye konuştu. Türkiye'nin Azerbaycan-Ermenistan arasındaki Zengezur koridoruna katkılarına teşekkür etti. Amerika Birleşik Devletleri’nin Miami kentinde düzenlenen 21. G20 Liderler Zirvesi sona erdi. ABD Başkanı Donald Trump, zirvenin ardından düzenlenen basın toplantısında konuştu.",
+          "source": "https://www.ntv.com.tr/dunya/trump-sonuclar-acisindan-en-onemli-g20-zirvesiydi-1755711"
+        }
+      ]
+    },
+    "ekonomi": {
+      "text": "Aynı masada buluştular. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz. SPK'den 3 kişiye geçici işlem yasağı. Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti. Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz.",
+      "items": [
+        {
+          "title": "Aynı masada buluştular",
+          "summary": "İZMİR Sanayici ve İş İnsanları Derneği (İZSİAD), İzmir Defterdarlığı ve İzmir Yeminli Mali Müşavirler Odası ortaklığında ‘İzmir İş Dünyası ve Vergi İdaresi Buluşması’ gerçekleştirildi.",
+          "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/ayni-masada-bulustular-43415179"
         },
         {
           "title": "Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz",
           "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti. Cumhurbaşkanı Erdoğan, \"Türkiyesiz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını biliyoruz. Büyümenin lokomotifi olarak gördüğümüz üretim ve ihracat noktasında özellikle yatırımların önündeki engellerin kaldırılmasını destekliyoruz. Bu yönde geliştirdiğimiz politikaları kararlılıkla uyguluyoruz\" dedi.",
           "source": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-g20-zirvesinde-onemli-aciklamalar-43414332"
         },
-        {
-          "title": "Barbie kaymakamdan torpil iddialarına yanıt. ÖSYM sınav sonucunu paylaştı",
-          "summary": "Burdur Vali Yardımcısı Tuğçe Orhan, sosyal medyadaki \"torpil\" iddialarına ÖSYM sonuç belgesini paylaşarak yanıt verdi. Samsun'da kaymakam olarak görev yaptığı dönemlerde sosyal medyada “Barbie kaymakam” olarak tanınan ve daha sonra Burdur Vali Yardımcısı olan Tuğçe Orhan, sanal medyada hakkında ortaya atılan torpil iddialarına tepki gösterdi.",
-          "source": "https://www.ntv.com.tr/turkiye/barbie-kaymakamdan-torpil-iddialarina-yanit-osym-sinav-sonucunu-paylasti-1755513"
-        }
-      ]
-    },
-    "dunya": {
-      "text": "G20 Liderler Zirvesi'nde diplomasiye renk katan samimi anlar. G20 liderleri ve eşleri akşam yemeğinde buluştu. Aile fotoğrafında yine yan yana. Cumhurbaşkanı Erdoğan, G20 liderleri için düzenlenen resmi akşam yemeğine katıldı. ABD ile Vietnam ticaret anlaşması imzaladı. Aliyev: G20 Zirvesi'ne davet edilmek bizim için büyük bir onur. G20 liderlerinden Putin’e çağrı: Ukrayna ile savaşı bitir. ABD ile Hindistan arasında ticaret anlaşması imzalandı.",
-      "items": [
-        {
-          "title": "G20 Liderler Zirvesi'nde diplomasiye renk katan samimi anlar",
-          "summary": "G20 Liderler Zirvesi'nde, Cumhurbaşkanı Recep Tayyip Erdoğan’ın, Azerbaycan Cumhurbaşkanı İlham Aliyev ve Ermenistan Başbakanı Nikol Paşinyan’la yaptığı samimi sohbet kameralara yansıdı. Bu sene 21'incisi düzenlenen G20 Liderler Zirvesi, ABD'nin ev sahipliğinde Miami kentinde düzenleniyor. Zirvede, ekonomik refahın artırılması, uygun fiyatlı ve güvenli enerji tedarikinin sağlanması ile yapay zeka ve yeni teknolojilerde inovasyonun desteklenmesi öncelikli gündem maddeleri olarak öne çıkıyor.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-g20-liderler-zirvesinde-diplomasiye-renk-katan-samimi-anlar-1755532"
-        },
-        {
-          "title": "G20 liderleri ve eşleri akşam yemeğinde buluştu. Aile fotoğrafında yine yan yana",
-          "summary": "ABD Başkanı Donald Trump, Miami'deki G20 Liderler Zirvesi kapsamında liderleri ve eşlerini akşam yemeğinde ağırlarken, yemeğe Cumhurbaşkanı Recep Tayyip Erdoğan ile eşi Emine Erdoğan da katıldı. Florida'nın Miami kentinde gerçekleştirilen G20 Liderler Zirvesi'nin ilk gününün akşamında ABD Başkanı Trump ile eşi Melania Trump, liderleri ve eşlerini resmi akşam yemeğinde ağırladı. Cumhurbaşkanı Erdoğan, zirveye katılan liderleri bir araya getiren yemeğe eşi Emine Erdoğan ile katıldı.",
-          "source": "https://www.ntv.com.tr/dunya/g20-liderleri-ve-esleri-aksam-yemeginde-bulustu-aile-fotografinda-yine-yan-yana-1755535"
-        },
-        {
-          "title": "Cumhurbaşkanı Erdoğan, G20 liderleri için düzenlenen resmi akşam yemeğine katıldı",
-          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi kapsamında ABD'nin Florida eyaletinde düzenlenen resmi akşam yemeğine katıldı.",
-          "source": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogan-g20-liderleri-icin-duzenlenen-resmi-aksam-yemegine-katildi-43414430"
-        },
-        {
-          "title": "ABD ile Vietnam ticaret anlaşması imzaladı",
-          "summary": "ABD Başkanı Donald Trump, Vietnam ile yapılan ticaret anlaşması kapsamında ülkenin ABD'nin ihracatının neredeyse tamamına uyguladığı gümrük vergilerini kaldıracağını belirtti.",
-          "source": "https://www.hurriyet.com.tr/dunya/abd-ile-vietnam-ticaret-anlasmasi-imzaladi-43414427"
-        },
-        {
-          "title": "Aliyev: G20 Zirvesi'ne davet edilmek bizim için büyük bir onur",
-          "summary": "Azerbaycan Cumhurbaşkanı İlham Aliyev, G20 Liderler Zirvesi'nde yaptığı konuşmada ABD Başkanı Donald Trump'a daveti için teşekkür ederek, \"Başkanın kişisel davetiyle G20 Zirvesi'ne davet edilmek de bizim için büyük bir onur\" dedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/aliyev-g20-zirvesine-davet-edilmek-bizim-icin-buyuk-bir-onur-43414426"
-        },
-        {
-          "title": "G20 liderlerinden Putin’e çağrı: Ukrayna ile savaşı bitir",
-          "summary": "ABD’de düzenlenen G20 Liderler Zirvesi’nde birçok lider, Rusya Devlet Başkanı Vladimir Putin’e Ukrayna ile savaşı sona erdirme çağrısında bulundu. Almanya Başbakanı Friedrich Merz, \"Siyasi liderleri tarafından cepheye gönderilen bir Rus askeri, öldürülmeden önce ortalama yarım saatten az yaşıyor. Bu anlamsız savaş uğruna daha kaç Rus askerini feda etmeyi düşünüyorsunuz?\" dedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/g20-liderlerinden-putine-cagri-ukrayna-ile-savasi-bitir-43414425"
-        },
-        {
-          "title": "ABD ile Hindistan arasında ticaret anlaşması imzalandı",
-          "summary": "ABD Başkanı Donald Trump, Hindistan ile şimdiye kadarki en büyük ticaret anlaşmalarından birini yaptıklarını belirterek, anlaşmanın en az 500 milyar dolar değerinde olduğunu söyledi.",
-          "source": "https://www.hurriyet.com.tr/dunya/abd-ile-hindistan-arasinda-ticaret-anlasmasi-imzalandi-43414424"
-        }
-      ]
-    },
-    "ekonomi": {
-      "text": "SPK'den 3 kişiye geçici işlem yasağı. Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti. Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede. Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz. Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı. Orta ölçekli işletmelerde iyimserlik artıyor.",
-      "items": [
         {
           "title": "SPK'den 3 kişiye geçici işlem yasağı",
           "summary": "Sermaye Piyasası Kurulu (SPK), 3 kişi hakkında 6 ay süreyle geçici işlem yasağı uygulanmasına karar verdi.",
@@ -110,62 +120,62 @@
           "title": "Erdoğan’dan Ekonomi Forumu’na mesaj: Güçlü aktör olmak için çalışıyoruz",
           "summary": "‘2’nci Palandöken Ekonomi Forumu’na bir video mesaj gönderen Cumhurbaşkanı Erdoğan, “Türkiye Yüzyılı vizyonumuz doğrultusunda ülkemizi küresel ekonominin güçlü aktörlerinden biri haline getirmek için çalışıyoruz” dedi.",
           "source": "https://www.hurriyet.com.tr/gundem/erdogandan-ekonomi-forumuna-mesaj-guclu-aktor-olmak-icin-calisiyoruz-43403165"
-        },
-        {
-          "title": "Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı",
-          "summary": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) ülkelerinin yaklaşık yarısında enerji fiyatlarındaki artışın etkisiyle yıllık enflasyon hızlandı.",
-          "source": "https://www.hurriyet.com.tr/dunya/enerji-fiyatlarindaki-artisla-oecd-ulkelerinin-yaklasik-yarisinda-enflasyon-hizlandi-43400554"
-        },
-        {
-          "title": "Orta ölçekli işletmelerde iyimserlik artıyor",
-          "summary": "Almanya'da orta ölçekli işletmelerin ekonomiye bakışı üç çeyrektir üst üste iyileşiyor. DZ Bank ve Alman Kooperatif Bankaları Birliği (BVR) tarafından binden fazla şirketle yapılan ankete göre, işletmelerin yüzde 74'ü mevcut durumlarını \"iyi\" veya \"çok iyi\" olarak değerlendirdi. Bu oran bahar aylarında yüzde 71 seviyesindeydi.",
-          "source": "https://www.hurriyet.com.tr/avrupa/orta-olcekli-isletmelerde-iyimserlik-artiyor-43398227"
         }
       ]
     },
     "spor": {
-      "text": "Juventus evinde skoru koruyamadı, teselliyi Kenan Yıldız'da buldu! 4 ay sonra geri döndü. Hull City 2-0 Tottenham (İngiltere Premier Lig). Volkan Demirel: '5-6 transferle lige tutunabiliriz!'. Vincenzo Italiano: 'Böyle devam etmemiz gerekiyor, doğru yoldayız'. Dusan Vlahovic'ten transfer iddialarına yanıt: 'Ben buradayım, Beşiktaş'tayım!'. Hyeon-gyu Oh'tan tarihe geçen çıkış! Cenk Tosun'dan sonra bir ilk. PUBG Mobile Dünya Şampiyonası espor, müzik ve eğlence dünyasını İstanbul’da buluşturdu.",
+      "text": "Sarunas Jasikevicius'ten taraftara övgü dolu sözler!. Ferrari'de yeni patron bilmecesi: 3 aday!. Fenerbahçe-Trabzonspor maçının VAR kayıtları açıklandı: 'Kontrolsüz müdahale!'. Ryan Babel'den Türkiye itirafı: 'Antrenman bile kendilerini yere atıyorlardı!'. Lukaku'dan karar! Fenerbahçe'den ayrılık, transfere indirim. Sürprizleri Buldu 840 TL’ye 527.261 TL Kazandı! İşte Misli’de Günün Kazanan Altılısı…. Avrupa'nın beklediği EuroLeague toplantısından franchise onayı çıkmadı! AS: 'Fikir birliği yok'.",
       "items": [
         {
-          "title": "Juventus evinde skoru koruyamadı, teselliyi Kenan Yıldız'da buldu! 4 ay sonra geri döndü",
-          "summary": "İtalya Serie A'nın 15. haftasında Juventus, sahasında konuk ettiği Monza'ya 2-1 mağlup oldu. Karşılaşmanın 86. dakikasında oyuna dahil olan milli futbolcu Kenan Yıldız, 113 gün sonra sahalara geri döndü.",
-          "source": "https://www.hurriyet.com.tr/sporarena/juventus-evinde-skoru-koruyamadi-teselliyi-kenan-yildizda-buldu-4-ay-sonra-geri-dondu-43414415"
+          "title": "Sarunas Jasikevicius'ten taraftara övgü dolu sözler!",
+          "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 17. haftasında Almanya'nın Münih kentinde oynanan maçta İsrail ekibi Hapoel Tel Aviv'i 75-65 mağlup eden Fenerbahçe Tarfin'de başantrenör Sarunas Jasikevicius, savunmada iyi iş çıkardıklarını söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/sarunas-jasikeviciusten-taraftara-ovgu-dolu-sozler-43415633"
         },
         {
-          "title": "Hull City 2-0 Tottenham (İngiltere Premier Lig)",
-          "summary": "İş insanı Acun Ilıcalı'nın sahibi olduğu Hull City, Premier Lig’in 15. haftasında Tottenham'ı 2-0 mağlup ederek çıkışını sürdürdü ve son 5 maçta 13 puan topladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/hull-city-2-0-tottenham-ingiltere-premier-lig-43414413"
+          "title": "Ferrari'de yeni patron bilmecesi: 3 aday!",
+          "summary": "Formula 1 takımlarından Ferrari'de takım patronu Frederic Vasseur, dört yıllık görev süresinin ardından istifa etmişti. Vasseur'ün ayrılığının ardından yeni takım patronunu belirlemek için çalışmalarına başlayan Ferrari yönetimi 3 adayı gözüne kestirdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ferraride-yeni-patron-bilmecesi-3-aday-43415501"
         },
         {
-          "title": "Volkan Demirel: '5-6 transferle lige tutunabiliriz!'",
-          "summary": "Gaziantep FK Teknik Direktörü Volkan Demirel, Beşiktaş karşılaşmasının ardından mağlubiyeti değerlendirdi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/volkan-demirel-5-6-transferle-lige-tutunabiliriz-43414337"
+          "title": "Fenerbahçe-Trabzonspor maçının VAR kayıtları açıklandı: 'Kontrolsüz müdahale!'",
+          "summary": "Trendyol Süper Lig'de 15. haftanın VAR kayıtları yayınlandı. Türkiye Futbol Federasyonu Merkez Hakem Kurulu, kayıtları YouTube üzerinden yayına verdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-trabzonspor-macinin-var-kayitlari-aciklandi-kontrolsuz-mudahale-43415463"
         },
         {
-          "title": "Vincenzo Italiano: 'Böyle devam etmemiz gerekiyor, doğru yoldayız'",
-          "summary": "Beşiktaş Teknik Direktörü Vincenzo Italiano, Gaziantep FK'yı 3-1 mağlup ettikleri maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/vincenzo-italiano-boyle-devam-etmemiz-gerekiyor-dogru-yoldayiz-43414340"
+          "title": "Ryan Babel'den Türkiye itirafı: 'Antrenman bile kendilerini yere atıyorlardı!'",
+          "summary": "Bir dönem ülkemizde Kasımpaşa, Galatasaray, Beşiktaş ve Eyüpspor'da top koşturan Ryan Babel, Türkiye'de birlikte oynadığı Güney Amerikalı futbolcular ile ilgili yıllar sonra bir itirafta bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ryan-babelden-turkiye-itirafi-antrenman-bile-kendilerini-yere-atiyorlardi-43415391"
         },
         {
-          "title": "Dusan Vlahovic'ten transfer iddialarına yanıt: 'Ben buradayım, Beşiktaş'tayım!'",
-          "summary": "Beşiktaş'ta Hyeon-gyu Oh, Dusan Vlahovic ve Yasin Özcan, 3-1 kazanılan Gaziantep FK maçının ardından değerlendirmelerde bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/dusan-vlahovicten-transfer-iddialarina-yanit-ben-buradayim-besiktastayim-43414334"
+          "title": "Lukaku'dan karar! Fenerbahçe'den ayrılık, transfere indirim",
+          "summary": "Fenerbahçe'nin Belçikalı forveti Romelu Lukaku, ayrılığın eşiğinde. Bununla beraber Lukaku'ya Avrupa'nın dev kulübü talip oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/lukakudan-karar-fenerbahceden-ayrilik-transfere-indirim-43415255"
         },
         {
-          "title": "Hyeon-gyu Oh'tan tarihe geçen çıkış! Cenk Tosun'dan sonra bir ilk",
-          "summary": "Beşiktaş'ın Gaziantep FK'yı 3-1 mağlup ettiği karşılaşmaya Hyeon-gyu Oh damga vurdu. Oyuna sonradan dahil olan Güney Koreli golcü, 4 dakika içinde attığı iki golle galibiyeti getirdi ve Cenk Tosun'un ardından bir ilki başardı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/hyeon-gyu-ohtan-tarihe-gecen-cikis-cenk-tosundan-sonra-bir-ilk-43414266"
+          "title": "Sürprizleri Buldu 840 TL’ye 527.261 TL Kazandı! İşte Misli’de Günün Kazanan Altılısı…",
+          "summary": "At yarışı tutkusu Misli’de yaşanıyor, Misli üyeleri kazanmaya devam ediyor! Dün koşulan Bursa 6’lı Ganyan koşularında Misli üyesi, 840 TL’ye 527.261 TL kazandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/surprizleri-buldu-840-tlye-527-261-tl-kazandi-iste-mislide-gunun-kazanan-altilisi-43415248"
         },
         {
-          "title": "PUBG Mobile Dünya Şampiyonası espor, müzik ve eğlence dünyasını İstanbul’da buluşturdu",
-          "summary": "Toplam 3 milyon dolarlık ödül havuzuna sahip 2026 PUBG MOBILE Dünya Şampiyonası (PMGC), 11-13 Aralık tarihlerinde dünyanın en iyi 16 takımını, uluslararası sanatçıları ve içerik üreticilerini İstanbul’da bir araya getirdi. Karşılaşmalar 20’den fazla dilde canlı olarak yayımlanırken Türkiye’nin 11 şehrinde düzenlenen izleme etkinliklerine binlerce oyunsever katıldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/pubg-mobile-dunya-sampiyonasi-espor-muzik-ve-eglence-dunyasini-istanbulda-bulusturdu-43414265"
+          "title": "Avrupa'nın beklediği EuroLeague toplantısından franchise onayı çıkmadı! AS: 'Fikir birliği yok'",
+          "summary": "Avrupa basketbolunda merakla beklenen EuroLeague hissedarlar toplantısından franchise onayı bir kez daha çıkmadı. Barcelona'daki toplantının perde arkasını \"EuroLeague'de fikir birliği yok\" manşetiyle aktaran İspanyol spor gazetesi AS'a göre, en belirgin çekince Real Madrid'den geldi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/avrupanin-bekledigi-euroleague-toplantisindan-franchise-onayi-cikmadi-as-euroleaguede-fikir-birligi-yok-43415225"
         }
       ]
     },
     "teknoloji": {
-      "text": "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu. Makineler asırlık bilmeceleri tek tek çözüyor. Matematik dünyasında insan aklı devri kapanıyor mu?. 4 milyar dolarlık anlaşma. Netflix, Dünya Kupası'nın yayın haklarını satın aldı. BioNTech kurucularının yeni şirketine teknoloji transferi gerçekleşmeyecek. OpenAI yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı. Türk yapay zekası BİLGE kullanıma sunuldu: ChatGPT ve Claude'dan farkı ne?. İlk 24 saatte 3,8 milyar dolar kazandıran GTA 6, yılın oyunu oldu.",
+      "text": "Apple akıllı saatler için yapay zeka dinleme özelliklerini erteledi. Apple'dan son dakika kararı! Dün duyurdu, bugün erteledi. Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu. Makineler asırlık bilmeceleri tek tek çözüyor. Matematik dünyasında insan aklı devri kapanıyor mu?. 4 milyar dolarlık anlaşma. Netflix, Dünya Kupası'nın yayın haklarını satın aldı. BioNTech kurucularının yeni şirketine teknoloji transferi gerçekleşmeyecek. OpenAI yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı.",
       "items": [
+        {
+          "title": "Apple akıllı saatler için yapay zeka dinleme özelliklerini erteledi",
+          "summary": "Apple, akıllı saatlerindeki yapay zeka destekli dinleme özelliklerini, gizlilik endişeleri nedeniyle erteledi ve son güncellemeden çıkardı. CNBC televizyonunun haberine göre, Apple, akıllı saatlerinde dün kullanıma açmayı planladığı Siri Recap ve Live Rewind adlı yapay zeka destekli dinleme özelliklerinin son güncellemeden çıkarıldığını duyurdu.",
+          "source": "https://www.ntv.com.tr/teknoloji/apple-dun-duyurdugu-ozelligi-bugun-cikardi-1755690"
+        },
+        {
+          "title": "Apple'dan son dakika kararı! Dün duyurdu, bugün erteledi",
+          "summary": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi.",
+          "source": "https://www.hurriyet.com.tr/teknoloji/appledan-son-dakika-karari-dun-duyurdu-bugun-erteledi-43415098"
+        },
         {
           "title": "Instagram, WhatsApp ve Facebook çöktü mü? 14 Aralık META erişim sorunu",
           "summary": "Meta şirketi çatısı altındaki WhatsApp, Facebook, Instagram ve Threads uygulamalarında dünya genelinde yaşanan kesintinin giderildiği duyuruldu. Meta ise bir açıklamayla özür diledi. ABD merkezli Meta Platforms Inc. teknoloji şirketinin hizmetlerinde kesintiler yaşandığı bildirildi. Kullanıcılar yazılı mesaj göndermede sorun yaşamazken, birkaç saat boyunca fotoğraf, video ve sticker göndermekte sorun yaşadı. Şirketten yapılan açıklamada gerekli düzeltmelerin yapıldığı belirtildi.",
@@ -190,22 +200,27 @@
           "title": "OpenAI yeni yapay zeka modeli GPT-6.3 Astra'yı tanıttı",
           "summary": "OpenAI, bugüne kadarki en gelişmiş yapay zeka modeli GPT-6.3 Astra'yı tanıttı. Model, ses ve videoları doğrudan analiz edip, insan müdahalesi olmadan bir görev üzerinde 24 saatten fazla çalışabiliyor. OpenAI, bugüne kadarki en gelişmiş yapay zeka modeli GPT-6.3 Astra'yı tanıttı. Ses ve videoları doğrudan analiz edebilen yeni model, insan müdahalesi olmadan bir görev üzerinde 24 saatten uzun süre çalışabiliyor.",
           "source": "https://www.ntv.com.tr/teknoloji/openai-yeni-yapay-zeka-modeli-gpt-63-astrayi-tanitti-1755073"
-        },
-        {
-          "title": "Türk yapay zekası BİLGE kullanıma sunuldu: ChatGPT ve Claude'dan farkı ne?",
-          "summary": "Türk yapay zeka uygulaması BİLGE, kullanıma sunuldu. BİLGE; ChatGPT, Claude gibi modellerden farklı olarak kullanıcıların kendi sisteminde çalışıyor. TÜBİTAK Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi (BİLGEM) tarafından geliştirilen Türkçe büyük dil modeli ailesi BİLGE, vatandaşların kullanımına sunuldu.",
-          "source": "https://www.ntv.com.tr/teknoloji/turk-yapay-zekasi-bilge-kullanima-sunuldu-chatgpt-ve-claudedan-farki-ne-1755010"
-        },
-        {
-          "title": "İlk 24 saatte 3,8 milyar dolar kazandıran GTA 6, yılın oyunu oldu",
-          "summary": "Rockstar Games imzalı GTA 6, Los Angeles'ta düzenlenen Game Awards gecesinde Yılın Oyunu dahil sekiz kategoride ödüle uzandı. Rockstar Games tarafından geliştirilip yayınlanan Grand Theft Auto VI (GTA 6), ABD'nin Los Angeles kentinde dün yapılan Game Awards töreninde gecenin en büyük ödülü olan Yılın Oyunu ödülünü kazandı.",
-          "source": "https://www.ntv.com.tr/teknoloji/galeri-ilk-24-saatte-38-milyar-dolar-kazandiran-gta-6-yilin-oyunu-oldu-1755008"
         }
       ]
     },
     "saglik": {
-      "text": "İyileştim derken yeniden hasta olabilirsiniz. 3 nedeni var. C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük. İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\". Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor. Grip vakaları pik noktasına yaklaştı. Telegram'da zayıflama iğnesi skandalı. Sahte ilaçları Türkiye'ye getirip satıyorlar. Zayıflama ilaçlarında meme kanseri umudu.",
+      "text": "FDA'dan tarihi onay. Tek kan örneğiyle birden fazla kanser tespit edilebilecek. Sağlıklı diye ilgi görüyor ama tüketimi aynı değil. Soğuk havalarda çoğu kişi tercih ediyor. Enerji verici özelliği var. Sağlıklı diye talep çok. İyileştim derken yeniden hasta olabilirsiniz. 3 nedeni var. C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük. İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\". Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor.",
       "items": [
+        {
+          "title": "FDA'dan tarihi onay. Tek kan örneğiyle birden fazla kanser tespit edilebilecek",
+          "summary": "ABD Gıda ve İlaç Dairesi (FDA), tek bir kan örneğiyle birden fazla kanser türünün tespit edilmesini amaçlayan Galleri adlı teste onay verdi. ABD Gıda ve İlaç Dairesi (FDA), tek bir kan örneğiyle birden fazla kanser türünün tespit edilmesini amaçlayan Galleri adlı teste onay verdi. Galleri, FDA onayı alan ilk çoklu kanser tespit testi oldu. Test, halihazırda kanser şüphesiyle tıbbi değerlendirmeden geçmeyen 50 yaş ve üzerindeki yetişkinlerde kullanılabilecek.",
+          "source": "https://www.ntv.com.tr/saglik/tek-kan-ornegiyle-kanser-taramasi-fdadan-tarihi-onay-1755701"
+        },
+        {
+          "title": "Sağlıklı diye ilgi görüyor ama tüketimi aynı değil. Soğuk havalarda çoğu kişi tercih ediyor",
+          "summary": "Van'da havaların soğumasıyla birlikte bitkisel ürünlere ilgi artarken, aktarlar vatandaşlara bu ürünlerin bilinçli tüketilmesi konusunda uyarılarda bulundu. Van'da kış mevsiminin etkisini göstermesiyle birlikte vatandaşların bitkisel ürünlere ilgisi arttı. Soğuk havalarla birlikte kapalı alanlarda geçirilen sürenin uzaması ve ani sıcaklık değişimleri, vatandaşların kış aylarında bağışıklık sistemini destekleyici ürünlere yönelmesine neden oldu.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-saglikli-diye-ilgi-goruyor-ama-tuketimi-ayni-degil-soguk-havalarda-cogu-kisi-tercih-ediyor-1755651"
+        },
+        {
+          "title": "Enerji verici özelliği var. Sağlıklı diye talep çok",
+          "summary": "Gaziantep'te soğuk havalarda enerji verici özellikleriyle öne çıkan kuru üzüm, pestil ve cevizli sucuk gibi doğal ürünler vatandaşlardan yoğun ilgi görüyor. Kış mevsiminin etkisini gösterdiği Gaziantep'te vatandaşlar, soğuk havalarda tüketilen geleneksel lezzetlere yöneldi. Özellikle kuru üzüm, pestil, cevizli sucuk ve muska, hem besleyici özellikleri, soğuk havada sıcak tutması hem de atıştırmalık olarak tercih edilmeleri nedeniyle tezgahlarda ön plana çıktı.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-enerji-verici-ozelligi-var-saglikli-diye-talep-cok-1755647"
+        },
         {
           "title": "İyileştim derken yeniden hasta olabilirsiniz. 3 nedeni var",
           "summary": "Havaların soğumasıyla birlikte hastalıklar da arttı. Uzmanlara göre İlk hastalığın belirtileri tamamen geçmeden vücutta ikinci bir enfeksiyon başlayabilir. Kış aylarında farklı solunum yolu virüslerinin eş zamanlı dolaşımı, art arda enfeksiyon geçirme ihtimalini artırırken bazı hastalarda öksürük, enfeksiyonun ardından haftalarca devam edebiliyor. İç Hastalıkları Uzmanı Dr.",
@@ -225,21 +240,6 @@
           "title": "Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor",
           "summary": "Kış mevsiminin gelmesiyle birlikte soğuk havadan korunmak amacıyla kapı ve pencerelerin kapatılması, kapalı alanlarda grip, COVID-19 ve diğer solunum yolu virüslerinin bulaşma riskini artırıyor. Havaların soğumasıyla birlikte hastalıklardan ve soğuk havadan korunmak amacıyla kapı ve pencereler kapalı tutuluyor. Ancak bu durum sandığınız gibi sizi hastalıklardan korumuyor olabilir. Göğüs Hastalıkları Uzmanı Prof. Dr.",
           "source": "https://www.ntv.com.tr/saglik/galeri-uzmani-saatte-en-az-5-kez-dis-ortam-havasiyla-degismelidiyerek-uyardiviruslere-davetiye-cikariyor-1755280"
-        },
-        {
-          "title": "Grip vakaları pik noktasına yaklaştı",
-          "summary": "Grip vakaları beklenenden erken zirveye yaklaşırken, hastalık özellikle ileri yaştakiler ve kronik rahatsızlığı bulunanlar için risk oluşturuyor.",
-          "source": "https://www.ntv.com.tr/saglik/video-grip-vakalari-pik-noktasina-yaklasti-1754771"
-        },
-        {
-          "title": "Telegram'da zayıflama iğnesi skandalı. Sahte ilaçları Türkiye'ye getirip satıyorlar",
-          "summary": "Kalem formda satılan zayıflama iğneleri yasa dışı yollarla internetten satılmaya başlandı. Uzmanı ise kontrolsüz kullanılan iğnelerin ciddi sağlık sorunlarına yol açabileceğine dikkat çekti. Kullananların sayısı gün geçtikçe artıyor. Fazla kilolarından kurtulmak isteyenler çareyi iğnelerde arıyor. Bakanlık onayı bulunmayan ve yasa dışı yollarla getirilen ilaçlar, mesajlaşma uygulaması Telegram üzerinden pazarlanmaya başladı. İstanbul Eczacı Odası Yönetim Kurulu Üyesi Simla Sezgin ise uyarıyor.",
-          "source": "https://www.ntv.com.tr/saglik/telegramda-zayiflama-ignesi-skandali-sahte-ilaclari-turkiyeye-getirip-satiyorlar-1754196"
-        },
-        {
-          "title": "Zayıflama ilaçlarında meme kanseri umudu",
-          "summary": "Yeni araştırma, GLP-1 grubu zayıflama ilaçlarının meme kanseri vakalarının tekrarlama riskini ve ölüm olasılığını azaltabileceğini ortaya koydu. Son dönemde obezite tedavisinde yaygın olarak kullanılan GLP-1 sınıfı kilo verme ilaçlarına ilişkin endişeler sürerken, yeni keşifler de gelmeye devam ediyor.",
-          "source": "https://www.ntv.com.tr/saglik/zayiflama-ilaclari-meme-kanseri-tedavisinde-umudu-1754137"
         }
       ]
     },
