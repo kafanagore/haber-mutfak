@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-17T04:00:04.192Z",
+  "generatedAt": "2026-12-17T10:00:06.304Z",
   "categories": {
     "gundem": {
-      "text": "Otomobilden indi, bebek süsü verdiği yorganla dilendi. Sivas’ta doktor eşini öldüren başsavcı yaşamına son verdi. AK Parti Genel Sekreteri İnan'dan 'Rota Yeniden Oluşturuldu' paylaşımı. HSK, Gökçeada'yı Keşan Ağır Ceza Mahkemesi yargı çevresine bağladı. İletişim Başkanı Duran'dan Cumhurbaşkanlığı bütçesinin kabulüne ilişkin paylaşım. TBMM Başkanı Kurtulmuş, şehit ailelerini ve gazileri temsil eden STK'lerin katıldığı programda konuştu. Hakkari'de eğitime kar arası.",
+      "text": "Türk F-16'ları Romanya semalarında! MSB'den NATO görevi paylaşımı. MSB'den F-35 açıklaması. \"ABD ile temaslar sürüyor\". Kardeşi toprağa verildi, Murat hâlâ aranıyor! Çalışmalar 5'inci gününde. MSB'den S-400 ve F-35 açıklaması: Devir işlemlerinin ardından süreç eş zamanlı yürütülebilecek. Yeni doğan bebeği para karşılığı teslim edip parka bırakmışlar! 6 şüpheli adliyede. İstanbul'da korkunç olay: Kayınvalidesi ile tartıştı; kendi çocuğunu öldürdü. Hakkari'de J-İHA destekli uyuşturucu operasyonu: 406 kilo ele geçirildi.",
       "items": [
         {
-          "title": "Otomobilden indi, bebek süsü verdiği yorganla dilendi",
-          "summary": "İstanbul Sarıyer'de bir otomobilden indikten sonra kılık değiştirerek dilencilik yapan bir kadın zabıta tarafından yakalandı. Sarıyer'de vatandaşların duygularını istismar ederek dilencilik yapan kadın suçüstü yakalandı. Olay dün Maslak'ta meydana geldi. Bir otomobilden indikten sonra üzerine eski kıyafetler giyen, sırtına da bebek izlenimi verecek şekilde yorgan bağlayan bir kadının görüntüleri sosyal medyada paylaşıldı.",
-          "source": "https://www.ntv.com.tr/turkiye/otomobilden-indi-bebek-susu-verdigi-yorganla-dilendi-1755887"
+          "title": "Türk F-16'ları Romanya semalarında! MSB'den NATO görevi paylaşımı",
+          "summary": "MSB, Romanya'daki NATO hava polisliği görevinden görüntüler paylaştı. Türk Hava Kuvvetleri, 5 F-16 ve 109 personelle NATO hava sahasında görev yapıyor.",
+          "source": "https://www.hurriyet.com.tr/gundem/turk-f-16lari-romanya-semalarinda-msbden-nato-gorevi-paylasimi-43417334"
         },
         {
-          "title": "Sivas’ta doktor eşini öldüren başsavcı yaşamına son verdi",
-          "summary": "Sivas’ta asistan doktor eşi Nazlı Can Eroğlu'nu tabancayla vurarak öldüren Cumhuriyet Başsavcısı Yunus Kağan Eroğlu, aynı silahla yaşamına son verdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/sivasta-doktor-esini-olduren-bassavci-yasamina-son-verdi-43416880"
+          "title": "MSB'den F-35 açıklaması. \"ABD ile temaslar sürüyor\"",
+          "summary": "Milli Savunma Bakanlığı (MSB) F-35'lerle ilgili ABD'yle temasların sürdüğünü belirtti. Açıklamada \"Teslimat takvimi süreç ve tedarik görüşmeleri neticesinde şekillenecek\" denildi. Türkiye'nin F-35 programına dahil edilmesi ve bunun için S-400'leri elden çıkarması, son günlerin en önemli gündem başlıklarından birini oluşturuyor. Milli Savunma Bakanlığı'nın haftalık basın bilgilendirme toplantısında da konuya geniş bir yer ayrıldı.",
+          "source": "https://www.ntv.com.tr/turkiye/msbden-f-35-aciklamasi-abd-ile-temaslar-suruyor-1755965"
         },
         {
-          "title": "AK Parti Genel Sekreteri İnan'dan 'Rota Yeniden Oluşturuldu' paylaşımı",
-          "summary": "AK Parti Genel Sekreteri ve İzmir Milletvekili Eyyüp Kadir İnan, sanal medya hesabından ‘Rota Yeniden Oluşturuldu’ mesajıyla video paylaştı.",
-          "source": "https://www.hurriyet.com.tr/gundem/ak-parti-genel-sekreteri-inandan-rota-yeniden-olusturuldu-paylasimi-43416874"
+          "title": "Kardeşi toprağa verildi, Murat hâlâ aranıyor! Çalışmalar 5'inci gününde",
+          "summary": "Antalya'da kardeşi Berat ile birlikte dereye düşerek kaybolan 10 yaşındaki Murat Çakar'ı arama çalışmaları 5'inci gününe girdi. Berat'ın cansız bedeninin bulunduğu bölgede aramalarını yoğunlaştıran ekipler, Tekke Deresi'ni denize kadar tarıyor. Hava araçlarının da destek verdiği çalışmalarda su içi ve sazlık alanlar kontrol ediliyor.",
+          "source": "https://www.hurriyet.com.tr/gundem/kardesi-topraga-verildi-murat-hala-araniyor-calismalar-5inci-gununde-43417297"
         },
         {
-          "title": "HSK, Gökçeada'yı Keşan Ağır Ceza Mahkemesi yargı çevresine bağladı",
-          "summary": "Hakimler ve Savcılar Kurulu’nun (HSK), Gökçeada ilçesinin Keşan Ağır Ceza Mahkemesi yargı çevresine bağlanmasına ilişkin kararı Resmi Gazete’de yayımlandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/hsk-gokceadayi-kesan-agir-ceza-mahkemesi-yargi-cevresine-bagladi-43416873"
+          "title": "MSB'den S-400 ve F-35 açıklaması: Devir işlemlerinin ardından süreç eş zamanlı yürütülebilecek",
+          "summary": "Milli Savunma Bakanlığı (MSB), S-400 hava savunma sistemleri, CAATSA yaptırımları ile F-35 ve F-16 tedarikine ilişkin açıklama yaptı. ABD ile temesların sürdüğü belirtilen açıklamada, S-400 hava savunma sistemlerinin devir işlemlerinin tamamlanmasının ardından CAATSA yaptırımlarının kaldırılması ve F-35 tedarikinin önündeki hukuki engellerin aşılmasına yönelik sürecin eş zamanlı olarak yürütülebileceği bildirildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/msbden-s-400-ve-f-35-aciklamasi-devir-islemlerinin-ardindan-surec-es-zamanli-yurutulebilecek-43417264"
         },
         {
-          "title": "İletişim Başkanı Duran'dan Cumhurbaşkanlığı bütçesinin kabulüne ilişkin paylaşım",
-          "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Türkiye Büyük Millet Meclisi (TBMM) Genel Kurulunda kabul edilen Cumhurbaşkanlığı 2027 yılı bütçesinin ülke ve millet için hayırlı olmasını diledi.",
-          "source": "https://www.hurriyet.com.tr/gundem/iletisim-baskani-durandan-cumhurbaskanligi-butcesinin-kabulune-iliskin-paylasim-43416863"
+          "title": "Yeni doğan bebeği para karşılığı teslim edip parka bırakmışlar! 6 şüpheli adliyede",
+          "summary": "Şanlıurfa'da ağacın altında battaniyeye sarılı halde bulunan 1 günlük bebeğin nasıl terk edildiği ortaya çıktı. Evde gerçekleşen doğumun ardından bir sağlık kabini çalışanının aracılığıyla para karşılığı 2 kadına teslim edilen bebeğin parka bırakıldığı belirlendi. Polis, 63 kameraya ait 218 saatlik görüntüyü inceleyerek 6 şüpheliyi yakaladı. Bebeğin sağlık durumunun iyi olduğu öğrenildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/yeni-dogan-bebegi-para-karsiligi-teslim-edip-parka-birakmislar-6-supheli-adliyede-43417246"
         },
         {
-          "title": "TBMM Başkanı Kurtulmuş, şehit ailelerini ve gazileri temsil eden STK'lerin katıldığı programda konuştu",
-          "summary": "Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, \"Şehitlerimizin ve gazilerimizin hatıralarına en ufak bir halel getirmeden yolumuza devam edeceğiz. İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz, sonuç alacağız ve bu memlekette bir daha asla terör yer bulamayacaktır.\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/tbmm-baskani-kurtulmus-sehit-ailelerini-ve-gazileri-temsil-eden-stklerin-katildigi-programda-konustu-43416859"
+          "title": "İstanbul'da korkunç olay: Kayınvalidesi ile tartıştı; kendi çocuğunu öldürdü",
+          "summary": "İstanbul Maltepe'de kan donduran bir olay yaşandı. 12 yaşındaki kızı Mira Demirel ile eski kayınvalidesi Ş.E.’nin evine giden Şükrü Demirel, Ş.E. ile tartışmaya başladı. Tartışmanın büyümesi üzerine Şükrü Demirel yanındaki kızı Mira Demirel’i silahla öldürdü. Saldırgan baba, eski eşinin annesi Ş.E.’yi de öldürmek istedi ancak tabanca tutukluk yaptı. Baba Şükrü Demirel olayın ardından polis ekipleri tarafından gözaltına alındı.",
+          "source": "https://www.hurriyet.com.tr/gundem/istanbulda-korkunc-olay-12-yasindaki-kizini-silahla-vurup-oldurdu-43417234"
         },
         {
-          "title": "Hakkari'de eğitime kar arası",
-          "summary": "Hakkari kent merkezinde kar yağışı nedeniyle okullar 17 Aralık'ta tatil edildi. Hakkari Valiliği, kent merkezinde etkili olan kuvvetli kar yağışı ve olumsuz hava şartları nedeniyle 17 Aralık Perşembe günü eğitime bir gün ara verildiğini duyurdu. Çukurca ilçesinde ise taşımalı eğitim kapsamındaki öğrenciler için tatil kararı alındı. Hakkari Valiliği tarafından yapılan açıklamada, Meteoroloji 14.",
-          "source": "https://www.ntv.com.tr/turkiye/hakkaride-egitime-kar-arasi-1755872"
+          "title": "Hakkari'de J-İHA destekli uyuşturucu operasyonu: 406 kilo ele geçirildi",
+          "summary": "Hakkari'de jandarmanın J-İHA destekli narkotik operasyonunda 406 kilo uyuşturucu ele geçirildi. Operasyonda skunk, metamfetamin ve eroin bulundu.",
+          "source": "https://www.hurriyet.com.tr/gundem/hakkaride-j-iha-destekli-uyusturucu-operasyonu-406-kilo-ele-gecirildi-43417231"
         }
       ]
     },
     "dunya": {
-      "text": "Zelenski, Putin'in Moskova davetini reddetti. Irak Başbakanı Zeydi'den orduya Ketaib Hizbullah'ın bulunduğu tartışmalı bölgeye ilerleme talimatı. Tom Barrack'ın görev süresi uzatıldı. Irak'ta İran destekli milislere karşı adım. Başbakan Zeydi orduya talimat verdi. Türkiye, İsrail'in Suriye'deki BM saldırısının uluslararası hukuku hiçe sayan bir örnek olduğunu bildirdi. İsrail, Suriye'de BM tesisini vurdu: 4 barış gücü askeri hayatını kaybetti. Kraliyet ailesinden Prens Harry ve eşi Markle’ı şoke eden yanıt: Bir gece de olsa kalamazsınız.",
+      "text": "Daha fazla Epstein belgesi açıklanmasına Trump'tan veto. Yılbaşı öncesi havacılık sektöründen uyarı. Uçuşlar aksayabilir. Özel jet şehrin ortasına düşmüştü! Son konuşmaları ortaya çıktı. Suriye'de BM yerleşkesini vuran İsrail'den \"topçu ateşi\" kararı. Türkiye'den sert tepki. Güney Kore'de üniversite sınavında kopya çeken 6 kişinin cezası belli oldu. Hindistan'da maden faciasında hayatını kaybedenlerin sayısı 33'e çıktı. Trump yönetiminin planı Temsilciler Meclis'ine takıldı! 1,15 trilyon dolarlık tasarı reddedildi.",
       "items": [
         {
-          "title": "Zelenski, Putin'in Moskova davetini reddetti",
-          "summary": "Ukrayna Devlet Başkanı Volodimir Zelenski, Rusya Devlet Başkanı Vladimir Putin'in barış müzakereleri için Moskova'da görüşme davetini \"İşler böyle yürümüyor.\" diyerek reddetti. Ukrayna Devlet Başkanı Volodimir Zelenski, Fransa'nın başkenti Paris'te Ukrayna'ya destek için oluşturulan Antibalistik Füze Koalisyonu toplantısına katıldı.",
-          "source": "https://www.ntv.com.tr/dunya/zelenski-putinin-moskova-davetini-reddetti-1755882"
+          "title": "Daha fazla Epstein belgesi açıklanmasına Trump'tan veto",
+          "summary": "ABD Başkanı Donald Trump, fuhuş ağı kurmakla yargılanırken hapishanede ölü bulunan Jeffrey Epstein ile ilgili daha fazla belge yayınlanmasını öngören yasayı sürenin dolmasına 20 dakika kala veto etti. ABD Başkanı Donald Trump, reşit olmayan kız çocuklarına yönelik fuhuş ağı kurduğu iddiasıyla yargılandığı sırada hapishanede ölü bulunan Jeffrey Epstein dosyasına ilişkin daha fazla belgenin açıklanmasını ve bunun için yasal mekanizmalar kurulmasını öngören \"Epstein Dosyaları Şeffaflık Yasası 2\" tasarısını veto etti.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-daha-fazla-epstein-belgesi-aciklanmasina-trumptan-veto-1755971"
         },
         {
-          "title": "Irak Başbakanı Zeydi'den orduya Ketaib Hizbullah'ın bulunduğu tartışmalı bölgeye ilerleme talimatı",
-          "summary": "Irak Başbakanı Ali ez-Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/irak-basbakani-zeydiden-orduya-ketaib-hizbullahin-bulundugu-tartismali-bolgeye-ilerleme-talimati-43416843"
+          "title": "Yılbaşı öncesi havacılık sektöründen uyarı. Uçuşlar aksayabilir",
+          "summary": "Avrupa'nın önde gelen havayolu ve havalimanı birlikleri, Avrupa Birliği'nin yeni dijital Giriş/Çıkış Sistemi'ndeki (EES) eksikliklerin giderilmesi için Avrupa Komisyonu ve üye ülkelere çağrı yaptı. Avrupa'nın önde gelen havayolu ve havalimanı birlikleri, AB'nin yeni dijital sınır kontrol sistemindeki aksaklıkların bir an önce çözülmesi için Avrupa Komisyonu ve üye ülkelere seslendi.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-yilbasi-oncesi-havacilik-sektorunden-uyari-ucuslar-aksayabilir-1755960"
         },
         {
-          "title": "Tom Barrack'ın görev süresi uzatıldı",
-          "summary": "ABD, Tom Barrack’ın Suriye ve Irak Özel Temsilcisi olarak görev süresini uzattı. ABD yönetimi, ABD'nin Ankara Büyükelçisi Tom Barrack’ın Suriye ve Irak Özel Temsilcisi olarak görev süresini 6 ay daha uzattığını duyurdu. AA muhabirine konuyla ilgili bir açıklama yapan bir ABD Dışişleri Bakanlığı sözcüsü, Barrack'ın diplomatik görevine ilişkin güncel durumu paylaştı.",
-          "source": "https://www.ntv.com.tr/dunya/tom-barrackin-gorev-suresi-uzatildi-1755877"
+          "title": "Özel jet şehrin ortasına düşmüştü! Son konuşmaları ortaya çıktı",
+          "summary": "Florida'da dokuz kişinin hayatını kaybettiği özel jet faciasına ilişkin yeni ayrıntılar ortaya çıktı. Pilotların kaza öncesinde hava trafik kontrolüyle yaptığı son konuşmalar dehşete düşürdü.",
+          "source": "https://www.hurriyet.com.tr/dunya/ozel-jet-sehrin-ortasina-dusmustu-son-konusmalari-ortaya-cikti-43417256"
         },
         {
-          "title": "Irak'ta İran destekli milislere karşı adım. Başbakan Zeydi orduya talimat verdi",
-          "summary": "Irak'ta Bağdat yönetimi ile İran destekli milisler arasında gerilim tırmanıyor. Irak Başbakanı Ali Zeydi, orduya İran destekli milislerin etkili olduğu bölgeye ilerleme talimatı verdi. Irak Başbakanı Ali ez-Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi. Irak resmi ajansı INA'ya göre Zeydi, ordunun 9. Zırhlı Tümeni'nin Babil vilayetine bağlı Curf es-Sahar'a hareket etmesini istedi.",
-          "source": "https://www.ntv.com.tr/dunya/irakta-iran-destekli-milislere-karsi-adim-basbakan-zeydi-orduya-talimat-verdi-1755875"
+          "title": "Suriye'de BM yerleşkesini vuran İsrail'den \"topçu ateşi\" kararı. Türkiye'den sert tepki",
+          "summary": "İsrail ordusu, Suriye'deki Şeyh Dağı'nda bulunan Birleşmiş Milletler (BM) yerleşkesine düzenlediği, 4 BM askerinin hayatını kaybettiği saldırının ardından Suriye'ye topçu ateşini askıya aldı. İsrail ordusu, Suriye'nin güneyinde işgal altında tuttuğu Şeyh (Hermon) Dağı'ndaki Birleşmiş Milletler (BM) yerleşkesine dün düzenlediği saldırının ardından topçu ateşinin askıya alınmasına karar verdi.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-suriyede-bm-yerleskesini-vuran-israilden-topcu-atesi-karari-turkiyeden-sert-tepki-1755954"
         },
         {
-          "title": "Türkiye, İsrail'in Suriye'deki BM saldırısının uluslararası hukuku hiçe sayan bir örnek olduğunu bildirdi",
-          "summary": "Dışişleri Bakanlığı, İsrail'in Suriye'deki Birleşmiş Milletler Ateşkes Gözlem Gücü'ne (UNDOF) ait yerleşkeyi hedef alan saldırısının, İsrail’in uluslararası hukuku hiçe sayan eylemlerinin yeni bir örneği olduğunu belirtti.",
-          "source": "https://www.hurriyet.com.tr/dunya/turkiye-israilin-suriyedeki-bm-saldirisinin-uluslararasi-hukuku-hice-sayan-bir-ornek-oldugunu-bildirdi-43416830"
+          "title": "Güney Kore'de üniversite sınavında kopya çeken 6 kişinin cezası belli oldu",
+          "summary": "Güney Kore'de üniversiteye kabul sınavında teknolojik cihazlar aracılığıyla hile yaptıkları belirlenen 6 adaya, 10 yıl süreyle sınava katılmama cezası verildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/guney-korede-universite-sinavinda-kopya-ceken-6-kisinin-cezasi-belli-oldu-43417230"
         },
         {
-          "title": "İsrail, Suriye'de BM tesisini vurdu: 4 barış gücü askeri hayatını kaybetti",
-          "summary": "İsrail ordusu, Suriye'nin güneyindeki Hermon Dağı'nda Birleşmiş Milletler'e (BM) ait bir tesisi topçu ateşiyle vurdu. İsrail basını, saldırıda 4 BM barış gücü askerinin hayatını kaybettiğini duyurdu İsrail ordusu, işgal altındaki Golan Tepeleri bölgesinde bulunan Hermon Dağı'nda Birleşmiş Milletler Kuvvetlerin Ayrıştırılması Gözlem Gücü'ne (UNDOF) ait bir tesisi topçu ateşiyle vurdu. İsrail basını, saldırıda dört BM barış gücü askerinin hayatını kaybettiğini, yaklaşık 10 askerin ise yaralandığını bildirdi.",
-          "source": "https://www.ntv.com.tr/dunya/israil-suriyede-bm-tesisini-vurdu-iki-baris-gucu-askeri-hayatini-kaybetti-1755852"
+          "title": "Hindistan'da maden faciasında hayatını kaybedenlerin sayısı 33'e çıktı",
+          "summary": "Hindistan'ın doğusundaki Batı Bengal eyaletinde patlama gerçekleşen kömür madeninde arama kurtarma çalışmalarının sürdüğü bildirildi. Madende yaşamını yitirenlerin sayısı 33'e yükseldi.",
+          "source": "https://www.hurriyet.com.tr/dunya/hindistanda-maden-faciasinda-hayatini-kaybedenlerin-sayisi-33e-cikti-43417132"
         },
         {
-          "title": "Kraliyet ailesinden Prens Harry ve eşi Markle’ı şoke eden yanıt: Bir gece de olsa kalamazsınız",
-          "summary": "Londra'yı ziyaret eden İngiltere Kralı 3. Charles'ın küçük oğlu Prens Harry, eşi Meghan Markle ve çocuklarının Kraliyet ailesine ait saraylardan birinde bir gece kalma talebinin reddedildiği belirtildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/kraliyet-ailesinden-prens-harry-ve-esi-marklein-talebine-yanit-bir-gece-de-olsa-kalamazsin-43416717"
+          "title": "Trump yönetiminin planı Temsilciler Meclis'ine takıldı! 1,15 trilyon dolarlık tasarı reddedildi",
+          "summary": "ABD Başkanı Donald Trump yönetimi tarafından Temsilciler Meclisi'ne sunulan 1,15 trilyon dolarlık Ulusal Savunma Yetkilendirme Yasası (NDAA) 205'e karşı 216 oyla reddedildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/trump-yonetiminin-plani-temsilciler-meclisine-takildi-1-15-trilyon-dolarlik-tasari-reddedildi-43417125"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Bayern Münih'te Sacha Boey kararı! Satılığa çıktı. Kızılyıldız-Trabzonspor maçı öncesi Reis, Salah itirafında bulundu: İlk kez oynayacağız. Beşiktaş, Fenerbahçe'ye rakip oldu! Şart: 25 milyon Euro. Galatasaray'a Sane yerine transfer! 40 milyon Euro. Fenerbahçeli Oosterwolde'ye transfer sürprizi! Rakip Beşiktaş'tan. Zeynep Mestan ve Turgutluspor başkanı arasında kriz çıktı: Benim sayemde orada!. Erzincan Teknik Direktörü Ümit Özat'tan Fenerbahçe maçı açıklaması.",
+      "text": "Hakan Çalhanoğlu'ndan Arda Güler ve Kenan Yıldız için Ballon d'Or beklentisi. Beşiktaş masada! Dünya yıldızı 40 milyon Euro. Süper Lig'de 16. haftanın hakemleri açıklandı. Alperen Şengün 15 sayıyla oynadı: Rockets, Bucks'ı devirdi. Mourinho'dan Endrick sözleri: 'Takımda kalacak!'. Fenerbahçe 2 eksikle Kasımpaşa'ya konuk olacak. Fenerbahçe'den transferde bir taşla iki kuş! Dorgeles Nene için flaş takas iddiası.",
       "items": [
         {
-          "title": "Bayern Münih'te Sacha Boey kararı! Satılığa çıktı",
-          "summary": "Geçtiğimiz sezonun 2. yarısını Galatasaray'da geçiren Sacha Boey için Bayern Münih yönetimi kararını oyuncuya iletti. İşte ayrıntılar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/bayern-munihte-sacha-boey-karari-satiliga-cikti-43416829"
+          "title": "Hakan Çalhanoğlu'ndan Arda Güler ve Kenan Yıldız için Ballon d'Or beklentisi",
+          "summary": "İtalya'nın Inter takımında forma giyen milli futbolcu Hakan Çalhanoğlu, yılın futbolcusuna verilen Altın Top (Ballon d'Or) ödülünü gelecek yıllarda Arda Güler ve Kenan Yıldız'ın kazanabileceğini söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/hakan-calhanoglundan-arda-guler-ve-kenan-yildiz-icin-ballon-dor-beklentisi-43417323"
         },
         {
-          "title": "Kızılyıldız-Trabzonspor maçı öncesi Reis, Salah itirafında bulundu: İlk kez oynayacağız",
-          "summary": "Trabzonspor Teknik Direktörü Thomas Reis, Kızılyıldız maçı öncesi basın mensuplarına açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/kizilyildiz-trabzonspor-maci-oncesi-reis-salah-itirafinda-bulundu-ilk-kez-oynayacagiz-43416811"
+          "title": "Beşiktaş masada! Dünya yıldızı 40 milyon Euro",
+          "summary": "Beşiktaş, dünyaca ünlü yıldız futbolcunun transferi için şartları masaya yatırdı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-masada-dunya-yildizi-40-milyon-euro-43417326"
         },
         {
-          "title": "Beşiktaş, Fenerbahçe'ye rakip oldu! Şart: 25 milyon Euro",
-          "summary": "Fenerbahçe'nin transferiyle bir süredir ilgilendiği yıldız orta saha oyuncusu ile Beşiktaş, temas kurdu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-fenerbahceye-rakip-oldu-sart-25-milyon-euro-43416710"
+          "title": "Süper Lig'de 16. haftanın hakemleri açıklandı",
+          "summary": "Süper Lig'de 16. hafta maçlarında düdük çalacak hakemler belli oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/super-ligde-16-haftanin-hakemleri-aciklandi-43417279"
         },
         {
-          "title": "Galatasaray'a Sane yerine transfer! 40 milyon Euro",
-          "summary": "Galatasaray'ın ara transfer sezonunda Sane'nin yerine düşündüğü isim belli oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaraya-sane-yerine-transfer-40-milyon-euro-43416668"
+          "title": "Alperen Şengün 15 sayıyla oynadı: Rockets, Bucks'ı devirdi",
+          "summary": "NBA'de Houston Rockets, sahasında karşılaştığı Milwaukee Bucks'ı 122-111 mağlup ederken milli basketbolcu Alperen Şengün, mücadeleyi 15 sayı, 6 ribaunt, 5 asist, 3 top çalma ve 1 blokla tamamladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengun-15-sayiyla-oynadi-rockets-bucksi-devirdi-43417254"
         },
         {
-          "title": "Fenerbahçeli Oosterwolde'ye transfer sürprizi! Rakip Beşiktaş'tan",
-          "summary": "Fenerbahçeli Jayden Oosterwolde için ara transfer sezonunda teklif yapmaya hazırlanan Roma, Hollandalı futbolcunun alternatifini Beşiktaş'ta buldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceli-oosterwoldeye-transfer-surprizi-rakip-besiktastan-43416657"
+          "title": "Mourinho'dan Endrick sözleri: 'Takımda kalacak!'",
+          "summary": "Real Madrid Teknik Direktörü Jose Mourinho, Avila maçı öncesinde açıklamalarda bulundu. Portekizli teknik direktör, Endrick'in takımda kalacağını açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/mourinhodan-endrick-sozleri-takimda-kalacak-43417229"
         },
         {
-          "title": "Zeynep Mestan ve Turgutluspor başkanı arasında kriz çıktı: Benim sayemde orada!",
-          "summary": "Turgutluspor'un 22 yaşındaki teknik direktörü Zeynep Mestan'ın, kulüp başkanını istifaya davet ettiği iddia edildi. Bu iddianın ardından kulüp başkanı açıklamada bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/zeynep-mestan-ve-turgutluspor-baskani-arasinda-kriz-cikti-benim-sayemde-orada-43416619"
+          "title": "Fenerbahçe 2 eksikle Kasımpaşa'ya konuk olacak",
+          "summary": "Süper Lig'in 16. haftasında yarın deplasmanda Kasımpaşa ile karşılaşacak olan Fenerbahçe'de Marco Asensio ve Mert Hakan Yandaş devam eden sakatlıkları nedeniyle forma giyemeyecek.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-2-eksikle-kasimpasaya-konuk-olacak-43417241"
         },
         {
-          "title": "Erzincan Teknik Direktörü Ümit Özat'tan Fenerbahçe maçı açıklaması",
-          "summary": "2. Lig Kırmızı Grup'ta mücadele eden Erzincan Futbol Yatırımları, teknik direktör Ümit Özat ile 1,5 yıllık sözleşme imzaladı. Özat için imza töreni düzenlendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/erzincan-teknik-direktoru-umit-ozat-fenerbahce-maci-festival-niteliginde-olacak-43416598"
+          "title": "Fenerbahçe'den transferde bir taşla iki kuş! Dorgeles Nene için flaş takas iddiası",
+          "summary": "Fenerbahçe, Bundesliga takımlarından Stuttgart'ın teklif yapmaya hazırlandığı Dorgeles Nene için Alman ekibinden takas yoluyla bir ismi kadrosuna katmayı hedefliyor. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-transferde-bir-tasla-iki-kus-dorgeles-nene-icin-flas-takas-iddiasi-43417057"
         }
       ]
     },
