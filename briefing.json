@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-20T04:00:03.920Z",
+  "generatedAt": "2026-12-20T10:00:03.882Z",
   "categories": {
     "gundem": {
-      "text": "Manisa’da akrabalar arasında kanlı hesaplaşma: Yeğenini öldüren amca ve yakınları yakalandı. 15 Temmuz Şehitler Köprüsü'nde alevli gece! Otomobil yandı, trafik kilitlendi. Van'da 5,7 büyüklüğünde deprem. Erzurum'da kutup soğuğu. Uçağın kapısı dondu. Deprem anı güvenlik kamerasında. Van depreminin ardından Prof. Dr. Üşümezsoy’dan uyarı: Fayın önünde ve arkasındaki bölümlerde daha büyük kırılmalar yapabilir. Son dakika... Van'da 5.7 büyüklüğünde deprem.",
+      "text": "Ahmet Davutoğlu'nun danışmanı Ufuk Karcı, hayatını kaybetti. Dört ülke kırmızı bültenle arıyordu, İstanbul'da yakalandılar. Karşı şeride geçen motosiklet otomobille çarpıştı: 16 yaşındaki genç kurtarılamadı. Van'da 5,7'lik deprem sonrası 205 artçı sarsıntı kaydedildi. Cama yumruk, aynaya tekme: Trafik magandalarına 360 bin lira ceza. Kayalar toz bulutuyla yola savruldu: Rize’de heyelan anı kamerada. Sinop'ta heyelan. Tahliye edilen 2 ev yıkıldı.",
       "items": [
         {
-          "title": "Manisa’da akrabalar arasında kanlı hesaplaşma: Yeğenini öldüren amca ve yakınları yakalandı",
-          "summary": "Saruhanlı ilçesinde borç tartışması silahlı kavgaya dönüştü; yeğenini öldürüp bir kişiyi yaralayan amca ile olayla bağlantılı olduğu belirlenen damadı ve torunu güvenlik güçlerince gözaltına alındı.",
-          "source": "https://www.hurriyet.com.tr/gundem/manisada-akrabalar-arasinda-kanli-hesaplasma-yegenini-olduren-amca-ve-yakinlari-yakalandi-43420426"
+          "title": "Ahmet Davutoğlu'nun danışmanı Ufuk Karcı, hayatını kaybetti",
+          "summary": "Ahmet Davutoğlu'nun basın danışmanı Ufuk Karcı, Gaziosmanpaşa’da geçirdiği trafik kazasında ağır yaralanmıştı. Karcı, yapılan tüm müdahalelere rağmen hayatını kaybetti. Cenazesi Adli Tıp Kurumu'ndan yakınları tarafından alınan Karcı, bugün ikindi de Levent Barbaros Hayrettin Paşa Camii'nde kılınacak cenaze namazının ardından Ayazağa Mezarlığı'nda toprağa verilecek.",
+          "source": "https://www.hurriyet.com.tr/gundem/ahmet-davutoglunun-danismani-ufuk-karci-hayatini-kaybetti-43420682"
         },
         {
-          "title": "15 Temmuz Şehitler Köprüsü'nde alevli gece! Otomobil yandı, trafik kilitlendi",
-          "summary": "15 Temmuz Şehitler Köprüsü'nde seyir halindeki otomobil alev aldı. Yangın nedeniyle 2 şerit kapatıldı, trafik aksadı. Alevlerin yükseldiği anlar kameraya yansıdı.",
-          "source": "https://www.hurriyet.com.tr/gundem/15-temmuz-sehitler-koprusunde-alevli-gece-otomobil-yandi-trafik-kilitlendi-43420424"
+          "title": "Dört ülke kırmızı bültenle arıyordu, İstanbul'da yakalandılar",
+          "summary": "Rusya, Türkmenistan, Kazakistan ve Azerbaycan tarafından kırmızı bültenle uluslararası seviyede aranan beş şüpheli İstanbul'da yakalandı. İçişleri Bakanlığı'ndan yapılan açıklamaya göre; Emniyet Genel Müdürlüğü İstihbarat Başkanlığı, Interpol-Europol Daire Başkanlığı, Göçmen Kaçakçılığıyla Mücadele ve Hudut Kapıları Daire Başkanlığı ve İstanbul İl Emniyet Müdürlüğü'nün koordinasyonunda çalışmalar yürütüldü.",
+          "source": "https://www.ntv.com.tr/turkiye/dort-ulke-kirmizi-bultenle-ariyordu-istanbulda-yakalandilar-1756407"
         },
         {
-          "title": "Van'da 5,7 büyüklüğünde deprem",
-          "summary": "Van Muradiye'de saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi. İçişleri Bakanı Çiftçi 27 ihbar alındığını açıkladı. Vali Balcı bazı binalarda çatlaklar olduğunu, 3 kişinin yaralandığını duyurdu. 20 Aralık 2026 saat 00.36'da (TSİ) merkez üssü Van'ın Muradiye ilçesi olan 5,7 büyüklüğünde deprem meydana geldi. Afet ve Acil Durum Yönetimi Başkanlığı'nın (AFAD) duyurusunda Van'ın Muradiye ilçesinde 5,7 büyüklüğünde bir deprem meydana geldiği bilgisi verildi. Depremin derinliği 10,16 kilometre olarak açıklandı.",
-          "source": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344"
+          "title": "Karşı şeride geçen motosiklet otomobille çarpıştı: 16 yaşındaki genç kurtarılamadı",
+          "summary": "Antalya, Gazipaşa Koru Mahallesi'nde kontrolden çıkıp karşı yönden gelen otomobille kafa kafaya çarpışan motosikletin 16 yaşındaki sürücüsü Efe Deniz Erçelik olay yerinde hayatını kaybetti.",
+          "source": "https://www.hurriyet.com.tr/gundem/karsi-seride-gecen-motosiklet-otomobille-carpisti-16-yasindaki-genc-kurtarilamadi-43420680"
         },
         {
-          "title": "Erzurum'da kutup soğuğu. Uçağın kapısı dondu",
-          "summary": "Sabiha Gökçen Havalimanından Erzurum’a giden yolcu uçağının kapısı dondu. Görevliler ısıtarak kapıyı açtı, bir süre uçakta beklemek zorunda kalan yolcular indirildi.",
-          "source": "https://www.ntv.com.tr/turkiye/erzurumda-kutup-sogugu-ucagin-kapisi-dondu-1756349"
+          "title": "Van'da 5,7'lik deprem sonrası 205 artçı sarsıntı kaydedildi",
+          "summary": "Van'da 5,7 büyüklüğündeki depremin ardından 205 artçı sarsıntı daha meydana geldi. Depremde can kaybı yaşanmazken, yaralanan 5 kişinin sağlık durumlarının iyi olduğu öğrenildi. Van'ın Muradiye ilçesinde 20 Aralık'ta saat 00.36'da 5,7 büyüklüğünde deprem oldu. Çevre illerde de hissedilen sarsıntıda bazı ahırlarda çökme meydana geldi. AFAD'dan yapılan açıklamada depremin derinliğinin 5.7 kilometre olduğu belirtildi. Depremin ardından ise bölgede başlatılan çalışmalar devam ediyor.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-vanda-57lik-deprem-sonrasi-205-artci-sarsinti-kaydedildi-1756401"
         },
         {
-          "title": "Deprem anı güvenlik kamerasında",
-          "summary": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi. Deprem anı ve yaşanan panik bir restoranın güvenlik kamerasına yansıdı.",
-          "source": "https://www.ntv.com.tr/turkiye/video-deprem-ani-guvenlik-kamerasinda-1756347"
+          "title": "Cama yumruk, aynaya tekme: Trafik magandalarına 360 bin lira ceza",
+          "summary": "Ankara Keçiören ilçesinde trafikte tartıştığı sürücünün aracının önünü keserek camına yumruklayan ve yan aynasını kıran şüpheli ile yanındaki kişiye toplam 360 bin lira ceza uygulandı. Olay, Esertepe Mahallesi Şehit Mustafa Ercigez Caddesi’nde meydana geldi. İki araç sürücüsü arasında trafikte tartışma çıktı. Sürücülerden biri diğer aracın önünü keserek araçtan indi. Şüpheli, aracın camına yumruk atıp sol yan aynasını kırdı. Yanındaki kişi de sürücüye hakaret etti.",
+          "source": "https://www.ntv.com.tr/turkiye/video-cama-yumruk-aynaya-tekme-trafik-magandalarina-360-bin-lira-ceza-1756405"
         },
         {
-          "title": "Van depreminin ardından Prof. Dr. Üşümezsoy’dan uyarı: Fayın önünde ve arkasındaki bölümlerde daha büyük kırılmalar yapabilir",
-          "summary": "Van’ın Muradiye ilçesinde saat 00.36’da 5.7 büyüklüğünde meydana gelen deprem korkuttu. Çevre illerde de hissedilen depremin ardından peş peşe artçılar meydana geldi. Peki Van depremi ne anlama geliyor? CNN Türk’te Prof. Dr. Şener Üşümezsoy, depreme ilişkin açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/prof-dr-usumezsoydan-van-depremi-uyarisi-fayin-onunde-ve-arkasinda-daha-buyuk-kirilmalar-yapabilir-43420371"
+          "title": "Kayalar toz bulutuyla yola savruldu: Rize’de heyelan anı kamerada",
+          "summary": "Rize, Fındıklı'da meydana gelen heyelanda yamaçtan kopan kayalar Karadeniz Sahil Yolu'nu kapattı; sürücülerin panikle geri manevra yaptığı ve bir kişinin koşarak kaçtığı anlar saniye saniye kaydedildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/kayalar-toz-bulutuyla-yola-savruldu-rizede-heyelan-ani-kamerada-43420642"
         },
         {
-          "title": "Son dakika... Van'da 5.7 büyüklüğünde deprem",
-          "summary": "Son dakika haberi... AFAD, saat 00.36'da merkez üssü Van'ın Muradiye ilçesi olan 5,7 büyüklüğünde deprem meydana geldiğini bildirdi. Van Valisi Ozan Balcı yaptığı açıklamada, şu ana kadar kendilerine yansıyan bir olumsuzluğun bulunmadığını söyledi. İçişleri Bakanı Mustafa Çiftçi, an itibarıyla can kaybının bulunmadığını, 5 kişinin yaralandığını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/live-son-dakika-vanda-5-7-buyuklugunde-deprem-43420351"
+          "title": "Sinop'ta heyelan. Tahliye edilen 2 ev yıkıldı",
+          "summary": "Sinop'un Türkeli ilçesinde heyelan nedeniyle daha önce tedbir amaçlı tahliye edilen 2 ev yıkıldı. Sinop'un Türkeli ilçesine bağlı Hacı köyünde meydana gelen heyelanın ardından İl Afet ve Acil Durum Müdürlüğü (AFAD) ile İl Özel İdaresi ekiplerinin bölgedeki çalışmaları devam ediyor. Heyelan hareketliliğinin devam ettiği köyde, daha önce Kaymakamlık tarafından tahliye edilen ve duvarlarında çatlaklar oluşan 2 katlı betonarme ev ile tek katlı ahşap ev yıkıldı.",
+          "source": "https://www.ntv.com.tr/turkiye/sinopta-heyelan-tahliye-edilen-2-ev-yikildi-1756406"
         }
       ]
     },
     "dunya": {
-      "text": "Küba'dan Trump'a rest: İşgalci için cehenneme dönüşür. Netanyahu'nun çağrısıyla sokaklar yine karıştı. ABD basınından Sırbistan iddiası. \"ABD istihbaratı patlamalardan Rus istihbaratını sorumlu tutuyor\". Fransa'da gösteriler sürüyor. Yağma girişimleri ve polis müdahalesi. Orta Doğu'da cepheler kapanacak mı? İsrail basını: Trump ve ekibi planlama yapıyor. Romanya, hava sahasını ihlal eden İHA'yı düşürdü. Fransa'da polis göstericilere biber gazıyla müdahale etti.",
+      "text": "Netanyahu'nun çağrısıyla sokaklar yine karıştı. Canlı yayında muhabirin cep telefonunu çaldı, kendi yüzünü yayına verdi. Ürdün'de terör suçundan hüküm giyen 9 kişi idam edildi. Hindistan'da can pazarı: Küle dönen atölyede 9 kişi yaşamını yitirdi. Epstein dosyalarında Prens Andrew iddiası! Ses kayıtları yıllar sonra ortaya çıktı. Melania Trump'tan Kongre üyesi Messie'ye Epstein tepkisi. Ukrayna'dan Kırım'ın Kerç Köprüsü'ne şiddetli saldırı.",
       "items": [
         {
-          "title": "Küba'dan Trump'a rest: İşgalci için cehenneme dönüşür",
-          "summary": "ABD Başkanı Donald Trump'ın tehditlerine, Küba lideri Miguel Diaz-Canel'den yanıt geldi: Olası askeri harekat alanını işgalci için yeryüzündeki cehenneme dönüşecek mekana çevirmek için çalışıyoruz. ABD Başkanı Donald Trump'ın \"İki yıl dolmadan Küba ile ilgili çok çarpıcı ve olumlu bir gelişme yaşanacak\" sözleriyle tekrarladığı askeri müdahale tehdidine Küba'dan sert cevap geldi.",
-          "source": "https://www.ntv.com.tr/dunya/kubadan-trumpa-rest-isgalci-icin-cehenneme-donusur-1756350"
-        },
-        {
           "title": "Netanyahu'nun çağrısıyla sokaklar yine karıştı",
-          "summary": "İsrail'de eski başbakan Benyamin Netanyahu'nun çağrısı üzerine binlerce kişi Tel Aviv'de sokağa çıktı. Protestocular ile İsrail polisi arasında gerilim yükseldi. Netanyahu’nun çağrısıyla 300'den fazla otobüsle ülkenin dört bir yanından gelen on binlerce kişi, Tel Aviv'deki Kaplan Caddesi’nde toplandı. İsrail polisi gösteri öncesinde güvenlik önlemi alırken bölgeye açılan tüm yolları kapattı. Tel Aviv’deki aşırı sağcı göstericiler, kentin ana arterlerinden Ayalon Otoyolu’nu kapatarak ateş yaktı.",
+          "summary": "İsrail'de eski başbakan Binyamin Netanyahu'nun çağrısı üzerine binlerce kişi Tel Aviv'de sokağa çıktı. Protestocular ile İsrail polisi arasında gerilim yükseldi. Netanyahu’nun çağrısıyla 300'den fazla otobüsle ülkenin dört bir yanından gelen on binlerce kişi, Tel Aviv'deki Kaplan Caddesi’nde toplandı. İsrail polisi gösteri öncesinde güvenlik önlemi alırken bölgeye açılan tüm yolları kapattı. Hükümet karşıtı protestolarda 45 gösterici gözaltına alındı, 43 polis yaralandı.",
           "source": "https://www.ntv.com.tr/dunya/netanyahunun-cagrisiyla-sokaklar-yine-karisti-1756343"
         },
         {
-          "title": "ABD basınından Sırbistan iddiası. \"ABD istihbaratı patlamalardan Rus istihbaratını sorumlu tutuyor\"",
-          "summary": "ABD merkezli New York Times gazetesi, ABD istihbarat kurumlarının Sırbistan’daki savunma sanayii fabrikasında yaşanan patlamalardan Rus askeri istihbarat teşkilatı GRU’yu sorumlu tuttuğu iddia edildi. ABD merkezli New York Times gazetesi, Sırbistan’daki \"Prva Iskra\" savunma sanayii fabrikasında 12 Aralık’ta meydana gelen patlamalara ilişkin dikkat çeken bir öne sürdü.",
-          "source": "https://www.ntv.com.tr/dunya/abd-basinindan-sirbistan-iddiasi-abd-istihbarati-patlamalardan-rus-istihbaratini-sorumlu-tutuyor-1756341"
+          "title": "Canlı yayında muhabirin cep telefonunu çaldı, kendi yüzünü yayına verdi",
+          "summary": "Brezilya'nın Rio de Janeiro kentinde, muhabirin canlı yayın yaptığı cep telefonunu çalan motosikletli zanlı, kaçarken farkında olmadan kendi yüzünü yayında gösterdi. Şimdi polis her yerde onu arıyor. Rio de Janeiro'nun tarihi merkezinde SBT Noticias'a cep telefonundan canlı yayın yapan SBT Rio kanalı muhabiri Bruna Carvalho, yayın sırasında motosikletle arkadan yaklaşan bir kapkaççının saldırısına uğradı.",
+          "source": "https://www.ntv.com.tr/dunya/canli-yayinda-muhabirin-cep-telefonunu-caldi-kendi-yuzunu-yayina-verdi-1756408"
         },
         {
-          "title": "Fransa'da gösteriler sürüyor. Yağma girişimleri ve polis müdahalesi",
-          "summary": "Fransa'da hayat pahalılığına karşı protestolar onuncu haftasında. Sarı yelekliler, sendikalar ve öğrenciler bir kez daha sokağa çıktı. Yağma haberleri gelirken, polis biber gazı ile müdahale etti. 70 BİN KOLLUK KUVVETİ GÖREVLENDİRİLDİ Fransa'da sendikaların ve Sarı Yelekliler'in çağrısıyla Fransızlar, hayat pahalılığına karşı ülke genelinde gösteriler düzenledi. Göstericiler, Paris dahil farklı şehirlerde kent merkezlerinde uygulanan eylem yasağını delmeye çalıştı.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-fransada-gosteriler-suruyor-yagma-girisimleri-ve-polis-mudahalesi-1756340"
+          "title": "Ürdün'de terör suçundan hüküm giyen 9 kişi idam edildi",
+          "summary": "Ürdün'de beş ayrı terör davasında idama mahkum edilen 9 kişinin cezaları infaz edildi. İdam edilenler arasında ekim ayında 10 kişinin hayatını kaybettiği kilise saldırısının faillerinin de bulunduğu kaydedildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/urdunde-teror-sucundan-hukum-giyen-9-kisi-idam-edildi-43420650"
         },
         {
-          "title": "Orta Doğu'da cepheler kapanacak mı? İsrail basını: Trump ve ekibi planlama yapıyor",
-          "summary": "İsrail basını, ABD Başkanı Donald Trump'ın, önümüzdeki günlerde bir araya geleceği İsrail Başbakanı Gadi Eisenkot ile \"açık cepheleri kapatmak için bir plan hazırlamak istediğini\" bildirdi. İsrail'in Kanal 12 televizyonunun ABD'li ve İsrailli yetkililere dayandırdığı haberinde, Trump ve ulusal güvenlik ekibinin, Eisenkot ile gerçekleştirilecek görüşme öncesinde geniş kapsamlı bir gündem belirlediği kaydedildi.",
-          "source": "https://www.ntv.com.tr/dunya/orta-doguda-cepheler-kapanacak-mi-israil-basini-trump-ve-ekibi-planlama-yapiyor-1756338"
+          "title": "Hindistan'da can pazarı: Küle dönen atölyede 9 kişi yaşamını yitirdi",
+          "summary": "Hindistan'ın Gujarat eyaletindeki bir mobilya üretim tesisi alevler içinde kaldı. Yangında 9 kişi öldü.",
+          "source": "https://www.hurriyet.com.tr/dunya/hindistanda-can-pazari-kule-donen-atolyede-9-kisi-yasamini-yitirdi-43420647"
         },
         {
-          "title": "Romanya, hava sahasını ihlal eden İHA'yı düşürdü",
-          "summary": "Romanya, hava sahasını ihlal eden insansız hava aracının (İHA) düşürüldüğünü duyurdu.",
-          "source": "https://www.hurriyet.com.tr/dunya/romanya-hava-sahasini-ihlal-eden-ihayi-dusurdu-43420300"
+          "title": "Epstein dosyalarında Prens Andrew iddiası! Ses kayıtları yıllar sonra ortaya çıktı",
+          "summary": "Çocuklara yönelik cinsel istismar ve fuhuş ağı soruşturmasında tutuklu yargılanırken hücresinde ölü bulunan ABD'li iş insanı Jeffrey Epstein'ın mağdurlarından Virginia Giuffre'nin 2011 yılında verdiği röportaja ait ses kayıtları ortaya çıktı. Giuffre'nin, Epstein'ın New York'taki malikanesinde gizli kamera bulunduğunu söylemesi, eski Prens Andrew'a ait görüntülerin Epstein dosyalarında yer alabileceği olasılığını gündeme getirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/epstein-dosyalarinda-prens-andrew-iddiasi-ses-kayitlari-yillar-sonra-ortaya-cikti-43420588"
         },
         {
-          "title": "Fransa'da polis göstericilere biber gazıyla müdahale etti",
-          "summary": "Fransa'da sendikalar ve Sarı Yelekliler'in çağrısıyla düzenlenen gösterilerde polis, başkent Paris başta olmak üzere farklı kentlerde göstericilere biber gazıyla müdahale etti.",
-          "source": "https://www.hurriyet.com.tr/dunya/fransada-polis-gostericilere-biber-gaziyla-mudahale-etti-43420294"
+          "title": "Melania Trump'tan Kongre üyesi Messie'ye Epstein tepkisi",
+          "summary": "ABD Başkanı Donald Trump'ın eşi Melania Trump, Epstein dosyalarında kendisi hakkında utanç verici içerikler bulunduğunu öne süren Cumhuriyetçi Kongre üyesi Thomas Massie'ye sert tepki gösterdi. İddiaların asılsız olduğunu belirten Melania Trump, Massie'den sözlerini düzeltmesini ve özür dilemesini istedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/melania-trumptan-kongre-uyesi-messieye-epstein-tepkisi-43420633"
+        },
+        {
+          "title": "Ukrayna'dan Kırım'ın Kerç Köprüsü'ne şiddetli saldırı",
+          "summary": "Rusya'nın ilhak ettiği Kırım'ın sözde yönetim başkanı Sergey Aksyonov, Ukrayna ordusunun Kırım Köprüsü'ne 200 İHA ve füzenin kullanıldığı bir saldırı düzenlediğini bildirdi. Saldırı nedeniyle stratejik öneme sahip köprüde ulaşım durduruldu.",
+          "source": "https://www.hurriyet.com.tr/dunya/ukraynadan-kirimin-kerc-koprusune-siddetli-saldiri-43420628"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Barcelona 3-0 Real Sociedad (İspanya LaLiga) Raphinha... Uğur Uçar'dan Galatasaray analizi: 'Maçtan önce söylemiştim!'. Okan Buruk'tan Alanyaspor maçı sonrası transfer açıklaması!. Ismail Jakobs: 'Şanssızlık ve aptallık!'. Uğur Uçar, Süper Lig tarihine geçti! Bir sezonda iki kez. Kayserispor Başkanı Ali Çamlı: \"Hakem arkadaşımız Bursaspor forması giyseydi daha şık olurdu!'. Manchester City 2-1 Hull City (Premier Lig).",
+      "text": "NBA G-League’de Ömer Faruk Yurtseven şovu devam ediyor!. Cooper Flagg 48 sayıyla yıldızlaştı: Dallas, Chicago Bulls'u mağlup etti. Trabzonspor ile Kocaelispor 43. randevuda. Erling Haaland'dan Hull City sözleri: 'Son ana kadar savaştı!'. Kerem Aktürkoğlu için Fenerbahçe'ye ilgi mektubu! Milli oyuncunun transfer kararı belli oldu. Arsenal, Premier Lig'de Manchester United'ı ağırlayacak! Zorlu maçın heyecanı canlı sohbet ile Misli'de. Beşiktaş, Rizespor'u konuk edecek! Maçın heyecanı canlı sohbet ile Misli'de.",
       "items": [
         {
-          "title": "Barcelona 3-0 Real Sociedad (İspanya LaLiga) Raphinha...",
-          "summary": "Barcelona, İspanya LaLiga'nın 17. haftasında Real Sociedad'ı evinde 3-0 mağlup etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/barcelona-3-0-real-sociedad-ispanya-laliga-raphinha-43420357"
+          "title": "NBA G-League’de Ömer Faruk Yurtseven şovu devam ediyor!",
+          "summary": "Amerikan Basketbol Ligi'nin alt organizasyonu G Lig'de (NBA G League) forma giyen milli oyuncu Ömer Faruk Yurtseven, takımı Rio Grande Valley Vipers'ın Motor City Cruise'a 124-119 yenildiği maçta 31 sayı üretti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/nba-g-leaguede-omer-faruk-yurtseven-sovu-devam-ediyor-43420692"
         },
         {
-          "title": "Uğur Uçar'dan Galatasaray analizi: 'Maçtan önce söylemiştim!'",
-          "summary": "Alanyaspor Teknik Direktörü Uğur Uçar, 1-1 beraberlikle sona eren Galatasaray maçının ardından değerlendirmelerde bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ugur-ucardan-galatasaray-analizi-mactan-once-soylemistim-43420271"
+          "title": "Cooper Flagg 48 sayıyla yıldızlaştı: Dallas, Chicago Bulls'u mağlup etti",
+          "summary": "NBA'de Dallas Mavericks, Chicago Bulls'u 128-107 yendi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/cooper-flagg-48-sayiyla-yildizlasti-dallas-chicago-bullsu-maglup-etti-43420683"
         },
         {
-          "title": "Okan Buruk'tan Alanyaspor maçı sonrası transfer açıklaması!",
-          "summary": "Galatasaray Teknik Direktörü Okan Buruk, Alanyaspor ile 1-1 berabere kaldıkları maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/okan-buruktan-alanyaspor-maci-sonrasi-transfer-aciklamasi-43420275"
+          "title": "Trabzonspor ile Kocaelispor 43. randevuda",
+          "summary": "Trabzonspor ile Kocaelispor, yarın Trabzon'da yapacakları maçta ligde 43. kez karşı karşıya gelecek.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-ile-kocaelispor-43-randevuda-43420675"
         },
         {
-          "title": "Ismail Jakobs: 'Şanssızlık ve aptallık!'",
-          "summary": "Galatasaray'da Lucas Torreira, Ismail Jakobs ve Uğurcan Çakır, 1-1 beraberlikle sona eren Alanyaspor maçının ardından açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ismail-jakobs-sanssizlik-ve-aptallik-43420265"
+          "title": "Erling Haaland'dan Hull City sözleri: 'Son ana kadar savaştı!'",
+          "summary": "Premier Lig'in 16. haftasında Manchester City, Hull City'yi 2-1 mağlup etti. Erling Haaland, karşılaşmanın ardından açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/erling-haalanddan-hull-city-sozleri-son-ana-kadar-savasti-43420635"
         },
         {
-          "title": "Uğur Uçar, Süper Lig tarihine geçti! Bir sezonda iki kez",
-          "summary": "Alanyaspor Teknik Direktörü Uğur Uçar, Galatasaray'dan bu sezon 2. kez puan aldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ugur-ucar-super-lig-tarihine-gecti-bir-sezonda-iki-kez-43420240"
+          "title": "Kerem Aktürkoğlu için Fenerbahçe'ye ilgi mektubu! Milli oyuncunun transfer kararı belli oldu",
+          "summary": "Fenerbahçe'de taraftarla yıldızı bir türlü barışmayan Kerem Aktürkoğlu'na talip olan Suudi ekibi Neom SC, sarı-lacivertli kulübe ilgi mektubu gönderdi. Milli futbolcunun transfer konusundaki tutumu da ortaya çıktı. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/kerem-akturkoglu-icin-fenerbahceye-ilgi-mektubu-milli-oyuncunun-transfer-karari-belli-oldu-43420556"
         },
         {
-          "title": "Kayserispor Başkanı Ali Çamlı: \"Hakem arkadaşımız Bursaspor forması giyseydi daha şık olurdu!'",
-          "summary": "Boluspor beraberliğinin ardından açıklamalarda bulunan Kayserispor Başkanı Ali Çamlı, hakem yönetimine tepki göstererek, \"Arkadaşımız herhalde bir Bursaspor forması veya başka takımın formasını giyseydi daha şık olurdu\" dedi. Başkan Çamlı ayrıca maç sonu takıma tepki gösteren taraftarlara da hak verdiğini söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/kayserispor-baskani-ali-camli-hakem-arkadasimiz-bursaspor-formasi-giyseydi-daha-sik-olurdu-43420224"
+          "title": "Arsenal, Premier Lig'de Manchester United'ı ağırlayacak! Zorlu maçın heyecanı canlı sohbet ile Misli'de",
+          "summary": "İngiltere Premier Lig'in 16. haftasında Arsenal, bu akşam sahasında Manchester United ile karşılaşacak. Maçın heyecanı canlı sohbet ile Misli’de olacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/arsenal-premier-ligde-manchester-unitedi-agirlayacak-zorlu-macin-heyecani-canli-sohbet-ile-mislide-43420571"
         },
         {
-          "title": "Manchester City 2-1 Hull City (Premier Lig)",
-          "summary": "İş insanı Acun Ilıcalı'nın sahibi olduğu Hull City, Premier Lig’in 16. haftasında Manchester City'e deplasmanda 2-1 mağlup oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/manchester-city-2-1-hull-city-premier-lig-43420218"
+          "title": "Beşiktaş, Rizespor'u konuk edecek! Maçın heyecanı canlı sohbet ile Misli'de",
+          "summary": "Süper Lig'in 16. haftasında Beşiktaş, bu akşam sahasında Rizespor ile karşılaşacak. Maçın heyecanı canlı sohbet ile Misli'de yaşanacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-rizesporu-konuk-edecek-macin-heyecani-canli-sohbet-ile-mislide-43420570"
         }
       ]
     },
