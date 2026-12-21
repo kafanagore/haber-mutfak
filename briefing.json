@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-21T04:00:06.815Z",
+  "generatedAt": "2026-12-21T10:00:04.146Z",
   "categories": {
     "gundem": {
-      "text": "Bu yıl çok erken geldi, yoğun bakımlar şimdiden doldu! \"Aralık-ocak tablosu kasımda başladı\". Denizli’de İki otomobil çarpıştı: 2 ölü, 5 yaralı. Cumhurbaşkanı Yardımcısı Yılmaz: Gıda ve konutta hayat pahalılığına karşı yeni adımlar atacağız. Yılın son kabinesi bugün. Emekli maaşı ve asgari ücrete zam masada. Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler 9 saatte kurtardı. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. Milyonlarca emekliyi ilgilendiriyor... Bakan Işıkhan’dan refah payı açıklaması.",
+      "text": "Acılı anne aylar sonra felaketin yaşandığı yerde: Gözyaşlarını tutamadı. Mezardan çıkan DNA raporu babalığı tescilledi: Miras krizinde son perde istinafta. Hasta kaydına yazdığı not gündem olmuştu: Türkiye'yi duygulandıran doktora plaket verildi. 15 ilde siber suçlara yönelik operasyon: 249 gözaltı. Otobüs vinçle kaldırılınca acı bilanço ortaya çıktı: Iğdır'daki kazada 1 ölü, 11 yaralı. DNA testi sonuçlandı, üniversiteli genç iş insanının oğlu çıktı: Mirasçılardan karşı dava. Kemerburgaz’da buzlanan yolda kontrolden çıkan cip takla attı.",
       "items": [
         {
-          "title": "Bu yıl çok erken geldi, yoğun bakımlar şimdiden doldu! \"Aralık-ocak tablosu kasımda başladı\"",
-          "summary": "Resmî sürveyans verilerinde öne çıkan 'domuz gribi' dalgası yoğun bakımları kış ortasından önce zorlamaya başladı. Yetişkinlerde daha yoğun seyreden ve soğuk havaların etkisiyle erkene çekilen bu tabloda, sahada testlerin sınırlı uygulanması vaka ve yatışların tam boyutunu kestirmeyi güçleştiriyor.",
-          "source": "https://www.hurriyet.com.tr/gundem/bu-yil-cok-erken-geldi-yogun-bakimlar-simdiden-doldu-aralik-ocak-tablosu-kasimda-basladi-43419051"
+          "title": "Acılı anne aylar sonra felaketin yaşandığı yerde: Gözyaşlarını tutamadı",
+          "summary": "Samsun'da akaryakıt istasyonunda bir baba ile iki kızının yaşamını yitirdiği heyelana ilişkin ceza davası kapsamında olay yerinde keşif gerçekleştirildi. Samsun'da bir akaryakıt istasyonunda meydana gelen heyelanda eşi ve iki kızını kaybeden, kendisi ise yaralı kurtulan Çiğdem Kaya, facianın yaşandığı olay yerinde yapılan mahkememin yaptığı keşfe katıldı. Keşifte mahkeme heyetine, jeoloji mühendisi, inşaat mühendisi ve iş güvenliği uzmanından oluşan üç kişilik bilirkişi heyeti eşlik etti.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-acili-anne-aylar-sonra-felaketin-yasandigi-yerde-gozyaslarini-tutamadi-1756560"
         },
         {
-          "title": "Denizli’de İki otomobil çarpıştı: 2 ölü, 5 yaralı",
-          "summary": "Denizli’nin Merkezefendi ilçesinde, iki otomobilin çarpıştığı kazada Volkan Özgen ile Hayrican Uzaldı hayatını kaybetti, 5 kişi yaralandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/denizlide-iki-otomobil-carpisti-2-olu-5-yarali-43421236"
+          "title": "Mezardan çıkan DNA raporu babalığı tescilledi: Miras krizinde son perde istinafta",
+          "summary": "Ankara 3'üncü Aile Mahkemesi'nin fethi kabir sonrası verdiği kararla iş insanı Y.A.'nın nüfusuna kaydedilen üniversite öğrencisi A.K., resmi nikahlı ailenin karara itiraz ederek davayı üst mahkemeye taşıdığını açıkladı.",
+          "source": "https://www.hurriyet.com.tr/gundem/mezardan-cikan-dna-raporu-babaligi-tescilledi-miras-krizinde-son-perde-istinafta-43421596"
         },
         {
-          "title": "Cumhurbaşkanı Yardımcısı Yılmaz: Gıda ve konutta hayat pahalılığına karşı yeni adımlar atacağız",
-          "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Şu anki enflasyonun savaştan etkilenen kalemleriyle, savaştan etkilenmeyen kalemlerini ayrıştırdığınız zaman genel eğilimin aşağıya doğru olduğunu göreceksiniz. Vatandaşlarımızın hayat pahalılığını en fazla hissettiği gıda ve konut alanlarında arz-talep dengesini iyileştirecek politikaları hayata geçirmeye devam edeceğiz. Küresel koşulların bütün zorluklarına rağmen 2026'da ihracatımızın OVP hedeflerimizin üzerinde gerçekleşmesini bekliyoruz\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-gida-ve-konutta-hayat-pahaliligina-karsi-yeni-adimlar-atacagiz-43421235"
+          "title": "Hasta kaydına yazdığı not gündem olmuştu: Türkiye'yi duygulandıran doktora plaket verildi",
+          "summary": "Antalya'da Dr. Alaaddin Küçük'ün muayene için gelen şehit annesinin hasta kaydına düştüğü not herkesi duygulandırmıştı. Muayene ettiği şehit annesinin hasta kaydına yazdığı, “Şehit annesidir, bedeli ödenmiştir. Teyzeme 'of' bile demeyiniz” notuyla sanal medyada gündem olan Dr. Alaaddin Küçük'e, İl Sağlık Müdürlüğü tarafından teşekkür plaketi takdim edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/hasta-kaydina-yazdigi-not-gundem-olmustu-turkiyeyi-duygulandiran-doktora-plaket-verildi-43421599"
         },
         {
-          "title": "Yılın son kabinesi bugün. Emekli maaşı ve asgari ücrete zam masada",
-          "summary": "Yılın son kabine toplantısı bugün yapılacak. Toplantıda emekliye refah payı düzenlemesi, asgari ücret görüşmelerindeki son durum ile F-35 tedarik ve S-400 satış süreçleri ele alınacak. Cumhurbaşkanlığı Kabinesi, bugün Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında Beştepe'de toplanacak. Toplantıda; S-400'lerin 3. ülkeye devri ve ABD'den F-35 alım süresi, terörsüz Türkiye, emekliye refah payı düzenlemesi, 2026 değerlendirmesi ve yeni yılda atılacak adımların ele alınması bekleniyor.",
-          "source": "https://www.ntv.com.tr/turkiye/yilin-son-kabine-toplantisi-yarin-emekli-maaslarina-ve-asgari-ucrete-yapilacak-zam-masada-1756440"
+          "title": "15 ilde siber suçlara yönelik operasyon: 249 gözaltı",
+          "summary": "İçişleri Bakanlığı, son 5 günde siber suçlara yönelik düzenlenen operasyonlarda 249 şüphelinin yakalandığını duyurdu.",
+          "source": "https://www.hurriyet.com.tr/gundem/15-ilde-siber-suclara-yonelik-operasyon-249-gozalti-43421590"
         },
         {
-          "title": "Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler 9 saatte kurtardı",
-          "summary": "Burdur'un Bucak ilçesinde Kestel Dağı'na amatör tırmanış yapmak isteyen 3 çocuk, dağda mahsur kaldı. Yardım çağrısı üzerine AFAD ve jandarma ekipleri yaklaşık 9 saatlik çalışmayla kurtardı. Edinilen bilgiye göre, Kestel Dağı'na amatör tırmanış yapmak isteyen E.G. (16), M.T. (16) ve B.D.S. (16), bir süre sonra ilerlemekte güçlük çekti. Bulundukları noktadan aşağı da inemeyen çocuklar, 112 Acil Çağrı Merkezi'ni arayarak yardım istedi. İhbar üzerine bölgeye AFAD, sağlık ve jandarma ekipleri yönlendirildi.",
-          "source": "https://www.ntv.com.tr/turkiye/burdurda-3-cocuk-dagda-mahsur-kaldi-ekipler-seferber-oldu-1756476"
+          "title": "Otobüs vinçle kaldırılınca acı bilanço ortaya çıktı: Iğdır'daki kazada 1 ölü, 11 yaralı",
+          "summary": "Erzurum'dan Iğdır'a seyreden 20 yolculu otobüsün Organize Sanayi Bölgesi yakınlarında devrildi. Çalpala köyü mevkisinde devrilen otobüsteki yolcular camlar kırılarak tahliye edilirken, vinç yardımıyla kaldırılan aracın altından ikinci şoförün cansız bedeni çıkarıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/otobus-vincle-kaldirilinca-aci-bilanco-ortaya-cikti-igdirdaki-kazada-1-olu-11-yarali-43421583"
         },
         {
-          "title": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
-          "summary": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulunda kabul edildi. Meclis Genel Kurulunda bütçe maratonu tamamlandı. 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi, 327 oyla kabul edildi. Bütçeye göre 2027 yılında gider 27 trilyon 309 milyar lira, gelirler 23 trilyon 441 milyar lira olacak. Bütçe açığı ise 3 trilyon 898 milyar lira olarak öngörülüyor. 2027 Bütçesi'nde en büyük pay yüzde 13,7 ile eğitime ayrıldı.",
-          "source": "https://www.ntv.com.tr/turkiye/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1756480"
+          "title": "DNA testi sonuçlandı, üniversiteli genç iş insanının oğlu çıktı: Mirasçılardan karşı dava",
+          "summary": "Ankara'da bir üniversite öğrencisi üç yıl önce yaşamını yitiren iş insanı Y.A.'nın nüfusuna kaydedilmesi için açtığı babalık davasını hazırlanan DNA raporuyla kazandı. Ankara'da üniversite öğrencisi A.K., üç yıldır süren babalık davasını DNA raporuyla kazandı. Üniversite öğrencisi 20 yaşındaki A.K., üç yıl önce yaşamını yitiren iş insanı Y.A.'nın babası olduğunu ve onun yasal mirasçısı olduğunu iddia ederek nüfusuna kaydedilmek istedi. A.K., o dönemde reşit olmadığı için annesi M.K.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-dna-testi-sonuclandi-universiteli-genc-is-insaninin-oglu-cikti-mirascilardan-karsi-dava-1756554"
         },
         {
-          "title": "Milyonlarca emekliyi ilgilendiriyor... Bakan Işıkhan’dan refah payı açıklaması",
-          "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına refah payı verilmesine ilişkin düzenlemeyle ilgili, \"Çalışmalar devam ediyor (Cumhurbaşkanı Yardımcısı) Cevdet Bey'in koordinasyonunda. Netleştiğinde sizlerle paylaşacağız.\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/milyonlarca-emekliyi-ilgilendiriyor-bakan-isikhandan-refah-payi-aciklamasi-43421222"
+          "title": "Kemerburgaz’da buzlanan yolda kontrolden çıkan cip takla attı",
+          "summary": "Kemerburgaz’da buzlanma nedeniyle takla atan cipin sürücüsü yaralandı. Hastaneye kaldırılan sürücünün hayati tehlikesinin bulunmadığı öğrenildi. Kaza, 18 Aralık Cuma günü saat 08.45 sıralarında Eyüpsultan Kemerburgaz Mithatpaşa Mahallesi’nde meydana geldi. 34 NKC 34 plakalı ciple yolda seyir halinde olan Nihat A., iddiaya göre yoldaki buzlanma nedeniyle direksiyon hakimiyetini kaybetti. Cip yoldan çıkarak takla attı; kazada sürücü Nihat A. yaralandı.",
+          "source": "https://www.ntv.com.tr/turkiye/video-kemerburgazda-buzlanan-yolda-kontrolden-cikan-cip-takla-atti-1756552"
         }
       ]
     },
     "dunya": {
-      "text": "Limanda 255 elektrikli otomobil yandı. AB'de ''Made in EU'' düğümü. Yeni toplantı kararı alındı. ABD Senatosu, çiplerle ilgili yasa tasarılarını kabul etti. Irak açıklarında petrol tankerine İHA saldırısı. Kripto milyarderi kendi şehrini kuruyor. Ada halkı ise tepkili. Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri ve 1 gemi infilak etti. Ukrayna ordusu: Kırım Köprüsü'nün demiryolu kısmını vurduk, kullanılamaz hale geldi.",
+      "text": "\"Made in EU\" düzenlemesinde yine uzlaşı çıkmadı. Son dakika... Avrupa Birliği 'Made in EU' konusunda anlaşma sağlayamadı. AB uzmanlarından dikkat çeken değerlendirme: Türkiye kilit aktör. İsrail istihbaratı Türkçe bilen personel arıyor. ABD Senatosu'ndan Nvidia'ya fren. Çip ihracatına yeni kısıtlamalar. AB'nin düşünce kuruluşundan Türkiye'nin stratejik gücüne vurgu. Erdoğan-Trump ilişkisi Yunanistan'ı rahatsız etti! Atina'da hesaplar karıştı: Türkiye'yi durdurmak artık çok zor.",
       "items": [
         {
-          "title": "Limanda 255 elektrikli otomobil yandı",
-          "summary": "İspanya kıyılarında etkili olan şiddetli fırtına nedeniyle Gijon Limanı'nda yangın çıktı. Limanda bekletilen 4 bin 400 elektrikli aracın 255'i yandı. 70'i de birbirine çarparak hasar gördü. İspanya'nın Atlantik Okyanusu kıyılarını şiddetli fırtına vurdu. Fırtınanın neden olduğu dev dalgalar, Asturias bölgesindeki Gijon limanının yaklaşık 60 metrelik beton koruma duvarında hasara neden oldu.",
-          "source": "https://www.ntv.com.tr/dunya/limanda-255-elektrikli-otomobil-yandi-1756484"
+          "title": "\"Made in EU\" düzenlemesinde yine uzlaşı çıkmadı",
+          "summary": "Avrupa Birliği ülkelerinin geçen hafta uzlaşma sağlayamadığı “Made in EU” düzenlemesi için gözler bugün Brüksel'deki Daimi Temsilciler Komitesi'ndeydi (COREPER I) ama yine uzlaşı çıkmadı. Avrupa Birliği'nin (AB) stratejik sektörlerde yerli üretimi teşvik etmeyi amaçlayan ve Türkiye'yi de yakından ilgilendiren “Made in EU” (AB'de üretilmiştir) düzenlemesinde kritik bir güne girilmişti.",
+          "source": "https://www.ntv.com.tr/dunya/made-in-eu-duzenlemesinde-yine-uzlasi-cikmadi-1756510"
         },
         {
-          "title": "AB'de ''Made in EU'' düğümü. Yeni toplantı kararı alındı",
-          "summary": "Avrupa Birliği ülkelerinin geçen hafta uzlaşma sağlayamadığı “Made in EU” düzenlemesi için gözler bugün Brüksel'de yapılacak toplantıya çevrildi. Avrupa Birliği'nin (AB) stratejik sektörlerde yerli üretimi teşvik etmeyi amaçlayan ve Türkiye'yi de yakından ilgilendiren “Made in EU” (AB'de üretilmiştir) düzenlemesinde kritik bir güne girildi. AB üyesi 27 ülkenin daimi temsilci yardımcılarından oluşan Daimi Temsilciler Komitesi'nin (COREPER I) bugün Brüksel'de bir araya gelmesi planlanıyor.",
-          "source": "https://www.ntv.com.tr/dunya/abde-made-in-eu-dugumu-yeni-toplanti-karari-alindi-1756470"
+          "title": "Son dakika... Avrupa Birliği 'Made in EU' konusunda anlaşma sağlayamadı",
+          "summary": "Avrupa birliği (AB) ülkeleri, otomotiv sektöründeki \"Made in EU\" kurallarına ilişkin görüşmelerde anlaşma sağlayamadı. \"Made in EU\" görüşmelerinin yeni yılda devam edeceği bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/son-dakika-avrupa-birligi-made-in-eu-konusunda-anlasma-saglayamadi-43421615"
         },
         {
-          "title": "ABD Senatosu, çiplerle ilgili yasa tasarılarını kabul etti",
-          "summary": "ABD Senatosu, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlamayı amaçlayan bir dizi ihracat kontrolü yasa tasarısını kabul etti. İhracat kontrollerine ilişkin düzenlemeleri içeren paket, Senatoda oy birliğiyle kabul edildi. Söz konusu pakette, çiplerle ilgili üç önemli yasa tasarısı yer aldı.",
-          "source": "https://www.ntv.com.tr/dunya/abd-senatosu-ciplerle-ilgili-yasa-tasarilarini-kabul-etti-1756478"
+          "title": "AB uzmanlarından dikkat çeken değerlendirme: Türkiye kilit aktör",
+          "summary": "Avrupa Birliği (AB) Güvenlik Çalışmaları Enstitüsü'nün araştırması, Türkiye'nin Afrika, Orta Doğu ve Körfez'deki diplomatik, ekonomik ve askeri etkinliğini ortaya koydu. Türkiye'nin bölgesel gücüne dikkat çeken uzmanlar, Ankara ile Brüksel arasında işbirliğinin geliştirilmesi için önemli fırsatlar bulunduğunu belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/ab-uzmanlarindan-dikkat-ceken-degerlendirme-turkiye-kilit-aktor-43421597"
         },
         {
-          "title": "Irak açıklarında petrol tankerine İHA saldırısı",
-          "summary": "Irak kara sularında demirli petrol tankerinin bir insansız hava aracının (İHA) saldırısına uğradığı bildirildi. Irak Başbakanlık Askeri Ofisi’ne bağlı Güvenlik Medya Birimi’nden yapılan yazılı açıklamada, Irak kara sularındaki gemiden gemiye yükleme (STS) bölgesinde bulunan ‘SHT2’ adlı petrol tankerine kimliği belirsiz bir insansız hava aracı (İHA) ile saldırı düzenlendiği belirtildi.",
-          "source": "https://www.ntv.com.tr/dunya/irak-aciklarinda-petrol-tankerine-iha-saldirisi-1756471"
+          "title": "İsrail istihbaratı Türkçe bilen personel arıyor",
+          "summary": "İsrail'in iç istihbarat teşkilatı Şin Bet, Türkçe bilen istihbarat analistlerini bünyesine katmak için ilan açtı. İsrail basını, işe alınacak personelin teknolojik kaynaklardan elde edilen Türkçe verileri incelemekle görevlendirileceğini kaydetti.",
+          "source": "https://www.hurriyet.com.tr/dunya/israil-istihbarati-turkce-bilen-personel-ariyor-43421579"
         },
         {
-          "title": "Kripto milyarderi kendi şehrini kuruyor. Ada halkı ise tepkili",
-          "summary": "Kripto milyarderi Olivier Janssens'in Karayipler'de kendi hukuk ve güvenlik sistemine sahip, vergiden muaf bir şehir kurma planı ada halkının tepkisini çekti. Karayipler'deki Saint Kitts ve Nevis'in iki adasından biri olan Nevis, Belçika doğumlu kripto milyarderi Olivier Janssens'in tartışmalı şehir projesiyle gündemde. Janssens, yaklaşık 13 bin 500 kişinin yaşadığı adada, kendine ait hukuk sistemi ve güvenlik teşkilatı bulunan 30 bin kişilik bir yerleşim kurmak istiyor.",
-          "source": "https://www.ntv.com.tr/dunya/kripto-milyarderi-kendi-sehrini-kuruyor-vergi-odemeyecek-kendi-yasalari-olacak-1756460"
+          "title": "ABD Senatosu'ndan Nvidia'ya fren. Çip ihracatına yeni kısıtlamalar",
+          "summary": "ABD Senatosu, Nvidia ve CEO'su Jensen Huang hakkındaki iddiaların beraberinde gelişmiş yapay zeka çiplerinin Çin ve \"endişe kaynağı\" sayılan diğer ülkelere ihracatını kısıtlayan tasarıyı geçirdi. ABD Senatosu, bugün gelişmiş yapay zeka çiplerinin Çin ve “endişe kaynağı\" olarak addedilen diğer ülkelere ihracatını kısıtlayan yasa tasarısını geçirdi. ABD Temsilciler Meclisi, tasarıyı yarın ele alacak.",
+          "source": "https://www.ntv.com.tr/dunya/abd-senatosundan-nvidiaya-fren-cip-ihracatina-yeni-kisitlamalar-1756551"
         },
         {
-          "title": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri ve 1 gemi infilak etti",
-          "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda izin verilmeyen güzergahlardan geçtiği öne sürülen 2 petrol tankerinin deniz mayınlarına çarparak patladığını ve alev aldığını duyurdu. Öte yandan İran ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan bir geminin alev aldığını duyurdu.",
-          "source": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-infilak-etti-43421079"
+          "title": "AB'nin düşünce kuruluşundan Türkiye'nin stratejik gücüne vurgu",
+          "summary": "Avrupa Birliği'nin (AB) Paris merkezli düşünce kuruluşu AB Güvenlik Çalışmaları Enstitüsünün (EUISS) araştırmasında, Türkiye'nin Afrika, Orta Doğu ve Körfez'deki stratejik gücü vurgulandı. Avrupa Birliği'nin (AB) güvenlik ve savunma politikalarının şekillendirilmesine yönelik analizler hazırlayan Paris merkezli düşünce kuruluşu AB Güvenlik Çalışmaları Enstitüsünün (EUISS) araştırması, Türkiye'nin diplomatik ilişkilerden ekonomik faaliyetlere, gıda güvenliğinden eğitime kadar birçok alanda ulaştığı stratejik konumu",
+          "source": "https://www.ntv.com.tr/dunya/abnin-dusunce-kurulusundan-turkiyenin-stratejik-gucune-vurgu-1756546"
         },
         {
-          "title": "Ukrayna ordusu: Kırım Köprüsü'nün demiryolu kısmını vurduk, kullanılamaz hale geldi",
-          "summary": "Ukrayna ordusu, Rusya'nın stratejik öneme sahip Kırım Köprüsü'nü yerli üretim Flamingo ve Neptün füzeleriyle hedef aldı. Ukrayna, Rusya'nın 2014 yılında yasa dışı şekilde ilhak ettiği Kırım Yarımadası'nı Rusya ana karasına bağlayan Kırım Köprüsü'ne (Kerç Köprüsü) yeniden saldırı düzenledi. Ukrayna Genelkurmay Başkanlığı, 20 Aralık'ta gerçekleştirilen saldırıda köprünün demir yolu bölümünün hedef alındığını açıkladı.",
-          "source": "https://www.ntv.com.tr/dunya/ukrayna-ordusu-kirim-koprusunun-demiryolu-kismini-vurduk-kullanilamaz-hale-geldi-1756464"
+          "title": "Erdoğan-Trump ilişkisi Yunanistan'ı rahatsız etti! Atina'da hesaplar karıştı: Türkiye'yi durdurmak artık çok zor",
+          "summary": "Washington ile Ankara arasında kurulan doğrudan iletişim kanalı ve Beyaz Saray'ın Türkiye'yi bölgede kilit müttefik olarak konumlandırma adımı, Yunan diplomasisinde tüm dengeleri altüst etti. Türkiye'nin F-35 satın alması sürecini durdurmanın artık çok zor olduğunu kabul eden Atina yönetimi, lobi faaliyetleri ve yeni ittifaklar üzerinden farklı arayışlara yöneldi.",
+          "source": "https://www.hurriyet.com.tr/dunya/erdogan-trump-iliskisi-yunanistani-rahatsiz-etti-atinada-hesaplar-karisti-turkiyeyi-durdurmak-artik-cok-zor-43421273"
         }
       ]
     },
     "ekonomi": {
-      "text": "5’inci buluşma Kuşadası’nda. Aynı masada buluştular. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz. SPK'den 3 kişiye geçici işlem yasağı. Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti. Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı. Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede.",
+      "text": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. 5’inci buluşma Kuşadası’nda. Aynı masada buluştular. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz. SPK'den 3 kişiye geçici işlem yasağı. Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti. Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı.",
       "items": [
+        {
+          "title": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
+          "summary": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulu'nda kabul edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-43421202"
+        },
         {
           "title": "5’inci buluşma Kuşadası’nda",
           "summary": "TÜRKİYE’deki tüm yeminli mali müşavir (YMM) odalarının başkanlarını ve yönetim kurulu üyelerini bir araya getiren YMM Oda Başkanları Kurulu Toplantısı, İzmir Yeminli Mali Müşavirler Odası’nın (İzmir YMMO) ev sahipliğinde Kuşadası’nda gerçekleştirildi.",
@@ -115,51 +120,46 @@
           "title": "Küresel borç 372 trilyon dolarla rekor seviyeye ulaştı",
           "summary": "Küresel borç, bu yılın üçüncü çeyreği itibarıyla 372 trilyon dolarla rekor seviyeye yükseldi.",
           "source": "https://www.hurriyet.com.tr/dunya/kuresel-borc-372-trilyon-dolarla-rekor-seviyeye-ulasti-43406899"
-        },
-        {
-          "title": "Mezardaki vatandaşa ve aşçıya milyonluk makbuz kesmişler: Tarladan markete fahiş fiyat tezgahı iddianamede",
-          "summary": "İstanbul'da \"Tarladan markete fiyat yolculuğu\" soruşturması kapsamında 41 sanık hakkında hazırlanan iddianamede, sebze ve meyve fiyatlarını manipüle eden firmaların vefat etmiş kişiler, paketleme işçileri ve aşçılar adına milyonlarca liralık sahte müstahsil makbuzu kestiği belirlendi; sanıklar hakkında 34 yıl 6'şar aya kadar hapis istendi.",
-          "source": "https://www.hurriyet.com.tr/gundem/mezardaki-vatandasa-ve-asciya-milyonluk-makbuz-kesmisler-tarladan-markete-fahis-fiyat-tezgahi-iddianamede-43406466"
         }
       ]
     },
     "spor": {
-      "text": "Getafe, LaLiga'da Enes Ünal ile güldü!. Recep Uçar: 'Beşiktaş her zaman dominant oynuyor!'. Vincenzo Italiano: 'Üst düzey bir futbol oynadık'. Orkun Kökçü, Vlahovic'i öve öve bitiremedi: 'Her şeyi hak ediyor!'. Dev maçta 3 puan Arsenal'ın! Manchester United son sıraya demir attı. Beşiktaş, Dolmabahçe'de mağlubiyeti unuttu!. Süper Lig'in ilk yarısına Dusan Vlahovic damgası: 25 yıl sonra başardı, Beşiktaş tarihine geçti!.",
+      "text": "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri belli oldu. Arda Okan Kurtulan yuvaya dönecek mi? Beşiktaş da devrede. Trabzonspor kazanıp zirveye bir adım daha yaklaşır, Chelsea evinde çıkışını sürdürür! İşte Misli’de günün en çok oynanan maçları. Fenerbahçe, kupada Erzincanspor'u konuk edecek. EuroLeague'de Türk derbisi oynanacak!. Trabzonspor, Kocaelispor'u konuk edecek! Maçın heyecanı canlı sohbet ile Misli'de. Arda Güler, Cristiano Ronaldo’yu geçti!.",
       "items": [
         {
-          "title": "Getafe, LaLiga'da Enes Ünal ile güldü!",
-          "summary": "LaLiga'da Getafe, uzatmalarda Enes Ünal'ın penaltı golüyle Levante karşısında 1-0 kazandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/getafe-laligada-enes-unal-ile-guldu-43421173"
+          "title": "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri belli oldu",
+          "summary": "Ziraat Türkiye Kupası 5. turunda 22, 23 ve 24 Aralık tarihlerinde oynanacak karşılaşmalarda görev yapacak hakemler açıklandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-43421589"
         },
         {
-          "title": "Recep Uçar: 'Beşiktaş her zaman dominant oynuyor!'",
-          "summary": "Çaykur Rizespor Teknik Direktörü Recep Uçar, Beşiktaş’a karşı normal standartların üstünde zorlukta bir maç oynadıklarını söyleyerek, \"Ülkenin en zor deplasmanlarından birisi. Böyle deplasmanlardan iyi bir sonuçla dönmek istiyorsanız da az hata yapmanız gerekiyor\" dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/recep-ucar-besiktas-her-zaman-dominant-oynuyor-43421170"
+          "title": "Arda Okan Kurtulan yuvaya dönecek mi? Beşiktaş da devrede",
+          "summary": "Göztepe'nin başarılı oyuncusu Arda Okan Kurtulan için ocak transfer sezonunda İstanbul'un 2 devi, resmi girişimde bulunmaya hazırlanıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/arda-okan-kurtulan-yuvaya-donecek-mi-besiktas-da-devrede-43421558"
         },
         {
-          "title": "Vincenzo Italiano: 'Üst düzey bir futbol oynadık'",
-          "summary": "Beşiktaş Teknik Direktörü Vincenzo Italiano, Çaykur Rizespor'u 3-0 mağlup ettikleri maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/vincenzo-italiano-ust-duzey-bir-futbol-oynadik-43421124"
+          "title": "Trabzonspor kazanıp zirveye bir adım daha yaklaşır, Chelsea evinde çıkışını sürdürür! İşte Misli’de günün en çok oynanan maçları",
+          "summary": "İddaa programı içerisinde yer alan günün en çok oynanan bahislerini ve Misli yazarlarının bu maçlar için yaptığı yorumları sizler için derledik.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-kazanip-zirveye-bir-adim-daha-yaklasir-chelsea-evinde-cikisini-surdurur-iste-mislide-gunun-en-cok-oynanan-maclari-43421499"
         },
         {
-          "title": "Orkun Kökçü, Vlahovic'i öve öve bitiremedi: 'Her şeyi hak ediyor!'",
-          "summary": "Beşiktaş'ta Dusan Vlahovic, Orkun Kökçü ve Junior Olaitan, 3-0 kazanılan Çaykur Rizespor maçının ardından değerlendirmelerde bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/orkun-kokcu-vlahovici-ove-ove-bitiremedi-her-seyi-hak-ediyor-43421121"
+          "title": "Fenerbahçe, kupada Erzincanspor'u konuk edecek",
+          "summary": "Fenerbahçe, Ziraat Türkiye Kupası 5. eleme turunda yarın 2. Lig Kırmızı Grup ekiplerinden Erzincan Futbol Yatırımları'nı ağırlayacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-kupada-erzincansporu-konuk-edecek-43421471"
         },
         {
-          "title": "Dev maçta 3 puan Arsenal'ın! Manchester United son sıraya demir attı",
-          "summary": "Premier Lig'in 16. haftasında lider Arsenal, sahasında Manchester United'ı 3-2 mağlup etti. Bu sonucun ardından Kırmızı Şeytanlar ligin son sırasına demir attı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/dev-macta-3-puan-arsenalin-manchester-united-son-siraya-demir-atti-43421118"
+          "title": "EuroLeague'de Türk derbisi oynanacak!",
+          "summary": "EuroLeague'in 19. haftasında yarın derbide Beşiktaş Fuzul ile Fenerbahçe Tarfin karşı karşıya gelecek.",
+          "source": "https://www.hurriyet.com.tr/sporarena/euroleaguede-turk-derbisi-oynanacak-43421447"
         },
         {
-          "title": "Beşiktaş, Dolmabahçe'de mağlubiyeti unuttu!",
-          "summary": "Çaykur Rizespor galibiyetinin ardından Beşiktaş, taraftarının önündeki yenilmezlik serisine devam etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-dolmabahcede-maglubiyeti-unuttu-43421112"
+          "title": "Trabzonspor, Kocaelispor'u konuk edecek! Maçın heyecanı canlı sohbet ile Misli'de",
+          "summary": "Süper Lig'in 16. haftasının kapanış maçında Trabzonspor, bu akşam sahasında Kocaelispor ile karşılaşacak. Maçın heyecanı canlı sohbet ile Misli'de yaşanacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-kocaelisporu-konuk-edecek-macin-heyecani-canli-sohbet-ile-mislide-43421420"
         },
         {
-          "title": "Süper Lig'in ilk yarısına Dusan Vlahovic damgası: 25 yıl sonra başardı, Beşiktaş tarihine geçti!",
-          "summary": "Beşiktaş’ın Çaykur Rizespor’u 3-0 mağlup ettiği maçta asist yapan ve gol serisini 7 maça çıkaran Dusan Vlahovic, 25 yıl sonra bir ilki başararak kulüp tarihine geçti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/super-ligin-ilk-yarisina-dusan-vlahovic-damgasi-25-yil-sonra-basardi-besiktas-tarihine-gecti-43421056"
+          "title": "Arda Güler, Cristiano Ronaldo’yu geçti!",
+          "summary": "Real Madrid’in Deportivo’yu 3-1 mağlup ettiği karşılaşmada yaptığı asistle alkış toplayan Arda Güler, Cristiano Ronaldo’nun rekorunu egale etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/arda-guler-cristiano-ronaldoyu-gecti-43421329"
         }
       ]
     },
@@ -204,8 +204,13 @@
       ]
     },
     "saglik": {
-      "text": "FDA'dan tarihi onay. Tek kan örneğiyle birden fazla kanser tespit edilebilecek. Sağlıklı diye ilgi görüyor ama tüketimi aynı değil. Soğuk havalarda çoğu kişi tercih ediyor. Enerji verici özelliği var. Sağlıklı diye talep çok. İyileştim derken yeniden hasta olabilirsiniz. 3 nedeni var. C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük. İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\". Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor.",
+      "text": "Uyanmaya korkuyor, 10 yılı hastane koridorunda geçti. Göğsünde ağrı ve yanmayla başlamış. FDA'dan tarihi onay. Tek kan örneğiyle birden fazla kanser tespit edilebilecek. Sağlıklı diye ilgi görüyor ama tüketimi aynı değil. Soğuk havalarda çoğu kişi tercih ediyor. Enerji verici özelliği var. Sağlıklı diye talep çok. İyileştim derken yeniden hasta olabilirsiniz. 3 nedeni var. C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük. İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\".",
       "items": [
+        {
+          "title": "Uyanmaya korkuyor, 10 yılı hastane koridorunda geçti. Göğsünde ağrı ve yanmayla başlamış",
+          "summary": "Antalya'nın Alanya ilçesinde Torasik Outlet Sendromu nedeniyle yaklaşık 10 yıldır göğüs ağrısıyla mücadele eden 41 yaşındaki Ali Rıza Yarar, geçirdiği ameliyatlara rağmen sağlığına kavuşamadı. Ameliyatla sol birinci kaburgasının bir kısmı alınan, ancak ağrıları dinmeyen Yarar, tedavi sürecinde kalp, mide fıtığı, karaciğer ve farklı sağlık sorunlarıyla da karşılaştı. Günlük yaşamını sürdürmekte güçlük çeken Yarar, \"Artık uyanmaya korkuyorum\" diyerek gözyaşı döktü.",
+          "source": "https://www.ntv.com.tr/saglik/galeri-uyanmaya-korkuyor-10-yili-hastane-koridorunda-gecti-gogsunde-agri-ve-yanmayla-baslamis-1756540"
+        },
         {
           "title": "FDA'dan tarihi onay. Tek kan örneğiyle birden fazla kanser tespit edilebilecek",
           "summary": "ABD Gıda ve İlaç Dairesi (FDA), tek bir kan örneğiyle birden fazla kanser türünün tespit edilmesini amaçlayan Galleri adlı teste onay verdi. ABD Gıda ve İlaç Dairesi (FDA), tek bir kan örneğiyle birden fazla kanser türünün tespit edilmesini amaçlayan Galleri adlı teste onay verdi. Galleri, FDA onayı alan ilk çoklu kanser tespit testi oldu. Test, halihazırda kanser şüphesiyle tıbbi değerlendirmeden geçmeyen 50 yaş ve üzerindeki yetişkinlerde kullanılabilecek.",
@@ -235,11 +240,6 @@
           "title": "İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\"",
           "summary": "Kocaeli'de kış aylarının gelmesi ve salgın hastalıkların artmasıyla birlikte vatandaşlar, çözümü doğal yollarda aramaya başladı. Havaların soğumasıyla birlikte piyasada hareketlilik arttı. Özellikle salgın hastalıklardan korunmak isteyen vatandaşlar soluğu turşu tezgahlarında aldı. Hem lezzet hem de sağlık açısından sofraların vazgeçilmezi olan turşuya artan talep, esnafı da memnun etti.",
           "source": "https://www.ntv.com.tr/saglik/galeri-ilac-icmek-istemeyen-solugu-orada-aliyorbir-bardak-veriyoruz-iyilestiriyoruz-1755288"
-        },
-        {
-          "title": "Uzmanı \"Saatte en az 5 kez dış ortam havasıyla değişmeli\"diyerek uyardı.Virüslere davetiye çıkarıyor",
-          "summary": "Kış mevsiminin gelmesiyle birlikte soğuk havadan korunmak amacıyla kapı ve pencerelerin kapatılması, kapalı alanlarda grip, COVID-19 ve diğer solunum yolu virüslerinin bulaşma riskini artırıyor. Havaların soğumasıyla birlikte hastalıklardan ve soğuk havadan korunmak amacıyla kapı ve pencereler kapalı tutuluyor. Ancak bu durum sandığınız gibi sizi hastalıklardan korumuyor olabilir. Göğüs Hastalıkları Uzmanı Prof. Dr.",
-          "source": "https://www.ntv.com.tr/saglik/galeri-uzmani-saatte-en-az-5-kez-dis-ortam-havasiyla-degismelidiyerek-uyardiviruslere-davetiye-cikariyor-1755280"
         }
       ]
     },
