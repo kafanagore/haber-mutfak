@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-20T10:00:03.882Z",
+  "generatedAt": "2026-12-21T04:00:06.815Z",
   "categories": {
     "gundem": {
-      "text": "Ahmet Davutoğlu'nun danışmanı Ufuk Karcı, hayatını kaybetti. Dört ülke kırmızı bültenle arıyordu, İstanbul'da yakalandılar. Karşı şeride geçen motosiklet otomobille çarpıştı: 16 yaşındaki genç kurtarılamadı. Van'da 5,7'lik deprem sonrası 205 artçı sarsıntı kaydedildi. Cama yumruk, aynaya tekme: Trafik magandalarına 360 bin lira ceza. Kayalar toz bulutuyla yola savruldu: Rize’de heyelan anı kamerada. Sinop'ta heyelan. Tahliye edilen 2 ev yıkıldı.",
+      "text": "Bu yıl çok erken geldi, yoğun bakımlar şimdiden doldu! \"Aralık-ocak tablosu kasımda başladı\". Denizli’de İki otomobil çarpıştı: 2 ölü, 5 yaralı. Cumhurbaşkanı Yardımcısı Yılmaz: Gıda ve konutta hayat pahalılığına karşı yeni adımlar atacağız. Yılın son kabinesi bugün. Emekli maaşı ve asgari ücrete zam masada. Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler 9 saatte kurtardı. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. Milyonlarca emekliyi ilgilendiriyor... Bakan Işıkhan’dan refah payı açıklaması.",
       "items": [
         {
-          "title": "Ahmet Davutoğlu'nun danışmanı Ufuk Karcı, hayatını kaybetti",
-          "summary": "Ahmet Davutoğlu'nun basın danışmanı Ufuk Karcı, Gaziosmanpaşa’da geçirdiği trafik kazasında ağır yaralanmıştı. Karcı, yapılan tüm müdahalelere rağmen hayatını kaybetti. Cenazesi Adli Tıp Kurumu'ndan yakınları tarafından alınan Karcı, bugün ikindi de Levent Barbaros Hayrettin Paşa Camii'nde kılınacak cenaze namazının ardından Ayazağa Mezarlığı'nda toprağa verilecek.",
-          "source": "https://www.hurriyet.com.tr/gundem/ahmet-davutoglunun-danismani-ufuk-karci-hayatini-kaybetti-43420682"
+          "title": "Bu yıl çok erken geldi, yoğun bakımlar şimdiden doldu! \"Aralık-ocak tablosu kasımda başladı\"",
+          "summary": "Resmî sürveyans verilerinde öne çıkan 'domuz gribi' dalgası yoğun bakımları kış ortasından önce zorlamaya başladı. Yetişkinlerde daha yoğun seyreden ve soğuk havaların etkisiyle erkene çekilen bu tabloda, sahada testlerin sınırlı uygulanması vaka ve yatışların tam boyutunu kestirmeyi güçleştiriyor.",
+          "source": "https://www.hurriyet.com.tr/gundem/bu-yil-cok-erken-geldi-yogun-bakimlar-simdiden-doldu-aralik-ocak-tablosu-kasimda-basladi-43419051"
         },
         {
-          "title": "Dört ülke kırmızı bültenle arıyordu, İstanbul'da yakalandılar",
-          "summary": "Rusya, Türkmenistan, Kazakistan ve Azerbaycan tarafından kırmızı bültenle uluslararası seviyede aranan beş şüpheli İstanbul'da yakalandı. İçişleri Bakanlığı'ndan yapılan açıklamaya göre; Emniyet Genel Müdürlüğü İstihbarat Başkanlığı, Interpol-Europol Daire Başkanlığı, Göçmen Kaçakçılığıyla Mücadele ve Hudut Kapıları Daire Başkanlığı ve İstanbul İl Emniyet Müdürlüğü'nün koordinasyonunda çalışmalar yürütüldü.",
-          "source": "https://www.ntv.com.tr/turkiye/dort-ulke-kirmizi-bultenle-ariyordu-istanbulda-yakalandilar-1756407"
+          "title": "Denizli’de İki otomobil çarpıştı: 2 ölü, 5 yaralı",
+          "summary": "Denizli’nin Merkezefendi ilçesinde, iki otomobilin çarpıştığı kazada Volkan Özgen ile Hayrican Uzaldı hayatını kaybetti, 5 kişi yaralandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/denizlide-iki-otomobil-carpisti-2-olu-5-yarali-43421236"
         },
         {
-          "title": "Karşı şeride geçen motosiklet otomobille çarpıştı: 16 yaşındaki genç kurtarılamadı",
-          "summary": "Antalya, Gazipaşa Koru Mahallesi'nde kontrolden çıkıp karşı yönden gelen otomobille kafa kafaya çarpışan motosikletin 16 yaşındaki sürücüsü Efe Deniz Erçelik olay yerinde hayatını kaybetti.",
-          "source": "https://www.hurriyet.com.tr/gundem/karsi-seride-gecen-motosiklet-otomobille-carpisti-16-yasindaki-genc-kurtarilamadi-43420680"
+          "title": "Cumhurbaşkanı Yardımcısı Yılmaz: Gıda ve konutta hayat pahalılığına karşı yeni adımlar atacağız",
+          "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Şu anki enflasyonun savaştan etkilenen kalemleriyle, savaştan etkilenmeyen kalemlerini ayrıştırdığınız zaman genel eğilimin aşağıya doğru olduğunu göreceksiniz. Vatandaşlarımızın hayat pahalılığını en fazla hissettiği gıda ve konut alanlarında arz-talep dengesini iyileştirecek politikaları hayata geçirmeye devam edeceğiz. Küresel koşulların bütün zorluklarına rağmen 2026'da ihracatımızın OVP hedeflerimizin üzerinde gerçekleşmesini bekliyoruz\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-gida-ve-konutta-hayat-pahaliligina-karsi-yeni-adimlar-atacagiz-43421235"
         },
         {
-          "title": "Van'da 5,7'lik deprem sonrası 205 artçı sarsıntı kaydedildi",
-          "summary": "Van'da 5,7 büyüklüğündeki depremin ardından 205 artçı sarsıntı daha meydana geldi. Depremde can kaybı yaşanmazken, yaralanan 5 kişinin sağlık durumlarının iyi olduğu öğrenildi. Van'ın Muradiye ilçesinde 20 Aralık'ta saat 00.36'da 5,7 büyüklüğünde deprem oldu. Çevre illerde de hissedilen sarsıntıda bazı ahırlarda çökme meydana geldi. AFAD'dan yapılan açıklamada depremin derinliğinin 5.7 kilometre olduğu belirtildi. Depremin ardından ise bölgede başlatılan çalışmalar devam ediyor.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-vanda-57lik-deprem-sonrasi-205-artci-sarsinti-kaydedildi-1756401"
+          "title": "Yılın son kabinesi bugün. Emekli maaşı ve asgari ücrete zam masada",
+          "summary": "Yılın son kabine toplantısı bugün yapılacak. Toplantıda emekliye refah payı düzenlemesi, asgari ücret görüşmelerindeki son durum ile F-35 tedarik ve S-400 satış süreçleri ele alınacak. Cumhurbaşkanlığı Kabinesi, bugün Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında Beştepe'de toplanacak. Toplantıda; S-400'lerin 3. ülkeye devri ve ABD'den F-35 alım süresi, terörsüz Türkiye, emekliye refah payı düzenlemesi, 2026 değerlendirmesi ve yeni yılda atılacak adımların ele alınması bekleniyor.",
+          "source": "https://www.ntv.com.tr/turkiye/yilin-son-kabine-toplantisi-yarin-emekli-maaslarina-ve-asgari-ucrete-yapilacak-zam-masada-1756440"
         },
         {
-          "title": "Cama yumruk, aynaya tekme: Trafik magandalarına 360 bin lira ceza",
-          "summary": "Ankara Keçiören ilçesinde trafikte tartıştığı sürücünün aracının önünü keserek camına yumruklayan ve yan aynasını kıran şüpheli ile yanındaki kişiye toplam 360 bin lira ceza uygulandı. Olay, Esertepe Mahallesi Şehit Mustafa Ercigez Caddesi’nde meydana geldi. İki araç sürücüsü arasında trafikte tartışma çıktı. Sürücülerden biri diğer aracın önünü keserek araçtan indi. Şüpheli, aracın camına yumruk atıp sol yan aynasını kırdı. Yanındaki kişi de sürücüye hakaret etti.",
-          "source": "https://www.ntv.com.tr/turkiye/video-cama-yumruk-aynaya-tekme-trafik-magandalarina-360-bin-lira-ceza-1756405"
+          "title": "Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler 9 saatte kurtardı",
+          "summary": "Burdur'un Bucak ilçesinde Kestel Dağı'na amatör tırmanış yapmak isteyen 3 çocuk, dağda mahsur kaldı. Yardım çağrısı üzerine AFAD ve jandarma ekipleri yaklaşık 9 saatlik çalışmayla kurtardı. Edinilen bilgiye göre, Kestel Dağı'na amatör tırmanış yapmak isteyen E.G. (16), M.T. (16) ve B.D.S. (16), bir süre sonra ilerlemekte güçlük çekti. Bulundukları noktadan aşağı da inemeyen çocuklar, 112 Acil Çağrı Merkezi'ni arayarak yardım istedi. İhbar üzerine bölgeye AFAD, sağlık ve jandarma ekipleri yönlendirildi.",
+          "source": "https://www.ntv.com.tr/turkiye/burdurda-3-cocuk-dagda-mahsur-kaldi-ekipler-seferber-oldu-1756476"
         },
         {
-          "title": "Kayalar toz bulutuyla yola savruldu: Rize’de heyelan anı kamerada",
-          "summary": "Rize, Fındıklı'da meydana gelen heyelanda yamaçtan kopan kayalar Karadeniz Sahil Yolu'nu kapattı; sürücülerin panikle geri manevra yaptığı ve bir kişinin koşarak kaçtığı anlar saniye saniye kaydedildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/kayalar-toz-bulutuyla-yola-savruldu-rizede-heyelan-ani-kamerada-43420642"
+          "title": "2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi",
+          "summary": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulunda kabul edildi. Meclis Genel Kurulunda bütçe maratonu tamamlandı. 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi, 327 oyla kabul edildi. Bütçeye göre 2027 yılında gider 27 trilyon 309 milyar lira, gelirler 23 trilyon 441 milyar lira olacak. Bütçe açığı ise 3 trilyon 898 milyar lira olarak öngörülüyor. 2027 Bütçesi'nde en büyük pay yüzde 13,7 ile eğitime ayrıldı.",
+          "source": "https://www.ntv.com.tr/turkiye/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1756480"
         },
         {
-          "title": "Sinop'ta heyelan. Tahliye edilen 2 ev yıkıldı",
-          "summary": "Sinop'un Türkeli ilçesinde heyelan nedeniyle daha önce tedbir amaçlı tahliye edilen 2 ev yıkıldı. Sinop'un Türkeli ilçesine bağlı Hacı köyünde meydana gelen heyelanın ardından İl Afet ve Acil Durum Müdürlüğü (AFAD) ile İl Özel İdaresi ekiplerinin bölgedeki çalışmaları devam ediyor. Heyelan hareketliliğinin devam ettiği köyde, daha önce Kaymakamlık tarafından tahliye edilen ve duvarlarında çatlaklar oluşan 2 katlı betonarme ev ile tek katlı ahşap ev yıkıldı.",
-          "source": "https://www.ntv.com.tr/turkiye/sinopta-heyelan-tahliye-edilen-2-ev-yikildi-1756406"
+          "title": "Milyonlarca emekliyi ilgilendiriyor... Bakan Işıkhan’dan refah payı açıklaması",
+          "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına refah payı verilmesine ilişkin düzenlemeyle ilgili, \"Çalışmalar devam ediyor (Cumhurbaşkanı Yardımcısı) Cevdet Bey'in koordinasyonunda. Netleştiğinde sizlerle paylaşacağız.\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/milyonlarca-emekliyi-ilgilendiriyor-bakan-isikhandan-refah-payi-aciklamasi-43421222"
         }
       ]
     },
     "dunya": {
-      "text": "Netanyahu'nun çağrısıyla sokaklar yine karıştı. Canlı yayında muhabirin cep telefonunu çaldı, kendi yüzünü yayına verdi. Ürdün'de terör suçundan hüküm giyen 9 kişi idam edildi. Hindistan'da can pazarı: Küle dönen atölyede 9 kişi yaşamını yitirdi. Epstein dosyalarında Prens Andrew iddiası! Ses kayıtları yıllar sonra ortaya çıktı. Melania Trump'tan Kongre üyesi Messie'ye Epstein tepkisi. Ukrayna'dan Kırım'ın Kerç Köprüsü'ne şiddetli saldırı.",
+      "text": "Limanda 255 elektrikli otomobil yandı. AB'de ''Made in EU'' düğümü. Yeni toplantı kararı alındı. ABD Senatosu, çiplerle ilgili yasa tasarılarını kabul etti. Irak açıklarında petrol tankerine İHA saldırısı. Kripto milyarderi kendi şehrini kuruyor. Ada halkı ise tepkili. Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri ve 1 gemi infilak etti. Ukrayna ordusu: Kırım Köprüsü'nün demiryolu kısmını vurduk, kullanılamaz hale geldi.",
       "items": [
         {
-          "title": "Netanyahu'nun çağrısıyla sokaklar yine karıştı",
-          "summary": "İsrail'de eski başbakan Binyamin Netanyahu'nun çağrısı üzerine binlerce kişi Tel Aviv'de sokağa çıktı. Protestocular ile İsrail polisi arasında gerilim yükseldi. Netanyahu’nun çağrısıyla 300'den fazla otobüsle ülkenin dört bir yanından gelen on binlerce kişi, Tel Aviv'deki Kaplan Caddesi’nde toplandı. İsrail polisi gösteri öncesinde güvenlik önlemi alırken bölgeye açılan tüm yolları kapattı. Hükümet karşıtı protestolarda 45 gösterici gözaltına alındı, 43 polis yaralandı.",
-          "source": "https://www.ntv.com.tr/dunya/netanyahunun-cagrisiyla-sokaklar-yine-karisti-1756343"
+          "title": "Limanda 255 elektrikli otomobil yandı",
+          "summary": "İspanya kıyılarında etkili olan şiddetli fırtına nedeniyle Gijon Limanı'nda yangın çıktı. Limanda bekletilen 4 bin 400 elektrikli aracın 255'i yandı. 70'i de birbirine çarparak hasar gördü. İspanya'nın Atlantik Okyanusu kıyılarını şiddetli fırtına vurdu. Fırtınanın neden olduğu dev dalgalar, Asturias bölgesindeki Gijon limanının yaklaşık 60 metrelik beton koruma duvarında hasara neden oldu.",
+          "source": "https://www.ntv.com.tr/dunya/limanda-255-elektrikli-otomobil-yandi-1756484"
         },
         {
-          "title": "Canlı yayında muhabirin cep telefonunu çaldı, kendi yüzünü yayına verdi",
-          "summary": "Brezilya'nın Rio de Janeiro kentinde, muhabirin canlı yayın yaptığı cep telefonunu çalan motosikletli zanlı, kaçarken farkında olmadan kendi yüzünü yayında gösterdi. Şimdi polis her yerde onu arıyor. Rio de Janeiro'nun tarihi merkezinde SBT Noticias'a cep telefonundan canlı yayın yapan SBT Rio kanalı muhabiri Bruna Carvalho, yayın sırasında motosikletle arkadan yaklaşan bir kapkaççının saldırısına uğradı.",
-          "source": "https://www.ntv.com.tr/dunya/canli-yayinda-muhabirin-cep-telefonunu-caldi-kendi-yuzunu-yayina-verdi-1756408"
+          "title": "AB'de ''Made in EU'' düğümü. Yeni toplantı kararı alındı",
+          "summary": "Avrupa Birliği ülkelerinin geçen hafta uzlaşma sağlayamadığı “Made in EU” düzenlemesi için gözler bugün Brüksel'de yapılacak toplantıya çevrildi. Avrupa Birliği'nin (AB) stratejik sektörlerde yerli üretimi teşvik etmeyi amaçlayan ve Türkiye'yi de yakından ilgilendiren “Made in EU” (AB'de üretilmiştir) düzenlemesinde kritik bir güne girildi. AB üyesi 27 ülkenin daimi temsilci yardımcılarından oluşan Daimi Temsilciler Komitesi'nin (COREPER I) bugün Brüksel'de bir araya gelmesi planlanıyor.",
+          "source": "https://www.ntv.com.tr/dunya/abde-made-in-eu-dugumu-yeni-toplanti-karari-alindi-1756470"
         },
         {
-          "title": "Ürdün'de terör suçundan hüküm giyen 9 kişi idam edildi",
-          "summary": "Ürdün'de beş ayrı terör davasında idama mahkum edilen 9 kişinin cezaları infaz edildi. İdam edilenler arasında ekim ayında 10 kişinin hayatını kaybettiği kilise saldırısının faillerinin de bulunduğu kaydedildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/urdunde-teror-sucundan-hukum-giyen-9-kisi-idam-edildi-43420650"
+          "title": "ABD Senatosu, çiplerle ilgili yasa tasarılarını kabul etti",
+          "summary": "ABD Senatosu, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlamayı amaçlayan bir dizi ihracat kontrolü yasa tasarısını kabul etti. İhracat kontrollerine ilişkin düzenlemeleri içeren paket, Senatoda oy birliğiyle kabul edildi. Söz konusu pakette, çiplerle ilgili üç önemli yasa tasarısı yer aldı.",
+          "source": "https://www.ntv.com.tr/dunya/abd-senatosu-ciplerle-ilgili-yasa-tasarilarini-kabul-etti-1756478"
         },
         {
-          "title": "Hindistan'da can pazarı: Küle dönen atölyede 9 kişi yaşamını yitirdi",
-          "summary": "Hindistan'ın Gujarat eyaletindeki bir mobilya üretim tesisi alevler içinde kaldı. Yangında 9 kişi öldü.",
-          "source": "https://www.hurriyet.com.tr/dunya/hindistanda-can-pazari-kule-donen-atolyede-9-kisi-yasamini-yitirdi-43420647"
+          "title": "Irak açıklarında petrol tankerine İHA saldırısı",
+          "summary": "Irak kara sularında demirli petrol tankerinin bir insansız hava aracının (İHA) saldırısına uğradığı bildirildi. Irak Başbakanlık Askeri Ofisi’ne bağlı Güvenlik Medya Birimi’nden yapılan yazılı açıklamada, Irak kara sularındaki gemiden gemiye yükleme (STS) bölgesinde bulunan ‘SHT2’ adlı petrol tankerine kimliği belirsiz bir insansız hava aracı (İHA) ile saldırı düzenlendiği belirtildi.",
+          "source": "https://www.ntv.com.tr/dunya/irak-aciklarinda-petrol-tankerine-iha-saldirisi-1756471"
         },
         {
-          "title": "Epstein dosyalarında Prens Andrew iddiası! Ses kayıtları yıllar sonra ortaya çıktı",
-          "summary": "Çocuklara yönelik cinsel istismar ve fuhuş ağı soruşturmasında tutuklu yargılanırken hücresinde ölü bulunan ABD'li iş insanı Jeffrey Epstein'ın mağdurlarından Virginia Giuffre'nin 2011 yılında verdiği röportaja ait ses kayıtları ortaya çıktı. Giuffre'nin, Epstein'ın New York'taki malikanesinde gizli kamera bulunduğunu söylemesi, eski Prens Andrew'a ait görüntülerin Epstein dosyalarında yer alabileceği olasılığını gündeme getirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/epstein-dosyalarinda-prens-andrew-iddiasi-ses-kayitlari-yillar-sonra-ortaya-cikti-43420588"
+          "title": "Kripto milyarderi kendi şehrini kuruyor. Ada halkı ise tepkili",
+          "summary": "Kripto milyarderi Olivier Janssens'in Karayipler'de kendi hukuk ve güvenlik sistemine sahip, vergiden muaf bir şehir kurma planı ada halkının tepkisini çekti. Karayipler'deki Saint Kitts ve Nevis'in iki adasından biri olan Nevis, Belçika doğumlu kripto milyarderi Olivier Janssens'in tartışmalı şehir projesiyle gündemde. Janssens, yaklaşık 13 bin 500 kişinin yaşadığı adada, kendine ait hukuk sistemi ve güvenlik teşkilatı bulunan 30 bin kişilik bir yerleşim kurmak istiyor.",
+          "source": "https://www.ntv.com.tr/dunya/kripto-milyarderi-kendi-sehrini-kuruyor-vergi-odemeyecek-kendi-yasalari-olacak-1756460"
         },
         {
-          "title": "Melania Trump'tan Kongre üyesi Messie'ye Epstein tepkisi",
-          "summary": "ABD Başkanı Donald Trump'ın eşi Melania Trump, Epstein dosyalarında kendisi hakkında utanç verici içerikler bulunduğunu öne süren Cumhuriyetçi Kongre üyesi Thomas Massie'ye sert tepki gösterdi. İddiaların asılsız olduğunu belirten Melania Trump, Massie'den sözlerini düzeltmesini ve özür dilemesini istedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/melania-trumptan-kongre-uyesi-messieye-epstein-tepkisi-43420633"
+          "title": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri ve 1 gemi infilak etti",
+          "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda izin verilmeyen güzergahlardan geçtiği öne sürülen 2 petrol tankerinin deniz mayınlarına çarparak patladığını ve alev aldığını duyurdu. Öte yandan İran ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan bir geminin alev aldığını duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-infilak-etti-43421079"
         },
         {
-          "title": "Ukrayna'dan Kırım'ın Kerç Köprüsü'ne şiddetli saldırı",
-          "summary": "Rusya'nın ilhak ettiği Kırım'ın sözde yönetim başkanı Sergey Aksyonov, Ukrayna ordusunun Kırım Köprüsü'ne 200 İHA ve füzenin kullanıldığı bir saldırı düzenlediğini bildirdi. Saldırı nedeniyle stratejik öneme sahip köprüde ulaşım durduruldu.",
-          "source": "https://www.hurriyet.com.tr/dunya/ukraynadan-kirimin-kerc-koprusune-siddetli-saldiri-43420628"
+          "title": "Ukrayna ordusu: Kırım Köprüsü'nün demiryolu kısmını vurduk, kullanılamaz hale geldi",
+          "summary": "Ukrayna ordusu, Rusya'nın stratejik öneme sahip Kırım Köprüsü'nü yerli üretim Flamingo ve Neptün füzeleriyle hedef aldı. Ukrayna, Rusya'nın 2014 yılında yasa dışı şekilde ilhak ettiği Kırım Yarımadası'nı Rusya ana karasına bağlayan Kırım Köprüsü'ne (Kerç Köprüsü) yeniden saldırı düzenledi. Ukrayna Genelkurmay Başkanlığı, 20 Aralık'ta gerçekleştirilen saldırıda köprünün demir yolu bölümünün hedef alındığını açıkladı.",
+          "source": "https://www.ntv.com.tr/dunya/ukrayna-ordusu-kirim-koprusunun-demiryolu-kismini-vurduk-kullanilamaz-hale-geldi-1756464"
         }
       ]
     },
@@ -124,48 +124,53 @@
       ]
     },
     "spor": {
-      "text": "NBA G-League’de Ömer Faruk Yurtseven şovu devam ediyor!. Cooper Flagg 48 sayıyla yıldızlaştı: Dallas, Chicago Bulls'u mağlup etti. Trabzonspor ile Kocaelispor 43. randevuda. Erling Haaland'dan Hull City sözleri: 'Son ana kadar savaştı!'. Kerem Aktürkoğlu için Fenerbahçe'ye ilgi mektubu! Milli oyuncunun transfer kararı belli oldu. Arsenal, Premier Lig'de Manchester United'ı ağırlayacak! Zorlu maçın heyecanı canlı sohbet ile Misli'de. Beşiktaş, Rizespor'u konuk edecek! Maçın heyecanı canlı sohbet ile Misli'de.",
+      "text": "Getafe, LaLiga'da Enes Ünal ile güldü!. Recep Uçar: 'Beşiktaş her zaman dominant oynuyor!'. Vincenzo Italiano: 'Üst düzey bir futbol oynadık'. Orkun Kökçü, Vlahovic'i öve öve bitiremedi: 'Her şeyi hak ediyor!'. Dev maçta 3 puan Arsenal'ın! Manchester United son sıraya demir attı. Beşiktaş, Dolmabahçe'de mağlubiyeti unuttu!. Süper Lig'in ilk yarısına Dusan Vlahovic damgası: 25 yıl sonra başardı, Beşiktaş tarihine geçti!.",
       "items": [
         {
-          "title": "NBA G-League’de Ömer Faruk Yurtseven şovu devam ediyor!",
-          "summary": "Amerikan Basketbol Ligi'nin alt organizasyonu G Lig'de (NBA G League) forma giyen milli oyuncu Ömer Faruk Yurtseven, takımı Rio Grande Valley Vipers'ın Motor City Cruise'a 124-119 yenildiği maçta 31 sayı üretti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/nba-g-leaguede-omer-faruk-yurtseven-sovu-devam-ediyor-43420692"
+          "title": "Getafe, LaLiga'da Enes Ünal ile güldü!",
+          "summary": "LaLiga'da Getafe, uzatmalarda Enes Ünal'ın penaltı golüyle Levante karşısında 1-0 kazandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/getafe-laligada-enes-unal-ile-guldu-43421173"
         },
         {
-          "title": "Cooper Flagg 48 sayıyla yıldızlaştı: Dallas, Chicago Bulls'u mağlup etti",
-          "summary": "NBA'de Dallas Mavericks, Chicago Bulls'u 128-107 yendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/cooper-flagg-48-sayiyla-yildizlasti-dallas-chicago-bullsu-maglup-etti-43420683"
+          "title": "Recep Uçar: 'Beşiktaş her zaman dominant oynuyor!'",
+          "summary": "Çaykur Rizespor Teknik Direktörü Recep Uçar, Beşiktaş’a karşı normal standartların üstünde zorlukta bir maç oynadıklarını söyleyerek, \"Ülkenin en zor deplasmanlarından birisi. Böyle deplasmanlardan iyi bir sonuçla dönmek istiyorsanız da az hata yapmanız gerekiyor\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/recep-ucar-besiktas-her-zaman-dominant-oynuyor-43421170"
         },
         {
-          "title": "Trabzonspor ile Kocaelispor 43. randevuda",
-          "summary": "Trabzonspor ile Kocaelispor, yarın Trabzon'da yapacakları maçta ligde 43. kez karşı karşıya gelecek.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-ile-kocaelispor-43-randevuda-43420675"
+          "title": "Vincenzo Italiano: 'Üst düzey bir futbol oynadık'",
+          "summary": "Beşiktaş Teknik Direktörü Vincenzo Italiano, Çaykur Rizespor'u 3-0 mağlup ettikleri maçın ardından konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/vincenzo-italiano-ust-duzey-bir-futbol-oynadik-43421124"
         },
         {
-          "title": "Erling Haaland'dan Hull City sözleri: 'Son ana kadar savaştı!'",
-          "summary": "Premier Lig'in 16. haftasında Manchester City, Hull City'yi 2-1 mağlup etti. Erling Haaland, karşılaşmanın ardından açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/erling-haalanddan-hull-city-sozleri-son-ana-kadar-savasti-43420635"
+          "title": "Orkun Kökçü, Vlahovic'i öve öve bitiremedi: 'Her şeyi hak ediyor!'",
+          "summary": "Beşiktaş'ta Dusan Vlahovic, Orkun Kökçü ve Junior Olaitan, 3-0 kazanılan Çaykur Rizespor maçının ardından değerlendirmelerde bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/orkun-kokcu-vlahovici-ove-ove-bitiremedi-her-seyi-hak-ediyor-43421121"
         },
         {
-          "title": "Kerem Aktürkoğlu için Fenerbahçe'ye ilgi mektubu! Milli oyuncunun transfer kararı belli oldu",
-          "summary": "Fenerbahçe'de taraftarla yıldızı bir türlü barışmayan Kerem Aktürkoğlu'na talip olan Suudi ekibi Neom SC, sarı-lacivertli kulübe ilgi mektubu gönderdi. Milli futbolcunun transfer konusundaki tutumu da ortaya çıktı. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/kerem-akturkoglu-icin-fenerbahceye-ilgi-mektubu-milli-oyuncunun-transfer-karari-belli-oldu-43420556"
+          "title": "Dev maçta 3 puan Arsenal'ın! Manchester United son sıraya demir attı",
+          "summary": "Premier Lig'in 16. haftasında lider Arsenal, sahasında Manchester United'ı 3-2 mağlup etti. Bu sonucun ardından Kırmızı Şeytanlar ligin son sırasına demir attı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/dev-macta-3-puan-arsenalin-manchester-united-son-siraya-demir-atti-43421118"
         },
         {
-          "title": "Arsenal, Premier Lig'de Manchester United'ı ağırlayacak! Zorlu maçın heyecanı canlı sohbet ile Misli'de",
-          "summary": "İngiltere Premier Lig'in 16. haftasında Arsenal, bu akşam sahasında Manchester United ile karşılaşacak. Maçın heyecanı canlı sohbet ile Misli’de olacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/arsenal-premier-ligde-manchester-unitedi-agirlayacak-zorlu-macin-heyecani-canli-sohbet-ile-mislide-43420571"
+          "title": "Beşiktaş, Dolmabahçe'de mağlubiyeti unuttu!",
+          "summary": "Çaykur Rizespor galibiyetinin ardından Beşiktaş, taraftarının önündeki yenilmezlik serisine devam etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-dolmabahcede-maglubiyeti-unuttu-43421112"
         },
         {
-          "title": "Beşiktaş, Rizespor'u konuk edecek! Maçın heyecanı canlı sohbet ile Misli'de",
-          "summary": "Süper Lig'in 16. haftasında Beşiktaş, bu akşam sahasında Rizespor ile karşılaşacak. Maçın heyecanı canlı sohbet ile Misli'de yaşanacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-rizesporu-konuk-edecek-macin-heyecani-canli-sohbet-ile-mislide-43420570"
+          "title": "Süper Lig'in ilk yarısına Dusan Vlahovic damgası: 25 yıl sonra başardı, Beşiktaş tarihine geçti!",
+          "summary": "Beşiktaş’ın Çaykur Rizespor’u 3-0 mağlup ettiği maçta asist yapan ve gol serisini 7 maça çıkaran Dusan Vlahovic, 25 yıl sonra bir ilki başararak kulüp tarihine geçti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/super-ligin-ilk-yarisina-dusan-vlahovic-damgasi-25-yil-sonra-basardi-besiktas-tarihine-gecti-43421056"
         }
       ]
     },
     "teknoloji": {
-      "text": "OpenAI'dan itiraf: \"Kendi yapay zekamızı kontrol edemiyoruz\". T3 FPV Akademi, gençleri FPV dron teknolojileriyle buluşturuyor. Siber güvenlikte yapay zeka yarışı. Google, Gemini Titanium'u tanıttı. Apple ile Micron’dan 8,5 milyar dolarlık çip anlaşması. Herkes bu videoyu konuşuyor. GPT-6.3 Astra, parmak hareketlerinden şifreyi tespit edebilir mi?. Apple akıllı saatler için yapay zeka dinleme özelliklerini erteledi. Apple'dan son dakika kararı! Dün duyurdu, bugün erteledi.",
+      "text": "Dünyanın ilk hibrit itkili füzesi. Haluk Görgün: F1'in uçuşlu testlerini başarıyla sürdürüyoruz. OpenAI'dan itiraf: \"Kendi yapay zekamızı kontrol edemiyoruz\". T3 FPV Akademi, gençleri FPV dron teknolojileriyle buluşturuyor. Siber güvenlikte yapay zeka yarışı. Google, Gemini Titanium'u tanıttı. Apple ile Micron’dan 8,5 milyar dolarlık çip anlaşması. Herkes bu videoyu konuşuyor. GPT-6.3 Astra, parmak hareketlerinden şifreyi tespit edebilir mi?. Apple akıllı saatler için yapay zeka dinleme özelliklerini erteledi.",
       "items": [
+        {
+          "title": "Dünyanın ilk hibrit itkili füzesi. Haluk Görgün: F1'in uçuşlu testlerini başarıyla sürdürüyoruz",
+          "summary": "Türk teknoloji şirketi DELTAV tarafından üretilen \"dünyanın ilk hibrit itkili füze sistemi\" test uçuşunu başarıyla tamamladı. Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, \"dünyanın ilk hibrit itkili füze sistemi\" olarak nitelendirdiği F1'in uçuşlu testlerinin başarıyla sürdüğünü söyledi. Görgün, sosyal medya hesabından, dünyanın ilk hibrit itkili füze sistemi F1'e ilişkin paylaşım yaptı.",
+          "source": "https://www.ntv.com.tr/teknoloji/dunyanin-ilk-hibrit-itkili-fuzesi-haluk-gorgun-f1in-ucuslu-testlerini-basariyla-surduruyoruz-1756439"
+        },
         {
           "title": "OpenAI'dan itiraf: \"Kendi yapay zekamızı kontrol edemiyoruz\"",
           "summary": "Yapay zeka devi OpenAI, araştırmacılarının kendi adına deney yürüten yapay zeka araçlarının aldığı kararları çoğu zaman takip edemediğini açıkladı. Dünyanın en çok kullanılan yapay zeka botu ChatGPT'nin geliştiricisi OpenAI, son yaptığı açıklamada araştırmacılarının kendi başlarına deney yürüten yapay zeka araçlarının aldığı kararları çoğu zaman belirleyemediğini bildirdi. Şirket, bu durumun araştırmacıların \"en önemli\" olarak nitelendirdiği tercihlerde bile yaşandığını aktardı.",
@@ -195,11 +200,6 @@
           "title": "Apple akıllı saatler için yapay zeka dinleme özelliklerini erteledi",
           "summary": "Apple, akıllı saatlerindeki yapay zeka destekli dinleme özelliklerini, gizlilik endişeleri nedeniyle erteledi ve son güncellemeden çıkardı. CNBC televizyonunun haberine göre, Apple, akıllı saatlerinde dün kullanıma açmayı planladığı Siri Recap ve Live Rewind adlı yapay zeka destekli dinleme özelliklerinin son güncellemeden çıkarıldığını duyurdu.",
           "source": "https://www.ntv.com.tr/teknoloji/apple-dun-duyurdugu-ozelligi-bugun-cikardi-1755690"
-        },
-        {
-          "title": "Apple'dan son dakika kararı! Dün duyurdu, bugün erteledi",
-          "summary": "ABD merkezli teknoloji şirketi Apple, kullanıcı gizliliğine ilişkin endişeler nedeniyle akıllı saatleri için geliştirdiği yapay zeka destekli dinleme özelliklerini erteledi.",
-          "source": "https://www.hurriyet.com.tr/teknoloji/appledan-son-dakika-karari-dun-duyurdu-bugun-erteledi-43415098"
         }
       ]
     },
