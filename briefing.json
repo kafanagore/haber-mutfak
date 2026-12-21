@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-21T10:00:04.146Z",
+  "generatedAt": "2026-12-21T16:00:03.984Z",
   "categories": {
     "gundem": {
-      "text": "Acılı anne aylar sonra felaketin yaşandığı yerde: Gözyaşlarını tutamadı. Mezardan çıkan DNA raporu babalığı tescilledi: Miras krizinde son perde istinafta. Hasta kaydına yazdığı not gündem olmuştu: Türkiye'yi duygulandıran doktora plaket verildi. 15 ilde siber suçlara yönelik operasyon: 249 gözaltı. Otobüs vinçle kaldırılınca acı bilanço ortaya çıktı: Iğdır'daki kazada 1 ölü, 11 yaralı. DNA testi sonuçlandı, üniversiteli genç iş insanının oğlu çıktı: Mirasçılardan karşı dava. Kemerburgaz’da buzlanan yolda kontrolden çıkan cip takla attı.",
+      "text": "Bu köyde güneş 13.00'da doğuyor, yalnızca üç saat görebiliyorlar. Meteoroloji’den 'fırtına' uyarısı. Cevdet Yılmaz, EOKA saldırılarında şehit olan Kıbrıslı Türkleri andı. AYM Başkanı Kadir Özkaya, görevini devretti. Silivri'de vincin üzerine devrildiği 6 katlı bina tahliye edildi. Meteorolojiden altı şehir için sarı kodlu uyarı: Yarın sabah başlayacak. DEM Parti’den TBMM Başkanı Kurtulmuş’a ziyaret.",
       "items": [
         {
-          "title": "Acılı anne aylar sonra felaketin yaşandığı yerde: Gözyaşlarını tutamadı",
-          "summary": "Samsun'da akaryakıt istasyonunda bir baba ile iki kızının yaşamını yitirdiği heyelana ilişkin ceza davası kapsamında olay yerinde keşif gerçekleştirildi. Samsun'da bir akaryakıt istasyonunda meydana gelen heyelanda eşi ve iki kızını kaybeden, kendisi ise yaralı kurtulan Çiğdem Kaya, facianın yaşandığı olay yerinde yapılan mahkememin yaptığı keşfe katıldı. Keşifte mahkeme heyetine, jeoloji mühendisi, inşaat mühendisi ve iş güvenliği uzmanından oluşan üç kişilik bilirkişi heyeti eşlik etti.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-acili-anne-aylar-sonra-felaketin-yasandigi-yerde-gozyaslarini-tutamadi-1756560"
+          "title": "Bu köyde güneş 13.00'da doğuyor, yalnızca üç saat görebiliyorlar",
+          "summary": "Karaman'da Daran köyünde vatandaşlar kış aylarında güneşi yaklaşık 3 saat görebiliyor. Köy sakinleri güneşin bazen 12.30, bazen de 13.00'de doğduğunu belirtiyor. Kuzey Yarım Küre'de yılın en kısa günü ve en uzun gecesinin yaşandığı 21 Aralık'ta, Karaman'ın Sarıveliler ilçesine bağlı Daran köyünde coğrafi yapının günlük yaşama etkisi bir kez daha kendini gösterdi. Antalya sınırına yakın ve yüksek dağlarla çevrili bir vadide kurulu köyde kış aylarında güneş ışınları yerleşim yerine geç ulaşıyor.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-bu-koyde-gunes-1300da-doguyor-yalnizca-uc-saat-gorebiliyorlar-1756608"
         },
         {
-          "title": "Mezardan çıkan DNA raporu babalığı tescilledi: Miras krizinde son perde istinafta",
-          "summary": "Ankara 3'üncü Aile Mahkemesi'nin fethi kabir sonrası verdiği kararla iş insanı Y.A.'nın nüfusuna kaydedilen üniversite öğrencisi A.K., resmi nikahlı ailenin karara itiraz ederek davayı üst mahkemeye taşıdığını açıkladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/mezardan-cikan-dna-raporu-babaligi-tescilledi-miras-krizinde-son-perde-istinafta-43421596"
+          "title": "Meteoroloji’den 'fırtına' uyarısı",
+          "summary": "METEOROLOJİ Genel Müdürlüğü (MGM), Kuzey Ege için fırtına uyarısı yaparak, olası olumsuzluklara karşı dikkatli ve tedbirli olunması gerektiğini bildirdi.",
+          "source": "https://www.hurriyet.com.tr/gundem/meteorolojiden-firtina-uyarisi-43422112"
         },
         {
-          "title": "Hasta kaydına yazdığı not gündem olmuştu: Türkiye'yi duygulandıran doktora plaket verildi",
-          "summary": "Antalya'da Dr. Alaaddin Küçük'ün muayene için gelen şehit annesinin hasta kaydına düştüğü not herkesi duygulandırmıştı. Muayene ettiği şehit annesinin hasta kaydına yazdığı, “Şehit annesidir, bedeli ödenmiştir. Teyzeme 'of' bile demeyiniz” notuyla sanal medyada gündem olan Dr. Alaaddin Küçük'e, İl Sağlık Müdürlüğü tarafından teşekkür plaketi takdim edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/hasta-kaydina-yazdigi-not-gundem-olmustu-turkiyeyi-duygulandiran-doktora-plaket-verildi-43421599"
+          "title": "Cevdet Yılmaz, EOKA saldırılarında şehit olan Kıbrıslı Türkleri andı",
+          "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Rum terör örgütü EOKA'nın saldırılarında şehit olan Kıbrıslı Türkleri andı.",
+          "source": "https://www.hurriyet.com.tr/gundem/cevdet-yilmaz-eoka-saldirilarinda-sehit-olan-kibrisli-turkleri-andi-43422111"
         },
         {
-          "title": "15 ilde siber suçlara yönelik operasyon: 249 gözaltı",
-          "summary": "İçişleri Bakanlığı, son 5 günde siber suçlara yönelik düzenlenen operasyonlarda 249 şüphelinin yakalandığını duyurdu.",
-          "source": "https://www.hurriyet.com.tr/gundem/15-ilde-siber-suclara-yonelik-operasyon-249-gozalti-43421590"
+          "title": "AYM Başkanı Kadir Özkaya, görevini devretti",
+          "summary": "Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya, görevini Muhterem İnce'ye devretti.",
+          "source": "https://www.hurriyet.com.tr/gundem/aym-baskani-kadir-ozkaya-gorevini-devretti-43422105"
         },
         {
-          "title": "Otobüs vinçle kaldırılınca acı bilanço ortaya çıktı: Iğdır'daki kazada 1 ölü, 11 yaralı",
-          "summary": "Erzurum'dan Iğdır'a seyreden 20 yolculu otobüsün Organize Sanayi Bölgesi yakınlarında devrildi. Çalpala köyü mevkisinde devrilen otobüsteki yolcular camlar kırılarak tahliye edilirken, vinç yardımıyla kaldırılan aracın altından ikinci şoförün cansız bedeni çıkarıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/otobus-vincle-kaldirilinca-aci-bilanco-ortaya-cikti-igdirdaki-kazada-1-olu-11-yarali-43421583"
+          "title": "Silivri'de vincin üzerine devrildiği 6 katlı bina tahliye edildi",
+          "summary": "SİLİVRİ'de inşaat çalışması sırasında devrilen vincin çarptığı 6 katlı binada hasar meydana geldi. Ekiplerin vinci kaldırma çalışmaları sürerken, 24 dairesi bulunan bina tahliye edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/silivride-vincin-uzerine-devrildigi-6-katli-bina-tahliye-edildi-43422103"
         },
         {
-          "title": "DNA testi sonuçlandı, üniversiteli genç iş insanının oğlu çıktı: Mirasçılardan karşı dava",
-          "summary": "Ankara'da bir üniversite öğrencisi üç yıl önce yaşamını yitiren iş insanı Y.A.'nın nüfusuna kaydedilmesi için açtığı babalık davasını hazırlanan DNA raporuyla kazandı. Ankara'da üniversite öğrencisi A.K., üç yıldır süren babalık davasını DNA raporuyla kazandı. Üniversite öğrencisi 20 yaşındaki A.K., üç yıl önce yaşamını yitiren iş insanı Y.A.'nın babası olduğunu ve onun yasal mirasçısı olduğunu iddia ederek nüfusuna kaydedilmek istedi. A.K., o dönemde reşit olmadığı için annesi M.K.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-dna-testi-sonuclandi-universiteli-genc-is-insaninin-oglu-cikti-mirascilardan-karsi-dava-1756554"
+          "title": "Meteorolojiden altı şehir için sarı kodlu uyarı: Yarın sabah başlayacak",
+          "summary": "Türkiye'nin batısı yeni bir yağışlı hava sisteminin etkisi altına girecek. Meteroloji Genel Müdürlüğü altı şehir için sarı kodlu uyarıda bulundu. Türkiye yılın son günlerine yalancı baharın etkisiyle giriyor. Libya üzerinden gelen ılık hava ve lodosun etkisiyle sıcaklıklar mevsim normallerinin üzerine çıktı. Aralık ayı hava sıcaklığı ortalaması 11 derece olan İstanbul'da sıcaklık 17 dereceye kadar yükseldi. Hava sıcaklıklarında önümüzdeki günlerde önemli bir değişiklik beklenmiyor ancak yağışlı hava geliyor.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-alti-sehir-icin-sari-kodlu-uyari-yarin-sabah-baslayacak-1756577"
         },
         {
-          "title": "Kemerburgaz’da buzlanan yolda kontrolden çıkan cip takla attı",
-          "summary": "Kemerburgaz’da buzlanma nedeniyle takla atan cipin sürücüsü yaralandı. Hastaneye kaldırılan sürücünün hayati tehlikesinin bulunmadığı öğrenildi. Kaza, 18 Aralık Cuma günü saat 08.45 sıralarında Eyüpsultan Kemerburgaz Mithatpaşa Mahallesi’nde meydana geldi. 34 NKC 34 plakalı ciple yolda seyir halinde olan Nihat A., iddiaya göre yoldaki buzlanma nedeniyle direksiyon hakimiyetini kaybetti. Cip yoldan çıkarak takla attı; kazada sürücü Nihat A. yaralandı.",
-          "source": "https://www.ntv.com.tr/turkiye/video-kemerburgazda-buzlanan-yolda-kontrolden-cikan-cip-takla-atti-1756552"
+          "title": "DEM Parti’den TBMM Başkanı Kurtulmuş’a ziyaret",
+          "summary": "DEM Parti heyetinden Pervin Buldan ve Mithat Sancar, TBMM Başkanı Numan Kurtulmuş ile görüştü. Görüşmede Terörsüz Türkiye sürecinin geldiği aşama ve İzleme Komisyonunun çalışmaları ele alındı.",
+          "source": "https://www.hurriyet.com.tr/gundem/dem-partiden-tbmm-baskani-kurtulmusa-ziyaret-43422090"
         }
       ]
     },
     "dunya": {
-      "text": "\"Made in EU\" düzenlemesinde yine uzlaşı çıkmadı. Son dakika... Avrupa Birliği 'Made in EU' konusunda anlaşma sağlayamadı. AB uzmanlarından dikkat çeken değerlendirme: Türkiye kilit aktör. İsrail istihbaratı Türkçe bilen personel arıyor. ABD Senatosu'ndan Nvidia'ya fren. Çip ihracatına yeni kısıtlamalar. AB'nin düşünce kuruluşundan Türkiye'nin stratejik gücüne vurgu. Erdoğan-Trump ilişkisi Yunanistan'ı rahatsız etti! Atina'da hesaplar karıştı: Türkiye'yi durdurmak artık çok zor.",
+      "text": "The Economist açıkladı. 2026 yılının en iyi ekonomileri hangileri?. İsrail hapishanesinde Filistinli esire işkence. İzlanda'da anne ve yavru kutup ayısı, dev operasyonla vurularak öldürüldü. Netanyahu İran'a saldırı emri verdiğini açıkladı: 'Eisenkot hükümeti planı iptal etti'. İsrail Dışişleri Bakanı Lapid isim vermeden Türkiye'yi hedef aldı: Rum Yönetimi'ne işbirliği çağrısı. İran ABD'ye ait İHA'yı düşürdüğünü duyurdu. WSJ: ABD Sağlık Bakanı Kennedy, JD Vance'in başkan adaylığını destekleyecek.",
       "items": [
         {
-          "title": "\"Made in EU\" düzenlemesinde yine uzlaşı çıkmadı",
-          "summary": "Avrupa Birliği ülkelerinin geçen hafta uzlaşma sağlayamadığı “Made in EU” düzenlemesi için gözler bugün Brüksel'deki Daimi Temsilciler Komitesi'ndeydi (COREPER I) ama yine uzlaşı çıkmadı. Avrupa Birliği'nin (AB) stratejik sektörlerde yerli üretimi teşvik etmeyi amaçlayan ve Türkiye'yi de yakından ilgilendiren “Made in EU” (AB'de üretilmiştir) düzenlemesinde kritik bir güne girilmişti.",
-          "source": "https://www.ntv.com.tr/dunya/made-in-eu-duzenlemesinde-yine-uzlasi-cikmadi-1756510"
+          "title": "The Economist açıkladı. 2026 yılının en iyi ekonomileri hangileri?",
+          "summary": "Çoğu gelişmiş 38 ülkenin verilerini beş temel göstergede karşılaştıran The Economist’e göre 2026’nın en iyi performans gösteren ekonomisi Slovenya oldu. İngiliz ekonomi dergisi The Economist, 2026 yılının en başarılı ekonomilerini belirlemek üzere çoğu gelişmiş 38 ülkenin verilerini inceledi.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-the-economist-acikladi-2026-yilinin-en-iyi-ekonomileri-hangileri-1756586"
         },
         {
-          "title": "Son dakika... Avrupa Birliği 'Made in EU' konusunda anlaşma sağlayamadı",
-          "summary": "Avrupa birliği (AB) ülkeleri, otomotiv sektöründeki \"Made in EU\" kurallarına ilişkin görüşmelerde anlaşma sağlayamadı. \"Made in EU\" görüşmelerinin yeni yılda devam edeceği bildirildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/son-dakika-avrupa-birligi-made-in-eu-konusunda-anlasma-saglayamadi-43421615"
+          "title": "İsrail hapishanesinde Filistinli esire işkence",
+          "summary": "İsrail hapishanelerinde 30 yıl tutulan 68 yaşındaki idari tutuklu Şeyh Rızık er-Rucub'un, hapishaneler arasındaki sevki sırasında şiddetli fiziki saldırıya ve işkenceye maruz kaldığı bildirildi. Esirler Medya Ofisi, Rucub'un ilerlemiş yaşı ve sağlık sorunları nedeniyle durumunun daha da ağırlaşabileceğine dikkati çekerek, yaşananları \"tam teşekküllü suikast girişimi\" diye niteledi.",
+          "source": "https://www.hurriyet.com.tr/dunya/israil-hapishanesinde-filistinli-esire-iskence-43422063"
         },
         {
-          "title": "AB uzmanlarından dikkat çeken değerlendirme: Türkiye kilit aktör",
-          "summary": "Avrupa Birliği (AB) Güvenlik Çalışmaları Enstitüsü'nün araştırması, Türkiye'nin Afrika, Orta Doğu ve Körfez'deki diplomatik, ekonomik ve askeri etkinliğini ortaya koydu. Türkiye'nin bölgesel gücüne dikkat çeken uzmanlar, Ankara ile Brüksel arasında işbirliğinin geliştirilmesi için önemli fırsatlar bulunduğunu belirtti.",
-          "source": "https://www.hurriyet.com.tr/dunya/ab-uzmanlarindan-dikkat-ceken-degerlendirme-turkiye-kilit-aktor-43421597"
+          "title": "İzlanda'da anne ve yavru kutup ayısı, dev operasyonla vurularak öldürüldü",
+          "summary": "İzlanda'ya buz kütleleri üzerinde ulaşmış olabileceği düşünülen ve anne ile yavrusu oldukları değerlendirilen iki kutup ayısı, 100 kişilik büyük bir operasyonla vurularak öldürüldü. Helikopter, dronlar ve termal kameraların da kullanıldığı, yaklaşık 100 kişilik bir ekip tarafından gerçekleştirilen operasyonda, kutup ayısı popülasyonunun bulunmadığı İzlanda'da halk için tehlike olarak görülen iki hayvan vurularak öldürüldü.",
+          "source": "https://www.ntv.com.tr/dunya/izlandada-anne-ve-yavru-kutup-ayisi-dev-operasyonla-vurularak-olduruldu-1756599"
         },
         {
-          "title": "İsrail istihbaratı Türkçe bilen personel arıyor",
-          "summary": "İsrail'in iç istihbarat teşkilatı Şin Bet, Türkçe bilen istihbarat analistlerini bünyesine katmak için ilan açtı. İsrail basını, işe alınacak personelin teknolojik kaynaklardan elde edilen Türkçe verileri incelemekle görevlendirileceğini kaydetti.",
-          "source": "https://www.hurriyet.com.tr/dunya/israil-istihbarati-turkce-bilen-personel-ariyor-43421579"
+          "title": "Netanyahu İran'a saldırı emri verdiğini açıkladı: 'Eisenkot hükümeti planı iptal etti'",
+          "summary": "Eski İsrail Başbakanı Binyamin Netanyahu, yönetiminin İran'a yönelik yoğun ve kapsamlı bir saldırı planladığını bildirdi. Netanyahu, İsrail Başbakanı Gadi Eisenkot ile Savunma Bakanı Avigdor Liberman'ın iktidara geldikten sonra planı iptal ettiğini kaydetti.",
+          "source": "https://www.hurriyet.com.tr/dunya/netanyahu-irana-saldiri-emri-verdigini-acikladi-eisenkot-hukumeti-plani-iptal-etti-43422021"
         },
         {
-          "title": "ABD Senatosu'ndan Nvidia'ya fren. Çip ihracatına yeni kısıtlamalar",
-          "summary": "ABD Senatosu, Nvidia ve CEO'su Jensen Huang hakkındaki iddiaların beraberinde gelişmiş yapay zeka çiplerinin Çin ve \"endişe kaynağı\" sayılan diğer ülkelere ihracatını kısıtlayan tasarıyı geçirdi. ABD Senatosu, bugün gelişmiş yapay zeka çiplerinin Çin ve “endişe kaynağı\" olarak addedilen diğer ülkelere ihracatını kısıtlayan yasa tasarısını geçirdi. ABD Temsilciler Meclisi, tasarıyı yarın ele alacak.",
-          "source": "https://www.ntv.com.tr/dunya/abd-senatosundan-nvidiaya-fren-cip-ihracatina-yeni-kisitlamalar-1756551"
+          "title": "İsrail Dışişleri Bakanı Lapid isim vermeden Türkiye'yi hedef aldı: Rum Yönetimi'ne işbirliği çağrısı",
+          "summary": "İsrail'in yeni Dışişleri Bakanı Yair Lapid, Türkiye'ye yönelik üstü kapalı suçlamalarda bulunarak Yunanistan ve Güney Kıbrıs Rum Yönetimi (GKRY) ile üçlü ilişkilerin güçlendirilmesi çağrısı yaptı. Lapid, \"küçük ülkelerin en iyi silahının ittifaklar olduğunu\" kaydetti.",
+          "source": "https://www.hurriyet.com.tr/dunya/israil-disisleri-bakani-lapid-isim-vermeden-turkiyeyi-hedef-aldi-rum-yonetimine-isbirligi-cagrisi-43421993"
         },
         {
-          "title": "AB'nin düşünce kuruluşundan Türkiye'nin stratejik gücüne vurgu",
-          "summary": "Avrupa Birliği'nin (AB) Paris merkezli düşünce kuruluşu AB Güvenlik Çalışmaları Enstitüsünün (EUISS) araştırmasında, Türkiye'nin Afrika, Orta Doğu ve Körfez'deki stratejik gücü vurgulandı. Avrupa Birliği'nin (AB) güvenlik ve savunma politikalarının şekillendirilmesine yönelik analizler hazırlayan Paris merkezli düşünce kuruluşu AB Güvenlik Çalışmaları Enstitüsünün (EUISS) araştırması, Türkiye'nin diplomatik ilişkilerden ekonomik faaliyetlere, gıda güvenliğinden eğitime kadar birçok alanda ulaştığı stratejik konumu",
-          "source": "https://www.ntv.com.tr/dunya/abnin-dusunce-kurulusundan-turkiyenin-stratejik-gucune-vurgu-1756546"
+          "title": "İran ABD'ye ait İHA'yı düşürdüğünü duyurdu",
+          "summary": "İran Ordusu, Hürmüz Boğazı'nın batısında ABD'ye ait bir MQM-170 tipi insansız hava aracının (İHA) vurularak düşürüldüğünü bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/iran-abdye-ait-ihayi-dusurdugunu-duyurdu-43421976"
         },
         {
-          "title": "Erdoğan-Trump ilişkisi Yunanistan'ı rahatsız etti! Atina'da hesaplar karıştı: Türkiye'yi durdurmak artık çok zor",
-          "summary": "Washington ile Ankara arasında kurulan doğrudan iletişim kanalı ve Beyaz Saray'ın Türkiye'yi bölgede kilit müttefik olarak konumlandırma adımı, Yunan diplomasisinde tüm dengeleri altüst etti. Türkiye'nin F-35 satın alması sürecini durdurmanın artık çok zor olduğunu kabul eden Atina yönetimi, lobi faaliyetleri ve yeni ittifaklar üzerinden farklı arayışlara yöneldi.",
-          "source": "https://www.hurriyet.com.tr/dunya/erdogan-trump-iliskisi-yunanistani-rahatsiz-etti-atinada-hesaplar-karisti-turkiyeyi-durdurmak-artik-cok-zor-43421273"
+          "title": "WSJ: ABD Sağlık Bakanı Kennedy, JD Vance'in başkan adaylığını destekleyecek",
+          "summary": "ABD Sağlık Bakanı Robert F. Kennedy Jr.'ın Başkan Yardımcısı JD Vance'e 2028 başkanlık seçimlerinde destek vermeyi değerlendirdiği öne sürüldü. Kennedy'nin seçimlerde aday olmayı planlamadığı kaydedildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/wsj-abd-saglik-bakani-kennedy-jd-vancein-baskan-adayligini-destekleyecek-43421964"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri belli oldu. Arda Okan Kurtulan yuvaya dönecek mi? Beşiktaş da devrede. Trabzonspor kazanıp zirveye bir adım daha yaklaşır, Chelsea evinde çıkışını sürdürür! İşte Misli’de günün en çok oynanan maçları. Fenerbahçe, kupada Erzincanspor'u konuk edecek. EuroLeague'de Türk derbisi oynanacak!. Trabzonspor, Kocaelispor'u konuk edecek! Maçın heyecanı canlı sohbet ile Misli'de. Arda Güler, Cristiano Ronaldo’yu geçti!.",
+      "text": "100 TL’lik kuponuyla 18 milyon TL’nin üzerinde kazandı!. Ertuğrul Doğan: 'Gönüllerin şampiyonu olmayalım, şampiyon olalım!'. Göztepeden savunmaya takviye. 'Dört büyükler'den Gazze yürüyüşü için ortak çağrı: 'Vicdanı olan biri, bu insanlık suçunu kabul etmez'. Hadj Moussa'da ipler koptu! Beşiktaş'a müjde. Erzincanspor Teknik Direktörü Ümit Özat: 'Fenerbahçe ile aramızda 1'e 10 fark var!'. Trabzonspor'dan Ernest Muçi açıklaması!.",
       "items": [
         {
-          "title": "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri belli oldu",
-          "summary": "Ziraat Türkiye Kupası 5. turunda 22, 23 ve 24 Aralık tarihlerinde oynanacak karşılaşmalarda görev yapacak hakemler açıklandı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-43421589"
+          "title": "100 TL’lik kuponuyla 18 milyon TL’nin üzerinde kazandı!",
+          "summary": "Misli üyesi, 20 Aralık tarihinde oynanan 6 karşılaşmaya yer verdiği kuponuyla büyük bir kazanca imza attı. Kuponunda birbirinden zorlu tahminleri bir araya getiren Misli üyesi, 100 TL’lik kuponuyla 18 milyonluk kazanç elde etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/100-tllik-kuponuyla-18-milyon-tlnin-uzerinde-kazandi-43422017"
         },
         {
-          "title": "Arda Okan Kurtulan yuvaya dönecek mi? Beşiktaş da devrede",
-          "summary": "Göztepe'nin başarılı oyuncusu Arda Okan Kurtulan için ocak transfer sezonunda İstanbul'un 2 devi, resmi girişimde bulunmaya hazırlanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/arda-okan-kurtulan-yuvaya-donecek-mi-besiktas-da-devrede-43421558"
+          "title": "Ertuğrul Doğan: 'Gönüllerin şampiyonu olmayalım, şampiyon olalım!'",
+          "summary": "Trabzonspor Kulüp Başkanı Ertuğrul Doğan, bordo-mavili kulübün hedefinin yalnızca gönüllerin şampiyonu olmak değil, Süper Lig'de şampiyonluğa ulaşmak olduğunu belirtti. Doğan, \"Gönüllerin şampiyonu sözüne katılmıyorum. Biz şampiyon olmak istiyoruz\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ertugrul-dogan-gonullerin-sampiyonu-olmayalim-sampiyon-olalim-43422003"
         },
         {
-          "title": "Trabzonspor kazanıp zirveye bir adım daha yaklaşır, Chelsea evinde çıkışını sürdürür! İşte Misli’de günün en çok oynanan maçları",
-          "summary": "İddaa programı içerisinde yer alan günün en çok oynanan bahislerini ve Misli yazarlarının bu maçlar için yaptığı yorumları sizler için derledik.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-kazanip-zirveye-bir-adim-daha-yaklasir-chelsea-evinde-cikisini-surdurur-iste-mislide-gunun-en-cok-oynanan-maclari-43421499"
+          "title": "Göztepeden savunmaya takviye",
+          "summary": "Süper Lig ekiplerinden Göztepe, Guarani forması giyen Brezilyalı savunma oyuncusu Jonathan Costa ile sözleşme imzaladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/goztepeden-savunmaya-takviye-43421970"
         },
         {
-          "title": "Fenerbahçe, kupada Erzincanspor'u konuk edecek",
-          "summary": "Fenerbahçe, Ziraat Türkiye Kupası 5. eleme turunda yarın 2. Lig Kırmızı Grup ekiplerinden Erzincan Futbol Yatırımları'nı ağırlayacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-kupada-erzincansporu-konuk-edecek-43421471"
+          "title": "'Dört büyükler'den Gazze yürüyüşü için ortak çağrı: 'Vicdanı olan biri, bu insanlık suçunu kabul etmez'",
+          "summary": "Beşiktaş, Fenerbahçe, Galatasaray ile Trabzonspor'un başkanları, Filistin'deki katliama \"dur\" demek için 1 Ocak'ta Galata Köprüsü'nde Milli İrade Platformu ve İnsanlık İttifakı'nın düzenleyeceği Gazze yürüyüşüne vatandaşları davet etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/dort-buyuklerden-gazze-yuruyusu-icin-ortak-cagri-vicdani-olan-biri-bu-insanlik-sucunu-kabul-etmez-43421906"
         },
         {
-          "title": "EuroLeague'de Türk derbisi oynanacak!",
-          "summary": "EuroLeague'in 19. haftasında yarın derbide Beşiktaş Fuzul ile Fenerbahçe Tarfin karşı karşıya gelecek.",
-          "source": "https://www.hurriyet.com.tr/sporarena/euroleaguede-turk-derbisi-oynanacak-43421447"
+          "title": "Hadj Moussa'da ipler koptu! Beşiktaş'a müjde",
+          "summary": "Beşiktaş'ın transfer listesinde yer alan Hadj Moussa, Feyenoord taraftarı ile tartıştı. Yaşanan bu olayın üzerine oyuncunun ailesinden rest paylaşımları geldi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/hadj-moussada-ipler-koptu-besiktasa-mujde-43421784"
         },
         {
-          "title": "Trabzonspor, Kocaelispor'u konuk edecek! Maçın heyecanı canlı sohbet ile Misli'de",
-          "summary": "Süper Lig'in 16. haftasının kapanış maçında Trabzonspor, bu akşam sahasında Kocaelispor ile karşılaşacak. Maçın heyecanı canlı sohbet ile Misli'de yaşanacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-kocaelisporu-konuk-edecek-macin-heyecani-canli-sohbet-ile-mislide-43421420"
+          "title": "Erzincanspor Teknik Direktörü Ümit Özat: 'Fenerbahçe ile aramızda 1'e 10 fark var!'",
+          "summary": "Erzincanspor, Ziraat Türkiye Kupası 5. eleme turunda yarın Fenerbahçe'ye konuk olacak. Karşılaşma öncesi Ümit Özat açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/erzincanspor-teknik-direktoru-umit-ozat-fenerbahce-ile-aramizda-1e-10-fark-var-43421851"
         },
         {
-          "title": "Arda Güler, Cristiano Ronaldo’yu geçti!",
-          "summary": "Real Madrid’in Deportivo’yu 3-1 mağlup ettiği karşılaşmada yaptığı asistle alkış toplayan Arda Güler, Cristiano Ronaldo’nun rekorunu egale etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/arda-guler-cristiano-ronaldoyu-gecti-43421329"
+          "title": "Trabzonspor'dan Ernest Muçi açıklaması!",
+          "summary": "Trabzonspor, Ernest Muçi'nin geçirdiği hastalık sebebiyle Kocaelispor maçı kadrosundan çıkarıldığını açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspordan-ernest-muci-aciklamasi-43421824"
         }
       ]
     },
@@ -204,8 +204,13 @@
       ]
     },
     "saglik": {
-      "text": "Uyanmaya korkuyor, 10 yılı hastane koridorunda geçti. Göğsünde ağrı ve yanmayla başlamış. FDA'dan tarihi onay. Tek kan örneğiyle birden fazla kanser tespit edilebilecek. Sağlıklı diye ilgi görüyor ama tüketimi aynı değil. Soğuk havalarda çoğu kişi tercih ediyor. Enerji verici özelliği var. Sağlıklı diye talep çok. İyileştim derken yeniden hasta olabilirsiniz. 3 nedeni var. C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük. İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\".",
+      "text": "Türkiye'de estetikte tercih değişti: En çok tercih edilen operasyon artık burun değil. Uyanmaya korkuyor, 10 yılı hastane koridorunda geçti. Göğsünde ağrı ve yanmayla başlamış. FDA'dan tarihi onay. Tek kan örneğiyle birden fazla kanser tespit edilebilecek. Sağlıklı diye ilgi görüyor ama tüketimi aynı değil. Soğuk havalarda çoğu kişi tercih ediyor. Enerji verici özelliği var. Sağlıklı diye talep çok. İyileştim derken yeniden hasta olabilirsiniz. 3 nedeni var. C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük.",
       "items": [
+        {
+          "title": "Türkiye'de estetikte tercih değişti: En çok tercih edilen operasyon artık burun değil",
+          "summary": "Yıllardır en çok tercih edilen estetik operasyon olan burun ameliyatı, yerini göz kapağı estetiğine bıraktı. Hazırlanan rapora göre Türkiye, bu alanda dünyada 6'ncı sırada yer aldı",
+          "source": "https://www.ntv.com.tr/saglik/video-turkiyede-estetikte-tercih-degisti-en-cok-tercih-edilen-operasyon-artik-burun-degil-1756593"
+        },
         {
           "title": "Uyanmaya korkuyor, 10 yılı hastane koridorunda geçti. Göğsünde ağrı ve yanmayla başlamış",
           "summary": "Antalya'nın Alanya ilçesinde Torasik Outlet Sendromu nedeniyle yaklaşık 10 yıldır göğüs ağrısıyla mücadele eden 41 yaşındaki Ali Rıza Yarar, geçirdiği ameliyatlara rağmen sağlığına kavuşamadı. Ameliyatla sol birinci kaburgasının bir kısmı alınan, ancak ağrıları dinmeyen Yarar, tedavi sürecinde kalp, mide fıtığı, karaciğer ve farklı sağlık sorunlarıyla da karşılaştı. Günlük yaşamını sürdürmekte güçlük çeken Yarar, \"Artık uyanmaya korkuyorum\" diyerek gözyaşı döktü.",
@@ -235,11 +240,6 @@
           "title": "C vitamini deposu tezgaha çıktı, satışlar yükseldi. Kendi küçük ama faydası büyük",
           "summary": "Pazar tezgahında yerini alan C vitamini deposu kamkat meyvesi, farklı aroması ve kabuğuyla birlikte tüketilebilmesi nedeniyle vatandaşların ilgisini çekiyor. Hisarcık ilçe pazarında satışa sunulan kamkat olarak bilinen meyve, son günlerde tüketicilerin dikkatini çekiyor. Sağlığa olan faydalarıyla bilinen bu meyveye ilgi büyük. Antalya'nın Kumluca ilçesinden getirilen ve kilogramı 100 TL'den satılan kamkat, kendine özgü kokusu ve tadıyla pazar tezgâhlarının ilgi gören ürünleri arasında yer alıyor.",
           "source": "https://www.ntv.com.tr/saglik/galeri-c-vitamini-deposu-tezgaha-cikti-satislar-yukseldi-kendi-kucuk-ama-faydasi-buyuk-1755437"
-        },
-        {
-          "title": "İlaç içmek istemeyen soluğu orada alıyor.\"Bir bardak veriyoruz, iyileştiriyoruz\"",
-          "summary": "Kocaeli'de kış aylarının gelmesi ve salgın hastalıkların artmasıyla birlikte vatandaşlar, çözümü doğal yollarda aramaya başladı. Havaların soğumasıyla birlikte piyasada hareketlilik arttı. Özellikle salgın hastalıklardan korunmak isteyen vatandaşlar soluğu turşu tezgahlarında aldı. Hem lezzet hem de sağlık açısından sofraların vazgeçilmezi olan turşuya artan talep, esnafı da memnun etti.",
-          "source": "https://www.ntv.com.tr/saglik/galeri-ilac-icmek-istemeyen-solugu-orada-aliyorbir-bardak-veriyoruz-iyilestiriyoruz-1755288"
         }
       ]
     },
