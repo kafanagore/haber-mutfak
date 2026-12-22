@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-21T16:00:03.984Z",
+  "generatedAt": "2026-12-22T04:00:04.297Z",
   "categories": {
     "gundem": {
-      "text": "Bu köyde güneş 13.00'da doğuyor, yalnızca üç saat görebiliyorlar. Meteoroloji’den 'fırtına' uyarısı. Cevdet Yılmaz, EOKA saldırılarında şehit olan Kıbrıslı Türkleri andı. AYM Başkanı Kadir Özkaya, görevini devretti. Silivri'de vincin üzerine devrildiği 6 katlı bina tahliye edildi. Meteorolojiden altı şehir için sarı kodlu uyarı: Yarın sabah başlayacak. DEM Parti’den TBMM Başkanı Kurtulmuş’a ziyaret.",
+      "text": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında. 6 Şubat depremlerinden kaçtılar, çöken binanın enkazında kaldılar. Konya'daki bina neden çöktü? Uzman isim NTV'ye değerlendirdi. Çatı çöktü, molozlar sokağa savruldu. 4 katlı bina tahliye edildi. Tüfek saçmaları okul servisine isabet etti. 8 yaşındaki Sümeyye hayatını kaybetti. Bartın'daki maden faciasında ölü sayısı 4'e yükseldi. Bakan Kacır’dan 'GÖKSUR' paylaşımı: Kritik eşik aşıldı.",
       "items": [
         {
-          "title": "Bu köyde güneş 13.00'da doğuyor, yalnızca üç saat görebiliyorlar",
-          "summary": "Karaman'da Daran köyünde vatandaşlar kış aylarında güneşi yaklaşık 3 saat görebiliyor. Köy sakinleri güneşin bazen 12.30, bazen de 13.00'de doğduğunu belirtiyor. Kuzey Yarım Küre'de yılın en kısa günü ve en uzun gecesinin yaşandığı 21 Aralık'ta, Karaman'ın Sarıveliler ilçesine bağlı Daran köyünde coğrafi yapının günlük yaşama etkisi bir kez daha kendini gösterdi. Antalya sınırına yakın ve yüksek dağlarla çevrili bir vadide kurulu köyde kış aylarında güneş ışınları yerleşim yerine geç ulaşıyor.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-bu-koyde-gunes-1300da-doguyor-yalnizca-uc-saat-gorebiliyorlar-1756608"
+          "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında",
+          "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, biri çocuk 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor. Konya’nın Karatay ilçesinde bulunan Karaman Caddesi'nde Talha Sitesi’ndeki 6 katlı bir binada kısmi çökme meydana geldi. Olay yerine AFAD, UMKE, 112 Acil Sağlık, itfaiye ve emniyet ekipleri sevk edildi. BİRİ ÇOCUK İKİ KİŞİ DAHA SAĞ KURTARILDI Olayın ilk yaşandığı anda bir kadının cansız bedeni çıkarılırken, 6 kişi sağ olarak kurtarılmıştı.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756632"
         },
         {
-          "title": "Meteoroloji’den 'fırtına' uyarısı",
-          "summary": "METEOROLOJİ Genel Müdürlüğü (MGM), Kuzey Ege için fırtına uyarısı yaparak, olası olumsuzluklara karşı dikkatli ve tedbirli olunması gerektiğini bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/meteorolojiden-firtina-uyarisi-43422112"
+          "title": "6 Şubat depremlerinden kaçtılar, çöken binanın enkazında kaldılar",
+          "summary": "Konya'nın Karatay ilçesinde kısmen çöken 6 katlı bir binanın enkazında kalan ailenin, 6 Şubat depremlerinde Kahramanmaraş'ta enkaz altında kalmaktan son anda kurtulduğu öğrenildi. Merkez Karatay ilçesi Kalenderhane Mahallesi Karaman Caddesi Kordon Sokak'ta bulunan Talha Sitesi'ndeki 6 katlı binanın kısmen çökmesiyle bir kişi hayatını kaybetti.",
+          "source": "https://www.ntv.com.tr/turkiye/6-subat-depremlerinden-kactilar-coken-binanin-enkazinda-kaldilar-1756634"
         },
         {
-          "title": "Cevdet Yılmaz, EOKA saldırılarında şehit olan Kıbrıslı Türkleri andı",
-          "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Rum terör örgütü EOKA'nın saldırılarında şehit olan Kıbrıslı Türkleri andı.",
-          "source": "https://www.hurriyet.com.tr/gundem/cevdet-yilmaz-eoka-saldirilarinda-sehit-olan-kibrisli-turkleri-andi-43422111"
+          "title": "Konya'daki bina neden çöktü? Uzman isim NTV'ye değerlendirdi",
+          "summary": "Konya'daki bina neden çöktü? Çökme riskli bina için nasıl güçlendirme izni alındı? Bu soruların cevabını Gazi Üniversitesi Öğr. Üyesi, İnşaat Mühendisi Prof. Dr. Samet Arslan, NTV yayınında anlattı.",
+          "source": "https://www.ntv.com.tr/turkiye/video-konyadaki-bina-neden-coktu-uzman-isim-ntvye-degerlendirdi-1756631"
         },
         {
-          "title": "AYM Başkanı Kadir Özkaya, görevini devretti",
-          "summary": "Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya, görevini Muhterem İnce'ye devretti.",
-          "source": "https://www.hurriyet.com.tr/gundem/aym-baskani-kadir-ozkaya-gorevini-devretti-43422105"
+          "title": "Çatı çöktü, molozlar sokağa savruldu. 4 katlı bina tahliye edildi",
+          "summary": "Ümraniye’de 4 katlı binanın çatısından kopan beton parçalarının sokağa düştü. Park halindeki 3 otomobilde hasar meydana gelirken, bina tedbir amacıyla tahliye edildi. Atatürk Mahallesi Martı Sokak’ta henüz bilinmeyen bir nedenle 4 katlı binanın çatısından kopan beton parçaları sokağa düştü. Sokakta bulunan park halindeki 3 otomobilde hasar meydana geldi. İhbar üzerine olay yerine itfaiye, polis, sağlık ve AFAD ekipleri sevk edildi. Ekipler, çevrede güvenlik önlemi alarak olay yerinde incelemelerde bulundu.",
+          "source": "https://www.ntv.com.tr/turkiye/cati-coktu-molozlar-sokaga-savruldu-4-katli-bina-tahliye-edildi-1756628"
         },
         {
-          "title": "Silivri'de vincin üzerine devrildiği 6 katlı bina tahliye edildi",
-          "summary": "SİLİVRİ'de inşaat çalışması sırasında devrilen vincin çarptığı 6 katlı binada hasar meydana geldi. Ekiplerin vinci kaldırma çalışmaları sürerken, 24 dairesi bulunan bina tahliye edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/silivride-vincin-uzerine-devrildigi-6-katli-bina-tahliye-edildi-43422103"
+          "title": "Tüfek saçmaları okul servisine isabet etti. 8 yaşındaki Sümeyye hayatını kaybetti",
+          "summary": "Van'ın Edremit ilçesinde kazara ateş alan av tüfeğinden çıkan saçmanın isabet ettiği 8 yaşındaki öğrenci hayatını kaybetti. Alınan bilgiye göre, Eminpaşa Mahallesi'nde kazara ateş aldığı iddia edilen av tüfeğinden çıkan saçmalar yoldan geçen öğrenci servisine isabet etti. Serviste bulunan 8 yaşındaki S.S, vücuduna isabet eden saçma nedeniyle ağır yaralandı. İhbar üzerine bölgeye İl Emniyet Müdürlüğü ile 112 Acil Sağlık ekipleri sevk edildi.",
+          "source": "https://www.ntv.com.tr/turkiye/tufek-sacmalari-okul-servisine-isabet-etti-8-yasindaki-sumeyye-hayatini-kaybetti-1756627"
         },
         {
-          "title": "Meteorolojiden altı şehir için sarı kodlu uyarı: Yarın sabah başlayacak",
-          "summary": "Türkiye'nin batısı yeni bir yağışlı hava sisteminin etkisi altına girecek. Meteroloji Genel Müdürlüğü altı şehir için sarı kodlu uyarıda bulundu. Türkiye yılın son günlerine yalancı baharın etkisiyle giriyor. Libya üzerinden gelen ılık hava ve lodosun etkisiyle sıcaklıklar mevsim normallerinin üzerine çıktı. Aralık ayı hava sıcaklığı ortalaması 11 derece olan İstanbul'da sıcaklık 17 dereceye kadar yükseldi. Hava sıcaklıklarında önümüzdeki günlerde önemli bir değişiklik beklenmiyor ancak yağışlı hava geliyor.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-alti-sehir-icin-sari-kodlu-uyari-yarin-sabah-baslayacak-1756577"
+          "title": "Bartın'daki maden faciasında ölü sayısı 4'e yükseldi",
+          "summary": "Bartın'ın Amasra ilçesindeki maden ocağında meydana gelen göçükte yaralanan madencilerden biri, hastanede 14 gün sonra hayatını kaybetti. Olayda hayatını kaybeden madenci sayısı 4'e yükseldi. Bartın'ın Amasra ilçesi Tarlaağzı köyünde faaliyet gösteren HEMA'ya ait maden ocağında 7 Aralık'ta yerin 410 metre altında meydana gelen metan parlaması ve göçükte yaralanan 16 kişiden 3'ü kaldırıldığı hastanede hayatını kaybetmişti.",
+          "source": "https://www.ntv.com.tr/turkiye/bartindaki-maden-faciasinda-olu-sayisi-4e-yukseldi-1756626"
         },
         {
-          "title": "DEM Parti’den TBMM Başkanı Kurtulmuş’a ziyaret",
-          "summary": "DEM Parti heyetinden Pervin Buldan ve Mithat Sancar, TBMM Başkanı Numan Kurtulmuş ile görüştü. Görüşmede Terörsüz Türkiye sürecinin geldiği aşama ve İzleme Komisyonunun çalışmaları ele alındı.",
-          "source": "https://www.hurriyet.com.tr/gundem/dem-partiden-tbmm-baskani-kurtulmusa-ziyaret-43422090"
+          "title": "Bakan Kacır’dan 'GÖKSUR' paylaşımı: Kritik eşik aşıldı",
+          "summary": "SANAYİ ve Teknoloji Bakanı Mehmet Fatih Kacır, hava savunma sistemi olan GÖKSUR’un gece atışından görüntüleri paylaştı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-goksur-paylasimi-kritik-esik-asildi-43422304"
         }
       ]
     },
     "dunya": {
-      "text": "The Economist açıkladı. 2026 yılının en iyi ekonomileri hangileri?. İsrail hapishanesinde Filistinli esire işkence. İzlanda'da anne ve yavru kutup ayısı, dev operasyonla vurularak öldürüldü. Netanyahu İran'a saldırı emri verdiğini açıkladı: 'Eisenkot hükümeti planı iptal etti'. İsrail Dışişleri Bakanı Lapid isim vermeden Türkiye'yi hedef aldı: Rum Yönetimi'ne işbirliği çağrısı. İran ABD'ye ait İHA'yı düşürdüğünü duyurdu. WSJ: ABD Sağlık Bakanı Kennedy, JD Vance'in başkan adaylığını destekleyecek.",
+      "text": "İran'dan Kuveyt'e saldırı. \"ABD'ye ait Patriot mevzisini hedef aldık\". SpaceX, Starship Flight 16 isimli uzay aracını başarıyla fırlattı. ABD'den Çin'e çip kısıtlaması. Kongre denetimleri sıkılaştıran tasarıyı kabul etti. Irak’ta bir araca İHA saldırısı: 4 ölü. DEAŞ'ın bir yılı aşkın süredir alıkoyduğu 6 Çinli kurtarıldı. DSÖ'den korkutan MERS açıklaması: Çin’de ortaya çıkan vakaların kaynağı tespit edilemedi. Hürmüz Boğazı'nda ABD’ye ait İHA düşürüldü.",
       "items": [
         {
-          "title": "The Economist açıkladı. 2026 yılının en iyi ekonomileri hangileri?",
-          "summary": "Çoğu gelişmiş 38 ülkenin verilerini beş temel göstergede karşılaştıran The Economist’e göre 2026’nın en iyi performans gösteren ekonomisi Slovenya oldu. İngiliz ekonomi dergisi The Economist, 2026 yılının en başarılı ekonomilerini belirlemek üzere çoğu gelişmiş 38 ülkenin verilerini inceledi.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-the-economist-acikladi-2026-yilinin-en-iyi-ekonomileri-hangileri-1756586"
+          "title": "İran'dan Kuveyt'e saldırı. \"ABD'ye ait Patriot mevzisini hedef aldık\"",
+          "summary": "İran, ABD ordusunun ülkenin Cask bölgesine yönelik başarısız bir saldırı girişiminde bulunduğu öne sürülerek, Kuveyt'teki ABD'ye ait Patriot mevzisinin füzelerle hedef alındığı bildirildi. Kuveyt ordusunun ülkenin yeni füze ve insansız hava aracı (İHA) saldırılarına hedef olduğunu duyurmasının ardından İran cephesinden konuyla ilgili açıklama geldi.",
+          "source": "https://www.ntv.com.tr/dunya/irandan-kuveyte-saldiri-abdye-ait-patriot-mevzisini-hedef-aldik-1756633"
         },
         {
-          "title": "İsrail hapishanesinde Filistinli esire işkence",
-          "summary": "İsrail hapishanelerinde 30 yıl tutulan 68 yaşındaki idari tutuklu Şeyh Rızık er-Rucub'un, hapishaneler arasındaki sevki sırasında şiddetli fiziki saldırıya ve işkenceye maruz kaldığı bildirildi. Esirler Medya Ofisi, Rucub'un ilerlemiş yaşı ve sağlık sorunları nedeniyle durumunun daha da ağırlaşabileceğine dikkati çekerek, yaşananları \"tam teşekküllü suikast girişimi\" diye niteledi.",
-          "source": "https://www.hurriyet.com.tr/dunya/israil-hapishanesinde-filistinli-esire-iskence-43422063"
+          "title": "SpaceX, Starship Flight 16 isimli uzay aracını başarıyla fırlattı",
+          "summary": "ABD merkezli SpaceX şirketi, Starship Flight 16 isimli yaklaşık 40 katlı bina yüksekliğindeki uzay aracını Teksas'taki uzay üssünden başarıyla fırlattı.",
+          "source": "https://www.hurriyet.com.tr/dunya/spacex-starship-flight-16-isimli-uzay-aracini-basariyla-firlatti-43422319"
         },
         {
-          "title": "İzlanda'da anne ve yavru kutup ayısı, dev operasyonla vurularak öldürüldü",
-          "summary": "İzlanda'ya buz kütleleri üzerinde ulaşmış olabileceği düşünülen ve anne ile yavrusu oldukları değerlendirilen iki kutup ayısı, 100 kişilik büyük bir operasyonla vurularak öldürüldü. Helikopter, dronlar ve termal kameraların da kullanıldığı, yaklaşık 100 kişilik bir ekip tarafından gerçekleştirilen operasyonda, kutup ayısı popülasyonunun bulunmadığı İzlanda'da halk için tehlike olarak görülen iki hayvan vurularak öldürüldü.",
-          "source": "https://www.ntv.com.tr/dunya/izlandada-anne-ve-yavru-kutup-ayisi-dev-operasyonla-vurularak-olduruldu-1756599"
+          "title": "ABD'den Çin'e çip kısıtlaması. Kongre denetimleri sıkılaştıran tasarıyı kabul etti",
+          "summary": "ABD'li çip geliştiricisi Nvidia'daki casusluk skandalının ardından, Amerikan Kongresi Çin'e yönelik kısıtlamalarını sertleştiriyor. Kongre'nin yeni çip tasarısı müttefiklerin de tepkisini çekti. İhracat kontrollerini güçlendirmeye yönelik düzenlemeleri içeren paket, Temsilciler Meclisinde 101 üyenin oylamaya katılmadığı oturumda 0'a karşı 331 oyla kabul edildi. Senatoda oy birliğiyle kabul edilmesinin ardından Temsilciler Meclisinden de geçen paket, yasalaşması için ABD Başkanı Donald Trump'ın imzasına sunuldu.",
+          "source": "https://www.ntv.com.tr/dunya/abdden-cine-cip-kisitlamasi-kongre-denetimleri-sikilastiran-tasariyi-kabul-etti-1756629"
         },
         {
-          "title": "Netanyahu İran'a saldırı emri verdiğini açıkladı: 'Eisenkot hükümeti planı iptal etti'",
-          "summary": "Eski İsrail Başbakanı Binyamin Netanyahu, yönetiminin İran'a yönelik yoğun ve kapsamlı bir saldırı planladığını bildirdi. Netanyahu, İsrail Başbakanı Gadi Eisenkot ile Savunma Bakanı Avigdor Liberman'ın iktidara geldikten sonra planı iptal ettiğini kaydetti.",
-          "source": "https://www.hurriyet.com.tr/dunya/netanyahu-irana-saldiri-emri-verdigini-acikladi-eisenkot-hukumeti-plani-iptal-etti-43422021"
+          "title": "Irak’ta bir araca İHA saldırısı: 4 ölü",
+          "summary": "Irak’ın Basra kentinde seyir halindeki bir araca düzenlenen İHA saldırısında 4 kişi hayatını kaybetti. Saldırının ABD tarafından düzenlendiği iddia edildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/irakta-bir-araca-iha-saldirisi-4-olu-43422237"
         },
         {
-          "title": "İsrail Dışişleri Bakanı Lapid isim vermeden Türkiye'yi hedef aldı: Rum Yönetimi'ne işbirliği çağrısı",
-          "summary": "İsrail'in yeni Dışişleri Bakanı Yair Lapid, Türkiye'ye yönelik üstü kapalı suçlamalarda bulunarak Yunanistan ve Güney Kıbrıs Rum Yönetimi (GKRY) ile üçlü ilişkilerin güçlendirilmesi çağrısı yaptı. Lapid, \"küçük ülkelerin en iyi silahının ittifaklar olduğunu\" kaydetti.",
-          "source": "https://www.hurriyet.com.tr/dunya/israil-disisleri-bakani-lapid-isim-vermeden-turkiyeyi-hedef-aldi-rum-yonetimine-isbirligi-cagrisi-43421993"
+          "title": "DEAŞ'ın bir yılı aşkın süredir alıkoyduğu 6 Çinli kurtarıldı",
+          "summary": "Cezayir, Afrika'nın Sahel bölgesinde terör örgütü DEAŞ'a bağlı bir grup tarafından bir yıldan fazla süredir alıkonulan 6 Çin vatandaşının kurtarıldığını duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/deasin-bir-yili-askin-suredir-alikoydugu-6-cinli-kurtarildi-43422219"
         },
         {
-          "title": "İran ABD'ye ait İHA'yı düşürdüğünü duyurdu",
-          "summary": "İran Ordusu, Hürmüz Boğazı'nın batısında ABD'ye ait bir MQM-170 tipi insansız hava aracının (İHA) vurularak düşürüldüğünü bildirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/iran-abdye-ait-ihayi-dusurdugunu-duyurdu-43421976"
+          "title": "DSÖ'den korkutan MERS açıklaması: Çin’de ortaya çıkan vakaların kaynağı tespit edilemedi",
+          "summary": "Dünya Sağlık Örgütü (DSÖ), Çin’de geçtiğimiz kasım ayında 3 kişide görülen Orta Doğu Solunum Sendromu (MERS) hastalığının nasıl yayıldığını tespit edemedi. DSÖ, MERS’in hayvanlar ve insanlar arasında fark edilmeden yayılıyor olabileceği ihtimalini gündeme aldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/dsoden-korkutan-mers-aciklamasi-cinde-ortaya-cikan-vakalarin-kaynagi-tespit-edilemedi-43422208"
         },
         {
-          "title": "WSJ: ABD Sağlık Bakanı Kennedy, JD Vance'in başkan adaylığını destekleyecek",
-          "summary": "ABD Sağlık Bakanı Robert F. Kennedy Jr.'ın Başkan Yardımcısı JD Vance'e 2028 başkanlık seçimlerinde destek vermeyi değerlendirdiği öne sürüldü. Kennedy'nin seçimlerde aday olmayı planlamadığı kaydedildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/wsj-abd-saglik-bakani-kennedy-jd-vancein-baskan-adayligini-destekleyecek-43421964"
+          "title": "Hürmüz Boğazı'nda ABD’ye ait İHA düşürüldü",
+          "summary": "İran Ordusu, ABD’ye ait MQ-1 tipi bir insansız hava aracının (İHA) Hürmüz Boğazı'nın doğusunda vurularak düşürüldüğünü duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-abdye-ait-iha-dusuruldu-43422199"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "100 TL’lik kuponuyla 18 milyon TL’nin üzerinde kazandı!. Ertuğrul Doğan: 'Gönüllerin şampiyonu olmayalım, şampiyon olalım!'. Göztepeden savunmaya takviye. 'Dört büyükler'den Gazze yürüyüşü için ortak çağrı: 'Vicdanı olan biri, bu insanlık suçunu kabul etmez'. Hadj Moussa'da ipler koptu! Beşiktaş'a müjde. Erzincanspor Teknik Direktörü Ümit Özat: 'Fenerbahçe ile aramızda 1'e 10 fark var!'. Trabzonspor'dan Ernest Muçi açıklaması!.",
+      "text": "Berkan Kutlu: 'Gurur duyuyorum!'. Franculino Dju: 'Çok üzücü!'. Kocaelispor, Trabzonspor'un serilerine son verdi: 24 yıl sonra bir ilk!. Thomas Reis: 'Çıkarmamız gereken dersler var'. Beşiktaş'tan Hapoel Beer-Sheva maçına ilişkin açıklama!. TFF'den olağanüstü toplantı kararı!. 100 TL’lik kuponuyla 18 milyon TL’nin üzerinde kazandı!.",
       "items": [
+        {
+          "title": "Berkan Kutlu: 'Gurur duyuyorum!'",
+          "summary": "Trendyol Süper Lig'in 16. haftasında deplasmanda Trabzonspor'u 1-0 yenen Kocaelispor'un orta saha oyuncusu Berkan Kutlu, \"Takım arkadaşlarımla gurur duyuyorum. Çok özverili, birbirine yardım eden bir Kocaelispor takımı vardı.\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/berkan-kutlu-gurur-duyuyorum-43422269"
+        },
+        {
+          "title": "Franculino Dju: 'Çok üzücü!'",
+          "summary": "Trabzonspor'da Franculino Dju ve Aral Şimşir, 1-0 kaybettikleri Kocaelispor maçının ardından açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/franculino-dju-cok-uzucu-43422224"
+        },
+        {
+          "title": "Kocaelispor, Trabzonspor'un serilerine son verdi: 24 yıl sonra bir ilk!",
+          "summary": "Trendyol Süper Lig'in 16. haftasında sahasında Kocaelispor'a 1-0 mağlup olan Trabzonspor, bu sezon ilk kez üst üste 3 resmi maçından yenilgiyle ayrıldı. Bordo-mavililer, 24 yıl sonra Kocaelispor'a kaybederken zirve yarışında da ağır yara aldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/kocaelispor-trabzonsporun-serilerine-son-verdi-24-yil-sonra-bir-ilk-43422215"
+        },
+        {
+          "title": "Thomas Reis: 'Çıkarmamız gereken dersler var'",
+          "summary": "Trabzonspor Teknik Direktörü Thomas Reis, Kocaelispor'a 1-0 mağlup oldukları maçın ardından konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/thomas-reis-cikarmamiz-gereken-dersler-var-43422211"
+        },
+        {
+          "title": "Beşiktaş'tan Hapoel Beer-Sheva maçına ilişkin açıklama!",
+          "summary": "Beşiktaş Basın Sözcüsü Mete Düren, Batum’da oynanan Beşiktaş-Hapoel Beer-Sheva karşılaşması sırasında yaşanan olaylar nedeniyle UEFA'nın başlattığı soruşturma kapsamında 11 Ocak 2027 tarihinde bir duruşma yapılmasını öngörmekte olduğunu belirterek, \"kulübümüze yapılmış bir ceza tebligatı söz konusu değildir\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktastan-hapoel-beer-sheva-macina-iliskin-aciklama-43422191"
+        },
+        {
+          "title": "TFF'den olağanüstü toplantı kararı!",
+          "summary": "Türkiye Futbol Federasyonu (TFF) Yönetim Kurulu, yarın saat 11.00'de olağanüstü gündem maddesiyle toplanacak. Riva Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesisleri'nde gerçekleştirilecek toplantının ardından saat 15.00'te basın toplantısı düzenlenecek.",
+          "source": "https://www.hurriyet.com.tr/sporarena/tffden-olaganustu-toplanti-karari-43422136"
+        },
         {
           "title": "100 TL’lik kuponuyla 18 milyon TL’nin üzerinde kazandı!",
           "summary": "Misli üyesi, 20 Aralık tarihinde oynanan 6 karşılaşmaya yer verdiği kuponuyla büyük bir kazanca imza attı. Kuponunda birbirinden zorlu tahminleri bir araya getiren Misli üyesi, 100 TL’lik kuponuyla 18 milyonluk kazanç elde etti.",
           "source": "https://www.hurriyet.com.tr/sporarena/100-tllik-kuponuyla-18-milyon-tlnin-uzerinde-kazandi-43422017"
-        },
-        {
-          "title": "Ertuğrul Doğan: 'Gönüllerin şampiyonu olmayalım, şampiyon olalım!'",
-          "summary": "Trabzonspor Kulüp Başkanı Ertuğrul Doğan, bordo-mavili kulübün hedefinin yalnızca gönüllerin şampiyonu olmak değil, Süper Lig'de şampiyonluğa ulaşmak olduğunu belirtti. Doğan, \"Gönüllerin şampiyonu sözüne katılmıyorum. Biz şampiyon olmak istiyoruz\" dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ertugrul-dogan-gonullerin-sampiyonu-olmayalim-sampiyon-olalim-43422003"
-        },
-        {
-          "title": "Göztepeden savunmaya takviye",
-          "summary": "Süper Lig ekiplerinden Göztepe, Guarani forması giyen Brezilyalı savunma oyuncusu Jonathan Costa ile sözleşme imzaladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/goztepeden-savunmaya-takviye-43421970"
-        },
-        {
-          "title": "'Dört büyükler'den Gazze yürüyüşü için ortak çağrı: 'Vicdanı olan biri, bu insanlık suçunu kabul etmez'",
-          "summary": "Beşiktaş, Fenerbahçe, Galatasaray ile Trabzonspor'un başkanları, Filistin'deki katliama \"dur\" demek için 1 Ocak'ta Galata Köprüsü'nde Milli İrade Platformu ve İnsanlık İttifakı'nın düzenleyeceği Gazze yürüyüşüne vatandaşları davet etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/dort-buyuklerden-gazze-yuruyusu-icin-ortak-cagri-vicdani-olan-biri-bu-insanlik-sucunu-kabul-etmez-43421906"
-        },
-        {
-          "title": "Hadj Moussa'da ipler koptu! Beşiktaş'a müjde",
-          "summary": "Beşiktaş'ın transfer listesinde yer alan Hadj Moussa, Feyenoord taraftarı ile tartıştı. Yaşanan bu olayın üzerine oyuncunun ailesinden rest paylaşımları geldi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/hadj-moussada-ipler-koptu-besiktasa-mujde-43421784"
-        },
-        {
-          "title": "Erzincanspor Teknik Direktörü Ümit Özat: 'Fenerbahçe ile aramızda 1'e 10 fark var!'",
-          "summary": "Erzincanspor, Ziraat Türkiye Kupası 5. eleme turunda yarın Fenerbahçe'ye konuk olacak. Karşılaşma öncesi Ümit Özat açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/erzincanspor-teknik-direktoru-umit-ozat-fenerbahce-ile-aramizda-1e-10-fark-var-43421851"
-        },
-        {
-          "title": "Trabzonspor'dan Ernest Muçi açıklaması!",
-          "summary": "Trabzonspor, Ernest Muçi'nin geçirdiği hastalık sebebiyle Kocaelispor maçı kadrosundan çıkarıldığını açıkladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspordan-ernest-muci-aciklamasi-43421824"
         }
       ]
     },
