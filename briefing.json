@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-25T04:00:04.383Z",
+  "generatedAt": "2026-12-25T16:00:06.566Z",
   "categories": {
     "gundem": {
-      "text": "S-400'lerin Endonezya'ya transferi başladı. KAAN'ın P1 prototipi ilk uçuşunu gerçekleştirdi. Bakan Kacır'dan KAAN'ın seri üretime esas ilk prototipinin uçuşuna ilişkin paylaşım. 6 ay 6 bin km kuralı değişti... İkinci elde yeni düzenleme Resmi Gazete’de!. Atamalar Resmi Gazete'de. Mülki idare kadroları ve AFAD yönetiminde değişiklik. Cumhurbaşkanlığı'ndan elektrik ve doğal gaz yatırımlarının aksatılmaması genelgesi Resmi Gazete'de. İkinci el araç satışında düzenleme. 6 ay 6 bin kilometre şartı değişti.",
+      "text": "Yeni Parti Genel Başkanı Özel, ABB Başkanı Yavaş ile görüştü. Bakan Gürlek: 2027 yılı yaz kararnamesinde ilk kez yeni bir atama dönemi başlayacak. Bakan Çiftçi, öğrencilerle bir araya geldi. Mardin'de kan donduran olay… Araçla çarparak yaraladığı 2 kadından birini bıçaklayarak öldürdü. Bakan Yumaklı duyurdu: 909,9 milyon lira destek ödemesi yapılacak. Dron saldırısına uğrayan gemi İstanbul Boğazı'ndan geçti. İBB kripto para soruşturmasında 19 şüpheliye tutuklama talebi.",
       "items": [
         {
-          "title": "S-400'lerin Endonezya'ya transferi başladı",
-          "summary": "Rus yapımı S-400 hava savunma sistemlerinin Endonezya'ya transferinin başladığı açıklandı. ABD ile varılan mutabakat çerçevesinde üçüncü bir ülkeye gönderilmesi kararlaştırılan S-400'ün Endonezya'ya transfer süreci başladı. Reuters ise Türkiye'nin Rus yapımı S-400 hava savunma sistemlerini Endonezya'ya nakil işlemlerine önümüzdeki saatlerde başlayacağını yazdı. Aralarında ABD'li bir yetkilinin de bulunduğu iki kaynak, nakil işlemi öncesinde S-400 sistemlerinin parçalarının paketlenmeye başlandığını söyledi.",
-          "source": "https://www.ntv.com.tr/turkiye/reuters-s-400lerin-endonezyaya-transferi-basladi-1757121"
+          "title": "Yeni Parti Genel Başkanı Özel, ABB Başkanı Yavaş ile görüştü",
+          "summary": "Yeni Parti Genel Başkanı Özgür Özel, Ankara Büyükşehir Belediye (ABB) Başkanı Mansur Yavaş ile Yeni Parti Genel Merkezi'nde bir araya geldi. Görüşme sonrası basın toplantısında konuşan Özel, \"Erken seçim bana sorsanız 60 gün sonra olsun. Yeni Parti giremez ama seçime girme yeterliliğiyle alınan bir tedbirle biz listelerimizi veririz ama önemli olan bu büyük rejim sorununu aşmak için cumhurbaşkanlığı seçimini kazanmaktır\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/yeni-parti-genel-baskani-ozel-abb-baskani-yavas-ile-gorustu-43427186"
         },
         {
-          "title": "KAAN'ın P1 prototipi ilk uçuşunu gerçekleştirdi",
-          "summary": "Milli Muharip Uçak KAAN'ın P1 prototipi, ilk uçuşunu başarıyla gerçekleştirdi. Milli Muharip Uçak KAAN'da yeni bir aşamaya geçildi. KAAN'ın seri üretime esas teşkil edecek ilk prototipi, ilk uçuşunu dün gerçekleştirdi. P0 versiyonunun daha geliştirilmiş versiyonu olan P1 prototipi, Ankara'da gökyüzüyle buluştu. Test uçuşu, Ankara'da TUSAŞ tesislerinde gerçekleştirildi. Uçuşun başarılı bir şekilde tamamlandığı belirtildi. P0 prototipinde olduğu gibi P1'de de iniş takımları açık olarak daha düşük bir irtifada uçtu.",
-          "source": "https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105"
+          "title": "Bakan Gürlek: 2027 yılı yaz kararnamesinde ilk kez yeni bir atama dönemi başlayacak",
+          "summary": "Adalet Bakanı Akın Gürlek, Denizli Adliyesi'nde hakim ve savcılarla değerlendirme toplantısı yaptı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-2027-yili-yaz-kararnamesinde-ilk-kez-yeni-bir-atama-donemi-baslayacak-43427178"
         },
         {
-          "title": "Bakan Kacır'dan KAAN'ın seri üretime esas ilk prototipinin uçuşuna ilişkin paylaşım",
-          "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Milli Muharip Uçak KAAN için alın teri, akıl teri döken tüm mühendisleri ve teknisyenleri yürekten kutladığını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-kaanin-seri-uretime-esas-ilk-prototipinin-ucusuna-iliskin-paylasim-43426155"
+          "title": "Bakan Çiftçi, öğrencilerle bir araya geldi",
+          "summary": "İçişleri Bakanı Mustafa Çiftçi, Jandarma ve Sahil Güvenlik Akademisi’ni ziyaret ederek öğrencilerle bir araya geldi. Çiftçi, BAYKAR Drone Eğitim Sahası’nda yürütülen eğitimleri de yerinde inceledi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-ogrencilerle-bir-araya-geldi-43427174"
         },
         {
-          "title": "6 ay 6 bin km kuralı değişti... İkinci elde yeni düzenleme Resmi Gazete’de!",
-          "summary": "Motorlu kara taşıtlarının ticareti hakkındaki yönetmelikte değişiklik yapıldı. Resmi Gazete'de yayımlanan karara göre ikinci el araç ticaretindeki 6 ay ve 6 bin kilometre kuralı değiştirildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/6-ay-6-bin-km-kurali-degisti-ikinci-elde-yeni-duzenleme-resmi-gazetede-43426154"
+          "title": "Mardin'de kan donduran olay… Araçla çarparak yaraladığı 2 kadından birini bıçaklayarak öldürdü",
+          "summary": "Mardin'de araçla çarparak yaraladığı 2 kadından birini bıçaklayarak öldüren kişinin yakalanması için çalışma başlatıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/mardinde-kan-donduran-olay-aracla-carparak-yaraladigi-2-kadindan-birini-bicaklayarak-oldurdu-43427167"
         },
         {
-          "title": "Atamalar Resmi Gazete'de. Mülki idare kadroları ve AFAD yönetiminde değişiklik",
-          "summary": "Atama kararları, Resmi Gazete'de yayımlandı. Çok sayıda ilde mülki idare kadrolarında değişikliğe gidildi. AFAD'da da önemli görevden almalar ve atamalar gerçekleşti. Atama kararları, Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmi Gazete'de yayımlandı. Cumhurbaşkanlığı kararı kapsamında 152 isim yeni görevlere atandı. Ayrıca 96 kaymakam adayının görev yapacağı ilçeler belirlendi.",
-          "source": "https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126"
+          "title": "Bakan Yumaklı duyurdu: 909,9 milyon lira destek ödemesi yapılacak",
+          "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, 909,9 milyon lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını belirtti.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-yumakli-duyurdu-909-9-milyon-lira-destek-odemesi-yapilacak-43427164"
         },
         {
-          "title": "Cumhurbaşkanlığı'ndan elektrik ve doğal gaz yatırımlarının aksatılmaması genelgesi Resmi Gazete'de",
-          "summary": "Cumhurbaşkanlığı tarafından yayımlanan 2026/16 sayılı genelgeyle, elektrik ve doğal gaz iletim sistemlerine yönelik yatırımların zamanında gerçekleştirilmesi ve çalışmaların aksatılmadan yürütülmesi istendi.",
-          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskanligindan-elektrik-ve-dogal-gaz-yatirimlarinin-aksatilmamasi-genelgesi-resmi-gazetede-43426151"
+          "title": "Dron saldırısına uğrayan gemi İstanbul Boğazı'ndan geçti",
+          "summary": "KARADENİZ açıklarında 14 Aralık'ta dron saldırısına uğrayan 'Barra' isimli yük gemisi İstanbul Boğazı’ndan geçti. Geminin geçişi havadan görüntülendi.",
+          "source": "https://www.hurriyet.com.tr/gundem/dron-saldirisina-ugrayan-gemi-istanbul-bogazindan-gecti-43427160"
         },
         {
-          "title": "İkinci el araç satışında düzenleme. 6 ay 6 bin kilometre şartı değişti",
-          "summary": "İkinci el araç satışında satış için bekleme süresi 6 aydan 4 aya indirildi. 6 bin kilometre şartı da kaldırıldı. Ticaret Bakanlığı tarafından hazırlanan \"Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik\" Resmi Gazete'de yayımlandı. Buna göre ikinci el araç satışında satış için bekleme süresi 6 aydan 4 aya indirildi. Öte yandan 6 bin kilometre şartı da tamamen kaldırıldı. Sıfır araç tavsiye fiyatının üzerinde ilan verme yasağı ise 1 Temmuz 2027'ye kadar uzatıldı.",
-          "source": "https://www.ntv.com.tr/turkiye/ikinci-el-arac-satisinda-duzenleme-6-ay-6-bin-kilometre-sarti-degisti-1757127"
+          "title": "İBB kripto para soruşturmasında 19 şüpheliye tutuklama talebi",
+          "summary": "İstanbul Büyükşehir Belediyesi’ne (İBB) yönelik yürütülen soruşturma kapsamında, suç gelirlerinin kripto para platformları aracılığıyla yurt dışına aktarıldığı iddiasıyla gözaltına alınarak adliyeye sevk 27 şüpheliden 19’u tutuklama, 7’si adli kontrol talebiyle hakimliğe sevk edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/ibb-kripto-para-sorusturmasinda-19-supheliye-tutuklama-talebi-43427155"
         }
       ]
     },
     "dunya": {
-      "text": "Trump'tan Küba açıklaması. \"Silaha ve orduya sahip olmalarını istemiyoruz\". Trump: İlerleyen zamanda Küba'ya ne olacağını göreceğiz. Kıbrıs’ta İngiliz askeri üssünde hava saldırısı alarmı. İran: Egemenliğimize yönelik her türlü saldırıya karşılık vereceğiz. Yunan ordusunda kriz! Türkiye detayına isyan ettiler. Azerbaycan'dan dikkat çeken Türkiye mesajı: Yeni projeler yolda. Macron'dan İran'a çağrı: Düşmanca eylemlere son verin.",
+      "text": "Trump'tan Noel mesajı: İnanılmaz bir yıl olacak. Finlandiya'dan Rus füzesi açıklaması! Moskova'dan izahat istendi. İran'dan misilleme. Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti. İsrail'de suikast alarmı: Şin-Bet harekete geçti. Ukrayna Rusya'yı ateşkesi bozmakla suçladı. Pentagon'un göçmenlere yönelik operasyonları destekleyeceği iddiası. Sudan'da iç savaşın bilançosu: Yüzbinlerce kişi evini kaybetti.",
       "items": [
         {
-          "title": "Trump'tan Küba açıklaması. \"Silaha ve orduya sahip olmalarını istemiyoruz\"",
-          "summary": "ABD Başkanı Donald Trump, Venezuela'yı örnek gösterip Küba'ya yönelik tehdidi yineledi: Silaha sahip olmalarını, ABD'ye en ufak tehdit oluşturacak bir ordularının olmasını istemiyoruz. Washington yönetimi Küba'ya yönelik baskıyı her geçen gün daha da artırıyor. Karşılıklı açıklamaların ve askeri tatbikatların ardından Amerikan basınında ABD başkanı Donald Trump'ın bu hafta Küba'ya askeri operasyon seçeneğini değerlendirdiği, Pentagon'un da operasyon planları üzerinde çalıştığı iddia edildi.",
-          "source": "https://www.ntv.com.tr/dunya/trumptan-kuba-aciklamasi-silaha-ve-orduya-sahip-olmalarini-istemiyoruz-1757129"
+          "title": "Trump'tan Noel mesajı: İnanılmaz bir yıl olacak",
+          "summary": "ABD Başkanı Donald Trump, Noel mesajında herkesin Noel'ini kutlayarak Amerika için inanılmaz bir yıl olacağını belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/trumptan-noel-mesaji-inanilmaz-bir-yil-olacak-43427146"
         },
         {
-          "title": "Trump: İlerleyen zamanda Küba'ya ne olacağını göreceğiz",
-          "summary": "ABD Başkanı Donald Trump, Küba'nın kendilerine tehdit oluşturacak bir orduya veya silahlara sahip olmasını istemediklerini söyleyerek, \"Bu yüzden ilerleyen zamanda Küba'ya ne olacağını göreceğiz.\" dedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/trump-ilerleyen-zamanda-kubaya-ne-olacagini-gorecegiz-43426190"
+          "title": "Finlandiya'dan Rus füzesi açıklaması! Moskova'dan izahat istendi",
+          "summary": "Finlandiya'nın hava sahasında 23 Aralık'ta düşürülen cismin Rusya'ya ait bir seyir füzesi olduğu açıklandı. Helsinki yönetimi, hava sahası ihlali nedeniyle Rusya'nın büyükelçisini Dışişleri Bakanlığı'na çağırdı.",
+          "source": "https://www.hurriyet.com.tr/dunya/finlandiyadan-rus-fuzesi-aciklamasi-moskovadan-izahat-istendi-43427133"
         },
         {
-          "title": "Kıbrıs’ta İngiliz askeri üssünde hava saldırısı alarmı",
-          "summary": "Kıbrıs’ta bulunan Ağrotur İngiliz askeri üssünde radarlarda Kıbrıs yönünde ilerleyen şüpheli bir cismin tespit edilmesi üzerine bölgede hava saldırısı alarmı verilirken güvenlik protokolleri devreye alındı ve bölgeden sirenler sesleri yükseldi.",
-          "source": "https://www.hurriyet.com.tr/dunya/kibrista-ingiliz-askeri-ussunde-hava-saldirisi-alarmi-43425922"
+          "title": "İran'dan misilleme. Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti",
+          "summary": "İran, Avustralya’nın İran Devrim Muhafızları Ordusu’nu \"terör örgütü\" listesine almasına karşılık olarak Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti. İran ve Avustralya arasında tansiyon yükseldi. İran, geçtiğimiz ay Avustralya’nın İran Devrim Muhafızları Ordusu’nu \"terör örgütü\" listesine almasına misilleme yaptı. İran yönetimi, Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti.",
+          "source": "https://www.ntv.com.tr/dunya/irandan-misilleme-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-1757240"
         },
         {
-          "title": "İran: Egemenliğimize yönelik her türlü saldırıya karşılık vereceğiz",
-          "summary": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesinin ulusal güvenliğine ve egemenliğine yönelik her türlü saldırıya coğrafi sınır gözetilmeksizin derhal karşılık verileceğini söyledi.",
-          "source": "https://www.hurriyet.com.tr/dunya/iran-egemenligimize-yonelik-her-turlu-saldiriya-karsilik-verecegiz-43425917"
+          "title": "İsrail'de suikast alarmı: Şin-Bet harekete geçti",
+          "summary": "İsrail İç istihbarat servisi Şin-Bet, işgal altındaki Batı Şeria'da düzenlediği operasyonla bir İsrailliyi gözaltına aldı.",
+          "source": "https://www.hurriyet.com.tr/dunya/israilde-suikast-alarmi-sin-bet-harekete-gecti-43427091"
         },
         {
-          "title": "Yunan ordusunda kriz! Türkiye detayına isyan ettiler",
-          "summary": "Yunan Kara ve Hava Kuvvetlerinin Mısır merkezli ENCID şirketinden doğrudan alımlarla tedarik ettiği askeri üniforma ve kumaşların üretildiği yedi fabrikanın işletmesini İstanbul merkezli bir Türk şirketinin devraldığı iddiası Atina’da ortalığı karıştırdı.",
-          "source": "https://www.hurriyet.com.tr/dunya/yunan-ordusunda-kriz-turkiye-detayina-isyan-ettiler-43425758"
+          "title": "Ukrayna Rusya'yı ateşkesi bozmakla suçladı",
+          "summary": "Ukrayna Genelkurmay Başkanlığı, Rusya'nın Noel ateşkesini bozduğunu öne sürdü. Rus güçlerinin ateşkese rağmen son bir günde 665 kez saldırı düzenlediği kaydedildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/ukrayna-rusyayi-ateskesi-bozmakla-sucladi-43427080"
         },
         {
-          "title": "Azerbaycan'dan dikkat çeken Türkiye mesajı: Yeni projeler yolda",
-          "summary": "Azerbaycan Dışişleri Bakanı Ceyhun Bayramov, Ankara ile Bakü arasındaki stratejik işbirliğinin yeni yılda daha da güçleneceğini ifade ederek enerji ve ulaşım alanlarında Türkiye ile yeni projeler geliştireceklerini belirtti. Ermenistan'la normalleşme sürecine de değinen Bayramov, Türkiye ile koordineli hareket ettiklerini kaydetti.",
-          "source": "https://www.hurriyet.com.tr/dunya/azerbaycandan-dikkat-ceken-turkiye-mesaji-yeni-projeler-yolda-43425830"
+          "title": "Pentagon'un göçmenlere yönelik operasyonları destekleyeceği iddiası",
+          "summary": "ABD Savunma Bakanlığı'nın (Pentagon), Başkan Donald Trump yönetimine, göçmenlere yönelik sınır dışı operasyonlarına katkı amacıyla yüzlerce saatlik uçuş desteği sağlayacağı iddia edildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/pentagonun-gocmenlere-yonelik-operasyonlari-destekleyecegi-iddiasi-43427072"
         },
         {
-          "title": "Macron'dan İran'a çağrı: Düşmanca eylemlere son verin",
-          "summary": "Fransa Cumhurbaşkanı Emmanuel Macron, Orta Doğu'daki krizin çözümü için müzakerelerin devam etmesi gerektiğini kaydetti. Macron, Orta Doğu'da krizin son bulması için müzakerelerin sürmesini savundu.",
-          "source": "https://www.hurriyet.com.tr/dunya/macrondan-irana-cagri-dusmanca-eylemlere-son-verin-43425812"
+          "title": "Sudan'da iç savaşın bilançosu: Yüzbinlerce kişi evini kaybetti",
+          "summary": "Birleşmiş Milletler (BM), Sudan'ın güneydoğusundaki Mavi Nil eyaletinde kötüleşen güvenlik koşulları nedeniyle yıl başından bu yana 378 binden fazla kişinin yerinden edildiğini bildirdi. Yerinden edilenlerin yüzde 58'i resmi olmayan toplanma alanlarında, yüzde 27'si okul ve diğer kamu binalarında, yüzde 13'ü ise kendilerine ev sahipliği yapan ailelerin yanında barınıyor.",
+          "source": "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-evini-kaybetti-43427061"
         }
       ]
     },
     "ekonomi": {
-      "text": "TÜGİAD Ege’de hedefler büyük. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. 5’inci buluşma Kuşadası’nda. Aynı masada buluştular. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz. SPK'den 3 kişiye geçici işlem yasağı. Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti.",
+      "text": "Türkiye'nin en hızlı büyüyen üç şehri: Biri ortalamanın üzerinde büyüdü, diğeri deprem bölgesinden çıktı…. TÜGİAD Ege’de hedefler büyük. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. 5’inci buluşma Kuşadası’nda. Aynı masada buluştular. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz. SPK'den 3 kişiye geçici işlem yasağı.",
       "items": [
+        {
+          "title": "Türkiye'nin en hızlı büyüyen üç şehri: Biri ortalamanın üzerinde büyüdü, diğeri deprem bölgesinden çıktı…",
+          "summary": "Türkiye ortalamasının çok üzerinde büyüme kaydeden Kırıkkale, 2025’te 80 ili geride bırakarak ilk sıraya yerleşti. Kırıkkale’yi Çorum ve 6 Şubat depremlerinin ardından yeniden yapılanma sürecindeki Hatay takip etti. Peki, bu üç ili zirveye taşıyan ne oldu? Kırıkkale Üniversitesi’nden Prof. Dr. Eda Yeşil, Çorum Ticaret ve Sanayi Odası Başkanı Gökhan Kerman ve Hatay Ticaret ve Sanayi Odası Başkanı Hikmet Çinçin, büyümenin nedenlerini ve kentleri bekleyen fırsatları anlattı.",
+          "source": "https://www.hurriyet.com.tr/gundem/turkiyenin-en-hizli-buyuyen-uc-sehri-biri-ortalamanin-uzerinde-buyudu-digeri-deprem-bolgesinden-cikti-43425821"
+        },
         {
           "title": "TÜGİAD Ege’de hedefler büyük",
           "summary": "TÜRKİYE Genç İş İnsanları Derneği (TÜGİAD) Ege Şubesi, İzmir Pasaport’taki yeni dernek merkezinde ilk üye buluşmasını gerçekleştirdi.",
@@ -115,56 +120,51 @@
           "title": "SPK'den 3 kişiye geçici işlem yasağı",
           "summary": "Sermaye Piyasası Kurulu (SPK), 3 kişi hakkında 6 ay süreyle geçici işlem yasağı uygulanmasına karar verdi.",
           "source": "https://www.hurriyet.com.tr/gundem/spkden-3-kisiye-gecici-islem-yasagi-43409763"
-        },
-        {
-          "title": "Cumhurbaşkanı Yardımcısı Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Carret'i kabul etti",
-          "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Dünya Bankası Türkiye Ülke Direktörü Jean-Christophe Carret'i kabul etti.",
-          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-yardimcisi-yilmaz-dunya-bankasi-turkiye-ulke-direktoru-carreti-kabul-etti-43408199"
         }
       ]
     },
     "spor": {
-      "text": "Vincenzo Italiano'dan maç sonu transfer itirafı: 'Hemen el atmalıyız'. Milot Rashica: 'Kulübün parçasıyım, yüzde yüzümü veriyorum'. Galatasaray'dan Osimhen ve Leao açıklaması!. Thomas Reis'ten Richarlison açıklaması!. Barış Alper Yılmaz için geliyorlar! Dursun Özbek'ten karar. Batrakov transferi için menajeri konuştu: Galatasaray doğru karar. Volkan Demirel: 'Belirsizliğin bir an önce ortadan kalkması lazım!'.",
+      "text": "Beşiktaş'a Joe Willock'ta dev rakip! Liverpool temas kurdu. Hakan Çalhanoğlu, Inter'den ayrılacak mı? Açıklama geldi. Ertuğrul Doğan: 'Kulüpler Birliği'nde, TFF'ye yüzde 90 destek şeklinde bir oran söz konusu değil'. Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı. Uğur Fora: Takımımız üç kulvarda da emin adımlarla ilerliyor. Galatasaray Yöneticisi Mehmet Burak Kutluğ: Sonuç Galatasaray'a hayırlı olsun. Beşiktaş'ta sezonun ilk yarısında en çok süre alan futbolcu Alexander Nübel.",
       "items": [
         {
-          "title": "Vincenzo Italiano'dan maç sonu transfer itirafı: 'Hemen el atmalıyız'",
-          "summary": "Beşiktaş Teknik Direktörü Vincenzo Italiano, Eskişehirspor'u 5-0 mağlup ettikleri maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/vincenzo-italianodan-mac-sonu-transfer-itirafi-el-atmaliyiz-43426101"
+          "title": "Beşiktaş'a Joe Willock'ta dev rakip! Liverpool temas kurdu",
+          "summary": "Beşiktaş'ın transfer listesinde yer aldığı belirtilen Joe Willock'a Premier Lig'den talip çıktı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktasa-joe-willockta-dev-rakip-liverpool-temas-kurdu-43427173"
         },
         {
-          "title": "Milot Rashica: 'Kulübün parçasıyım, yüzde yüzümü veriyorum'",
-          "summary": "Beşiktaş'ta Milot Rashica, Kartal Kayra Yılmaz ve Doğan Alemdar, Eskişehirspor'u 5-0 mağlup ettikleri maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/milot-rashica-kulubun-parcasiyim-yuzde-yuzumu-veriyorum-43426087"
+          "title": "Hakan Çalhanoğlu, Inter'den ayrılacak mı? Açıklama geldi",
+          "summary": "Inter Başkanı Giuseppe Marotta, Hakan Çalhaoğlu'nun geleceği hakkında açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/hakan-calhanoglu-interden-ayrilacak-mi-aciklama-geldi-43427147"
         },
         {
-          "title": "Galatasaray'dan Osimhen ve Leao açıklaması!",
-          "summary": "Galatasaray, sakatlıkları bulunan Victor Osimhen ve Rafael Leao hakkında açıklama yayınladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaraydan-osimhen-ve-leao-aciklamasi-43426059"
+          "title": "Ertuğrul Doğan: 'Kulüpler Birliği'nde, TFF'ye yüzde 90 destek şeklinde bir oran söz konusu değil'",
+          "summary": "Kulüpler Birliği Vakfı Başkanı Ertuğrul Doğan, Türkiye Futbol Federasyonu Başkanı İbrahim Hacıosmanoğlu'nun, \"Kulüplerin yüzde 90'ı bizi destekliyor\" açıklamasıyla ilgili, \"Böyle bir karara destek veren bir başkan yok. Süper Lig Kulüpler Birliği'nde yüzde 90 şeklinde bir oran söz konusu değil\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ertugrul-dogan-kulupler-birliginde-tffye-yuzde-90-destek-seklinde-bir-oran-soz-konusu-degil-43427098"
         },
         {
-          "title": "Thomas Reis'ten Richarlison açıklaması!",
-          "summary": "Trabzonspor Teknik direktörü Thomas Reis, Sebatspor'u 2-0 mağlup ettikleri maçın ardından konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/thomas-reisten-richarlison-aciklamasi-43426041"
+          "title": "Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı",
+          "summary": "İngiltere Premier Lig ekiplerinden Aston Villa, Fenerbahçe'nin transfer listesinde olan Arjantinli futbolcu Emiliano Buendia ile sözleşme yeniledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/aston-villa-emiliano-buendianin-sozlesmesini-uzatti-43427071"
         },
         {
-          "title": "Barış Alper Yılmaz için geliyorlar! Dursun Özbek'ten karar",
-          "summary": "İngiltere Premier Lig temsilcisi, Barış Alper Yılmaz'a resmi teklif getirmeye hazırlanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/baris-alper-yilmaz-icin-geliyorlar-dursun-ozbekin-karari-net-43424927"
+          "title": "Uğur Fora: Takımımız üç kulvarda da emin adımlarla ilerliyor",
+          "summary": "Beşiktaş Genel Sekreteri Uğur Fora, Türkiye Kupası Son 16 Turu’ndaki Kasımpaşa eşlemesiyle ilgili, “Hayırlı olsun. Takımımız üç kulvarda da emin adımlarla ilerliyor. Hocamız, teknik kadromuz ve oyuncularımız arzu ettiğimiz aile ortamını sağladılar. Bu atmosferin artarak devam edeceğini düşünüyoruz. Yeni yılın ilk maçı bu maç olacak. Dolayısıyla yeni yıla inşallah iyi bir skorla ve iyi bir başlangıç yaparız diye inanıyorum” dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ugur-fora-takimimiz-uc-kulvarda-da-emin-adimlarla-ilerliyor-43427023"
         },
         {
-          "title": "Batrakov transferi için menajeri konuştu: Galatasaray doğru karar",
-          "summary": "Galatasaray'ın Rus yıldızı Aleksey Batrakov'a dair oyuncunun menajeri Vladimir Kuzmicev, açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/batrakov-transferi-icin-menajeri-konustu-galatasaray-dogru-karar-43425725"
+          "title": "Galatasaray Yöneticisi Mehmet Burak Kutluğ: Sonuç Galatasaray'a hayırlı olsun",
+          "summary": "Galatasaray Yönetim Kurulu Üyesi Mehmet Burak Kutluğ, “Sonuç Galatasaray'a hayırlı olsun. İnşallah önümüzdeki turlarda yine böyle art arda enteresan kuralar çekeriz. Biz mutluyuz. İnşallah kuradan Antep tarafı da mutludur. Güzel ve adil bir maç olsun. Sonunda da inşallah Galatasaray kazansın” dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-yoneticisi-mehmet-burak-kutlug-sonuc-galatasaraya-hayirli-olsun-43427003"
         },
         {
-          "title": "Volkan Demirel: 'Belirsizliğin bir an önce ortadan kalkması lazım!'",
-          "summary": "Ziraat Türkiye Kupası'nın 5. Eleme Turu'nda konuk ettiği Balıkesirspor'u 5-0 mağlup eden Gaziantep FK'nin teknik direktörü Volkan Demirel, kulüpteki belirsizliğin bir an önce giderilmesi gerektiğini belirtti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/volkan-demirel-belirsizligin-bir-an-once-ortadan-kalkmasi-lazim-43425692"
+          "title": "Beşiktaş'ta sezonun ilk yarısında en çok süre alan futbolcu Alexander Nübel",
+          "summary": "Trendyol Süper Lig'de sezonun ilk bölümünde Beşiktaş'ta en çok süre alan futbolcu, Alman kaleci Alexander Nübel oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-sezonun-ilk-yarisinda-en-cok-sure-alan-futbolcu-alexander-nubel-43426747"
         }
       ]
     },
     "teknoloji": {
-      "text": "Ne direksiyonu ne pedalı var. Sahibine kendi kendine gitti. 400 kilometre yüksekte \"klima\" tamir ettiler. HUBrica Global İleri Hızlandırma Programı başladı. Araştırma sonucu Türkiye’de yapay zeka kullanım verilerini ortaya koydu. Anthropic'in yapay zeka ajanlarında yalan ve hile, sanılandan fazla çıktı. Bilim Üsküp kapılarını açtı. Kontrolden çıkan yapay zekaya karşı yeni önlem. Claude'un \"anayasası\" değiştirildi.",
+      "text": "Ne direksiyonu ne pedalı var. Sahibine kendi kendine gitti. 400 kilometre yüksekte \"klima\" tamir ettiler. Ekşi Sözlük'e siber saldırı: IP adresleri ve bazı özel mesajlar ele geçirildi. HUBrica Global İleri Hızlandırma Programı başladı. Araştırma sonucu Türkiye’de yapay zeka kullanım verilerini ortaya koydu. Anthropic'in yapay zeka ajanlarında yalan ve hile, sanılandan fazla çıktı. Bilim Üsküp kapılarını açtı.",
       "items": [
         {
           "title": "Ne direksiyonu ne pedalı var. Sahibine kendi kendine gitti",
@@ -175,6 +175,11 @@
           "title": "400 kilometre yüksekte \"klima\" tamir ettiler",
           "summary": "ABD ve Kanadalı astronotlar, Uluslararası Uzay İstasyonu'nun kritik sistemlerini soğutmak için kullanılan \"klima\" sistemini onarmak için 6 saat 20 dakikalık uzay yürüyüşü yaptı. Dünya yörüngesine yerleştirilmiş en büyük insan yapımı nesne olan Uluslararası Uzay İstasyonu'nda (ISS) görev yapan astronotlar, kritik bir uzay yürüyüşü yaptı.",
           "source": "https://www.ntv.com.tr/teknoloji/400-kilometre-yuksekte-klima-tamir-ettiler-1757130"
+        },
+        {
+          "title": "Ekşi Sözlük'e siber saldırı: IP adresleri ve bazı özel mesajlar ele geçirildi",
+          "summary": "Ekşi Sözlük, sistemlerinde veri ihlali yaşandığını açıkladı. Ele geçirilen bilgiler arasında kullanıcıların IP bilgileri ve şikayet edilmiş bazı özel mesajlar da bulunuyor. Ekşi Sözlük, siber korsanların hedefi oldu. Platformdan yapılan açıklamada siteye üye kullanıcıların bazı verilerinin ele geçirildiği bildirildi. Yapılan incelemede sızıntının 21 Aralık günü saat 04.03 sıralarında yaşandığı belirlendi.",
+          "source": "https://www.ntv.com.tr/teknoloji/galeri-eksi-sozluke-siber-saldiri-ip-adresleri-ve-bazi-ozel-mesajlar-ele-gecirildi-1757178"
         },
         {
           "title": "HUBrica Global İleri Hızlandırma Programı başladı",
@@ -195,11 +200,6 @@
           "title": "Bilim Üsküp kapılarını açtı",
           "summary": "T3 Vakfı, 8 ülkede 34 merkeze ulaşan Bilim Türkiye projesinin yeni merkezini Kuzey Makedonya’nın başkenti Üsküp’te açtı. T3 Vakfı Mütevelli Heyeti Başkanı Selçuk Bayraktar’ın katılımıyla açılışı yapılan Bilim Üsküp, geleceğin bilim insanlarını ve teknoloji geliştiricilerini yetiştirme yolunda yeni bir kapı aralayacak.",
           "source": "https://www.hurriyet.com.tr/teknoloji/bilim-uskup-kapilarini-acti-43422904"
-        },
-        {
-          "title": "Kontrolden çıkan yapay zekaya karşı yeni önlem. Claude'un \"anayasası\" değiştirildi",
-          "summary": "Yapay zeka şirketi Anthropic, yapay zeka modellerini yöneten ve \"anayasa\" olarak adlandırılan kurallar bütününü, grup halinde çalışan ajanların faaliyetlerini daha iyi denetlemek amacıyla güncelledi. Merkezi San Francisco'da bulunan yapay zeka şirketi Anthropic, Claude modellerinin temel değerlerini ve güvenlik sınırlarını belirleyen \"anayasa\" metnini güncelledi. Şirket, 21 Aralık'ta yürürlüğe giren ikinci sürümle, yapay zeka ajanlarının grup halinde çalışırken aldığı kararları daha sıkı denetlemeyi hedefliyor.",
-          "source": "https://www.ntv.com.tr/teknoloji/kontrolden-cikan-yapay-zekaya-karsi-yeni-onlem-claudeun-anayasasi-degistirildi-1756660"
         }
       ]
     },
