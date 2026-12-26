@@ -1,51 +1,76 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-25T16:00:06.566Z",
+  "generatedAt": "2026-12-26T04:00:04.121Z",
   "categories": {
     "gundem": {
-      "text": "Yeni Parti Genel Başkanı Özel, ABB Başkanı Yavaş ile görüştü. Bakan Gürlek: 2027 yılı yaz kararnamesinde ilk kez yeni bir atama dönemi başlayacak. Bakan Çiftçi, öğrencilerle bir araya geldi. Mardin'de kan donduran olay… Araçla çarparak yaraladığı 2 kadından birini bıçaklayarak öldürdü. Bakan Yumaklı duyurdu: 909,9 milyon lira destek ödemesi yapılacak. Dron saldırısına uğrayan gemi İstanbul Boğazı'ndan geçti. İBB kripto para soruşturmasında 19 şüpheliye tutuklama talebi.",
+      "text": "KAAN'ın uçuşundan yeni görüntüler. Avcılar’da 5 katlı iş hanının çatısında yangın. Çekici yolda otomobili düşürdü, farkına bile varmadı. Üsküdar'da otomobil diğer araçlara çarparak ilerledi. Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı. Bakan Gürlek: 13. Yargı Paketimizi Meclis'e sunuyoruz. Bilirkişi ve tanık ücret tarifeleri yenilendi.",
       "items": [
         {
-          "title": "Yeni Parti Genel Başkanı Özel, ABB Başkanı Yavaş ile görüştü",
-          "summary": "Yeni Parti Genel Başkanı Özgür Özel, Ankara Büyükşehir Belediye (ABB) Başkanı Mansur Yavaş ile Yeni Parti Genel Merkezi'nde bir araya geldi. Görüşme sonrası basın toplantısında konuşan Özel, \"Erken seçim bana sorsanız 60 gün sonra olsun. Yeni Parti giremez ama seçime girme yeterliliğiyle alınan bir tedbirle biz listelerimizi veririz ama önemli olan bu büyük rejim sorununu aşmak için cumhurbaşkanlığı seçimini kazanmaktır\" ifadelerini kullandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/yeni-parti-genel-baskani-ozel-abb-baskani-yavas-ile-gorustu-43427186"
+          "title": "KAAN'ın uçuşundan yeni görüntüler",
+          "summary": "Milli muharip uçak KAAN'ın seri üretime esas teşkil edecek ilk prototipinin ilk uçuşu ona eşlik eden insansız hava aracı AKSUNGUR ve F-16'dan görüntülendi. KAAN'ı geliştiren Türk Havacılık ve Uzay Sanayii (TUSAŞ), sosyal medya hesabından KAAN'ın P1 prototipinin ilk uçuşuna ilişkin yeni görüntülerle paylaşımda bulundu. Pilotun uçuş hazırlığı ile başlayan video, Türk bayrağı üzerinde yer alan İstiklal Harbi şehitlerinin isimlerinin selamlanmasının ardından uçuş hattında devam ediyor.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-kaanin-yeni-ucusundan-yeni-goruntuler-1757252"
         },
         {
-          "title": "Bakan Gürlek: 2027 yılı yaz kararnamesinde ilk kez yeni bir atama dönemi başlayacak",
-          "summary": "Adalet Bakanı Akın Gürlek, Denizli Adliyesi'nde hakim ve savcılarla değerlendirme toplantısı yaptı.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-2027-yili-yaz-kararnamesinde-ilk-kez-yeni-bir-atama-donemi-baslayacak-43427178"
+          "title": "Avcılar’da 5 katlı iş hanının çatısında yangın",
+          "summary": "Avcılar’da 5 katlı iş hanının çatısında çıkan yangın, rüzgarın etkisiyle bitişikteki binanın çatısına sıçradı. İtfaiye ekiplerinin müdahalesiyle söndürülen yangında ölen ya da yaralanan olmadı.",
+          "source": "https://www.hurriyet.com.tr/gundem/avcilarda-5-katli-is-haninin-catisinda-yangin-43427471"
         },
         {
-          "title": "Bakan Çiftçi, öğrencilerle bir araya geldi",
-          "summary": "İçişleri Bakanı Mustafa Çiftçi, Jandarma ve Sahil Güvenlik Akademisi’ni ziyaret ederek öğrencilerle bir araya geldi. Çiftçi, BAYKAR Drone Eğitim Sahası’nda yürütülen eğitimleri de yerinde inceledi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-ogrencilerle-bir-araya-geldi-43427174"
+          "title": "Çekici yolda otomobili düşürdü, farkına bile varmadı",
+          "summary": "Bolu’da seyir halindeki oto kurtarıcının üzerindeki otomobil yola düştü. Kurtarıcının sürücüsü olayı fark etmeyip yoluna devam etti. Bolu’nun Gerede ilçesinde otoyolda gece yarısı tehlikeli anlar yaşandı. Seyir halindeki oto kurtarıcının üzerinde taşıdığı otomobil, henüz bilinmeyen nedenle yola düştü. Otomobil 3 şeritli yolun ortasında kalırken, olayı fark etmeyen kurtarıcının sürücüsü ise yoluna devam etti. Diğer sürücülerin ihbarı üzerine olay yerine polis ekipleri sevk edildi. Yolda güvenlik önlemi alındı.",
+          "source": "https://www.ntv.com.tr/turkiye/cekici-yolda-otomobili-dusurdu-farkina-bile-varmadi-1757267"
         },
         {
-          "title": "Mardin'de kan donduran olay… Araçla çarparak yaraladığı 2 kadından birini bıçaklayarak öldürdü",
-          "summary": "Mardin'de araçla çarparak yaraladığı 2 kadından birini bıçaklayarak öldüren kişinin yakalanması için çalışma başlatıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/mardinde-kan-donduran-olay-aracla-carparak-yaraladigi-2-kadindan-birini-bicaklayarak-oldurdu-43427167"
+          "title": "Üsküdar'da otomobil diğer araçlara çarparak ilerledi",
+          "summary": "Üsküdar sahilinde bir araç etraftaki araçlara ve yoldaki trafik lambasına çarparak ilerlemeye çalıştı.",
+          "source": "https://www.hurriyet.com.tr/gundem/uskudarda-otomobil-diger-araclara-carparak-ilerledi-43427466"
         },
         {
-          "title": "Bakan Yumaklı duyurdu: 909,9 milyon lira destek ödemesi yapılacak",
-          "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, 909,9 milyon lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını belirtti.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-yumakli-duyurdu-909-9-milyon-lira-destek-odemesi-yapilacak-43427164"
+          "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+          "summary": "Resmi Gazete'de yayımlanan Cumhurbaşkanlığı atama kararıyla Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi. 3 sayılı Cumhurbaşkanlığı Kararnamesi'nin 2, 3 ve 4'üncü maddeleri gereğince alınan karar doğrultusunda, Sivil Havacılık Genel Müdürü Kemal Yüksek'in görevine son verildi. Yüksek'ten boşalan Sivil Havacılık Genel Müdürlüğü görevine ise DHMİ Genel Müdür Yardımcısı Cengiz Paşaoğlu getirildi. CENGİZ PAŞAOĞLU KİMDİR? Dr.",
+          "source": "https://www.ntv.com.tr/turkiye/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-1757263"
         },
         {
-          "title": "Dron saldırısına uğrayan gemi İstanbul Boğazı'ndan geçti",
-          "summary": "KARADENİZ açıklarında 14 Aralık'ta dron saldırısına uğrayan 'Barra' isimli yük gemisi İstanbul Boğazı’ndan geçti. Geminin geçişi havadan görüntülendi.",
-          "source": "https://www.hurriyet.com.tr/gundem/dron-saldirisina-ugrayan-gemi-istanbul-bogazindan-gecti-43427160"
+          "title": "Bakan Gürlek: 13. Yargı Paketimizi Meclis'e sunuyoruz",
+          "summary": "Adalet Bakanı Akın Gürlek, \"13. Yargı Paketimizi Meclis'e sunuyoruz. Burada da yargılamaların hızlandırılmasına ilişkin önemli adımlar var.\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-13-yargi-paketimizi-meclise-sunuyoruz-43427415"
         },
         {
-          "title": "İBB kripto para soruşturmasında 19 şüpheliye tutuklama talebi",
-          "summary": "İstanbul Büyükşehir Belediyesi’ne (İBB) yönelik yürütülen soruşturma kapsamında, suç gelirlerinin kripto para platformları aracılığıyla yurt dışına aktarıldığı iddiasıyla gözaltına alınarak adliyeye sevk 27 şüpheliden 19’u tutuklama, 7’si adli kontrol talebiyle hakimliğe sevk edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/ibb-kripto-para-sorusturmasinda-19-supheliye-tutuklama-talebi-43427155"
+          "title": "Bilirkişi ve tanık ücret tarifeleri yenilendi",
+          "summary": "Adalet Bakanlığı, 2027 yılında uygulanacak bilirkişilik ve tanıklık asgari ücret tarifelerini belirledi. Adalet Bakanlığı'nın bilirkişi ve tanıklık için 2027 yılında uygulanacak ücret tarifelerini yenilendi. 1 Ocak itibarıyla yürürlüğe girecek olan yeni tarifeler Resmi Gazete'de yayımlandı. BİLİRKİŞİLİK ÜCRET TARİFESİ Bilirkişilere sarf etmiş olduğu emek ve zaman karşılığında ödenen ücreti belirleyen yeni tarifeye göre, görevlendirmeyi yapan merci gerekli görülen hallerde bu ücreti düşürüp artırma yetkisine sahip.",
+          "source": "https://www.ntv.com.tr/turkiye/bilirkisi-ve-tanik-ucret-tarifeleri-yenilendi-1757261"
         }
       ]
     },
     "dunya": {
-      "text": "Trump'tan Noel mesajı: İnanılmaz bir yıl olacak. Finlandiya'dan Rus füzesi açıklaması! Moskova'dan izahat istendi. İran'dan misilleme. Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti. İsrail'de suikast alarmı: Şin-Bet harekete geçti. Ukrayna Rusya'yı ateşkesi bozmakla suçladı. Pentagon'un göçmenlere yönelik operasyonları destekleyeceği iddiası. Sudan'da iç savaşın bilançosu: Yüzbinlerce kişi evini kaybetti.",
+      "text": "Brezilya'da huzurevi yangını: En az 13 ölü. Noel ateşkesi bitti. Rusya Kiev'i füzelerle vurdu. Çin, Küba için devreye girdi. \"Karşı önlemler alırız\". İsrail, 2023'ten bu yana Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdi. Irak’taki İran destekli Ketaib Hizbullah’tan Kuveyt’teki ABD üssüne saldırı. Trump'tan Noel mesajı: İnanılmaz bir yıl olacak. Finlandiya'dan Rus füzesi açıklaması! Moskova'dan izahat istendi.",
       "items": [
+        {
+          "title": "Brezilya'da huzurevi yangını: En az 13 ölü",
+          "summary": "Brezilya'da bir huzurevinde henüz belirlenemeyen bir nedenle çıkan yangında 13 kişi hayatını kaybetti, 7 kişi yaralandı. Brezilya'nın güneyindeki Porto Belo kentindeki bir huzurevinde çıkan yangında en az 13 kişi hayatını kaybetti. Santa Catarina Askeri İtfaiye Teşkilatı, \"Cuma gecesi bir huzurevinde çıkan yangına müdahale ettik. Şu ana kadar olay yerinde 13 kişinin hayatını kaybettiğini doğruladık.\" açıklaması yaptı. Yangından 7 kişinin de yaralı olarak kurtarıldığı belirtildi.",
+          "source": "https://www.ntv.com.tr/dunya/brezilyada-huzurevi-yangini-en-az-13-olu-1757270"
+        },
+        {
+          "title": "Noel ateşkesi bitti. Rusya Kiev'i füzelerle vurdu",
+          "summary": "Rusya ile Ukrayna arasındaki 48 saatlik Noel ateşkesinin sona ermesinden bir saat sonra Kiev'de yeniden patlama sesleri duyuldu. Başkentin balistik füzelerle hedef alındığı bildirildi. ABD’nin arabuluculuğuyla, Rusya ile Ukrayna arasında Katoliklerin Noel tatili dolayısıyla ilan edilen 48 saatlik geçici ateşkes saat 00.01 itibarıyla sona erdi. Yaklaşık bir saat sonra ise Ukrayna'nın başkenti Kiev'de en az iki patlama sesi duyuldu.",
+          "source": "https://www.ntv.com.tr/dunya/noel-ateskesi-bitti-rusya-kievi-fuzelerle-vurdu-1757269"
+        },
+        {
+          "title": "Çin, Küba için devreye girdi. \"Karşı önlemler alırız\"",
+          "summary": "Donald Trump yönetiminin abluka ve operasyon tehdidini artırdığı Küba'ya, diğer süper güç Çin'den destek geldi. Çin, ABD'ye \"baskıdan vazgeçme\" çağrısı yaptı: Aksi takdirde karşı önlemler alacağız. ABD'nin 2026'nın ilk haftasında askeri müdahaleyle Venezuela Devlet Başkanı Nicolas Maduro'yu alıkoyup kaçırmasının ardından daha da ağırlaşan petrol ve ticaret ablukası nedeniyle çok zor günler geçiren Küba'ya ilişkin gerilim artıyor.",
+          "source": "https://www.ntv.com.tr/dunya/cin-kuba-icin-devreye-girdi-karsi-onlemler-aliriz-1757265"
+        },
+        {
+          "title": "İsrail, 2023'ten bu yana Batı Şeria'daki 59 yasa dışı yerleşim yerinin adını değiştirdi",
+          "summary": "İsrail'in Batı Şeria'daki işgali kalıcı hale getirme girişimleri kapsamında 2023 yılından bu yana 59 yasa dışı yerleşim yeri ve yerleşim projesinin adını değiştirdiği bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/israil-2023ten-bu-yana-bati-seriadaki-59-yasa-disi-yerlesim-yerinin-adini-degistirdi-43427467"
+        },
+        {
+          "title": "Irak’taki İran destekli Ketaib Hizbullah’tan Kuveyt’teki ABD üssüne saldırı",
+          "summary": "Irak’ta faaliyet gösteren İran destekli Şii milis gücü Ketaib Hizbullah (Hizbullah Tugayları), ABD’nin Irak’a yönelik son saldırısına misilleme olarak Kuveyt’teki bir Amerikan askeri üssüne saldırı düzenlediklerini açıkladı.",
+          "source": "https://www.hurriyet.com.tr/dunya/iraktaki-iran-destekli-ketaib-hizbullahtan-kuveytteki-abd-ussune-saldiri-43427385"
+        },
         {
           "title": "Trump'tan Noel mesajı: İnanılmaz bir yıl olacak",
           "summary": "ABD Başkanı Donald Trump, Noel mesajında herkesin Noel'ini kutlayarak Amerika için inanılmaz bir yıl olacağını belirtti.",
@@ -55,31 +80,6 @@
           "title": "Finlandiya'dan Rus füzesi açıklaması! Moskova'dan izahat istendi",
           "summary": "Finlandiya'nın hava sahasında 23 Aralık'ta düşürülen cismin Rusya'ya ait bir seyir füzesi olduğu açıklandı. Helsinki yönetimi, hava sahası ihlali nedeniyle Rusya'nın büyükelçisini Dışişleri Bakanlığı'na çağırdı.",
           "source": "https://www.hurriyet.com.tr/dunya/finlandiyadan-rus-fuzesi-aciklamasi-moskovadan-izahat-istendi-43427133"
-        },
-        {
-          "title": "İran'dan misilleme. Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti",
-          "summary": "İran, Avustralya’nın İran Devrim Muhafızları Ordusu’nu \"terör örgütü\" listesine almasına karşılık olarak Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti. İran ve Avustralya arasında tansiyon yükseldi. İran, geçtiğimiz ay Avustralya’nın İran Devrim Muhafızları Ordusu’nu \"terör örgütü\" listesine almasına misilleme yaptı. İran yönetimi, Avustralya Deniz Kuvvetleri’ni \"terör örgütü\" ilan etti.",
-          "source": "https://www.ntv.com.tr/dunya/irandan-misilleme-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-1757240"
-        },
-        {
-          "title": "İsrail'de suikast alarmı: Şin-Bet harekete geçti",
-          "summary": "İsrail İç istihbarat servisi Şin-Bet, işgal altındaki Batı Şeria'da düzenlediği operasyonla bir İsrailliyi gözaltına aldı.",
-          "source": "https://www.hurriyet.com.tr/dunya/israilde-suikast-alarmi-sin-bet-harekete-gecti-43427091"
-        },
-        {
-          "title": "Ukrayna Rusya'yı ateşkesi bozmakla suçladı",
-          "summary": "Ukrayna Genelkurmay Başkanlığı, Rusya'nın Noel ateşkesini bozduğunu öne sürdü. Rus güçlerinin ateşkese rağmen son bir günde 665 kez saldırı düzenlediği kaydedildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/ukrayna-rusyayi-ateskesi-bozmakla-sucladi-43427080"
-        },
-        {
-          "title": "Pentagon'un göçmenlere yönelik operasyonları destekleyeceği iddiası",
-          "summary": "ABD Savunma Bakanlığı'nın (Pentagon), Başkan Donald Trump yönetimine, göçmenlere yönelik sınır dışı operasyonlarına katkı amacıyla yüzlerce saatlik uçuş desteği sağlayacağı iddia edildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/pentagonun-gocmenlere-yonelik-operasyonlari-destekleyecegi-iddiasi-43427072"
-        },
-        {
-          "title": "Sudan'da iç savaşın bilançosu: Yüzbinlerce kişi evini kaybetti",
-          "summary": "Birleşmiş Milletler (BM), Sudan'ın güneydoğusundaki Mavi Nil eyaletinde kötüleşen güvenlik koşulları nedeniyle yıl başından bu yana 378 binden fazla kişinin yerinden edildiğini bildirdi. Yerinden edilenlerin yüzde 58'i resmi olmayan toplanma alanlarında, yüzde 27'si okul ve diğer kamu binalarında, yüzde 13'ü ise kendilerine ev sahipliği yapan ailelerin yanında barınıyor.",
-          "source": "https://www.hurriyet.com.tr/dunya/sudanda-ic-savasin-bilancosu-yuzbinlerce-kisi-evini-kaybetti-43427061"
         }
       ]
     },
@@ -124,8 +124,33 @@
       ]
     },
     "spor": {
-      "text": "Beşiktaş'a Joe Willock'ta dev rakip! Liverpool temas kurdu. Hakan Çalhanoğlu, Inter'den ayrılacak mı? Açıklama geldi. Ertuğrul Doğan: 'Kulüpler Birliği'nde, TFF'ye yüzde 90 destek şeklinde bir oran söz konusu değil'. Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı. Uğur Fora: Takımımız üç kulvarda da emin adımlarla ilerliyor. Galatasaray Yöneticisi Mehmet Burak Kutluğ: Sonuç Galatasaray'a hayırlı olsun. Beşiktaş'ta sezonun ilk yarısında en çok süre alan futbolcu Alexander Nübel.",
+      "text": "Fenerbahçe Tarfin, finalde Galatasaray'ın rakibi oldu!. Galatasaray, Kadınlar Basketbol Türkiye Kupası'nda finale yükseldi!. Bahçeşehir Koleji, Trabzonspor'u farklı yendi!. Galatasaray'da Dursun Özbek'ten Victor Osimhen ve transfer açıklaması!. Merih Demiral'dan Fenerbahçe açıklaması!. Beşiktaş'a Joe Willock'ta dev rakip! Liverpool temas kurdu. Hakan Çalhanoğlu, Inter'den ayrılacak mı? Açıklama geldi.",
       "items": [
+        {
+          "title": "Fenerbahçe Tarfin, finalde Galatasaray'ın rakibi oldu!",
+          "summary": "Halkbank Kadınlar Basketbol Türkiye Kupası yarı finalinde Nesibe Aydın Okulları'nı 88-55 mağlup eden Fenerbahçe Tarfin, finalde Galatasaray Çağdaş Faktoring'in rakibi oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-finalde-galatasarayin-rakibi-oldu-43427350"
+        },
+        {
+          "title": "Galatasaray, Kadınlar Basketbol Türkiye Kupası'nda finale yükseldi!",
+          "summary": "Halkbank Kadınlar Basketbol Türkiye Kupası yarı finalinde Galatasaray Çağdaş Faktoring, BOTAŞ'ı 77-56 yenerek adını finale yazdırdı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-kadinlar-basketbol-turkiye-kupasinda-finale-yukseldi-43427334"
+        },
+        {
+          "title": "Bahçeşehir Koleji, Trabzonspor'u farklı yendi!",
+          "summary": "Bahçeşehir Koleji, Türkiye Sigorta Basketbol Süper Ligi'nin 13. haftasında Trabzonspor'u 101-79 mağlup etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/bahcesehir-koleji-trabzonsporu-farkli-yendi-43427311"
+        },
+        {
+          "title": "Galatasaray'da Dursun Özbek'ten Victor Osimhen ve transfer açıklaması!",
+          "summary": "Galatasaray Spor Kulübü Başkanı Dursun Özbek, mali durum, transfer gündemi ve daha birçok konu hakkında önemli açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-dursun-ozbekten-victor-osimhen-ve-transfer-aciklamasi-43427301"
+        },
+        {
+          "title": "Merih Demiral'dan Fenerbahçe açıklaması!",
+          "summary": "Suudi Arabistan ekiplerinden Al Ahli'de forma giyen Merih Demiral, Fenerbahçe iddiaları hakkında açıklama yaptı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/merih-demiraldan-fenerbahce-aciklamasi-43427247"
+        },
         {
           "title": "Beşiktaş'a Joe Willock'ta dev rakip! Liverpool temas kurdu",
           "summary": "Beşiktaş'ın transfer listesinde yer aldığı belirtilen Joe Willock'a Premier Lig'den talip çıktı.",
@@ -135,31 +160,6 @@
           "title": "Hakan Çalhanoğlu, Inter'den ayrılacak mı? Açıklama geldi",
           "summary": "Inter Başkanı Giuseppe Marotta, Hakan Çalhaoğlu'nun geleceği hakkında açıklamalarda bulundu.",
           "source": "https://www.hurriyet.com.tr/sporarena/hakan-calhanoglu-interden-ayrilacak-mi-aciklama-geldi-43427147"
-        },
-        {
-          "title": "Ertuğrul Doğan: 'Kulüpler Birliği'nde, TFF'ye yüzde 90 destek şeklinde bir oran söz konusu değil'",
-          "summary": "Kulüpler Birliği Vakfı Başkanı Ertuğrul Doğan, Türkiye Futbol Federasyonu Başkanı İbrahim Hacıosmanoğlu'nun, \"Kulüplerin yüzde 90'ı bizi destekliyor\" açıklamasıyla ilgili, \"Böyle bir karara destek veren bir başkan yok. Süper Lig Kulüpler Birliği'nde yüzde 90 şeklinde bir oran söz konusu değil\" dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ertugrul-dogan-kulupler-birliginde-tffye-yuzde-90-destek-seklinde-bir-oran-soz-konusu-degil-43427098"
-        },
-        {
-          "title": "Aston Villa, Emiliano Buendia'nın sözleşmesini uzattı",
-          "summary": "İngiltere Premier Lig ekiplerinden Aston Villa, Fenerbahçe'nin transfer listesinde olan Arjantinli futbolcu Emiliano Buendia ile sözleşme yeniledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/aston-villa-emiliano-buendianin-sozlesmesini-uzatti-43427071"
-        },
-        {
-          "title": "Uğur Fora: Takımımız üç kulvarda da emin adımlarla ilerliyor",
-          "summary": "Beşiktaş Genel Sekreteri Uğur Fora, Türkiye Kupası Son 16 Turu’ndaki Kasımpaşa eşlemesiyle ilgili, “Hayırlı olsun. Takımımız üç kulvarda da emin adımlarla ilerliyor. Hocamız, teknik kadromuz ve oyuncularımız arzu ettiğimiz aile ortamını sağladılar. Bu atmosferin artarak devam edeceğini düşünüyoruz. Yeni yılın ilk maçı bu maç olacak. Dolayısıyla yeni yıla inşallah iyi bir skorla ve iyi bir başlangıç yaparız diye inanıyorum” dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ugur-fora-takimimiz-uc-kulvarda-da-emin-adimlarla-ilerliyor-43427023"
-        },
-        {
-          "title": "Galatasaray Yöneticisi Mehmet Burak Kutluğ: Sonuç Galatasaray'a hayırlı olsun",
-          "summary": "Galatasaray Yönetim Kurulu Üyesi Mehmet Burak Kutluğ, “Sonuç Galatasaray'a hayırlı olsun. İnşallah önümüzdeki turlarda yine böyle art arda enteresan kuralar çekeriz. Biz mutluyuz. İnşallah kuradan Antep tarafı da mutludur. Güzel ve adil bir maç olsun. Sonunda da inşallah Galatasaray kazansın” dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-yoneticisi-mehmet-burak-kutlug-sonuc-galatasaraya-hayirli-olsun-43427003"
-        },
-        {
-          "title": "Beşiktaş'ta sezonun ilk yarısında en çok süre alan futbolcu Alexander Nübel",
-          "summary": "Trendyol Süper Lig'de sezonun ilk bölümünde Beşiktaş'ta en çok süre alan futbolcu, Alman kaleci Alexander Nübel oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-sezonun-ilk-yarisinda-en-cok-sure-alan-futbolcu-alexander-nubel-43426747"
         }
       ]
     },
