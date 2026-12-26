@@ -1,60 +1,70 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-26T10:00:03.965Z",
+  "generatedAt": "2026-12-26T16:00:03.015Z",
   "categories": {
     "gundem": {
-      "text": "Uludağ'da telesiyej arızası: Çok sayıda kişi mahsur kaldı. Mersin'deki soba faciası! 4 kişilik aile yan yana toprağa verildi. Türk teknolojileri Antarktika'da test edilecek. Kar bastırdı, araçlar yolda kaldı. Samanların arasına gizlemişler! 144 bin 386 sentetik ecza hapı ele geçirildi... 3 gözaltı. Kuru temizlemecide yangın paniği. Beylikdüzü'nde 14 katlı binada yangın: 6 kişi kurtarıldı.",
+      "text": "MİT'ten siber suçların finansal altyapısına operasyon. Van'daki depremin bilançosu netleşti…. 1308 bağımsız bölüm ağır hasarlı ve yıkık. Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak. Menfeze çarpan otomobil alev aldı: 2 kişi hayatını kaybetti. Türkiye’den Çad'da düzenlenen terör saldırısına kınama. Terörle mücadele kapsamında bazı kişilerin mal varlıkları donduruldu. MİT'ten siber suçlulara operasyon! Yasa dışı ödeme sistemi altyapısı deşifre edildi.",
       "items": [
         {
-          "title": "Uludağ'da telesiyej arızası: Çok sayıda kişi mahsur kaldı",
-          "summary": "Uludağ'da bir otele ait telesiyejde arıza meydana geldi. Arıza nedeniyle 72 tatilci tellerde mahsur kaldı. Uludağ'daki Birinic Oteller Bölgesi'nde faliyet gösteren bir otelin telesiyejinde arıza meydana geldi. Telesiyejin vites kutusunda yaşanan arıza sonucu sistem güvenlik amacıyla durduruldu. Kabinlerde bulunan yaklaşık 72 tatilci havanının sıfırın altında 1 dereceyi gösterdiği soğukta metrelerce yükseklikte havada asılı kaldı.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-uludagda-telesiyej-arizasi-cok-sayida-kisi-mahsur-kaldi-1757333"
+          "title": "MİT'ten siber suçların finansal altyapısına operasyon",
+          "summary": "Milli İstihbarat Teşkilatı, siber suçların finansal altyapısına yönelik operasyon düzenledi. Yasa dışı ödeme sistemi deşifre edildi ve sistemin yöneticisi tutuklandı. Milli İstihbarat Teşkilatı (MİT) siber suçların finansal altyapısına yönelik operasyon gerçekleştirdi. İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında gerçekleştirilen operasyonda İstanbul ve Muğla'da dört ayrı adrese baskın düzenlendi.",
+          "source": "https://www.ntv.com.tr/turkiye/mitten-siber-suclarin-finansal-altyapisina-operasyon-1757386"
         },
         {
-          "title": "Mersin'deki soba faciası! 4 kişilik aile yan yana toprağa verildi",
-          "summary": "Mersin'in Çamlıyayla ilçesinde kömür sobasından sızan karbonmonoksit gazından zehirlenen 56 yaşındaki Turgut Gün, 45 yaşındaki Elif Gün, 18 yaşındaki Mustafa Gün ve 13 yaşındaki Hidayet Gün yan yana toprağa verildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/mersindeki-soba-faciasi-4-kisilik-aile-yan-yana-topraga-verildi-43427774"
+          "title": "Van'daki depremin bilançosu netleşti…. 1308 bağımsız bölüm ağır hasarlı ve yıkık",
+          "summary": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından yapılan araştırmalar sırasında incelenen 15 bin 644 bağımsız bölümden 1308'inin ağır hasarlı ve yıkık olduğu tespit edildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/vandaki-depremin-bilancosu-netlesti-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-43428119"
         },
         {
-          "title": "Türk teknolojileri Antarktika'da test edilecek",
-          "summary": "Sanayi ve Teknoloji Bakanlığı, Halkbank ve TÜBİTAK Kutup Araştırmaları Enstitüsü iş birliğinde düzenlenen HackAntarktika maratonu tamamlandı. Türk girişimcilerin geliştirdiği teknolojiler bu kez dünyanın en zorlu coğrafyası olan Antarktika’da sınanmaya hazırlanıyor. Sanayi ve Teknoloji Bakanlığı, Halkbank ve TÜBİTAK Kutup Araştırmaları Enstitüsü iş birliğinde düzenlenen HackAntarktika maratonu tamamlandı.",
-          "source": "https://www.ntv.com.tr/turkiye/turk-teknolojileri-antarktikada-test-edilecek-1757285"
+          "title": "Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak",
+          "summary": "İzmir İş Dünyası Toplantısı'nda konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılının çok daha iyi olacağını söylerken, \"Suni gündemlerle sanal krizlerle vakit kaybedemeyiz\" dedi. Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir İş Dünyası Toplantısı'nda konuştu. Cumhurbaşkanı Erdoğan, “İzmir'in yıllardır onu aşağı çeken ikilikten kurtulması iş dünyasına da olumlu yansıyacaktır. İzmir eşrafının omuz omuza vererek şehrimizi kalkındıracağına inanıyorum.” dedi.",
+          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387"
         },
         {
-          "title": "Kar bastırdı, araçlar yolda kaldı",
-          "summary": "Kahramanmaraş'ın Göksun ilçesinde etkili olan kar yağışı nedeniyle ulaşımda aksamalar yaşandı. Kahramanmaraş'ın Göksun ilçe merkezinde etkili olan kar yağışı, kent genelinde ulaşımı olumsuz etkiledi. Göksun merkezde başlayan kar yağışı nedeniyle sürücüler ilerlemekte güçlük çekerken, Göksun-Kahramanmaraş Tünelleri güzergahında da zaman zaman aksamalar yaşandı. Kar ve kaygan zemin nedeniyle bazı araçların ilerleyemediği, tüneller hattında zincirsiz geçişlere izin verilmediği bildirildi.",
-          "source": "https://www.ntv.com.tr/turkiye/kar-bastirdi-araclar-yolda-kaldi-1757326"
+          "title": "Menfeze çarpan otomobil alev aldı: 2 kişi hayatını kaybetti",
+          "summary": "Yozgat'ın Boğazlıyan ilçesinde beton menfeze çarpan otomobil alev aldı. Feci kazada 2 kişi hayatını kaybetti, 1 kişi yaralandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/menfeze-carpan-otomobil-alev-aldi-2-kisi-hayatini-kaybetti-43428114"
         },
         {
-          "title": "Samanların arasına gizlemişler! 144 bin 386 sentetik ecza hapı ele geçirildi... 3 gözaltı",
-          "summary": "Mardin’in Kızıltepe ilçesinde jandarma ekiplerince düzenlenen operasyonda, samanların arasına gizlenmiş satışa hazır 144 bin 386 sentetik ecza hapı ele geçirildi. Operasyon kapsamında gözaltına alınan 3 şüpheli hakkında adli işlem yapıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/samanlarin-arasina-gizlemisler-144-bin-386-sentetik-ecza-hapi-ele-gecirildi-3-gozalti-43427746"
+          "title": "Türkiye’den Çad'da düzenlenen terör saldırısına kınama",
+          "summary": "Dışişleri Bakanlığı, Çad’da gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını kınadı.",
+          "source": "https://www.hurriyet.com.tr/gundem/turkiyeden-cadda-duzenlenen-teror-saldirisina-kinama-43428107"
         },
         {
-          "title": "Kuru temizlemecide yangın paniği",
-          "summary": "Eskişehir'de bir kuru temizleme dükkanında yangın çıktı. Eskişehir'de bir kuru temizleme dükkanında çıkan yangın söndürüldü. Olay, Bahçelievler Mahallesi Seylap Caddesi üzerinde bulunan bir kuru temizleme dükkanında meydana geldi. Edinilen bilgilere göre, iş yerinin içinden yoğun duman çıktığını gören çevredeki vatandaşlar durumu 112 Acil Çağrı Merkezi'ne bildirdi. İhbar üzerine olay yerine polis ve itfaiye ekipleri sevk edildi.",
-          "source": "https://www.ntv.com.tr/turkiye/kuru-temizlemecide-yangin-panigi-1757325"
+          "title": "Terörle mücadele kapsamında bazı kişilerin mal varlıkları donduruldu",
+          "summary": "Hazine ve Maliye Bakanlığı, terörle mücadele kapsamında bazı kişilerin malvarlıklarının dondurulmasına karar verdi. Terör örgütlerine finansman sağladıkları yönünde makul sebeplerin ortadan kalkması sebebiyle 11 kişinin malvarlığının dondurulmasına ilişkin karar kaldırılırken 9 gerçek ve 11 tüzel kişinin ise malvarlıkları donduruldu. Hazine ve Maliye Bakanlığı tarafından hazırlanan konuya ilişkin kararlar, Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+          "source": "https://www.ntv.com.tr/turkiye/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-donduruldu-1757297"
         },
         {
-          "title": "Beylikdüzü'nde 14 katlı binada yangın: 6 kişi kurtarıldı",
-          "summary": "İstanbul Beylikdüzü’nde 14 katlı binanın giriş katındaki dairede yangın çıktı. 6 kişi dumanların arasından çıkarılırken 2 kişi hastaneye kaldırıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/beylikduzunde-14-katli-binada-yangin-bolgeye-ekipler-sevk-edildi-43427695"
+          "title": "MİT'ten siber suçlulara operasyon! Yasa dışı ödeme sistemi altyapısı deşifre edildi",
+          "summary": "MİT, suç gelirlerinin toplanması, yönetilmesi ve transferinde kullanılan 'AlfaSystems' adlı yasa dışı ödeme sistemi ile farklı adlar altında faaliyet gösteren 10’dan fazla ödeme altyapısını deşifre etti. İstanbul ve Muğla’da 2 şüpheli yakalandı, 18 internet sitesi devre dışı bırakıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/mitten-siber-suclulara-operasyon-2-supheli-yakalandi-18-internet-sitesi-devre-disi-birakildi-43428038"
         }
       ]
     },
     "dunya": {
-      "text": "Afrika ülkesinde terör saldırısı: 56 asker öldü, 145 asker yaralandı. Milli muharip uçağı KAAN P1'in ilk uçuşu Yunan basınında. Avrupa'da bir ilk. İtalya, arılara yasal hak tanıyacak. Türkiye'nin hamlesi Avrupa'da yankılandı! Havada buluşup hedefi vurdular. Ateşkes bitti! Rusya füze yağdırdı. Finlandiya'da Rusya'ya ait olduğu şüphelenilen askeri uçak hava sahasını ihlal etti. Kongo'da dört günlük sağanak yolları yuttu, 115 kişi öldü.",
+      "text": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı. Komşuda siber saldırı! Binlerce kişinin verisi tehlikede. Suudi Arabistan'da saldırı: Ölü ve yaralılar var. Irak'ta 'ABD Büyükelçiliği' uyarısı! 'Uzak durun'. Avrupa'da bir ilk. İtalya, arılara yasal hak tanıyacak. Yunanistan'dan Türkiye mesajı! 'Dostluk eli uzatıyoruz'. Japonya'dan ülkedeki Amerikan askerlerine 10 milyar dolarlık rekor bütçe.",
       "items": [
         {
-          "title": "Afrika ülkesinde terör saldırısı: 56 asker öldü, 145 asker yaralandı",
-          "summary": "Orta Afrika ülkesi Çad'da terör örgütü Boko Haram'ın orduya düzenlediği saldırı sonucu 56 asker yaşamını yitirdi, 145 asker yaralandı.",
-          "source": "https://www.hurriyet.com.tr/dunya/afrika-ulkesinde-teror-saldirisi-56-asker-oldu-145-asker-yaralandi-43427783"
+          "title": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
+          "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın batısında seyreden 2 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-43428092"
         },
         {
-          "title": "Milli muharip uçağı KAAN P1'in ilk uçuşu Yunan basınında",
-          "summary": "Türkiye'nin beşinci nesil savaş uçağı KAAN'ın seri üretime temel oluşturacak P1 prototipi ilk uçuşu Yunan basınında geniş yer buldu. TUSAŞ'ın geliştirdiği Türkiye'nin beşinci nesil milli muharip uçağı KAAN'ın P1 prototipi, 24 Aralık'ta Ankara'daki ilk test uçuşunu tamamladı. Seri üretime esas oluşturması planlanan P1'in bu uçuşu, Yunanistan'daki farklı yayın organlarında geniş yer buldu.",
-          "source": "https://www.ntv.com.tr/dunya/milli-muharip-ucagi-kaan-p1-yunan-basininda-1757323"
+          "title": "Komşuda siber saldırı! Binlerce kişinin verisi tehlikede",
+          "summary": "Yunanistan'da dijital banka Snappi'nin siber saldırıya uğradığı ve 20 bin 737 müşterinin kişisel verilerinin sızdırılmış olabileceği bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/komsuda-siber-saldiri-binlerce-kisinin-verisi-tehlikede-43428067"
+        },
+        {
+          "title": "Suudi Arabistan'da saldırı: Ölü ve yaralılar var",
+          "summary": "Suudi Arabistan Sivil Savunma Müdürlüğü, Yemen'deki İran destekli Husilerin başkent Riyad'a füze saldırısında şarapnellerin düşmesi sonucu 2 kadının hayatını kaybettiğini, 24 kişinin yaralandığını bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/son-dakika-suudi-arabistanda-saldiri-olu-ve-yaralilar-var-43428065"
+        },
+        {
+          "title": "Irak'ta 'ABD Büyükelçiliği' uyarısı! 'Uzak durun'",
+          "summary": "Irak'ta İran yanlısı Kataib Hizbullah (Irak Hizbullah Tugayları) örgütü, Bağdat'taki ABD Büyükelçiliği yakınlarında yaşayanların yerel saatle 18.00'den itibaren bölgeden en az 250 metre uzakta durmaları gerektiği uyarısında bulundu. Grubun açıklamasının ardından Irak İçişleri Bakanı, başkent genelinde güvenlik güçlerinin konuşlandırılması talimatı verdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/irakta-abd-buyukelciligi-uyarisi-uzak-durun-43428050"
         },
         {
           "title": "Avrupa'da bir ilk. İtalya, arılara yasal hak tanıyacak",
@@ -62,24 +72,14 @@
           "source": "https://www.ntv.com.tr/dunya/galeri-avrupada-bir-ilk-italya-arilara-yasal-hak-taniyacak-1757324"
         },
         {
-          "title": "Türkiye'nin hamlesi Avrupa'da yankılandı! Havada buluşup hedefi vurdular",
-          "summary": "Türk Deniz Kuvvetleri'nin bir savaş gemisinden art arda gerçekleştirdiği kritik test, Avrupa savunma basınında yankılandı. Belçika basınının aktardığı haberde, Türkiye'nin yeni sisteminin NATO donanmalarındaki güç dengesini değiştirebileceği vurgulandı.",
-          "source": "https://www.hurriyet.com.tr/dunya/turkiyenin-hamlesi-avrupada-yankilandi-havada-bulusup-hedefi-vurdular-43427713"
+          "title": "Yunanistan'dan Türkiye mesajı! 'Dostluk eli uzatıyoruz'",
+          "summary": "Yunanistan Savunma Bakanı Nikos Dendias, 2027 yılı için dikkat çeken bir mesaj paylaştı. Dendias, sosyal medyada paylaştığı açıklamasında \"Kimseyi tehdit etmiyoruz\" ifadesinde bulundu ve Türkiye'yi işaret ederek \"Dostluk eli uzatıyoruz\" dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/yunanistandan-turkiye-mesaji-dostluk-eli-uzatiyoruz-43427988"
         },
         {
-          "title": "Ateşkes bitti! Rusya füze yağdırdı",
-          "summary": "Rusya, 48 saatlik Noel ateşkesinin sona ermesinin ardından Ukrayna'nın başkenti Kiev'e füze saldırısı düzenlendi.",
-          "source": "https://www.hurriyet.com.tr/dunya/ateskes-bitti-rusya-fuze-yagdirdi-43427600"
-        },
-        {
-          "title": "Finlandiya'da Rusya'ya ait olduğu şüphelenilen askeri uçak hava sahasını ihlal etti",
-          "summary": "Finlandiya, hafta içi savaş uçaklarıyla düşürdüğü cismin patlayıcı taşıyan bir Rus füzesi olduğunu açıklamasından saatler sonra yeni bir hava sahası ihlali tespit etti. Finlandiya Savunma Bakanlığı, cuma günü Rusya'ya ait olduğu şüphelenilen bir askeri uçağın ülke hava sahasını ihlal ettiğini açıkladı. Bakanlık, uçağın güneydeki Porvoo kenti yakınlarında Finlandiya Körfezi üzerinde izlendiğini bildirdi.",
-          "source": "https://www.ntv.com.tr/dunya/finlandiyada-rusyaya-ait-oldugu-suphelenilen-askeri-ucak-hava-sahasini-ihlal-etti-1757309"
-        },
-        {
-          "title": "Kongo'da dört günlük sağanak yolları yuttu, 115 kişi öldü",
-          "summary": "Kongo Demokratik Cumhuriyeti'nin başkenti Kinşasa'da dört gün süren sağanak yağışlar sellere ve toprak kaymalarına yol açtı. Kongo Demokratik Cumhuriyeti'nin başkenti Kinşasa'da perşembe gününe kadar süren şiddetli yağışlar evleri çamura gömdü. Altyapı ve drenaj sorunları yaşayan 17 milyon nüfuslu kentte meydana gelen sellerde en az 115 kişi yaşamını yitirdi. Kinşasa Eyalet Valisi Daniel Bumba tıkanan nehirlerin taştığını ve binaların çöktüğünü söyledi.",
-          "source": "https://www.ntv.com.tr/dunya/kongoda-dort-gunluk-saganak-yollari-yuttu-115-kisi-oldu-1757301"
+          "title": "Japonya'dan ülkedeki Amerikan askerlerine 10 milyar dolarlık rekor bütçe",
+          "summary": "Japonya hükümeti, ülkedeki ABD birliklerinin barındırılma maliyetine yaptığı katkıyı gelecek beş yıl için yüzde 50'den fazla artırarak rekor 10,25 milyar dolar çıkarma kararı aldı. Japonya hükümeti, dün yaptığı açıklamayla 2027 ile 2031 mali yılları arasında ABD birlikleri için 1,66 trilyon yen (10,25 milyar dolar) kaynak ayıracağını duyurdu. \"Ev sahibi ülke desteği\" olarak adlandırılan katkı, önceki beş yıllık dönemde yaklaşık 1,1 trilyon yen seviyesindeydi.",
+          "source": "https://www.ntv.com.tr/dunya/japonyadan-ulkedeki-amerikan-askerlerine-10-milyar-dolarlik-rekor-butce-1757350"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "İtalyan devi Oosterwolde'den vazgeçmiyor!. Philadelphia 76ers, Los Angeles Lakers'ı devirdi. Beşiktaş, PFDK'ya sevk edildi. Acun Ilıcalı'dan Hull City sözleri: 'Rüyamızı yaşıyoruz!'. Galatasaray'da ilk ayrılık belli oldu: Bonservisiyle Başakşehir'e gidiyor. Hull City'nin golcüsü Oli Mcburnie'den Fenerbahçe itirafı: 'Binlerce mesaj aldım!'. Fenerbahçe'den transferde sürpriz hamle: Emre Belözoğlu, A Milli Takım'ın yıldızı ile bizzat görüşecek!.",
+      "text": "Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti. Sarunas Jasikevicius: 'Ortaya koyduğumuz performanstan dolayı çok mutluyuz!'. Fenerbahçe sağ bekte eski oyuncusuna yöneldi! Serbest kalma maddesi kullanılabilir. Fenerbahçe Tarfin deplasmanda farklı kazandı!. Zehra Güneş'e büyük onur! Yılın en iyi ikinci oyuncusu seçildi. Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası!. TGTOF Başkanı Toksöz: Geleneksel Türk okçuluğunu temsil edecek sporcuları yetiştirmek için gayret ediyoruz.",
       "items": [
         {
-          "title": "İtalyan devi Oosterwolde'den vazgeçmiyor!",
-          "summary": "Roma’nın teknik patronu Gian Piero Gasperini'nin sarı-lacivertlilerin Hollandalı savunmacısı Jayden Oosterwolde için Fenerbahçe-Erzincanspor maçını izlediği ortaya çıktı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/italyan-devi-oosterwoldeden-vazgecmiyor-43427758"
+          "title": "Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti",
+          "summary": "Fenerbahçe'nin yaz transfer döneminde Napoli'den kadrosuna kattığı Romelu Lukaku için İspanya'dan sürpriz bir transfer iddiası gündeme geldi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/lukaku-fenerbahceden-ayrilmayi-planliyor-ispanyol-kulubu-harekete-gecti-43428104"
         },
         {
-          "title": "Philadelphia 76ers, Los Angeles Lakers'ı devirdi",
-          "summary": "NBA'de Adem Bona'nın formasını giydiği Philadelphia 76ers, deplasmanda Los Angeles Lakers'ı 126-104 yendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/philadelphia-76ers-los-angeles-lakersi-devirdi-43427691"
+          "title": "Sarunas Jasikevicius: 'Ortaya koyduğumuz performanstan dolayı çok mutluyuz!'",
+          "summary": "Fenerbahçe Tarfin, Basketbol Süper Ligi'nin 13. haftasında, Yukatel Denizli Basket’i 98-74 mağlup etti. Başantrenör Sarunas Jasikevicius, galibiyet sonrası açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/sarunas-jasikevicius-ortaya-koydugumuz-performanstan-dolayi-cok-mutluyuz-43428002"
         },
         {
-          "title": "Beşiktaş, PFDK'ya sevk edildi",
-          "summary": "Türkiye Futbol Federasyonu (TFF) Hukuk Müşavirliği, Beşiktaş'ın da aralarında olduğu 4 kulübü Profesyonel Futbol Disiplin Kurulu'na (PFDK) sevk etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-pfdkya-sevk-edildi-43427671"
+          "title": "Fenerbahçe sağ bekte eski oyuncusuna yöneldi! Serbest kalma maddesi kullanılabilir",
+          "summary": "Ara transfer döneminde Nelson Semedo ile yollarını ayırarak sağ bek bölgesine yerli bir takviye yapmak isteyen Fenerbahçe, eski oyuncusunu gündemine aldı. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-sag-bekte-eski-oyuncusuna-yoneldi-serbest-kalma-maddesi-kullanilabilir-43427924"
         },
         {
-          "title": "Acun Ilıcalı'dan Hull City sözleri: 'Rüyamızı yaşıyoruz!'",
-          "summary": "Hull City’nin sahibi Acun Ilıcalı, kulübün Premier Lig'deki mevcut konumunu bir \"rüya\" olarak nitelendirdi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/acun-ilicalidan-hull-city-sozleri-ruyamizi-yasiyoruz-43427574"
+          "title": "Fenerbahçe Tarfin deplasmanda farklı kazandı!",
+          "summary": "Fenerbahçe Tarfin, Basketbol Süper Ligi'nin 13. haftasında, Yukatel Denizli Basket’i 98-74 mağlup etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-deplasmanda-farkli-kazandi-43427925"
         },
         {
-          "title": "Galatasaray'da ilk ayrılık belli oldu: Bonservisiyle Başakşehir'e gidiyor",
-          "summary": "Galatasaray, takımda forma şansı bulmakta zorlanan genç stoper Arda Ünyay'ı Süper Lig ekiplerinden Başakşehir'e bonservisiyle birlikte gönderiyor. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-ilk-ayrilik-belli-oldu-bonservisiyle-basaksehire-gidiyor-43427498"
+          "title": "Zehra Güneş'e büyük onur! Yılın en iyi ikinci oyuncusu seçildi",
+          "summary": "A Milli Kadın Voleybol Takımı ve VakıfBank Kulübünün orta oyuncusu Zehra Güneş, 2026'nın en iyi 10 kadın voleybolcusu listesinin 2. sırasında yer aldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/zehra-gunese-buyuk-onur-yilin-en-iyi-ikinci-oyuncusu-secildi-43427895"
         },
         {
-          "title": "Hull City'nin golcüsü Oli Mcburnie'den Fenerbahçe itirafı: 'Binlerce mesaj aldım!'",
-          "summary": "Hull City'nin golcüsü Oli McBurnie, Fenerbahçe taraftarlarından binlerce transfer mesajı aldığını söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/hull-city-golcusu-oli-mcburnieden-fenerbahce-itirafi-binlerce-mesaj-aldim-43427496"
+          "title": "Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası!",
+          "summary": "Süper Lig'de devre arasına 22 puanla 10'uncu sırada giren, Türkiye Kupası 5'inci Turu'nda ise Çorum Futbol Kulübü'ne elenip turnuvaya erkenden veda eden Göztepe'de teknik direktör Stanimir Stoilov en istikrarlı ikinci teknik adam oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/goztepede-stanimir-stoilov-super-ligin-en-istikrarli-ikinci-hocasi-43427833"
         },
         {
-          "title": "Fenerbahçe'den transferde sürpriz hamle: Emre Belözoğlu, A Milli Takım'ın yıldızı ile bizzat görüşecek!",
-          "summary": "Uzun süredir sakatlığı nedeniyle Marco Asensio'dan faydalanamayan ve 10 numara arayışında olan Fenerbahçe, Eintracht Frankfurt'un talep ettiği bonservis bedelinde büyük oranda indirime gitmesi sonrasında Can Uzun için harekete geçti. Sarı-lacivertlilerde teknik direktör Emre Belözoğlu, önceliği Avrupa’da kalmak olan A Milli Takım'ın genç yıldızını ikna etmek için bizzat görüşmede bulunacak. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-transferde-surpriz-hamle-emre-belozoglu-a-milli-takimin-yildizi-ile-bizzat-gorusecek-43427478"
+          "title": "TGTOF Başkanı Toksöz: Geleneksel Türk okçuluğunu temsil edecek sporcuları yetiştirmek için gayret ediyoruz",
+          "summary": "TÜRKİYE Geleneksel Türk Okçuluk Federasyonu (TGTOF) Başkanı Cengiz Toksöz, \"Bütün gayretimiz, geleneksel Türk okçuluğumuzu önümüzdeki yıllarda uluslararası, ulusal düzeyde temsil edecek sporcuları yetiştirip çok daha iyi bir noktaya getirmek\" dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/tgtof-baskani-toksoz-geleneksel-turk-okculugunu-temsil-edecek-sporculari-yetistirmek-icin-gayret-ediyoruz-43427801"
         }
       ]
     },
