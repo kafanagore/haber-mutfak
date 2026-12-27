@@ -1,20 +1,35 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-26T16:00:03.015Z",
+  "generatedAt": "2026-12-27T04:00:04.460Z",
   "categories": {
     "gundem": {
-      "text": "MİT'ten siber suçların finansal altyapısına operasyon. Van'daki depremin bilançosu netleşti…. 1308 bağımsız bölüm ağır hasarlı ve yıkık. Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak. Menfeze çarpan otomobil alev aldı: 2 kişi hayatını kaybetti. Türkiye’den Çad'da düzenlenen terör saldırısına kınama. Terörle mücadele kapsamında bazı kişilerin mal varlıkları donduruldu. MİT'ten siber suçlulara operasyon! Yasa dışı ödeme sistemi altyapısı deşifre edildi.",
+      "text": "Bursa'da sabaha karşı silahlı kavga: Yaralı kendi imkanlarıyla hastaneye gitti. Sarıyer'de üç otomobilin karıştığı kazada 9 kişi yaralandı. Pastanede dedektörle altın aradı. Pendik'te binada patlama. Molozların altında kalan 4 kişi yaralandı. Eski çalışandan fabrikaya silahlı saldırı. 1 ölü, 1 yaralı. Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak. Elazığ'da yıkılan bahçe duvarının altında kalan kadın yaralandı.",
       "items": [
         {
-          "title": "MİT'ten siber suçların finansal altyapısına operasyon",
-          "summary": "Milli İstihbarat Teşkilatı, siber suçların finansal altyapısına yönelik operasyon düzenledi. Yasa dışı ödeme sistemi deşifre edildi ve sistemin yöneticisi tutuklandı. Milli İstihbarat Teşkilatı (MİT) siber suçların finansal altyapısına yönelik operasyon gerçekleştirdi. İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında gerçekleştirilen operasyonda İstanbul ve Muğla'da dört ayrı adrese baskın düzenlendi.",
-          "source": "https://www.ntv.com.tr/turkiye/mitten-siber-suclarin-finansal-altyapisina-operasyon-1757386"
+          "title": "Bursa'da sabaha karşı silahlı kavga: Yaralı kendi imkanlarıyla hastaneye gitti",
+          "summary": "Osmangazi ilçesi Fatih Mahallesi'nde saat 03.00 sıralarında büyüyen tartışma silahlı kavgaya dönüştü. Açılan ateşle yaralanan Mesut Y.'nin sağlık durumunun iyi olduğu öğrenilirken, olaya karışan şüpheliler aranıyor.",
+          "source": "https://www.hurriyet.com.tr/gundem/bursada-sabaha-karsi-silahli-kavga-yarali-kendi-imkanlariyla-hastaneye-gitti-43428358"
         },
         {
-          "title": "Van'daki depremin bilançosu netleşti…. 1308 bağımsız bölüm ağır hasarlı ve yıkık",
-          "summary": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından yapılan araştırmalar sırasında incelenen 15 bin 644 bağımsız bölümden 1308'inin ağır hasarlı ve yıkık olduğu tespit edildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/vandaki-depremin-bilancosu-netlesti-1308-bagimsiz-bolum-agir-hasarli-ve-yikik-43428119"
+          "title": "Sarıyer'de üç otomobilin karıştığı kazada 9 kişi yaralandı",
+          "summary": "İstanbul'un Sarıyer ilçesinde üç otomobilin karıştığı kazada 9 kişi yaralandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/sariyerde-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-43428353"
+        },
+        {
+          "title": "Pastanede dedektörle altın aradı",
+          "summary": "Bartın'da satışa sunduğu yılbaşı pastalarından bazılarına gram altın koyduğunu duyuran pastaneye giden bir kişinin elinde dedektörle yaptığı arama kameraya yansıdı. Bartın'da bir pastanenin yaptığı yılbaşı kampanyası, fıkraları aratmayan anların yaşanmasına neden oldu. Kemerköprü Mahallesi'nde faaliyet gösteren pastanenin işletmecisi, yılbaşı kampanyası kapsamında hazırladığı bazı pastaların içine gram altın yerleştirdiğini sosyal medya hesabından duyurdu.",
+          "source": "https://www.ntv.com.tr/turkiye/pastanede-dedektorle-altin-aradi-1757410"
+        },
+        {
+          "title": "Pendik'te binada patlama. Molozların altında kalan 4 kişi yaralandı",
+          "summary": "İstanbul Pendik'te 5 katlı binanın giriş katında henüz belirlenemeyen bir nedenle meydana gelen patlamada kısmi göçük oluştu. Molozların altında kalarak yaralanan 4 kişiden 1'inin durumu ağır. Pendik Kavakpınar Mahallesi Ilık Sokak'ta bulunan 5 katlı binanın giriş katındaki işyerinde patlama meydana geldi. Patlamanın şiddetiyle merdivenleri yıkılan binanın ön cephesinde kısmen göçük oluştu. İhbar üzerine bölgeye itfaiye, AFAD, UMKE, AKOM, İGDAŞ, polis ve sağlık ekipleri sevk edildi.",
+          "source": "https://www.ntv.com.tr/turkiye/pendikte-binada-patlama-molozlarin-altinda-kalan-4-kisi-yaralandi-1757407"
+        },
+        {
+          "title": "Eski çalışandan fabrikaya silahlı saldırı. 1 ölü, 1 yaralı",
+          "summary": "Diyarbakır'da Ferhat P. isimli kişi, eski çalışanı olduğu fabrikanın sahiplerine silahlı saldırı düzenledi. Veysi C. yaralandı, kardeşi Remziye C. yaşamını yitirdi. Merkez Yenişehir ilçesindeki Diyarbakır Organize Sanayi Bölgesi'nde (OSB) faaliyet gösteren fabrikanın eski çalışanı olduğu öğrenilen 26 yaşındaki Ferhat P., henüz belirlenemeyen bir nedenle fabrikanın sahiplerine silahlı saldırıda bulundu. Bölgeye 112 Acil Sağlık ve jandarma ekipleri sevk edildi. Saldırıda fabrikanın sahibi Veysi C.",
+          "source": "https://www.ntv.com.tr/turkiye/eski-calisandan-fabrikaya-silahli-saldiri-1-olu-1-yarali-1757409"
         },
         {
           "title": "Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak",
@@ -22,64 +37,49 @@
           "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387"
         },
         {
-          "title": "Menfeze çarpan otomobil alev aldı: 2 kişi hayatını kaybetti",
-          "summary": "Yozgat'ın Boğazlıyan ilçesinde beton menfeze çarpan otomobil alev aldı. Feci kazada 2 kişi hayatını kaybetti, 1 kişi yaralandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/menfeze-carpan-otomobil-alev-aldi-2-kisi-hayatini-kaybetti-43428114"
-        },
-        {
-          "title": "Türkiye’den Çad'da düzenlenen terör saldırısına kınama",
-          "summary": "Dışişleri Bakanlığı, Çad’da gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını kınadı.",
-          "source": "https://www.hurriyet.com.tr/gundem/turkiyeden-cadda-duzenlenen-teror-saldirisina-kinama-43428107"
-        },
-        {
-          "title": "Terörle mücadele kapsamında bazı kişilerin mal varlıkları donduruldu",
-          "summary": "Hazine ve Maliye Bakanlığı, terörle mücadele kapsamında bazı kişilerin malvarlıklarının dondurulmasına karar verdi. Terör örgütlerine finansman sağladıkları yönünde makul sebeplerin ortadan kalkması sebebiyle 11 kişinin malvarlığının dondurulmasına ilişkin karar kaldırılırken 9 gerçek ve 11 tüzel kişinin ise malvarlıkları donduruldu. Hazine ve Maliye Bakanlığı tarafından hazırlanan konuya ilişkin kararlar, Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
-          "source": "https://www.ntv.com.tr/turkiye/terorle-mucadele-kapsaminda-bazi-kisilerin-mal-varliklari-donduruldu-1757297"
-        },
-        {
-          "title": "MİT'ten siber suçlulara operasyon! Yasa dışı ödeme sistemi altyapısı deşifre edildi",
-          "summary": "MİT, suç gelirlerinin toplanması, yönetilmesi ve transferinde kullanılan 'AlfaSystems' adlı yasa dışı ödeme sistemi ile farklı adlar altında faaliyet gösteren 10’dan fazla ödeme altyapısını deşifre etti. İstanbul ve Muğla’da 2 şüpheli yakalandı, 18 internet sitesi devre dışı bırakıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/mitten-siber-suclulara-operasyon-2-supheli-yakalandi-18-internet-sitesi-devre-disi-birakildi-43428038"
+          "title": "Elazığ'da yıkılan bahçe duvarının altında kalan kadın yaralandı",
+          "summary": "Elazığ'da yaşadığı binanın yıkılan bahçe duvarının altında kalan kadın ağır yaralandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/elazigda-yikilan-bahce-duvarinin-altinda-kalan-kadin-yaralandi-43428279"
         }
       ]
     },
     "dunya": {
-      "text": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı. Komşuda siber saldırı! Binlerce kişinin verisi tehlikede. Suudi Arabistan'da saldırı: Ölü ve yaralılar var. Irak'ta 'ABD Büyükelçiliği' uyarısı! 'Uzak durun'. Avrupa'da bir ilk. İtalya, arılara yasal hak tanıyacak. Yunanistan'dan Türkiye mesajı! 'Dostluk eli uzatıyoruz'. Japonya'dan ülkedeki Amerikan askerlerine 10 milyar dolarlık rekor bütçe.",
+      "text": "Rap konserinde izdiham. En az 10 kişi öldü. İsrail'den Hamas ve Hizbullah'ın üst düzey isimlerine suikast. Netanyahu çağırdı aşırı sağcılar sokağa çıktı. Protestocularla polis arasında gerilim. Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı: 7 yaralı. ABD'de bıçaklı saldırı. 3 çocuk ile bir kadın öldü. Dışişleri Bakanlığından Husilerin Riyad’a yönelik saldırısına kınama. Husilerden Riyad'a füze saldırısı: 2 ölü, 24 yaralı.",
       "items": [
         {
-          "title": "Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
-          "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın batısında seyreden 2 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-          "source": "https://www.hurriyet.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-43428092"
+          "title": "Rap konserinde izdiham. En az 10 kişi öldü",
+          "summary": "Fransız rap sanatçısı Tiakola'nın Kamerun'un başkenti Yaounde'deki konserinde çıkan izdihamda en az 10 kişi hayatını kaybetti. Kamerun basının haberlerine göre, Tiakola'nın Noel kapsamında Yaounde’deki Ngoa Ekele Askeri Stadı'nda düzenlenen konserinde izdiham çıktı. Sanatçının sahneye çıkmasını bekleyen binlerce kişi stadın girişinde yoğunluk oluşturdu. Kalabalığın hareketlenmesi sonucu bazı seyirciler düşerek ezildi. İzdihamda en az 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı.",
+          "source": "https://www.ntv.com.tr/dunya/rap-konserinde-izdiham-en-az-10-kisi-oldu-1757413"
         },
         {
-          "title": "Komşuda siber saldırı! Binlerce kişinin verisi tehlikede",
-          "summary": "Yunanistan'da dijital banka Snappi'nin siber saldırıya uğradığı ve 20 bin 737 müşterinin kişisel verilerinin sızdırılmış olabileceği bildirildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/komsuda-siber-saldiri-binlerce-kisinin-verisi-tehlikede-43428067"
+          "title": "İsrail'den Hamas ve Hizbullah'ın üst düzey isimlerine suikast",
+          "summary": "İsrail, aynı gün hem Hizbullah'ın hem Hamas'ın komuta kademesini hedef aldı. Gazze'de bulunan Hamas yöneticisi Şekib Uveyvi'yi öldürüldü. İsrail savaş uçakları, haziranda ateşkes ilan edilen Lübnan'ın başkenti Beyrut'un güneyini vurdu. İsrail jetleri, Hizbullah'ın askeri kanadının lideri Bilal Ebu İsa'nın bulunduğu iddia edilen daireyi vurdu. İsrail ordusu, yaklaşık bir yıl önce göreve gelen Ebu İsa'nın, Hizbullah'ın askeri gücünü yeniden kazanma çabalarının arkasındaki isim olduğunu öne sürdü.",
+          "source": "https://www.ntv.com.tr/dunya/israilden-hamas-ve-hizbullahin-ust-duzey-isimlerine-suikast-1757412"
         },
         {
-          "title": "Suudi Arabistan'da saldırı: Ölü ve yaralılar var",
-          "summary": "Suudi Arabistan Sivil Savunma Müdürlüğü, Yemen'deki İran destekli Husilerin başkent Riyad'a füze saldırısında şarapnellerin düşmesi sonucu 2 kadının hayatını kaybettiğini, 24 kişinin yaralandığını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/son-dakika-suudi-arabistanda-saldiri-olu-ve-yaralilar-var-43428065"
+          "title": "Netanyahu çağırdı aşırı sağcılar sokağa çıktı. Protestocularla polis arasında gerilim",
+          "summary": "İsrail'de eski başbakan Benyamin Netanyahu'nun çağrısı üzerine binlerce kişi bir kez daha Tel Aviv'de sokağa çıktı. Protestocular ile İsrail polisi arasında gerilim yükseldi. İsrail'de Başbakan Gadi Eisenkot hükümetine yönelik ve ülkedeki Arap toplumunu hedef alan aşırı sağcı protestolar devam ediyor. İsrail basınında yer alan haberlere göre, çok sayıda İsrailli protestocu eski Başbakan Binyamin Netanyahu'nun çağrısı üzerine yeniden başkent Tel Aviv’de sokaklara döküldü.",
+          "source": "https://www.ntv.com.tr/dunya/netanyahu-cagirdi-halk-sokaga-cikti-protestocularla-polis-arasinda-gerilim-1757406"
         },
         {
-          "title": "Irak'ta 'ABD Büyükelçiliği' uyarısı! 'Uzak durun'",
-          "summary": "Irak'ta İran yanlısı Kataib Hizbullah (Irak Hizbullah Tugayları) örgütü, Bağdat'taki ABD Büyükelçiliği yakınlarında yaşayanların yerel saatle 18.00'den itibaren bölgeden en az 250 metre uzakta durmaları gerektiği uyarısında bulundu. Grubun açıklamasının ardından Irak İçişleri Bakanı, başkent genelinde güvenlik güçlerinin konuşlandırılması talimatı verdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/irakta-abd-buyukelciligi-uyarisi-uzak-durun-43428050"
+          "title": "Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı: 7 yaralı",
+          "summary": "Yemen'deki Husiler, Suudi Arabistan'ın Sana'daki Cumhurbaşkanlığı Sarayı, bir elektrik santrali ve bir giyim deposunu hedef aldığını, saldırıda 3'ü sivil savunma görevlisi olmak üzere 7 kişinin yaralandığını duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-7-yarali-43428343"
         },
         {
-          "title": "Avrupa'da bir ilk. İtalya, arılara yasal hak tanıyacak",
-          "summary": "İtalya'nın güneyindeki Sant'Angelo Limosano kasabası, arıları \"duyarlı varlık\" olarak tanıyan düzenlemeyi 29 Aralık'ta oylamaya hazırlanıyor. İtalya'nın güneyinde birkaç yüz kişinin yaşadığı Sant'Angelo Limosano kasabası, Avrupa'da arılara yasal hak tanıyan ilk belediye olmaya hazırlanıyor. Belediye başkanı, meclisi olağanüstü toplantıya çağıran resmi bildiriyi imzaladı. Belediye meclisi de arıların ekolojik haklarının tanınması ve korunmasına ilişkin düzenlemeyi 29 Aralık'ta oylayacak.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-avrupada-bir-ilk-italya-arilara-yasal-hak-taniyacak-1757324"
+          "title": "ABD'de bıçaklı saldırı. 3 çocuk ile bir kadın öldü",
+          "summary": "ABD'de bir apartmanda düzenlenen bıçaklı saldırıda 3 çocuk ve bir kadın hayatını kaybetti, 2 çocuk yaralandı. ABD'nin Florida eyaletine bağlı St. Petersburg kentinde yetişkin bir erkek 911 acil çağrı hattını arayarak \"ailesini öldürdüğünü\" söyledi. İhbar üzerine olay yerine giden polis ekipleri, bıçaklanmış bir kadın ve 3 çocuğun cansız bedeniyle karşılaştı. Polis daha sonra, benzer şekilde yaralanan 2 çocuk ile saldırganı buldu. St.",
+          "source": "https://www.ntv.com.tr/dunya/abdde-bicakli-saldiri-3-cocuk-ile-bir-kadin-oldu-1757408"
         },
         {
-          "title": "Yunanistan'dan Türkiye mesajı! 'Dostluk eli uzatıyoruz'",
-          "summary": "Yunanistan Savunma Bakanı Nikos Dendias, 2027 yılı için dikkat çeken bir mesaj paylaştı. Dendias, sosyal medyada paylaştığı açıklamasında \"Kimseyi tehdit etmiyoruz\" ifadesinde bulundu ve Türkiye'yi işaret ederek \"Dostluk eli uzatıyoruz\" dedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/yunanistandan-turkiye-mesaji-dostluk-eli-uzatiyoruz-43427988"
+          "title": "Dışişleri Bakanlığından Husilerin Riyad’a yönelik saldırısına kınama",
+          "summary": "DIŞİŞLERİ Bakanlığı, Husilerin Suudi Arabistan’ın başkenti Riyad’a düzenlediği saldırıyı kınayarak, sivil yerleşim alanlarının hedef alınmasının kabul edilemez olduğunu belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/disisleri-bakanligindan-husilerin-riyada-yonelik-saldirisina-kinama-43428306"
         },
         {
-          "title": "Japonya'dan ülkedeki Amerikan askerlerine 10 milyar dolarlık rekor bütçe",
-          "summary": "Japonya hükümeti, ülkedeki ABD birliklerinin barındırılma maliyetine yaptığı katkıyı gelecek beş yıl için yüzde 50'den fazla artırarak rekor 10,25 milyar dolar çıkarma kararı aldı. Japonya hükümeti, dün yaptığı açıklamayla 2027 ile 2031 mali yılları arasında ABD birlikleri için 1,66 trilyon yen (10,25 milyar dolar) kaynak ayıracağını duyurdu. \"Ev sahibi ülke desteği\" olarak adlandırılan katkı, önceki beş yıllık dönemde yaklaşık 1,1 trilyon yen seviyesindeydi.",
-          "source": "https://www.ntv.com.tr/dunya/japonyadan-ulkedeki-amerikan-askerlerine-10-milyar-dolarlik-rekor-butce-1757350"
+          "title": "Husilerden Riyad'a füze saldırısı: 2 ölü, 24 yaralı",
+          "summary": "Yemen'deki Husilerin Suudi Arabistan'ın başkenti Riyad'a düzenlediği füze saldırısı engellendi. Ancak düşen enkaz parçaları nedeniyle 2 kişi hayatını kaybetti, 24 kişi yaralandı. Suudi Arabistan Sivil Savunma Kurumundan yapılan açıklamada, Husiler tarafından başkent Riyad çevresine yönelik seyir füzesi saldırısı düzenlendiğinin tespit edildiği ve hava savunma sistemlerinin müdahalesiyle füzenin etkisiz hale getirildiği bildirildi.",
+          "source": "https://www.ntv.com.tr/dunya/husilerden-riyada-fuze-saldirisi-2-olu-24-yarali-1757402"
         }
       ]
     },
@@ -124,8 +124,28 @@
       ]
     },
     "spor": {
-      "text": "Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti. Sarunas Jasikevicius: 'Ortaya koyduğumuz performanstan dolayı çok mutluyuz!'. Fenerbahçe sağ bekte eski oyuncusuna yöneldi! Serbest kalma maddesi kullanılabilir. Fenerbahçe Tarfin deplasmanda farklı kazandı!. Zehra Güneş'e büyük onur! Yılın en iyi ikinci oyuncusu seçildi. Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası!. TGTOF Başkanı Toksöz: Geleneksel Türk okçuluğunu temsil edecek sporcuları yetiştirmek için gayret ediyoruz.",
+      "text": "Kayserispor Ömer Erdoğan ile anlaştı!. Galatasaray için Paul Onuachu iddiası!. 3 büyüklerden peş peşe paylaşımlar! Beşiktaş, Galatasaray ve Fenerbahçe'nin mesajı ortaya çıktı. Brighton, Londra'da farklı kazandı! Ferdi Kadıoğlu... Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti. Sarunas Jasikevicius: 'Ortaya koyduğumuz performanstan dolayı çok mutluyuz!'. Fenerbahçe sağ bekte eski oyuncusuna yöneldi! Serbest kalma maddesi kullanılabilir.",
       "items": [
+        {
+          "title": "Kayserispor Ömer Erdoğan ile anlaştı!",
+          "summary": "TFF 1. Lig ekiplerinden Kayserispor, Teknik Direktör Ömer Erdoğan ile anlaşmaya vardı",
+          "source": "https://www.hurriyet.com.tr/sporarena/kayserispor-omer-erdogan-ile-anlasti-43428203"
+        },
+        {
+          "title": "Galatasaray için Paul Onuachu iddiası!",
+          "summary": "Galatasaray'ın, Trabzonspor forması giyen Nijeryalı golcü Paul Onuachu için harekete geçtiği iddia edildi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-icin-paul-onuachu-iddiasi-43428193"
+        },
+        {
+          "title": "3 büyüklerden peş peşe paylaşımlar! Beşiktaş, Galatasaray ve Fenerbahçe'nin mesajı ortaya çıktı",
+          "summary": "Galatasaray, Fenerbahçe ve Beşiktaş, 19.03, 19.05 ve 19.07'de yaptıkları paylaşımlarla dikkat çekti. Üç büyük kulübün aynı konsepti kullanmasının nedeni ortaya çıktı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/3-buyuklerden-pes-pese-paylasimlar-besiktas-galatasaray-ve-fenerbahcenin-mesaji-ortaya-cikti-43428184"
+        },
+        {
+          "title": "Brighton, Londra'da farklı kazandı! Ferdi Kadıoğlu...",
+          "summary": "Premier Lig'in 17. haftasında Brighton, deplasmanda Fulham'ı 4-0 mağlup etti.",
+          "source": "https://www.hurriyet.com.tr/sporarena/brighton-londrada-farkli-kazandi-ferdi-kadioglu-43428127"
+        },
         {
           "title": "Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti",
           "summary": "Fenerbahçe'nin yaz transfer döneminde Napoli'den kadrosuna kattığı Romelu Lukaku için İspanya'dan sürpriz bir transfer iddiası gündeme geldi.",
@@ -140,26 +160,6 @@
           "title": "Fenerbahçe sağ bekte eski oyuncusuna yöneldi! Serbest kalma maddesi kullanılabilir",
           "summary": "Ara transfer döneminde Nelson Semedo ile yollarını ayırarak sağ bek bölgesine yerli bir takviye yapmak isteyen Fenerbahçe, eski oyuncusunu gündemine aldı. İşte detaylar...",
           "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-sag-bekte-eski-oyuncusuna-yoneldi-serbest-kalma-maddesi-kullanilabilir-43427924"
-        },
-        {
-          "title": "Fenerbahçe Tarfin deplasmanda farklı kazandı!",
-          "summary": "Fenerbahçe Tarfin, Basketbol Süper Ligi'nin 13. haftasında, Yukatel Denizli Basket’i 98-74 mağlup etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-deplasmanda-farkli-kazandi-43427925"
-        },
-        {
-          "title": "Zehra Güneş'e büyük onur! Yılın en iyi ikinci oyuncusu seçildi",
-          "summary": "A Milli Kadın Voleybol Takımı ve VakıfBank Kulübünün orta oyuncusu Zehra Güneş, 2026'nın en iyi 10 kadın voleybolcusu listesinin 2. sırasında yer aldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/zehra-gunese-buyuk-onur-yilin-en-iyi-ikinci-oyuncusu-secildi-43427895"
-        },
-        {
-          "title": "Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası!",
-          "summary": "Süper Lig'de devre arasına 22 puanla 10'uncu sırada giren, Türkiye Kupası 5'inci Turu'nda ise Çorum Futbol Kulübü'ne elenip turnuvaya erkenden veda eden Göztepe'de teknik direktör Stanimir Stoilov en istikrarlı ikinci teknik adam oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/goztepede-stanimir-stoilov-super-ligin-en-istikrarli-ikinci-hocasi-43427833"
-        },
-        {
-          "title": "TGTOF Başkanı Toksöz: Geleneksel Türk okçuluğunu temsil edecek sporcuları yetiştirmek için gayret ediyoruz",
-          "summary": "TÜRKİYE Geleneksel Türk Okçuluk Federasyonu (TGTOF) Başkanı Cengiz Toksöz, \"Bütün gayretimiz, geleneksel Türk okçuluğumuzu önümüzdeki yıllarda uluslararası, ulusal düzeyde temsil edecek sporcuları yetiştirip çok daha iyi bir noktaya getirmek\" dedi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/tgtof-baskani-toksoz-geleneksel-turk-okculugunu-temsil-edecek-sporculari-yetistirmek-icin-gayret-ediyoruz-43427801"
         }
       ]
     },
