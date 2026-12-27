@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-27T04:00:04.460Z",
+  "generatedAt": "2026-12-27T10:00:04.125Z",
   "categories": {
     "gundem": {
-      "text": "Bursa'da sabaha karşı silahlı kavga: Yaralı kendi imkanlarıyla hastaneye gitti. Sarıyer'de üç otomobilin karıştığı kazada 9 kişi yaralandı. Pastanede dedektörle altın aradı. Pendik'te binada patlama. Molozların altında kalan 4 kişi yaralandı. Eski çalışandan fabrikaya silahlı saldırı. 1 ölü, 1 yaralı. Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak. Elazığ'da yıkılan bahçe duvarının altında kalan kadın yaralandı.",
+      "text": "Sarı kodlu uyarı verilen Antalya'da sağanak mesaisi: Sokaklar boşaldı, sürücüler zorlandı. Van Muradiye afet bölgesi ilan edildi. Yarın sabah bu ilçelere dikkat, 8 saat sürecek. İstanbul'un 22 ilçesinde elektrik kesintisi. Ramazan ayı takvimi 2027. Ramazan ayı ne zaman başlayacak ve bitecek?. Sömestr tatili takvimi 2026-2027. Yarıyıl tatili ne zaman, tatil kaç gün sürecek?. Fon soruşturmasında 4 tahliye. Yunus Arıncı ve Ertan Aydın hakkında ev hapsi kararı. Geri manevra yapan aracın altında kalan esnaf yaralandı.",
       "items": [
         {
-          "title": "Bursa'da sabaha karşı silahlı kavga: Yaralı kendi imkanlarıyla hastaneye gitti",
-          "summary": "Osmangazi ilçesi Fatih Mahallesi'nde saat 03.00 sıralarında büyüyen tartışma silahlı kavgaya dönüştü. Açılan ateşle yaralanan Mesut Y.'nin sağlık durumunun iyi olduğu öğrenilirken, olaya karışan şüpheliler aranıyor.",
-          "source": "https://www.hurriyet.com.tr/gundem/bursada-sabaha-karsi-silahli-kavga-yarali-kendi-imkanlariyla-hastaneye-gitti-43428358"
+          "title": "Sarı kodlu uyarı verilen Antalya'da sağanak mesaisi: Sokaklar boşaldı, sürücüler zorlandı",
+          "summary": "Meteoroloji ve AFAD'ın uyarısının ardından kent merkezinde süren yağış nedeniyle sahil kesimleri ve kaldırımlar boş kaldı. Yağmura hazırlıksız yakalanan vatandaşlar kapalı alanlara sığınırken, sürücüler su birikintileri nedeniyle zor anlar yaşadı.",
+          "source": "https://www.hurriyet.com.tr/gundem/sari-kodlu-uyari-verilen-antalyada-saganak-mesaisi-sokaklar-bosaldi-suruculer-zorlandi-43428612"
         },
         {
-          "title": "Sarıyer'de üç otomobilin karıştığı kazada 9 kişi yaralandı",
-          "summary": "İstanbul'un Sarıyer ilçesinde üç otomobilin karıştığı kazada 9 kişi yaralandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/sariyerde-uc-otomobilin-karistigi-kazada-9-kisi-yaralandi-43428353"
+          "title": "Van Muradiye afet bölgesi ilan edildi",
+          "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesi kırsal ve merkez mahallelerinin tamamının afet bölgesi ilan edildiğini açıkladı. Tarım ve Orman Bakanı İbrahim Yumaklı; Van'da \"Afet Koordinasyon Merkezi\"nde düzenlenen toplantıda ilçede 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından yürütülen çalışmalar hakkında Van Valisi ve Büyükşehir Belediye Başkan Vekili Ozan Balcı ve ilgili kurum amirlerinden bilgi aldı.",
+          "source": "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469"
         },
         {
-          "title": "Pastanede dedektörle altın aradı",
-          "summary": "Bartın'da satışa sunduğu yılbaşı pastalarından bazılarına gram altın koyduğunu duyuran pastaneye giden bir kişinin elinde dedektörle yaptığı arama kameraya yansıdı. Bartın'da bir pastanenin yaptığı yılbaşı kampanyası, fıkraları aratmayan anların yaşanmasına neden oldu. Kemerköprü Mahallesi'nde faaliyet gösteren pastanenin işletmecisi, yılbaşı kampanyası kapsamında hazırladığı bazı pastaların içine gram altın yerleştirdiğini sosyal medya hesabından duyurdu.",
-          "source": "https://www.ntv.com.tr/turkiye/pastanede-dedektorle-altin-aradi-1757410"
+          "title": "Yarın sabah bu ilçelere dikkat, 8 saat sürecek. İstanbul'un 22 ilçesinde elektrik kesintisi",
+          "summary": "İstanbul'da haftanın ilk iş gününe hazırlanan vatandaşları yakından ilgilendiren elektrik kesintisi uyarısı geldi. BEDAŞ, şebeke yenileme ve bakım çalışmaları nedeniyle 22 ilçede kesintisi yapacak. Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından Avrupa Yakası'nda oturanları yakından ilgilendiren bir duyuru yayımladı. Elektrik onarım ve bakım çalışmaları nedeniyle İstanbul'un 22 ilçesinde yer alan bazı mahallelerine 8 saat sürecek kesinti uygulanacak. Peki, hangi ilçelerde elektrik kesintisi yaşanacak?",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-yarin-sabah-bu-ilcelere-dikkat-8-saat-surecek-istanbulun-22-ilcesinde-elektrik-kesintisi-1757468"
         },
         {
-          "title": "Pendik'te binada patlama. Molozların altında kalan 4 kişi yaralandı",
-          "summary": "İstanbul Pendik'te 5 katlı binanın giriş katında henüz belirlenemeyen bir nedenle meydana gelen patlamada kısmi göçük oluştu. Molozların altında kalarak yaralanan 4 kişiden 1'inin durumu ağır. Pendik Kavakpınar Mahallesi Ilık Sokak'ta bulunan 5 katlı binanın giriş katındaki işyerinde patlama meydana geldi. Patlamanın şiddetiyle merdivenleri yıkılan binanın ön cephesinde kısmen göçük oluştu. İhbar üzerine bölgeye itfaiye, AFAD, UMKE, AKOM, İGDAŞ, polis ve sağlık ekipleri sevk edildi.",
-          "source": "https://www.ntv.com.tr/turkiye/pendikte-binada-patlama-molozlarin-altinda-kalan-4-kisi-yaralandi-1757407"
+          "title": "Ramazan ayı takvimi 2027. Ramazan ayı ne zaman başlayacak ve bitecek?",
+          "summary": "Hicri takvimin miladi takvime göre her yıl yaklaşık 10–11 gün öne gelmesiyle birlikte bu yıl Ramazan ayı kış mevsiminin ortasında karşılanacak. İlk orucun tutulacağı gün ise belli oldu. 2027 Ramazan ayı başlangıç tarihi, ibadetlerini gerçekleştirmeyi bekleyen milyonlarca Müslüman tarafından merak ediliyor. Her yıl olduğu gibi bu yıl da Ramazan ayının başlamasıyla birlikte ilk oruçlarını tutacak olan vatandaşlar akşam namazından da ilk teravihlerini kılacak. Peki, 2027 Ramazan ayı ne zaman başlayacak ve bitecek?",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-ramazan-ayi-takvimi-2027-ramazan-ayi-ne-zaman-baslayacak-ve-bitecek-1757463"
         },
         {
-          "title": "Eski çalışandan fabrikaya silahlı saldırı. 1 ölü, 1 yaralı",
-          "summary": "Diyarbakır'da Ferhat P. isimli kişi, eski çalışanı olduğu fabrikanın sahiplerine silahlı saldırı düzenledi. Veysi C. yaralandı, kardeşi Remziye C. yaşamını yitirdi. Merkez Yenişehir ilçesindeki Diyarbakır Organize Sanayi Bölgesi'nde (OSB) faaliyet gösteren fabrikanın eski çalışanı olduğu öğrenilen 26 yaşındaki Ferhat P., henüz belirlenemeyen bir nedenle fabrikanın sahiplerine silahlı saldırıda bulundu. Bölgeye 112 Acil Sağlık ve jandarma ekipleri sevk edildi. Saldırıda fabrikanın sahibi Veysi C.",
-          "source": "https://www.ntv.com.tr/turkiye/eski-calisandan-fabrikaya-silahli-saldiri-1-olu-1-yarali-1757409"
+          "title": "Sömestr tatili takvimi 2026-2027. Yarıyıl tatili ne zaman, tatil kaç gün sürecek?",
+          "summary": "İlk dönemin son yazılı sınavlarına hazırlanan öğrenciler ve tatil planı yapan aileler yarıyıl tatilinin başlayacağı tarihi merak ediyor. MEB'in çalışma takvimine göre tatil tarihleri belli oldu. Sömestr tatili yani yarıyıl tatili başlangıç tarihi, milyonlaca öğrencinin gündeminde yer almaya devam ediyor. Resmi olarak iki hafta planlanan yarıyıl tatili, öncesindeki ve sonrasındaki hafta sonlarıyla birleşerek öğrencilere toplam 16 günlük kesintisiz bir dinlenme dönemi sunacak.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-somestr-tatili-takvimi-2026-2027-yariyil-tatili-ne-zaman-tatil-kac-gun-surecek-1757426"
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak",
-          "summary": "İzmir İş Dünyası Toplantısı'nda konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılının çok daha iyi olacağını söylerken, \"Suni gündemlerle sanal krizlerle vakit kaybedemeyiz\" dedi. Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir İş Dünyası Toplantısı'nda konuştu. Cumhurbaşkanı Erdoğan, “İzmir'in yıllardır onu aşağı çeken ikilikten kurtulması iş dünyasına da olumlu yansıyacaktır. İzmir eşrafının omuz omuza vererek şehrimizi kalkındıracağına inanıyorum.” dedi.",
-          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387"
+          "title": "Fon soruşturmasında 4 tahliye. Yunus Arıncı ve Ertan Aydın hakkında ev hapsi kararı",
+          "summary": "Fon soruşturmasında tutuklanan 4 şüpheli tahliye edildi. Tahliye edilenler arasından eski Takasbank Genel Müdürü Yunus Arıncı ile eski AK Parti milletvekili Ertan Aydın da var. Sermaye piyasalarındaki gelişmelere ilişkin başlatılan fon soruşturması sürüyor. İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturmada yeni bir gelişme yaşandı. Soruşturma kapsamında tutuklanan 4 şüpheli tahliye edildi.",
+          "source": "https://www.ntv.com.tr/turkiye/fon-sorusturmasinda-4-tahliye-yunus-arinci-ve-ertan-aydin-hakkinda-ev-hapsi-karari-1757462"
         },
         {
-          "title": "Elazığ'da yıkılan bahçe duvarının altında kalan kadın yaralandı",
-          "summary": "Elazığ'da yaşadığı binanın yıkılan bahçe duvarının altında kalan kadın ağır yaralandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/elazigda-yikilan-bahce-duvarinin-altinda-kalan-kadin-yaralandi-43428279"
+          "title": "Geri manevra yapan aracın altında kalan esnaf yaralandı",
+          "summary": "Zonguldak'ın Ereğli ilçesinde geri manevra yapan aracın çarptığı esnaf Semih Akyıldız, aracın altında yaklaşık 3 metre sürüklenerek yaralandı. Kaza, saat 12.30 sıralarında Belen Yeni Sanayi Sitesi’nde meydana geldi. İş yerinin önünde bulunan esnaf Semih Akyıldız’a, geri manevra yapan araç çarptı. Çarpmanın etkisiyle yere düşen Akyıldız, aracın altında kaldı. Aracın altında yaklaşık 3 metre sürüklenen Akyıldız, çevredeki vatandaşların uyardığı sürücünün aracı durdurmasıyla yaralı kurtuldu.",
+          "source": "https://www.ntv.com.tr/turkiye/video-geri-manevra-yapan-aracin-altinda-kalan-esnaf-yaralandi-1757466"
         }
       ]
     },
     "dunya": {
-      "text": "Rap konserinde izdiham. En az 10 kişi öldü. İsrail'den Hamas ve Hizbullah'ın üst düzey isimlerine suikast. Netanyahu çağırdı aşırı sağcılar sokağa çıktı. Protestocularla polis arasında gerilim. Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı: 7 yaralı. ABD'de bıçaklı saldırı. 3 çocuk ile bir kadın öldü. Dışişleri Bakanlığından Husilerin Riyad’a yönelik saldırısına kınama. Husilerden Riyad'a füze saldırısı: 2 ölü, 24 yaralı.",
+      "text": "Diş hekimi, ödeme olarak Pokemon kartları kabul etmeye başladı. Hizbullah'ın askeri komutanı Muhammed Ali Şeref İsrail saldırısında öldü. Rum Yönetimi'nde hastaneler doldu: Covid hızla yayılıyor. Küba'dan Alzheimer hastalarına umut olan ilaca onay. İran: Hürmüz'de mayına çarpan 2 petrol tankerinde patlama meydana geldi. Paris'te 'vahşi' diye sergilenen kadının torunu CNN Türk'te: İnsan hayvanat bahçeleri gerçeğini anlattı. İsrail'den Hizbullah'a yeni saldırı! Üst düzey komutan hayatını kaybetti.",
       "items": [
         {
-          "title": "Rap konserinde izdiham. En az 10 kişi öldü",
-          "summary": "Fransız rap sanatçısı Tiakola'nın Kamerun'un başkenti Yaounde'deki konserinde çıkan izdihamda en az 10 kişi hayatını kaybetti. Kamerun basının haberlerine göre, Tiakola'nın Noel kapsamında Yaounde’deki Ngoa Ekele Askeri Stadı'nda düzenlenen konserinde izdiham çıktı. Sanatçının sahneye çıkmasını bekleyen binlerce kişi stadın girişinde yoğunluk oluşturdu. Kalabalığın hareketlenmesi sonucu bazı seyirciler düşerek ezildi. İzdihamda en az 10 kişi hayatını kaybetti, çok sayıda kişi yaralandı.",
-          "source": "https://www.ntv.com.tr/dunya/rap-konserinde-izdiham-en-az-10-kisi-oldu-1757413"
+          "title": "Diş hekimi, ödeme olarak Pokemon kartları kabul etmeye başladı",
+          "summary": "Meksika'da kendisi de koleksiyoncu olan bir diş hekimi, Pokemon tutkunlarını diş bakımına teşvik etmek için ödeme olarak Pokemon kartı kabul etmeye başladı. Meksika'nın Puebla kentinde yaşayan ve kendi diş kliniğini işleten 35 yaşındaki Dr. David Ochoa, koleksiyoncuları dişlerine daha iyi bakmaya teşvik etmek amacıyla sıra dışı bir uygulama başlattı. Kendisi de bir koleksiyoner olan Ochoa, diş çekiminden dolguya kadar bütün işlemlerde ödeme olarak Pokemon kartı kabul ediyor.",
+          "source": "https://www.ntv.com.tr/dunya/dis-hekimi-odeme-olarak-pokemon-kartlari-kabul-etmeye-basladi-1757467"
         },
         {
-          "title": "İsrail'den Hamas ve Hizbullah'ın üst düzey isimlerine suikast",
-          "summary": "İsrail, aynı gün hem Hizbullah'ın hem Hamas'ın komuta kademesini hedef aldı. Gazze'de bulunan Hamas yöneticisi Şekib Uveyvi'yi öldürüldü. İsrail savaş uçakları, haziranda ateşkes ilan edilen Lübnan'ın başkenti Beyrut'un güneyini vurdu. İsrail jetleri, Hizbullah'ın askeri kanadının lideri Bilal Ebu İsa'nın bulunduğu iddia edilen daireyi vurdu. İsrail ordusu, yaklaşık bir yıl önce göreve gelen Ebu İsa'nın, Hizbullah'ın askeri gücünü yeniden kazanma çabalarının arkasındaki isim olduğunu öne sürdü.",
-          "source": "https://www.ntv.com.tr/dunya/israilden-hamas-ve-hizbullahin-ust-duzey-isimlerine-suikast-1757412"
+          "title": "Hizbullah'ın askeri komutanı Muhammed Ali Şeref İsrail saldırısında öldü",
+          "summary": "Lübnan'daki Hizbullah, askeri komutanlarından Muhammed Ali Şeref'in İsrail'in ülkenin orta kesimindeki Cebel-i Lübnan bölgesine düzenlediği hava saldırısında hayatını kaybettiğini duyurdu. Hizbullah'tan yapılan açıklamada, \"Hacı Ebu İsa\" olarak da bilinen Muhammed Ali Şeref'in, Davha el-Has bölgesine düzenlenen İsrail saldırısında \"Lübnan ve halkı uğruna\" hayatını kaybettiği belirtildi. Açıklamada, Şeref için Lübnan halkına ve \"direniş camiasına\" başsağlığı dileğinde bulunuldu.",
+          "source": "https://www.ntv.com.tr/dunya/hizbullahin-askeri-komutani-muhammed-ali-seref-israil-saldirisinda-oldu-1757431"
         },
         {
-          "title": "Netanyahu çağırdı aşırı sağcılar sokağa çıktı. Protestocularla polis arasında gerilim",
-          "summary": "İsrail'de eski başbakan Benyamin Netanyahu'nun çağrısı üzerine binlerce kişi bir kez daha Tel Aviv'de sokağa çıktı. Protestocular ile İsrail polisi arasında gerilim yükseldi. İsrail'de Başbakan Gadi Eisenkot hükümetine yönelik ve ülkedeki Arap toplumunu hedef alan aşırı sağcı protestolar devam ediyor. İsrail basınında yer alan haberlere göre, çok sayıda İsrailli protestocu eski Başbakan Binyamin Netanyahu'nun çağrısı üzerine yeniden başkent Tel Aviv’de sokaklara döküldü.",
-          "source": "https://www.ntv.com.tr/dunya/netanyahu-cagirdi-halk-sokaga-cikti-protestocularla-polis-arasinda-gerilim-1757406"
+          "title": "Rum Yönetimi'nde hastaneler doldu: Covid hızla yayılıyor",
+          "summary": "Güney Kıbrıs Rum Yönetimi'nde (GKRY) hastanelerin artan grip, Covid-19 ve RSV (Respiratuar Sinsityal Virüs) vakaları nedeniyle dolduğu kaydedildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/rum-yonetiminde-hastaneler-doldu-covid-hizla-yayiliyor-43428567"
         },
         {
-          "title": "Suudi Arabistan, Sana'daki Cumhurbaşkanlığı Sarayı'nı hedef aldı: 7 yaralı",
-          "summary": "Yemen'deki Husiler, Suudi Arabistan'ın Sana'daki Cumhurbaşkanlığı Sarayı, bir elektrik santrali ve bir giyim deposunu hedef aldığını, saldırıda 3'ü sivil savunma görevlisi olmak üzere 7 kişinin yaralandığını duyurdu.",
-          "source": "https://www.hurriyet.com.tr/dunya/suudi-arabistan-sanadaki-cumhurbaskanligi-sarayini-hedef-aldi-7-yarali-43428343"
+          "title": "Küba'dan Alzheimer hastalarına umut olan ilaca onay",
+          "summary": "Kübalı bilim insanlarının Alzheimer hastalığına karşı geliştirdiği ilaç, klinik araştırmaların ardından kullanım onayı aldı. Burun yoluyla uygulanan ilacın sinir hücrelerini koruduğu bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/kubadan-alzheimer-hastalarina-umut-olan-ilaca-onay-43428556"
         },
         {
-          "title": "ABD'de bıçaklı saldırı. 3 çocuk ile bir kadın öldü",
-          "summary": "ABD'de bir apartmanda düzenlenen bıçaklı saldırıda 3 çocuk ve bir kadın hayatını kaybetti, 2 çocuk yaralandı. ABD'nin Florida eyaletine bağlı St. Petersburg kentinde yetişkin bir erkek 911 acil çağrı hattını arayarak \"ailesini öldürdüğünü\" söyledi. İhbar üzerine olay yerine giden polis ekipleri, bıçaklanmış bir kadın ve 3 çocuğun cansız bedeniyle karşılaştı. Polis daha sonra, benzer şekilde yaralanan 2 çocuk ile saldırganı buldu. St.",
-          "source": "https://www.ntv.com.tr/dunya/abdde-bicakli-saldiri-3-cocuk-ile-bir-kadin-oldu-1757408"
+          "title": "İran: Hürmüz'de mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+          "summary": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini bildirdi. İran Ordusu Deniz Kuvvetleri Komutanlığı, konuya ilişkin yazılı bir açıklama yayımladı. Açıklamada, 2 petrol tankerinin sabah saatlerinde Hürmüz Boğazı'nın doğusunda mayına çarptığı belirtildi. Söz konusu tankerlerin yapılan uyarıları dikkate almamaları nedeniyle mayına çarptığı öne sürülen açıklamada, ABD'nin gemilerin güvenliğini sağlayamayacağı savunuldu.",
+          "source": "https://www.ntv.com.tr/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-1757454"
         },
         {
-          "title": "Dışişleri Bakanlığından Husilerin Riyad’a yönelik saldırısına kınama",
-          "summary": "DIŞİŞLERİ Bakanlığı, Husilerin Suudi Arabistan’ın başkenti Riyad’a düzenlediği saldırıyı kınayarak, sivil yerleşim alanlarının hedef alınmasının kabul edilemez olduğunu belirtti.",
-          "source": "https://www.hurriyet.com.tr/dunya/disisleri-bakanligindan-husilerin-riyada-yonelik-saldirisina-kinama-43428306"
+          "title": "Paris'te 'vahşi' diye sergilenen kadının torunu CNN Türk'te: İnsan hayvanat bahçeleri gerçeğini anlattı",
+          "summary": "Fransa'nın başkenti Paris'te, \"insan hayvanat bahçesinde\" sergilenen ve orada hayatını kaybeden Kali'na halkından altı kişinin naaşları anavatanlarına iade edildi. İade kampanyasının başını çeken Moliko Alet+Po Derneği Başkanı Corinne Toka-Devilliers, CNN Türk'ten Serdar Korucu'ya konuştu, \"Paris'te vahşi diye sergilenen genç kadının torunuyum. Atalarımız insanlık dışı muamele gördü, aşağılandı\" dedi, Fransa'nın resmen özür dilemesi gerektiğini söyledi.",
+          "source": "https://www.hurriyet.com.tr/dunya/pariste-vahsi-diye-sergilenen-kadinin-torunu-cnn-turkte-insan-hayvanat-bahceleri-gercegini-anlatti-43428497"
         },
         {
-          "title": "Husilerden Riyad'a füze saldırısı: 2 ölü, 24 yaralı",
-          "summary": "Yemen'deki Husilerin Suudi Arabistan'ın başkenti Riyad'a düzenlediği füze saldırısı engellendi. Ancak düşen enkaz parçaları nedeniyle 2 kişi hayatını kaybetti, 24 kişi yaralandı. Suudi Arabistan Sivil Savunma Kurumundan yapılan açıklamada, Husiler tarafından başkent Riyad çevresine yönelik seyir füzesi saldırısı düzenlendiğinin tespit edildiği ve hava savunma sistemlerinin müdahalesiyle füzenin etkisiz hale getirildiği bildirildi.",
-          "source": "https://www.ntv.com.tr/dunya/husilerden-riyada-fuze-saldirisi-2-olu-24-yarali-1757402"
+          "title": "İsrail'den Hizbullah'a yeni saldırı! Üst düzey komutan hayatını kaybetti",
+          "summary": "İsrail ordusu, ateşkese rağmen Lübnan'a yönelik saldırı düzenledi. Hizbullah, ülkenin orta kesimlerini hedef alan son hava saldırısında askeri komutanlarından Muhammed Ali Şeref'in öldüğünü bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/israilden-hizbullaha-yeni-saldiri-ust-duzey-komutan-hayatini-kaybetti-43428478"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Kayserispor Ömer Erdoğan ile anlaştı!. Galatasaray için Paul Onuachu iddiası!. 3 büyüklerden peş peşe paylaşımlar! Beşiktaş, Galatasaray ve Fenerbahçe'nin mesajı ortaya çıktı. Brighton, Londra'da farklı kazandı! Ferdi Kadıoğlu... Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti. Sarunas Jasikevicius: 'Ortaya koyduğumuz performanstan dolayı çok mutluyuz!'. Fenerbahçe sağ bekte eski oyuncusuna yöneldi! Serbest kalma maddesi kullanılabilir.",
+      "text": "Napoli'de Noa Lang gelişmesi! Ajax devreye girdi. Acun Ilıcalı'dan Fenerbahçe itirafı: Elimden ne geliyorsa yaparım. Kenan Yıldız adım adım PSG'ye gidiyor! İtalyanlar, Fransız devinin yaptığı teklifi duyurdu. Melissa Vargas'a büyük onur! Yılın en iyi oyuncusu seçildi. Arsenal Crystal Palace'a konuk oluyor, Manchester United Nottingham Forest'ı ağırlıyor! Maçların heyecanı Misli'de. Enzo Maresca'dan Donnarumma'ya tepki: 'Saçma goller yemeye devam edemeyiz!'. Galatasaray'da sürpriz! Hedef Beşiktaş'ın eski golcüsü.",
       "items": [
         {
-          "title": "Kayserispor Ömer Erdoğan ile anlaştı!",
-          "summary": "TFF 1. Lig ekiplerinden Kayserispor, Teknik Direktör Ömer Erdoğan ile anlaşmaya vardı",
-          "source": "https://www.hurriyet.com.tr/sporarena/kayserispor-omer-erdogan-ile-anlasti-43428203"
+          "title": "Napoli'de Noa Lang gelişmesi! Ajax devreye girdi",
+          "summary": "Hollanda Eredivisie ekiplerinden Ajax'ın Napoli forması giyen Noa Lang'ı kadrosuna katmak istediği öne sürüldü.",
+          "source": "https://www.hurriyet.com.tr/sporarena/napolide-noa-lang-gelismesi-ajax-devreye-girdi-43428585"
         },
         {
-          "title": "Galatasaray için Paul Onuachu iddiası!",
-          "summary": "Galatasaray'ın, Trabzonspor forması giyen Nijeryalı golcü Paul Onuachu için harekete geçtiği iddia edildi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-icin-paul-onuachu-iddiasi-43428193"
+          "title": "Acun Ilıcalı'dan Fenerbahçe itirafı: Elimden ne geliyorsa yaparım",
+          "summary": "İngiltere Premier Lig ekiıbi Hull City'nin sahibi Acun Ilıcalı, takımı ve Fenerbahçe'ye dair samimi açıklamalarda bulundu. Fenerbahçe başkan adaylığı için de adı geçen Acun Ilıcalı, 'Fenerbahçe için elimden ne geliyorsa yaptım, yaparım' dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/acun-ilicalidan-fenerbahce-itirafi-elimden-ne-geliyorsa-yaparim-43428543"
         },
         {
-          "title": "3 büyüklerden peş peşe paylaşımlar! Beşiktaş, Galatasaray ve Fenerbahçe'nin mesajı ortaya çıktı",
-          "summary": "Galatasaray, Fenerbahçe ve Beşiktaş, 19.03, 19.05 ve 19.07'de yaptıkları paylaşımlarla dikkat çekti. Üç büyük kulübün aynı konsepti kullanmasının nedeni ortaya çıktı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/3-buyuklerden-pes-pese-paylasimlar-besiktas-galatasaray-ve-fenerbahcenin-mesaji-ortaya-cikti-43428184"
+          "title": "Kenan Yıldız adım adım PSG'ye gidiyor! İtalyanlar, Fransız devinin yaptığı teklifi duyurdu",
+          "summary": "Doue ve Kvaratskhelia'nın sezonu kapatmasının ardından kanat oyuncusu arayışlarını hızlandıran PSG, Kenan Yıldız için Juventus'a dev bir teklifte bulundu. Siyah-beyazlı kulübün istediği bonservis bedeli ile Fransız devinin yaptığı teklif arasındaki fark 20 milyon euroya kadar düştü. Milli futbolcu adım adım Fransız devine doğru gidiyor. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/kenan-yildiz-adim-adim-psgye-gidiyor-italyanlar-fransiz-devinin-yaptigi-teklifi-duyurdu-43428517"
         },
         {
-          "title": "Brighton, Londra'da farklı kazandı! Ferdi Kadıoğlu...",
-          "summary": "Premier Lig'in 17. haftasında Brighton, deplasmanda Fulham'ı 4-0 mağlup etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/brighton-londrada-farkli-kazandi-ferdi-kadioglu-43428127"
+          "title": "Melissa Vargas'a büyük onur! Yılın en iyi oyuncusu seçildi",
+          "summary": "Melissa Vargas, Volleyball World tarafından 2026 yılının en iyi kadın voleybolcusu seçildi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/melissa-vargasa-buyuk-onur-yilin-en-iyi-oyuncusu-secildi-43428535"
         },
         {
-          "title": "Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti",
-          "summary": "Fenerbahçe'nin yaz transfer döneminde Napoli'den kadrosuna kattığı Romelu Lukaku için İspanya'dan sürpriz bir transfer iddiası gündeme geldi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/lukaku-fenerbahceden-ayrilmayi-planliyor-ispanyol-kulubu-harekete-gecti-43428104"
+          "title": "Arsenal Crystal Palace'a konuk oluyor, Manchester United Nottingham Forest'ı ağırlıyor! Maçların heyecanı Misli'de",
+          "summary": "Premier Lig'in 17. haftasında Arsenal, deplasmanda Crystal Palace ile karşı karşıya gelecek. Manchester United ise evinde Nottingham Forest'ı ağırlayacak. Maçların heyecanı, canlı sohbet ile Misli'de yaşanacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/arsenal-crystal-palacea-konuk-oluyor-manchester-united-nottingham-foresti-agirliyor-maclarin-heyecani-mislide-43428532"
         },
         {
-          "title": "Sarunas Jasikevicius: 'Ortaya koyduğumuz performanstan dolayı çok mutluyuz!'",
-          "summary": "Fenerbahçe Tarfin, Basketbol Süper Ligi'nin 13. haftasında, Yukatel Denizli Basket’i 98-74 mağlup etti. Başantrenör Sarunas Jasikevicius, galibiyet sonrası açıklamalarda bulundu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/sarunas-jasikevicius-ortaya-koydugumuz-performanstan-dolayi-cok-mutluyuz-43428002"
+          "title": "Enzo Maresca'dan Donnarumma'ya tepki: 'Saçma goller yemeye devam edemeyiz!'",
+          "summary": "Premier Lig'in 17. haftasında Manchester City, Newcastle United'ı 2-1 mağlup etti. Enzo Maresca, karşılaşmada yaptığı büyük hatanın ardından Donnarumma'nın bir süre dinlendirilmesi gerekebileceğini söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/enzo-marescadan-donnarummaya-tepki-sacma-goller-yemeye-devam-edemeyiz-43428459"
         },
         {
-          "title": "Fenerbahçe sağ bekte eski oyuncusuna yöneldi! Serbest kalma maddesi kullanılabilir",
-          "summary": "Ara transfer döneminde Nelson Semedo ile yollarını ayırarak sağ bek bölgesine yerli bir takviye yapmak isteyen Fenerbahçe, eski oyuncusunu gündemine aldı. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-sag-bekte-eski-oyuncusuna-yoneldi-serbest-kalma-maddesi-kullanilabilir-43427924"
+          "title": "Galatasaray'da sürpriz! Hedef Beşiktaş'ın eski golcüsü",
+          "summary": "Galatasaray, kısa süre önce Beşiktaş'ta forma giyen golcü futbolcunun transferini istiyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-surpriz-hedef-besiktasin-eski-golcusu-43428405"
         }
       ]
     },
