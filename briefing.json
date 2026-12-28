@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-28T04:00:04.437Z",
+  "generatedAt": "2026-12-28T10:00:04.086Z",
   "categories": {
     "gundem": {
-      "text": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı. Ege Denizinde deprem hareketliği. IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi'ne ilişkin Cumhurbaşkanlığı Genelgesi Resmi Gazete'de. İki ilin bazı ilçelerinde eğitime kar tatili. Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok. Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı: 11 ayda 336 bin 489 muayene gerçekleştirdik. Yarıyıl tatili ertelenecek mi? Bakan Tekin’den iddialara ilişkin açıklama.",
+      "text": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama. Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı. Nişantaşı'nda trafikte yol kesen sürücü, tartıştığı kişiyi ölümle tehdit etti. Lise müdürünün ölümünde korkunç gerçek ortaya çıktı! Yapay zeka ile şantaj yapan 2 öğrenci tutuklandı. 13’üncü yüzyılın hadis kitabı Şeyh Hamdullah’ın hattıyla ilim ve sanat dünyasıyla buluştu. Yoğun bakımda tepki çeken iddia: 4 aylık bebeğin emziğini ağzına bantlayıp \"İkide bir koyamam\" demiş. Devlet Bahçeli: Barışın merkezi Ankara.",
       "items": [
         {
-          "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
-          "summary": "Muğla'nın Seydikemer ilçesinin yüksek kesimlerinde kar ve tipi etkili oldu. Kar yağışı nedeniyle yaylada mahsur kalan 10 kişi kurtarıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/muglada-kar-yagisi-mahsur-kalan-10-kisi-kurtarildi-43429138"
+          "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
+          "summary": "İstanbul'da Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın Yalova'da denizde cansız bedeninin bulunmasının ardından başlatılan soruşturmada iki öğrenci tutuklandı. İstanbul Anadolu Cumhuriyet Başsavcılığı'nın, Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümüyle ilgili başlattığı soruşturma sürüyor. ŞANTAJ ÖLÜME SÜRÜKLEDİ İDDİASI Başsavcılıktan yapılan açıklamada, WhatsApp hattı üzerinden Bayram'a tehdit ve yapay zekayla oluşturulmuş görüntülerin gönderildiği belirtildi.",
+          "source": "https://www.ntv.com.tr/turkiye/pendik-anadolu-lisesi-muduru-ismail-bayramin-olumunde-iki-tutuklama-1757601"
         },
         {
-          "title": "Ege Denizinde deprem hareketliği",
-          "summary": "Ege Denizi'nde Muğla’nın Datça ilçesi açıklarında 1 saat 25 dakikada büyüklükleri 4.8 ile 5.0 arasında değişen 3 ayrı deprem meydana geldi. Depremler Ege bölgesindeki sahil kesiminde herhangi bir olumsuzluğa yol açmadı.",
-          "source": "https://www.hurriyet.com.tr/gundem/ege-denizinde-deprem-hareketligi-43429114"
+          "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
+          "summary": "Adalet Bakanı Akın Gürlek, Mersin'de uyarıcı etkiye sahip madde içeren 903 ton arek cevizi ele geçirildiğini duyurdu. Adalet Bakanı Akın Gürlek, Mersin Cumhuriyet Başsavcılığı koordinesinde gerçekleştirilen operasyonlarda 903 ton areka cevizi (betelnut) ele geçirildiğini, soruşturma kapsamında gözaltına alınan 5 şüphelinin tutuklandığını açıkladı.",
+          "source": "https://www.ntv.com.tr/turkiye/bakan-gurlek-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-1757603"
         },
         {
-          "title": "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi'ne ilişkin Cumhurbaşkanlığı Genelgesi Resmi Gazete'de",
-          "summary": "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi'ne ilişkin genelge, Cumhurbaşkanı Recep Tayyip Erdoğan imzasıyla Resmi Gazete'de yayımlandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/iv-ulusal-is-sagligi-ve-guvenligi-politika-belgesine-iliskin-cumhurbaskanligi-genelgesi-resmi-gazetede-43429093"
+          "title": "Nişantaşı'nda trafikte yol kesen sürücü, tartıştığı kişiyi ölümle tehdit etti",
+          "summary": "Nişantaşı’nda bir sürücü kendisine korna çalan sürücünün aracının önünü otomobiliyle keserek aşağı inip \"Öldürürüm seni\" diyerek tehdit etti. Olay 25 Aralık Cuma günü saat 13.15 sıralarında Şişli, Nişantaşı Meşrutiyet Mahallesi’nde meydana geldi. Edinilen bilgiye göre, trafikte seyir halindeki 34 DSK 818 plakalı otomobilin sürücüsü, arkada ilerleyen sürücünün korna çalmasına sinirlendi. Otomobilini yol ortasında durdurarak arkasındaki aracın önünü kesen kişi, otomobilden inerek sürücünün yanına gitti.",
+          "source": "https://www.ntv.com.tr/turkiye/video-nisantasinda-trafikte-yol-kesen-surucu-tartistigi-kisiyi-olumle-tehdit-etti-1757612"
         },
         {
-          "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-          "summary": "Isparta'nın iki, Konya'nın ise üç ilçesinde etkili olan yoğun kar yağışı nedeniyle eğitime bir gün ara verildi. Konya'nın Taşkent, Derebucak ve Hüyük ilçelerinde kar yağışı, buzlanma ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi. Kaymakamlıklardan yapılan açıklamalarda, Taşkent ve Derebucak'taki tüm eğitim kurumlarında, Hüyük'te ise ilk ve ortaokullarda eğitim öğretime bugün (28 Aralık Pazartesi) ara verildiği belirtildi.",
-          "source": "https://www.ntv.com.tr/turkiye/iki-ilin-bazi-ilcelerinde-egitime-kar-tatili-1757534"
+          "title": "Lise müdürünün ölümünde korkunç gerçek ortaya çıktı! Yapay zeka ile şantaj yapan 2 öğrenci tutuklandı",
+          "summary": "Pendik Anadolu Lisesi (PAL) müdürü İsmail Bayram'ın ölümüne ilişkin çarpıcı detaylar ortaya çıktı. yürütülen soruşturma kapsamında, kendisine tehdit mesajları ve yapay zekayla oluşturulan görüntüler göndererek şantaj yaptıkları iddiasıyla gözaltına alınan 18 yaşından küçük 3 şüpheliden 2’si tutuklandı, 1’i hakkında ev hapsi kararı verildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/lise-mudurunun-olumunde-korkunc-gercek-ortaya-cikti-yapay-zeka-ile-santaj-2-ogrenci-gozaltinda-43429501"
         },
         {
-          "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-          "summary": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatilinin ramazan dolayısıyla erteleneceği iddialarına ilişkin, \"Bizim şu anda ara tatilin erkene alınması ya da değiştirilmesi gibi bir gündemimiz yok.\" dedi. Milli Eğitim Bakanı Yusuf Tekin, okullardaki yarıyıl tatili tarihinin Ramazan ayı nedeniyle değiştirileceği yönündeki tartışmalara yanıt verdi.",
-          "source": "https://www.ntv.com.tr/turkiye/yariyil-tatili-ertelenecek-mi-milli-egitim-bakani-tekin-gundemimizde-yok-1757538"
+          "title": "13’üncü yüzyılın hadis kitabı Şeyh Hamdullah’ın hattıyla ilim ve sanat dünyasıyla buluştu",
+          "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 13’üncü yüzyılın büyük İslam âlimlerinden Radıyyüddin es-Sâgânî’nin kaleme aldığı Meşâriku’l-Envâri’n-Nebeviyye adlı eserin, hattatların ve okçuların pîri Şeyh Hamdullah tarafından Sultan II. Bayezid’in kütüphanesi için yazılan nüshasının tıpkıbasımını İstanbul’da tanıttı.",
+          "source": "https://www.hurriyet.com.tr/gundem/13uncu-yuzyilin-hadis-kitabi-seyh-hamdullahin-hattiyla-ilim-ve-sanat-dunyasiyla-bulustu-43429475"
         },
         {
-          "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı: 11 ayda 336 bin 489 muayene gerçekleştirdik",
-          "summary": "Sağlık Bakanı Kemal Memişoğlu, Uzaktan Hasta Değerlendirme Sistemi kapsamında 11 ayda 336 bin 489 muayene yapıldığını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-memisoglundan-uzaktan-hasta-degerlendirme-sistemi-paylasimi-11-ayda-336-bin-489-muayene-gerceklestirdik-43429055"
+          "title": "Yoğun bakımda tepki çeken iddia: 4 aylık bebeğin emziğini ağzına bantlayıp \"İkide bir koyamam\" demiş",
+          "summary": "Hatay'da annesinin eve gittiği sırada yoğun bakımdaki 4 aylık bebeğinin emziğinin bantla ağzına sabitlendiğini ve ellerinin bağlandığını öne süren Koçak ailesi o anları kaydetti. Aile, \"Başka çocuklar zarar görmesin\" diyerek şikayetçi olacak.",
+          "source": "https://www.hurriyet.com.tr/gundem/yogun-bakimda-tepki-ceken-iddia-4-aylik-bebegin-emzigini-agzina-bantlayip-ikide-bir-koyamam-demis-43429486"
         },
         {
-          "title": "Yarıyıl tatili ertelenecek mi? Bakan Tekin’den iddialara ilişkin açıklama",
-          "summary": "Milli Eğitim Bakanı Yusuf Tekin, \"Şu an için ara tatilleri kaldırmak gündemimizde yok ama bu yıl da yine Ramazan Bayramı ile ikinci yarıyıldaki ara tatili birleştirmiş olduk biz kendi akademik takvimimizde.\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/yariyil-tatili-ertelenecek-mi-bakan-tekinden-iddialara-iliskin-aciklama-43429041"
+          "title": "Devlet Bahçeli: Barışın merkezi Ankara",
+          "summary": "Milliyetçi Hareket Partisi (MHP) Genel Başkanı Devlet Bahçeli, \"Barış Vizyon Belgesi\" ile çağrı yaptı. Bahçeli, Ankara'nın barış merkezi olduğunu söyledi. MHP Genel Başkanı Devlet Bahçeli, Türkgün gazetesinde \"Barış Vizyon Belgesi\" adıyla bir yazı yayımladı.",
+          "source": "https://www.ntv.com.tr/turkiye/devlet-bahceli-barisin-merkezi-ankara-1757580"
         }
       ]
     },
     "dunya": {
-      "text": "İranlı yetkili: ABD, Tahran'a doğrudan görüşme teklifinde bulundu. Trump çip kısıtlaması tasarısını imzalamayacak. Trump'tan çarpıcı 'Fed' açıklaması: ABD'nin en tehlikeli düşmanı. Sırbistan'da Öğrenci Hareketi sandıktan yüzde 83.75'lik zaferle çıktı. Google'dan 'Gemini' kararı: Kullanımı kısıtlayacak. Ege'de art arda depremler. Sırbistan'da Öğrenci Listesi'nin adayı Saicic, cumhurbaşkanı seçiminde zaferini ilan etti.",
+      "text": "ABD'den Küba'ya hava saldırısı. ABD Küba’ya saldırdı, gözler bu isimlere çevrildi: Trump’ın karşısındaki 10 kilit güç! Washington’ın asıl planı ne? Sırada ne var?. Gucci CEO'su: Kar uğruna tüketiciyi kandırdık. Küba'nın elindeki en büyük koz: Guantanamo! Saldırmaya yeltenirlerse sonuçları öngörülemez... Çin'e 162 milyon dolarlık Nvidia çipi sevkiyatı. Singapur'da Megaspeed davası başladı. Beyrut'ta art arda patlamalar. Yeni kedi türü keşfedildi: 100 yıldır böylesi görülmedi.",
       "items": [
         {
-          "title": "İranlı yetkili: ABD, Tahran'a doğrudan görüşme teklifinde bulundu",
-          "summary": "ABD Başkan Yardımcısı JD Vance'in İran'a doğrudan müzakere teklifinde bulunduğu, Tahran yönetiminin ise henüz yanıt vermediği bildirildi. ABD Başkan Yardımcısı JD Vance'in diplomatik çıkmazı aşmak ve çatışmaların yeniden başlamasını önlemek amacıyla İran'a doğrudan görüşme teklifinde bulunduğu bildirildi. Reuters'a konuşan üst düzey bir İranlı yetkili, Vance'in bu ayın başında ilettiği teklife Tahran yönetiminin henüz yanıt vermediğini söyledi.",
-          "source": "https://www.ntv.com.tr/dunya/iranli-yetkili-abd-tahrana-dogrudan-gorusme-teklifinde-bulundu-1757540"
+          "title": "ABD'den Küba'ya hava saldırısı",
+          "summary": "ABD Başkanı Donald Trump, Küba'ya önleyici saldırı başlattıklarını belirterek \"Havana limanında askeri tesisi ve deniz üssünü yok ettik.\" dedi. ABD Başkanı Donald Trump, Küba’ya karşı, \"insansız hava aracı ve füze programını ortadan kaldırmak için\" askeri saldırı başlattıklarını duyurdu ve \"Havana limanında askeri tesisi ve deniz üssünü yok ettik.\" dedi.",
+          "source": "https://www.ntv.com.tr/dunya/trump-kubaya-onleyici-saldiri-baslattik-1757585"
         },
         {
-          "title": "Trump çip kısıtlaması tasarısını imzalamayacak",
-          "summary": "ABD Başkanı Donald Trump, \"Çin'le ilişkilere zarar verir.\" diyerek çip ihracatı kısıtlamalarını sıkılaştıran tasarıyı imzalamayacağını, ancak düzenlemenin yasalaşmasına izin vereceğini açıkladı. ABD Başkanı Donald Trump, sosyal medya hesabından gelişmiş çiplerin ihracatına yönelik kısıtlamaları sıkılaştırmayı öngören yasa tasarısına ilişkin paylaşım yaptı.",
-          "source": "https://www.ntv.com.tr/dunya/trump-cip-kisitlamasi-tasarisini-imzalamayacak-1757549"
+          "title": "ABD Küba’ya saldırdı, gözler bu isimlere çevrildi: Trump’ın karşısındaki 10 kilit güç! Washington’ın asıl planı ne? Sırada ne var?",
+          "summary": "ABD’nin Küba hamlesinin ardından gözler bu kez ülkenin yönetim kadrosuna çevrildi. Washington’ın planında hangi isimler var, perde arkasında kimler söz sahibi? Castro ailesinden ordu yönetimine uzanan güç dengesi ve ABD’nin asıl hedefi, Küba’nın geleceğine ilişkin dikkat çeken soruları beraberinde getirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/abd-kubaya-saldirdi-gozler-bu-isimlere-cevrildi-trumpin-karsisindaki-10-kilit-guc-washingtonin-asil-plani-ne-sirada-ne-var-43429346"
         },
         {
-          "title": "Trump'tan çarpıcı 'Fed' açıklaması: ABD'nin en tehlikeli düşmanı",
-          "summary": "ABD Başkanı Donald Trump, ABD'nin dünyadaki en düşük faiz oranına sahip olması gerektiğini savunarak, ABD Merkez Bankasını (Fed) ülkenin \"en büyük ve en tehlikeli düşmanı\" olarak nitelendirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/trumptan-carpici-fed-aciklamasi-abdnin-en-tehlikeli-dusmani-43429121"
+          "title": "Gucci CEO'su: Kar uğruna tüketiciyi kandırdık",
+          "summary": "İtalyan moda devi Gucci, CEO Bellettini'nin şirket içi bir toplantıda sarf ettiği sözlerin sızdırılmasının ardından tüketici derneği Codacons tarafından İtalya Rekabet Kurumu'na şikayet edildi. İtalyan moda evi Gucci, CEO Francesca Bellettini'nin şirket içi bir toplantıda çanta maliyetleri ile satış fiyatları arasındaki farkı anlattığı video kaydının sızdırılmasının ardından inceleme talebiyle karşı karşıya.",
+          "source": "https://www.ntv.com.tr/dunya/gucci-ceosu-kar-ugruna-tuketiciyi-kandirdik-1757605"
         },
         {
-          "title": "Sırbistan'da Öğrenci Hareketi sandıktan yüzde 83.75'lik zaferle çıktı",
-          "summary": "Sırbistan'da ana muhalefetin boykot ettiği cumhurbaşkanlığı seçiminde, öğrenci hareketinin desteklediği Radomir Saiçiç, ilk resmi sonuçlara göre oyların yüzde 83.75'ini aldı. Sırbistan'da Başbakan ve cumhurbaşkanı olarak 12 yıl boyunca Sırbistan siyasetine yön veren Aleksandar Vuciç liderliğindeki ana muhalefet partisinin boykot ettiği cumhurbaşkanlığı seçiminin ilk resmi sonuçlarına göre öğrenci hareketinin desteklediği Radomir Saiçiç büyük zafer kazandı.",
-          "source": "https://www.ntv.com.tr/dunya/sirbistanda-ogrencilerin-destekledigi-aday-sandiktan-zaferle-cikti-1757539"
+          "title": "Küba'nın elindeki en büyük koz: Guantanamo! Saldırmaya yeltenirlerse sonuçları öngörülemez...",
+          "summary": "ABD Başkanı Donald Trump’ın Küba’ya yönelik \"önleyici\" askeri harekat başlattığını ve Havana Limanı’ndaki askeri bir tesisle tersanenin vurulduğunu duyurmasının ardından gözler, Washington’ın 1903’ten beri kontrolünde tuttuğu Guantanamo Körfezi Deniz Üssü’ne çevrildi. Stratejik konumu, 3 bin askeri personeli ve tartışmalı gözaltı kampıyla bilinen üssün statüsü, olası bir misilleme riski nedeniyle yeniden gündemin merkezine yerleşti.",
+          "source": "https://www.hurriyet.com.tr/dunya/kubanin-elindeki-en-buyuk-koz-guantanamo-saldirmaya-yeltenirlerse-sonuclari-ongorulemez-43429334"
         },
         {
-          "title": "Google'dan 'Gemini' kararı: Kullanımı kısıtlayacak",
-          "summary": "Google, yaygın olarak kullanılan kriptografik yöntemlerin güvenliğini zayıflatmak amacıyla Gemini yapay zeka modellerinin kullanılmasına yönelik kısıtlamaları sıkılaştıracağını duyurdu.",
-          "source": "https://www.hurriyet.com.tr/dunya/googledan-gemini-karari-kullanimi-kisitlayacak-43429119"
+          "title": "Çin'e 162 milyon dolarlık Nvidia çipi sevkiyatı. Singapur'da Megaspeed davası başladı",
+          "summary": "Singapur, Nvidia çipleri taşıyan 160 milyon doları aşkın sunucuyu yasa dışı yollarla elden çıkardığı gerekçesiyle bulut bilişim şirketi Megaspeed'e dava açtı. Singapur savcıları, bulut bilişim şirketi Megaspeed'i yasa dışı yollarla edinilen 576 sunucunun transferine karışmakla suçladı. Toplam değeri 160 milyon doları aşan bu sunucularda Nvidia çipleri yer alıyor. Megaspeed böylece Çin'e çip kaçakçılığı şüphesiyle ilk kez hakim karşısına çıktı.",
+          "source": "https://www.ntv.com.tr/dunya/cine-162-milyon-dolarlik-nvidia-cipi-sevkiyati-singapurda-megaspeed-davasi-basladi-1757588"
         },
         {
-          "title": "Ege'de art arda depremler",
-          "summary": "Ege Denizi'nde, Girit adası açıklarında bir buçuk saat içinde 4.8 ve 5.00 büyüklüğünde üç deprem meydana geldi. Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) Deprem Dairesi'nin verilerine göre Ege Denizi'nde 4.8 büyüklüğündeki ilk deprem saat 00.06'da meydana geldi. Ardından 01.04'te 5.00 ve 01.30'da yine 4.8 büyüklüğünde sarsıntılar oldu. Girit Adası'nın kuzey doğusundaki sarsıntıların derinliği ise sırasıyla 7, 0.76 ve 06.48 kilometre olarak kaydedildi.",
-          "source": "https://www.ntv.com.tr/dunya/egede-5-buyuklugunde-deprem-1757547"
+          "title": "Beyrut'ta art arda patlamalar",
+          "summary": "Lübnan'ın başkenti Beyrut'un güneyindeki Dahiye bölgesi art arda meydana gelen patlamalarla sarsıldı. Hizbullah, bölgeden yoğun dumanların yükselmesine neden olan patlamaların bir fabrikada çıkan yangından kaynaklandığını belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/beyrutta-art-arda-patlamalar-43429263"
         },
         {
-          "title": "Sırbistan'da Öğrenci Listesi'nin adayı Saicic, cumhurbaşkanı seçiminde zaferini ilan etti",
-          "summary": "Sırbistan'da Öğrenci Listesi'nin adayı akademisyen Radomir Saicic, erken cumhurbaşkanı seçiminde resmi olmayan ilk sonuçlara göre zafer ilan etti.",
-          "source": "https://www.hurriyet.com.tr/dunya/sirbistanda-ogrenci-listesinin-adayi-saicic-cumhurbaskani-seciminde-zaferini-ilan-etti-43429082"
+          "title": "Yeni kedi türü keşfedildi: 100 yıldır böylesi görülmedi",
+          "summary": "Bolivya'nın And Dağları'nda yürütülen genetik araştırmalar, kedigiller ailesinin daha önce bilinmeyen bir üyesini ortaya çıkardı. Leopardus tilcayo adı verilen hayvan, 100 yılı aşkın süredir bilim insanları tarafından tanımlanan ilk yeni kedi türü oldu.",
+          "source": "https://www.hurriyet.com.tr/dunya/yeni-kedi-turu-kesfedildi-100-yildir-boylesi-gorulmedi-43429253"
         }
       ]
     },
     "ekonomi": {
-      "text": "Türkiye'nin en hızlı büyüyen üç şehri: Biri ortalamanın üzerinde büyüdü, diğeri deprem bölgesinden çıktı…. TÜGİAD Ege’de hedefler büyük. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. 5’inci buluşma Kuşadası’nda. Aynı masada buluştular. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz. SPK'den 3 kişiye geçici işlem yasağı.",
+      "text": "Ekonomi Koordinasyon Kurulu toplandı. Türkiye'nin en hızlı büyüyen üç şehri: Biri ortalamanın üzerinde büyüdü, diğeri deprem bölgesinden çıktı…. TÜGİAD Ege’de hedefler büyük. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. 5’inci buluşma Kuşadası’nda. Aynı masada buluştular. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz.",
       "items": [
+        {
+          "title": "Ekonomi Koordinasyon Kurulu toplandı",
+          "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında Ekonomi Koordinasyon Kurulu (EKK) toplandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/ekonomi-koordinasyon-kurulu-ekk-toplandi-43429282"
+        },
         {
           "title": "Türkiye'nin en hızlı büyüyen üç şehri: Biri ortalamanın üzerinde büyüdü, diğeri deprem bölgesinden çıktı…",
           "summary": "Türkiye ortalamasının çok üzerinde büyüme kaydeden Kırıkkale, 2025’te 80 ili geride bırakarak ilk sıraya yerleşti. Kırıkkale’yi Çorum ve 6 Şubat depremlerinin ardından yeniden yapılanma sürecindeki Hatay takip etti. Peki, bu üç ili zirveye taşıyan ne oldu? Kırıkkale Üniversitesi’nden Prof. Dr. Eda Yeşil, Çorum Ticaret ve Sanayi Odası Başkanı Gökhan Kerman ve Hatay Ticaret ve Sanayi Odası Başkanı Hikmet Çinçin, büyümenin nedenlerini ve kentleri bekleyen fırsatları anlattı.",
@@ -115,57 +120,57 @@
           "title": "Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz",
           "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti. Cumhurbaşkanı Erdoğan, \"Türkiyesiz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını biliyoruz. Büyümenin lokomotifi olarak gördüğümüz üretim ve ihracat noktasında özellikle yatırımların önündeki engellerin kaldırılmasını destekliyoruz. Bu yönde geliştirdiğimiz politikaları kararlılıkla uyguluyoruz\" dedi.",
           "source": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-g20-zirvesinde-onemli-aciklamalar-43414332"
-        },
-        {
-          "title": "SPK'den 3 kişiye geçici işlem yasağı",
-          "summary": "Sermaye Piyasası Kurulu (SPK), 3 kişi hakkında 6 ay süreyle geçici işlem yasağı uygulanmasına karar verdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/spkden-3-kisiye-gecici-islem-yasagi-43409763"
         }
       ]
     },
     "spor": {
-      "text": "Fenerbahçe'den Sörloth harekatı: Lukaku için ayrılık kesinleşti!. Beşiktaş'ta kritik saatler: Rrahmani için yeni temas!. Beşiktaş'ta hedef Italiano'nun eski öğrencisi!. Arda Güler'den Kırıkkale FK'lı futbolcuya moral mesajı!. Galatasaray - Fenerbahçe arasında olaylı final: Aziz Yıldırım tribüne çıktı, Derbi ertelendi!. Coventry City 1-3 Chelsea (Premier Lig). Halkbank Kadınlar Türkiye Kupası finali ertelendi!.",
+      "text": "Fenerbahçe Tarfin EuroLeague'de Panathinaikos'u ağırlayacak!. Fenerbahçe'nin kapısını yeniden çaldılar! Transfer fırsatı değerlendiriliyor. Alperen Şengün'ün muhteşem performansı galibiyete yetmedi. Nicolo Zaniolo'dan transfer açıklaması: 'Ne olacağı belli olmaz!'. Samsunspor Başkanı Yıldırım'dan transfer sözleri: 'Bu kulübe alt lige düşürmek için gelmedim!'. Beşiktaş'ın eski golcüsü Galatasaray'a önerildi! Transfer fırsatı yaklaşıyor. Milot Rashica'ya Süper Lig'den talip çıktı!.",
       "items": [
         {
-          "title": "Fenerbahçe'den Sörloth harekatı: Lukaku için ayrılık kesinleşti!",
-          "summary": "Fenerbahçe'nin Atletico Madrid forması giyen Norveçli golcü Alexander Sörloth için harekete geçtiği öne sürüldü. Romelu Lukaku'nun ise takımdan ayrılmasının kesinleştiği iddia edildi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-sorloth-harekati-lukaku-icin-ayrilik-kesinlesti-43429036"
+          "title": "Fenerbahçe Tarfin EuroLeague'de Panathinaikos'u ağırlayacak!",
+          "summary": "EuroLeague'in 20. haftasında Fenerbahçe Tarfin, yarın Yunanistan temsilcisi Panathinaikos'u konuk edecek.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfin-euroleaguede-panathinaikosu-agirlayacak-43429493"
         },
         {
-          "title": "Beşiktaş'ta kritik saatler: Rrahmani için yeni temas!",
-          "summary": "Beşiktaş ile Napoli, Amir Rrahmani transferi için önümüzdeki saatlerde yeni bir görüşme yapacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-kritik-saatler-rrahmani-icin-yeni-temas-43429032"
+          "title": "Fenerbahçe'nin kapısını yeniden çaldılar! Transfer fırsatı değerlendiriliyor",
+          "summary": "Fenerbahçe, ara transfer sezonunda sol kanat bölgesine takviye yapmak istiyor. Bu bağlamda sarı lacivertlilere 2. kez Premier Lig'in yıldızı önerildi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-kapisini-yeniden-caldilar-transfer-firsati-degerlendiriliyor-43429305"
         },
         {
-          "title": "Beşiktaş'ta hedef Italiano'nun eski öğrencisi!",
-          "summary": "Beşiktaş, teknik direktör Vincenzo Italiano'nun Fiorentina'dan eski öğrencisi Nico Gonzalez'i gündemine aldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasta-hedef-italianonun-eski-ogrencisi-43428984"
+          "title": "Alperen Şengün'ün muhteşem performansı galibiyete yetmedi",
+          "summary": "NBA'de milli oyuncu Alperen Şengün'ün 36 sayı attığı maçta Houston Rockets, Oklahoma City Thunder'a 119-102 yenildi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengunun-muhtesem-performansi-galibiyete-yetmedi-43429442"
         },
         {
-          "title": "Arda Güler'den Kırıkkale FK'lı futbolcuya moral mesajı!",
-          "summary": "Real Madrid'de forma giyen milli futbolcu Arda Güler, TFF 3. Lig 2. Grup'ta mücadele eden Kırıkkale FK'nın uzun süren sakatlığını atlatan oyuncusu Enes Şanlı'ya sosyal medyadan destek mesajı gönderdi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/arda-gulerden-kirikkale-fkli-futbolcuya-moral-mesaji-43428986"
+          "title": "Nicolo Zaniolo'dan transfer açıklaması: 'Ne olacağı belli olmaz!'",
+          "summary": "Udinese forması giyen ve Juventus ile adı geçen Nicolo Zaniolo, transfer haberlerine cevap verdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/nicolo-zaniolodan-transfer-aciklamasi-ne-olacagi-belli-olmaz-43429357"
         },
         {
-          "title": "Galatasaray - Fenerbahçe arasında olaylı final: Aziz Yıldırım tribüne çıktı, Derbi ertelendi!",
-          "summary": "Halkbank Kadınlar Türkiye Kupası finalinde Galatasaray ile Fenerbahçe arasında oynanan karşılaşma taraftarların çıkardığı olaylardan dolayı ertelendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-fenerbahce-arasinda-olayli-final-aziz-yildirim-tribune-cikti-derbi-ertelendi-43428970"
+          "title": "Samsunspor Başkanı Yıldırım'dan transfer sözleri: 'Bu kulübe alt lige düşürmek için gelmedim!'",
+          "summary": "Samsunspor Başkanı Yüksel Yıldırım, “Hatalarımızı düzelteceğiz. Eksiklerimizi biliyoruz, gerekli analizlerimizi yaptık ve takımımızı güçlendirmek için bu kış transfer döneminde çalışmalarımızı aralıksız sürdürüyoruz. Bu süreçte duygusal değil, akılcı kararlar alacağız. Gereken her adımı atmaktan çekinmeyeceğiz. Bu devre arasında iyi ve gerekli transferler için gereken her hamleyi yapacağız. Hiç kimsenin bundan şüphesi olmasın” dedi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/samsunspor-baskani-yildirimdan-transfer-sozleri-bu-kulube-alt-lige-dusurmek-icin-gelmedim-43429331"
         },
         {
-          "title": "Coventry City 1-3 Chelsea (Premier Lig)",
-          "summary": "İngiltere Premier Lig'in 17. haftasında Chelsea, deplasmanda Coventry'i 3-1 mağlup etti.",
-          "source": "https://www.hurriyet.com.tr/sporarena/coventry-city-1-3-chelsea-premier-lig-43428949"
+          "title": "Beşiktaş'ın eski golcüsü Galatasaray'a önerildi! Transfer fırsatı yaklaşıyor",
+          "summary": "Galatasaray, hücum bölgesine yapılacak transferler için kolları sıvadı. Bu bağlamda sarı kırmızılılara, Beşiktaş'ın eski golcüsü önerildi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktasin-eski-golcusu-galatasaraya-onerildi-transfer-firsati-yaklasiyor-43429226"
         },
         {
-          "title": "Halkbank Kadınlar Türkiye Kupası finali ertelendi!",
-          "summary": "Halkbank Kadınlar Türkiye Kupası finalinde Galatasaray ile Fenerbahçe arasında oynanan karşılaşma taraftarların çıkardığı olaylardan dolayı ertelendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/halkbank-kadinlar-turkiye-kupasi-finali-ertelendi-43428942"
+          "title": "Milot Rashica'ya Süper Lig'den talip çıktı!",
+          "summary": "Bu sezon Beşiktaş'ta forma şansı bulmakta zorlanan Milot Rashica'ya Süper Lig'den talip çıktı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/milot-rashicaya-super-ligden-talip-cikti-43429252"
         }
       ]
     },
     "teknoloji": {
-      "text": "288'inci uzay yürüyüşü 6 saat 9 dakika sürdü. Google'dan yapay zekaya kriptografi kısıtlaması. Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi. Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''. Ne direksiyonu ne pedalı var. Sahibine kendi kendine gitti. 400 kilometre yüksekte \"klima\" tamir ettiler. Ekşi Sözlük'e siber saldırı: IP adresleri ve bazı özel mesajlar ele geçirildi.",
+      "text": "TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonları kabul testlerini başarıyla tamamladı. 288'inci uzay yürüyüşü 6 saat 9 dakika sürdü. Google'dan yapay zekaya kriptografi kısıtlaması. Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi. Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''. Ne direksiyonu ne pedalı var. Sahibine kendi kendine gitti. 400 kilometre yüksekte \"klima\" tamir ettiler.",
       "items": [
+        {
+          "title": "TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonları kabul testlerini başarıyla tamamladı",
+          "summary": "Savunma Sanayii Başkanı Haluk Görgün, ROKETSAN tarafından geliştirilen TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonlarının kabul testlerini tamamladığını duyurdu. Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, TAYFUN füze ailesinin Blok-2 versiyonuyla salvo atışlı kafile kabul testi gerçekleştirildiğini, Blok-3'ün kafile kabul testinin de başarıyla tamamlandığını açıkladı.",
+          "source": "https://www.ntv.com.tr/teknoloji/tayfun-balistik-fuzesinin-blok-2-ve-blok-3-versiyonlari-kabul-testlerini-basariyla-tamamladi-1757608"
+        },
         {
           "title": "288'inci uzay yürüyüşü 6 saat 9 dakika sürdü",
           "summary": "Uluslararası Uzay İstasyonu'nda görevli iki astronotun, arızalanan dış soğutma pompasını değiştirmek için çıktığı ikinci uzay yürüyüşü 6 saat 9 dakika sürdü. Uluslararası Uzay İstasyonu'nda (ISS) görev yapan Kanadalı astronot Joshua Kutryk ile NASA astronotu Anil Menon, beklenmedik şekilde arızalanan soğutma sistemini tamir etmek için dün ikinci kez uzay yürüyüşü yaptı. 6 saat 9 dakika süren çalışmada iki astronot, istasyonun dış soğutma devrelerinden birinde arızalanan pompa modülünü değiştirmek için çalıştı.",
@@ -195,11 +200,6 @@
           "title": "400 kilometre yüksekte \"klima\" tamir ettiler",
           "summary": "ABD ve Kanadalı astronotlar, Uluslararası Uzay İstasyonu'nun kritik sistemlerini soğutmak için kullanılan \"klima\" sistemini onarmak için 6 saat 20 dakikalık uzay yürüyüşü yaptı. Dünya yörüngesine yerleştirilmiş en büyük insan yapımı nesne olan Uluslararası Uzay İstasyonu'nda (ISS) görev yapan astronotlar, kritik bir uzay yürüyüşü yaptı.",
           "source": "https://www.ntv.com.tr/teknoloji/400-kilometre-yuksekte-klima-tamir-ettiler-1757130"
-        },
-        {
-          "title": "Ekşi Sözlük'e siber saldırı: IP adresleri ve bazı özel mesajlar ele geçirildi",
-          "summary": "Ekşi Sözlük, sistemlerinde veri ihlali yaşandığını açıkladı. Ele geçirilen bilgiler arasında kullanıcıların IP bilgileri ve şikayet edilmiş bazı özel mesajlar da bulunuyor. Ekşi Sözlük, siber korsanların hedefi oldu. Platformdan yapılan açıklamada siteye üye kullanıcıların bazı verilerinin ele geçirildiği bildirildi. Yapılan incelemede sızıntının 21 Aralık günü saat 04.03 sıralarında yaşandığı belirlendi.",
-          "source": "https://www.ntv.com.tr/teknoloji/galeri-eksi-sozluke-siber-saldiri-ip-adresleri-ve-bazi-ozel-mesajlar-ele-gecirildi-1757178"
         }
       ]
     },
@@ -244,8 +244,13 @@
       ]
     },
     "magazin": {
-      "text": "Rafet El Roman evleniyor. Düğün tarihi sene başında belli olacak. Bekar olduğumu nereden biliyorsun. Merve Dizdar'dan güldüren paylaşım: 5 dakikada çocuğunu uyutmuş gururlu bir anne. Sorular yanıtsız kaldı. Yatırımı kıyafete değil mutfağa yapıyorum. Balıkçıda 5 saat. Zeynep Alkan: Babamla tiyatro oyunu yazıyoruz.",
+      "text": "Gonca Vuslateri: Evlilikte saygı önemli. Rafet El Roman evleniyor. Düğün tarihi sene başında belli olacak. Bekar olduğumu nereden biliyorsun. Merve Dizdar'dan güldüren paylaşım: 5 dakikada çocuğunu uyutmuş gururlu bir anne. Sorular yanıtsız kaldı. Yatırımı kıyafete değil mutfağa yapıyorum. Balıkçıda 5 saat.",
       "items": [
+        {
+          "title": "Gonca Vuslateri: Evlilikte saygı önemli",
+          "summary": "Gonca Vuslateri, ‘Melis İşiten ile Zaten Şov’a konuk oldu.",
+          "source": "https://www.hurriyet.com.tr/kelebek/televizyon/evlilikte-saygi-onemli-43429405"
+        },
         {
           "title": "Rafet El Roman evleniyor. Düğün tarihi sene başında belli olacak",
           "summary": "Rafet El Roman önceki gün Nişantaşı City’s’de görüntülendi.",
@@ -275,11 +280,6 @@
           "title": "Balıkçıda 5 saat",
           "summary": "Türkiye sevgisiyle bilinen dünyaca ünlü model Naomi Campbell, İstanbul’da görüntülendi.",
           "source": "https://www.hurriyet.com.tr/kelebek/televizyon/balikcida-5-saat-43418733"
-        },
-        {
-          "title": "Zeynep Alkan: Babamla tiyatro oyunu yazıyoruz",
-          "summary": "Zeynep Alkan önceki gün Etiler Akmerkez’deydi.",
-          "source": "https://www.hurriyet.com.tr/kelebek/stil/zeynep-alkan-babamla-tiyatro-oyunu-yaziyoruz-43418487"
         }
       ]
     }
