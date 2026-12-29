@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-28T16:00:03.143Z",
+  "generatedAt": "2026-12-29T04:00:04.384Z",
   "categories": {
     "gundem": {
-      "text": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız. Prof. Dr. Medaim Yanık İstanbul'da düzenlenen törenle uğurlandı. Esenyurt'ta 11 katlı bina yıkım sırasında yola çöktü. Bir gün önce başvurdu, \"Göçük tehlikesi yok\" denildi: Çöken binada 5 temel teknik eksiklik. 2 haftada yüzde 4'lük düşüş. Baraj doluluk oranlarında son durum. Esenyurt'taki 11 katlı binanın devrilme anı. ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\".",
+      "text": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı. Şemdinli’de yıldırım paniği. 3 evde yangın çıktı, 15 kişi ölümden döndü. Özgür Özel'den cumhurbaşkanı adayı açıklaması. \"En güçlü aday kimse o olacak\". Otoparkta yangın paniği. 4 araç zarar gördü, 20 TIR yanmaktan kurtarıldı. Sağlık hizmetlerinde yeni denetim modeli Resmi Gazete’de. Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik. Sağlık turizminde yönetmelik değişikliği Resmî Gazete’de yayımlandı.",
       "items": [
         {
-          "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
-          "summary": "AK Parti Sözcüsü Ömer Çelik, ABD'nin Küba'ya saldırısına yönelik, \"Bu saldırıların ilkesel olarak karşısındayız.\" diyerek tepki gösterdi. AK Parti Merkez Yürütme Kurulu (MYK), Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan'ın başkanlığında toplandı. Saat 15.40'ta AK Parti Genel Merkezi'nde başlayan toplantı sonrası AK Parti Sözcüsü Ömer Çelik açıklamalarda bulundu. Ömer Çelik'in buradaki konuşmasından öne çıkanlar şu şekilde: \"Bu sabah da yeni bir savaşla uyandık. İnşallah daha kötülerini görmeyiz.",
-          "source": "https://www.ntv.com.tr/turkiye/abdnin-kubaya-saldirisi-omer-celik-ilkesel-olarak-karsisindayiz-1757661"
+          "title": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı",
+          "summary": "Fatih’te denizde bulunan cenaze Adli Tıp Kurumu'na kaldırılırken, bu kişinin 79 yaşındaki Niyazı Satılmış olduğu belirlendi. Cibali Mahallesi Haliç kıyısında sahilde yürüyenler, suyun yüzeyinde hareketsiz şekilde bir kişiyi gördü. İhbar üzerine olay yerine polis ve sağlık ekipleri sevk edildi. Ekipler, suyun yüzeyindeki kişiyi karaya çıkardı. Sağlık ekiplerinin kontrollerinde kişinin hayatını kaybettiği belirlendi. Polis ekiplerinin yaptığı incelemede hayatını kaybeden kişinin Niyazi Satılmış olduğu tespit edildi.",
+          "source": "https://www.ntv.com.tr/turkiye/fatihte-denizde-bulunan-ceset-yasli-adama-ait-cikti-1757703"
         },
         {
-          "title": "Prof. Dr. Medaim Yanık İstanbul'da düzenlenen törenle uğurlandı",
-          "summary": "Hayatını kaybeden İbn Haldun Üniversitesi Öğretim Üyesi Prof. Dr. Medaim Yanık (56) için Marmara Üniversitesi İlahiyat Fakültesi Camii'nde cenaze namazı kılındı. Yanık'ın naaşı yarın Yalova'da toprağa verilecek.",
-          "source": "https://www.hurriyet.com.tr/gundem/prof-dr-medaim-yanik-istanbulda-duzenlenen-torenle-ugurlandi-43429923"
+          "title": "Şemdinli’de yıldırım paniği. 3 evde yangın çıktı, 15 kişi ölümden döndü",
+          "summary": "Hakkari’nin Şemdinli ilçesine bağlı Güzelkonak köyünde yıldırım düşmesi sonucu toplam 15 kişinin yaşadığı üç evde yangın çıktı. Edinilen bilgilere göre, akşam saatlerinde Güzelkonak köyünde Hamza Demir’e ait eve yıldırım düştü. Yıldırımın etkisiyle evlerin camları kırılırken, iki katlı binada bulunan iki ev ile tek katlı bir evde yangın çıktı. Yıldırımın düşmesiyle büyük korku ve paniğe kapılan 15 kişi ölümden döndü.",
+          "source": "https://www.ntv.com.tr/turkiye/semdinlide-yildirim-panigi-3-evde-yangin-cikti-15-kisi-olumden-dondu-1757699"
         },
         {
-          "title": "Esenyurt'ta 11 katlı bina yıkım sırasında yola çöktü",
-          "summary": "İstanbul Esenyurt'ta kentsel dönüşüm kapsamında yıkımı yapılan 11 katlı bina aniden çöktü. Araçlar D-100 Karayolu'na doğru devrilen binanın enkazı altında kalmaktan son anda kurtuldu. İstanbul'un Esenyurt ilçesi Mevlana Mahallesi D-100 Karayolu üzerinde bulunan kentsel dönüşüm nedeniyle kontrollü yıkımı yapılan 11 katlı binanın bir kısmı saat 14.00 sıralarında yola doğru çöktü. İhbar üzerine olay yerine ekipler sevk edildi. D-100 yönüne çöken binanın molozları, çevreye yayılarak bazı araçlara zarar verdi.",
-          "source": "https://www.ntv.com.tr/turkiye/esenyurtta-11-katli-bina-yikim-sirasinda-yola-coktu-1757648"
+          "title": "Özgür Özel'den cumhurbaşkanı adayı açıklaması. \"En güçlü aday kimse o olacak\"",
+          "summary": "2023 yılındaki Cumhurbaşkanlığı seçimlerini yanlış aday tercihi nedeniyle kaybettiklerini belirten Yeni Parti Genel Başkanı Özgür Özel, \"Bizim kazanacak adayı çıkarmamız lazım.\" dedi. Karar TV yayınına katılan Yeni Parti Genel Başkanı Özgür Özel, \"Cumhurbaşkanı Adayı kim olacak?\" sorusuna yanıt verdi. 2023 yılındaki Cumhurbaşkanlığı seçimini yanlış aday seçimi nedeniyle kaybettiklerini, bir daha aynı hatayı yapmayacaklarını söyleyen Özel, “En güçlü aday kimse o olacak.",
+          "source": "https://www.ntv.com.tr/turkiye/ozgur-ozelden-cumhurbaskani-adayi-aciklamasi-en-guclu-aday-kimse-o-olacak-1757698"
         },
         {
-          "title": "Bir gün önce başvurdu, \"Göçük tehlikesi yok\" denildi: Çöken binada 5 temel teknik eksiklik",
-          "summary": "Zonguldak'ta 1 kişinin öldüğü, 1 kişinin yaralandığı bina çökmesine ilişkin 14 sayfalık bilirkişi raporu tamamlandı. Raporda metrekareye 101,8 kilogram yağışa rağmen çalışmaların sürdüğü, ruhsatsız yıkım yapıldığı ve yüzeysel gözlemle yetinildiği belirtildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bir-gun-once-basvurdu-gocuk-tehlikesi-yok-denildi-coken-binada-5-temel-teknik-eksiklik-43429903"
+          "title": "Otoparkta yangın paniği. 4 araç zarar gördü, 20 TIR yanmaktan kurtarıldı",
+          "summary": "Çorum'da otoparkta park halindeki traktörde çıkan yangın, 2 TIR ve 1 kamyona sıçradı. Yangında 4 araç zarar görürken, itfaiye ekiplerinin müdahalesiyle 20 TIR yanmaktan son anda kurtarıldı. Yangın, Yıldızhan Mahallesi'ndeki 9 No'lu Taşıyıcılar Kooperatifine ait otoparkta çıktı. Edinilen bilgiye göre, park halindeki bir traktörde henüz belirlenemeyen bir nedenle yangın çıktı. Kısa sürede büyüyen alevler, traktörün yakınında park halinde bulunan 2 TIR ve 1 kamyona sıçradı.",
+          "source": "https://www.ntv.com.tr/turkiye/otoparkta-yangin-panigi-4-arac-zarar-gordu-20-tir-yanmaktan-kurtarildi-1757697"
         },
         {
-          "title": "2 haftada yüzde 4'lük düşüş. Baraj doluluk oranlarında son durum",
-          "summary": "İstanbul Su ve Kanalizasyon İdaresi (İSKİ) tarafından 28 Aralık tarihli güncel baraj doluluk oranları yayımlandı. İstanbul barajlarında son 2 haftada yüzde 4'lük düşüş yaşandı. İstanbul'da yağışların son 2 hafta öncesine göre azalması ve artan su tüketimi, su rezervlerini doğrudan etkilemeye başladı. İSKİ tarafından açıklanan son verilere göre barajlardaki genel doluluk oranı son iki hafta içinde yüzde 4 oranında gerileyerek düşüşe geçti.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-2-haftada-yuzde-4luk-dusus-baraj-doluluk-oranlarinda-son-durum-1757642"
+          "title": "Sağlık hizmetlerinde yeni denetim modeli Resmi Gazete’de",
+          "summary": "Hastanelerin denetimine ilişkin yeni model, Resmi Gazete'de yayımlanarak yürürlüğe girdi. Yeni sistemde sağlık tesisleri yıllık 100 puan üzerinden değerlendirilecek. \"Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik\", Resmi Gazete’de yayımlanarak yürürlüğe girdi. Yönetmelik kapsamında yeni denetim modelinin veri, kalite ve bilim temelleri üzerine kurulması öngörüldü. Sağlık tesisleri, Bakanlığın bilgi sistemlerine kaydedilen veriler üzerinden yıl boyunca takip edilecek.",
+          "source": "https://www.ntv.com.tr/turkiye/saglik-hizmetlerinde-yeni-denetim-modeli-resmi-gazetede-1757693"
         },
         {
-          "title": "Esenyurt'taki 11 katlı binanın devrilme anı",
-          "summary": "Esenyurt’ta kentsel dönüşüm kapsamında yıkımı yapılan bina devrildi. Binanın bir kısmı yola doğru çöktü. İhbar üzerine olay yerine ekipler sevk edilirken, yol trafiğe kapatıldı.",
-          "source": "https://www.ntv.com.tr/turkiye/video-esenyurttaki-16-katli-binanin-devrilme-ani-1757655"
+          "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+          "summary": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Değişiklik Yapılmasına Dair Yönetmelik, Resmi Gazete’de yayımlanarak yürürlüğe girdi. Türkiye’nin uluslararası sağlık turizmindeki güvenilirliğinin pekiştirilmesinin hedeflendiği düzenleme ile USHAŞ’ın koordine eden, düzenleyen ve rehberlik eden stratejik yapısı daha güçlü hale getirildi; sektördeki tüm aktörlerin çalışma prensiplerinin daha şeffaf, denetlenebilir ve hasta odaklı bir yapıya kavuşması sağlandı.",
+          "source": "https://www.ntv.com.tr/turkiye/uluslararasi-saglik-turizmi-ve-turistin-sagligi-yonetmeliginden-degisiklik-1757692"
         },
         {
-          "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
-          "summary": "Trump yönetimi bu yıl üçüncü kez askeri müdahalede bulundu; yeni hedef Küba oldu. Küba Devlet Başkanı Díaz-Canel, \"Her türlü saldırganlığı püskürtmeye hazırız\" mesajı verdi.",
-          "source": "https://www.ntv.com.tr/turkiye/video-abdden-kubaya-saldiri-her-saldiriyi-puskurtmeye-haziriz-1757659"
+          "title": "Sağlık turizminde yönetmelik değişikliği Resmî Gazete’de yayımlandı",
+          "summary": "\"Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Değişiklik Yapılmasına Dair Yönetmelik\" Resmi Gazete’de yayımlanarak yürürlüğe girdi.",
+          "source": "https://www.hurriyet.com.tr/gundem/saglik-turizminde-yonetmelik-degisikligi-resmi-gazetede-yayimlandi-43430119"
         }
       ]
     },
     "dunya": {
-      "text": "Trump: Küba yönetimi bölgeyi terörize ediyordu. ABD'den Küba'daki vatandaşlarına uyarı. Küba saldırısına dünyadan tepki yağdı. Rusya, Çin, İran ve Güney Afrika ABD'nin Küba saldırısını kınadı. KKTC'de BM helikopterinden ihlal. Türk F-16'ları havalandı. Ege Denizi beşik gibi sallanıyor! 24 saatte 38 deprem. 19 kişiyi öldürmüştü. Japonya'da huzurevi katliamının failine idam cezası.",
+      "text": "Bazı hava yolu şirketleri Küba uçuşlarını askıya aldı. Yunanistan'da grip ve Covid-19 salgını. Hastanelerde maske zorunluluğu başladı. Küba'da ABD'nin saldırısı protesto edildi. ABD ordusu İran'a ait insansız deniz aracını vurdu. Küba Devlet Başkanı Diaz-Canel'den ABD'nin iddialarına yanıt. \"Amerika'ya tehdit değiliz\". 19 kişiyi öldürmüştü. Japonya'da huzurevi katliamının failine idam cezası. ABD'nin saldırısının ardından Kübalılar yaşadıklarını anlattı: Alarm ya da siren çalmadı.",
       "items": [
         {
-          "title": "Trump: Küba yönetimi bölgeyi terörize ediyordu",
-          "summary": "ABD Başkanı Donald Trump, Küba'ya saldırı sonrası açıklamasında ''Küba yönetimi bölgeyi terörize ediyordu.'' dedi. ABD Başkanı Donald Trump, Küba'nın başkenti Havana'ya düzenlenen hava saldırılarının ardından yeni açıklamalarda bulundu. Hedef alınan tesislerin ABD topraklarına doğrudan tehdit oluşturduğunu iddia eden Trump, operasyon kapsamında hedeflenen tüm binaların imha edildiğini söyledi.",
-          "source": "https://www.ntv.com.tr/dunya/trump-kuba-yonetimi-bolgeyi-terorize-ediyordu-1757665"
+          "title": "Bazı hava yolu şirketleri Küba uçuşlarını askıya aldı",
+          "summary": "ABD'nin Küba'ya yönelik saldırısı ve hava sahası kısıtlamalarının ardından bazı hava yolu şirketleri, ada ülkesine düzenlediği uçuşları askıya aldı. Ulusal basına göre, Panamalı \"Copa Airlines\", Kolombiyalı \"Wingo\" ve Karayip merkezli \"Caribbean Airlines\", Küba uçuşlarıyla ilgili karar aldı. Söz konusu şirketler, ABD'nin Havana'daki askeri tesislere düzenlediği saldırı ve ada hava sahasına getirilen kısıtlamalar nedeniyle Küba uçuşlarını askıya aldı.",
+          "source": "https://www.ntv.com.tr/dunya/bazi-hava-yolu-sirketleri-kuba-ucuslarini-askiya-aldi-1757702"
         },
         {
-          "title": "ABD'den Küba'daki vatandaşlarına uyarı",
-          "summary": "ABD'nin Havana Büyükelçiliği, Küba'da bulunan Amerikan vatandaşlarına \"evlerinde kalma\" çağrısı yaptı.",
-          "source": "https://www.hurriyet.com.tr/dunya/abdden-kubadaki-vatandaslarina-uyari-43429957"
+          "title": "Yunanistan'da grip ve Covid-19 salgını. Hastanelerde maske zorunluluğu başladı",
+          "summary": "Grip ve Covid-19 salgınının yaşandığı Yunanistan'da hastanelerde maske zorunluluğu getirildi. Yunanistan Sağlık Bakanlığı, ülkedeki grip, Covid-19 ve diğer üst solunum yolları hastalıklarının artması nedeniyle hastanelerde personel, hasta ve ziyaretçilere maske zorunluluğu başlattı. Sağlık Bakanlığı verilerine göre, bir haftada Covid ve grip nedeniyle hastanelere 1340 yeni hasta yatışı kaydedildi. Grip ve Covid virüsünü aynı anda taşıyan hasta sayısında da bir önceki yıla göre yüzde 40 artış gözlemlendi.",
+          "source": "https://www.ntv.com.tr/dunya/yunanistanda-grip-ve-covid-19-salgini-hastanelerde-maske-zorunlulugu-basladi-1757701"
         },
         {
-          "title": "Küba saldırısına dünyadan tepki yağdı",
-          "summary": "ABD'nin Küba'ya yönelik askeri saldırısı Avrupa'dan Latin Amerika'ya kadar birçok ülkede tepkiyle karşılandı. Uluslararası hukukun ihlal edildiğine yönelik açıklamalar art arda gelirken Avrupa Birliği (AB) kurumlarının sessizliği dikkat çekti.",
-          "source": "https://www.hurriyet.com.tr/dunya/kuba-saldirisina-dunyadan-tepki-yagdi-43429928"
+          "title": "Küba'da ABD'nin saldırısı protesto edildi",
+          "summary": "Küba'da binlerce kişi, ABD'nin ülkeye yönelik saldırısına ve Washington yönetiminin politikalarına tepki göstermek amacıyla ABD Büyükelçiliği karşısındaki José Mart Anti-Emperyalist Meydanı'nda protesto gösterisi düzenledi.",
+          "source": "https://www.hurriyet.com.tr/dunya/kubada-abdnin-saldirisi-protesto-edildi-43430148"
         },
         {
-          "title": "Rusya, Çin, İran ve Güney Afrika ABD'nin Küba saldırısını kınadı",
-          "summary": "Rusya, Çin, İran ve Güney Afrika, ABD'nin Küba'ya yönelik hava saldırısını kınadı. Açıklamalarda \"uluslararası hukukun ihlali\" ifadesi kullanıldı. İran Dışişleri Bakanlığı Sözcüsü İsmail Bekayi, başkent Tahran'da düzenlediği haftalık basın toplantısında, ABD'nin Küba'ya yönelik hava saldırılarını kınadı. Bekayi yaptığı açıklamada, \"Bu suçu, bu saldırganlığı en güçlü şekilde kınıyoruz.\" dedi.",
-          "source": "https://www.ntv.com.tr/dunya/iran-ve-rusya-abdnin-kuba-saldirisini-kinadi-1757602"
+          "title": "ABD ordusu İran'a ait insansız deniz aracını vurdu",
+          "summary": "ABD ordusu, Hürmüz Boğazı'na mayın döşemeye çalıştığından şüphelenilen İran'a ait bir insansız deniz aracını (İDA) imha ettiğini açıkladı. Ayrıca UKMTO, bir tankerin de vurulduğu bildirildi. ABD Merkez Kuvvetler Komutanlığı (CENTCOM), Hürmüz Boğazı'nda deniz mayını döşemeye çalıştığından şüphelendiği İran'a ait insansız deniz aracını (İDA) hedef aldığını duyurdu. CENTCOM'un sosyal medya hesabından konuya ilişkin açıklama yapıldı.",
+          "source": "https://www.ntv.com.tr/dunya/abd-ordusu-irana-ait-insansiz-deniz-aracini-vurdu-1757696"
         },
         {
-          "title": "KKTC'de BM helikopterinden ihlal. Türk F-16'ları havalandı",
-          "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC), Birleşmiş Milletler (BM) helikopterinin devriye sırasında ihlalde bulunarak piste yaklaşması sonucu Ercan Havalimanı'nda uçuş güvenliği tehlikeye düştü. KKTC güvenlik kaynaklarından alınan bilgiye göre sabah saatlerinde BM'ye ait helikopter, sınır devriyesi sırasında ihlalde bulunarak KKTC'nin Ercan Havalimanı'nda sivil uçuş güvenliğini tehlikeye düşürdü. Bunun üzerine havalimanındaki Türk F-16 savaş uçaklarının havalandığı bildirildi.",
-          "source": "https://www.ntv.com.tr/dunya/kktcde-bm-helikopterinden-ihlal-turk-f-16lari-havalandi-1757654"
-        },
-        {
-          "title": "Ege Denizi beşik gibi sallanıyor! 24 saatte 38 deprem",
-          "summary": "Yunanistan'ın Girit Adası ile Çoban Adası arasındaki deniz bölgesinde son 24 saatte en büyüğü 5.2 olmak üzere 38 deprem meydana geldi. Peş peşe yaşanan depremlerin ardından Yunanistan'da afet müdahale ekipleri alarma geçirildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/ege-denizi-besik-gibi-sallaniyor-24-saatte-37-deprem-43429758"
+          "title": "Küba Devlet Başkanı Diaz-Canel'den ABD'nin iddialarına yanıt. \"Amerika'ya tehdit değiliz\"",
+          "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, Havana Limanı'na düzenlenen hava saldırısının ardından \"Amerika'ya tehdit değiliz, olmayacağız.\" dedi. Diaz-Canel'in çağrısı üzerine başkent Havana'daki ABD Büyükelçiliği karşısındaki Jose Marti Anti-Emperyalist Meydanı'nda toplanan binlerce kişi ABD'yi protesto etti. Küba lideri Miguel Diaz-Canel, yeşil üniformayla önde, Kübalılar arkasında yürüdü. Küba lideri toplanan kalabalığa, \"Kahraman ve sevgili Küba halkı. Burada kimse teslim olmaz. Hiçbir saldırganlık bizi bölemez.",
+          "source": "https://www.ntv.com.tr/dunya/kuba-devlet-baskani-diaz-canelden-abdnin-iddialarina-yanit-tamamen-asilsiz-1757694"
         },
         {
           "title": "19 kişiyi öldürmüştü. Japonya'da huzurevi katliamının failine idam cezası",
           "summary": "Japonya hükümeti, 2016 yılında bir huzurevinde 19 kişiyi bıçaklayarak öldüren Satoshi Uematsu ile 1992'de cinayet ve gasp suçundan hüküm giyen Şozo Nişiyama'nın asılarak idam edildiğini duyurdu. Japonya'da idam cezasına çarptırılan iki mahkum bugün asılarak idam edildi. Adalet Bakanlığı, infaz edilen mahkumlardan birinin 2016 yılında Tokyo'nun güneybatısındaki Sagamihara kentinde bir huzurevine düzenlediği saldırıda 19 kişiyi bıçaklayarak öldüren 36 yaşındaki Satoshi Uematsu olduğunu açıkladı.",
           "source": "https://www.ntv.com.tr/dunya/19-kisiyi-oldurmustu-japonyada-huzurevi-katliaminin-failine-idam-cezasi-1757632"
+        },
+        {
+          "title": "ABD'nin saldırısının ardından Kübalılar yaşadıklarını anlattı: Alarm ya da siren çalmadı",
+          "summary": "ABD'nin Küba'nın başkenti Havana'ya düzenlediği hava saldırısının ardından yıkımın boyutları ortaya çıkarken, Kübalılar yaşadıklarını dile getirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/abdnin-saldirisinin-ardindan-kubalilar-yasadiklarini-anlatti-alarm-ya-da-siren-calmadi-43430064"
         }
       ]
     },
@@ -124,48 +124,58 @@
       ]
     },
     "spor": {
-      "text": "Kayserispor'da Ömer Erdoğan dönemi resmen başladı. Süper Lig 17. hafta programında değişiklik. Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı. Trabzonspor'da Folcarelli'ye İtalya'dan talip var!. Beşiktaş'tan Hadj Moussa için resmi teklif! Bonservisi belli oldu. Beşiktaş'ın eski golcüsü Galatasaray'a önerildi! Transfer fırsatı yaklaşıyor. Beşiktaş'a ikinci Quaresma! İstenen bonservis bedeli belli oldu.",
+      "text": "Dursun Özbek: 'Avrupa'da ve Süper Lig'de en iyisini yapacağız!'. Rizespor'dan Mustafa Hekimoğlu iddialarına yanıt!. Metehan Mimaroğlu, Trabzonspor'dan ayrıldı!. Beşiktaş'tan Florian Thauvin hamlesi: Tribünden takip ettiler. Trabzonsporlu yıldızlardan kupa mesajı!. Barış Alper Yılmaz'a Premier Lig'de çifte kanca: Temsilcisi İngiltere'de!. Sarıyer'den sol beke Emrecan Terzi hamlesi!.",
       "items": [
         {
-          "title": "Kayserispor'da Ömer Erdoğan dönemi resmen başladı",
-          "summary": "1. Lig ekiplerinden Kayserispor, teknik direktör Ömer Erdoğan ile 1,5 yıllık anlaşmaya vardı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/kayserisporda-omer-erdogan-donemi-resmen-basladi-43429924"
+          "title": "Dursun Özbek: 'Avrupa'da ve Süper Lig'de en iyisini yapacağız!'",
+          "summary": "Galatasaray Kulübü Başkanı Dursun Özbek, 1905 GSYİAD, \"yeni yıl gala yemeği\" etkinliğinde açıklamalarda bulundu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/dursun-ozbek-avrupada-ve-super-ligde-en-iyisini-yapacagiz-43430085"
         },
         {
-          "title": "Süper Lig 17. hafta programında değişiklik",
-          "summary": "Süper Lig'de 17. haftanın maç programı belli oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/super-ligde-17-haftanin-programi-aciklandi-43429852"
+          "title": "Rizespor'dan Mustafa Hekimoğlu iddialarına yanıt!",
+          "summary": "Çaykur Rizespor, Mustafa Erhan Hekimoğlu transferi iddialarını yalanladı",
+          "source": "https://www.hurriyet.com.tr/sporarena/rizespordan-mustafa-hekimoglu-iddialarina-yanit-43430068"
         },
         {
-          "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
-          "summary": "Ziraat Türkiye Kupası'nda son 16 turu maçlarının programı belli oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/ziraat-turkiye-kupasinda-son-16-turu-musabakalarinin-programi-aciklandi-43429846"
+          "title": "Metehan Mimaroğlu, Trabzonspor'dan ayrıldı!",
+          "summary": "Trabzonspor'da Metehan Mimaroğlu, bordo-mavili takımdan ayrıldığını duyurdu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/metehan-mimaroglu-trabzonspordan-ayrildi-43430067"
         },
         {
-          "title": "Trabzonspor'da Folcarelli'ye İtalya'dan talip var!",
-          "summary": "Trabzonspor’un Fransız orta saha oyuncusu Tim Jabol-Folcarelli’nin İtalyan ekibinin transfer listesine girdiği öne sürüldü.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonsporda-folcarelliye-italyadan-talip-var-43429783"
+          "title": "Beşiktaş'tan Florian Thauvin hamlesi: Tribünden takip ettiler",
+          "summary": "Beşiktaş, sağ kanat transferi için Lens forması giyen Florian Thauvin'i gündemine aldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktastan-florian-thauvin-hamlesi-tribunden-takip-ettiler-43429999"
         },
         {
-          "title": "Beşiktaş'tan Hadj Moussa için resmi teklif! Bonservisi belli oldu",
-          "summary": "Beşiktaş'ın bir süredir transfer gündeminde yer alan Hadj Moussa'ya dair önemli bir gelişme yaşandı. Siyah beyazlıların, Hadj Moussa için yapacağı teklif belli oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktastan-hadj-moussa-icin-resmi-teklif-bonservisi-belli-oldu-43429749"
+          "title": "Trabzonsporlu yıldızlardan kupa mesajı!",
+          "summary": "Trabzonspor'un Brezilyalı yıldızı Fabinho, bordo-mavililerin Liverpool ile aynı kazanma hırsına sahip olduğunu belirterek, \"Biz bu kulüp için tarih yazmak istiyoruz\" dedi. Onana ise yeniden kupa kazanmanın kendisi için büyük mutluluk olacağını söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonsporlu-yildizlardan-kupa-mesaji-43430015"
         },
         {
-          "title": "Beşiktaş'ın eski golcüsü Galatasaray'a önerildi! Transfer fırsatı yaklaşıyor",
-          "summary": "Galatasaray, hücum bölgesine yapılacak transferler için kolları sıvadı. Bu bağlamda sarı kırmızılılara, Beşiktaş'ın eski golcüsü önerildi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasin-eski-golcusu-galatasaraya-onerildi-transfer-firsati-yaklasiyor-43429226"
+          "title": "Barış Alper Yılmaz'a Premier Lig'de çifte kanca: Temsilcisi İngiltere'de!",
+          "summary": "İki Premier Lig ekibinin Galatasaray'ın milli futbolcusu Barış Alper Yılmaz'ın transfer şartlarını sorduğu öne sürüldü.",
+          "source": "https://www.hurriyet.com.tr/sporarena/baris-alper-yilmaza-premier-ligde-cifte-kanca-temsilcisi-ingilterede-43429990"
         },
         {
-          "title": "Beşiktaş'a ikinci Quaresma! İstenen bonservis bedeli belli oldu",
-          "summary": "Ara transfer döneminde savunma hattına takviye yapmak isteyen Beşiktaş, Sporting forması giyen Eduardo Quaresma'yı gündemine aldı. A Bola gazetesi, Portekiz devinin genç savunmacı için istediği bonservis bedelini duyurdu. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasa-ikinci-quaresma-istenen-bonservis-bedeli-belli-oldu-43429675"
+          "title": "Sarıyer'den sol beke Emrecan Terzi hamlesi!",
+          "summary": "SMS Grup Sarıyer, sol bek Emrecan Terzi'yi kadrosuna kattı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/sariyerden-sol-beke-emrecan-terzi-hamlesi-43429970"
         }
       ]
     },
     "teknoloji": {
-      "text": "TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonları kabul testlerini başarıyla tamamladı. 288'inci uzay yürüyüşü 6 saat 9 dakika sürdü. Google'dan yapay zekaya kriptografi kısıtlaması. Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi. Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''. Ne direksiyonu ne pedalı var. Sahibine kendi kendine gitti. 400 kilometre yüksekte \"klima\" tamir ettiler.",
+      "text": "Bir milyon makaleyi incelediler. Yapay zekada 2027 için dört çarpıcı öngörü. Yapay zeka uygulamasında şüpheli modül. Şirket varlığını doğruladı. TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonları kabul testlerini başarıyla tamamladı. 288'inci uzay yürüyüşü 6 saat 9 dakika sürdü. Google'dan yapay zekaya kriptografi kısıtlaması. Hackerlar hacklendi: Binlerce kişiye sahte e-posta gönderildi. Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''.",
       "items": [
+        {
+          "title": "Bir milyon makaleyi incelediler. Yapay zekada 2027 için dört çarpıcı öngörü",
+          "summary": "Bir milyon makaleyi inceleyen araştırmacılar, yapay zekanın 2027'de yol açabileceği dört büyük değişimi sıraladı. Yapay zekaya yönelik ilgi 2026 yılında yeni bir zirveye ulaştı. Teknolojinin yaygınlaşma hızı, kişisel bilgisayarların ve internetin geçmişteki yaygınlaşma hızını geride bıraktı. Peki yapay zeka alanında 2027'de dünyayı neler bekliyor? Bireyler ve şirketler bu değişime nasıl hazırlanabilir?",
+          "source": "https://www.ntv.com.tr/teknoloji/galeri-bir-milyon-makaleyi-incelediler-yapay-zekada-2027-icin-dort-carpici-ongoru-1757690"
+        },
+        {
+          "title": "Yapay zeka uygulamasında şüpheli modül. Şirket varlığını doğruladı",
+          "summary": "Yapay zeka uygulaması Claude'un kullanıcıların bilgisayarlarından donanım bilgileri, IP adresleri ve klavye ile fare hareketlerine ilişkin veriler topladığı öne sürüldü. ABD merkezli yapay zeka şirketi Anthropic'in yapay zeka modeli Claude'un masaüstü uygulamasını kullanan bazı kişilerin bilgisayarlarından çeşitli sistem bilgilerini toplayan bir modül tespit edildiği iddia edildi.",
+          "source": "https://www.ntv.com.tr/teknoloji/yapay-zeka-uygulamasinda-supheli-modul-sirket-varligini-dogruladi-1757686"
+        },
         {
           "title": "TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonları kabul testlerini başarıyla tamamladı",
           "summary": "Savunma Sanayii Başkanı Haluk Görgün, ROKETSAN tarafından geliştirilen TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonlarının kabul testlerini tamamladığını duyurdu. Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, TAYFUN füze ailesinin Blok-2 versiyonuyla salvo atışlı kafile kabul testi gerçekleştirildiğini, Blok-3'ün kafile kabul testinin de başarıyla tamamlandığını açıkladı.",
@@ -190,16 +200,6 @@
           "title": "Yapay zekanın babasından korkutan senaryo: ''Kontrolü tamamen ele geçirebilir''",
           "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın ortaya çıkardığı risklere karşı önlem alınmaması halinde insanlığın çok karanlık bir gelecekle karşı karşıya kalabileceği uyarısında bulundu. \"Yapay zekanın babası\" olarak tanınan Geoffrey Hinton, Amerikan ABC News kanalında yayımlanan This Week programında yapay zekanın geleceğine ilişkin değerlendirmelerde bulundu.",
           "source": "https://www.ntv.com.tr/teknoloji/yapay-zekanin-babasindan-korkutan-senaryo-insanligin-kontrolunu-ele-gecirebilir-1757528"
-        },
-        {
-          "title": "Ne direksiyonu ne pedalı var. Sahibine kendi kendine gitti",
-          "summary": "Tesla, Dünyanın ilk otonom robotaksisi Cybercab’i ilk kez bireysel bir müşteriye teslim etti. Araç, sahibinin evine kendi kendine ulaştı. Elektrikli otomobil devi Tesla, direksiyonu ve gaz-fren pedalı olmayan dünyanın ilk sürücüsüz robotaksisi Cybercab’i ilk kez bireysel bir müşteriye teslim etti.",
-          "source": "https://www.ntv.com.tr/teknoloji/ne-direksiyonu-ne-pedali-var-sahibine-kendi-kendine-gitti-1757138"
-        },
-        {
-          "title": "400 kilometre yüksekte \"klima\" tamir ettiler",
-          "summary": "ABD ve Kanadalı astronotlar, Uluslararası Uzay İstasyonu'nun kritik sistemlerini soğutmak için kullanılan \"klima\" sistemini onarmak için 6 saat 20 dakikalık uzay yürüyüşü yaptı. Dünya yörüngesine yerleştirilmiş en büyük insan yapımı nesne olan Uluslararası Uzay İstasyonu'nda (ISS) görev yapan astronotlar, kritik bir uzay yürüyüşü yaptı.",
-          "source": "https://www.ntv.com.tr/teknoloji/400-kilometre-yuksekte-klima-tamir-ettiler-1757130"
         }
       ]
     },
