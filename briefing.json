@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-29T10:00:04.051Z",
+  "generatedAt": "2026-12-29T16:00:03.066Z",
   "categories": {
     "gundem": {
-      "text": "Bakan Ersoy’dan Anayasa Mahkemesi Başkanı İnce’ye hayırlı olsun ziyareti. Yıkım facia getiriyordu. Esenyurt'taki bina neden çöktü, ihmal var mıydı?. AYM'den kişisel veri kararı: Rızasız eşine verilen sağlık bilgisi hak ihlali sayıldı. 80 yaşındaki Alzheimer hastası için seferber oldular! Boş arazide yatarken bulundu. Avrupa'dan Kudüs'e barış yürüyüşü! İstanbul'a ulaştılar. Market ve restoranlarda yeni uygulama başlıyor: Hamburger, döner, süt ve peynirde yeni yasaklar. Kaçak emtia operasyonunda 11 beyin cerrahına gözaltı.",
+      "text": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı. Trump duyurdu: Rusya ile Ukrayna arasında 1400 esir takas edilecek. Bakan Çiftçi, Katarlı mevkidaşı ile bir araya geldi. Bakanlıktan bebeğin ağzına emzik bantlandığı iddiasına soruşturma. 12,5 milyon dolarlık kamu zararı iddiası | İstanbul Altın Rafinerisi AŞ'ye yönelik davada yargılama başladı. İstanbul'da trafik yoğunluğu yüzde 85'e yükseldi. Market çalışanından skandal hareket: O anlar kamerada.",
       "items": [
         {
-          "title": "Bakan Ersoy’dan Anayasa Mahkemesi Başkanı İnce’ye hayırlı olsun ziyareti",
-          "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Anayasa Mahkemesi Başkanlığı görevine seçilen Muhterem İnce’ye hayırlı olsun ziyaretinde bulundu. Bakan Ersoy, İnce’nin bilgi birikimi ve tecrübesiyle yeni görevinde de ülkeye ve millete kıymetli katkılar sunacağına inandığını belirtti.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti-43430624"
+          "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+          "summary": "Antalya'da NATO'ya ait uçak yakıtı ikmalinde kullanılan boru hattı delindi. Çevreye saçılan yakıtın kokusundan etkilenen 3 kişi hastaneye kaldırıldı. Çevrede güvenlik önlemleri alındı. Antalya'nın Kepez ilçesi Ünsal Mahallesi 5151 Sokak yakınında meydana gelen olayda, edinilen bilgiye göre, bölgedeki ikametler ve ormanlık alan arasında bulunan noktada iş makinesi ile arazi düzeltme çalışması yapılıyordu. O sırada kepçe NATO'ya ait olduğu öğrenilen uçak yakıtı nakil hattında sızıntıya sebep oldu.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-uc-kisi-hastaneye-kaldirildi-1757840"
         },
         {
-          "title": "Yıkım facia getiriyordu. Esenyurt'taki bina neden çöktü, ihmal var mıydı?",
-          "summary": "Esenyurt'ta kontrollü yıkımı yapılan 11 katlı bina, D-100 kara yoluna doğru yıkıldı. Uzmanlar, çökmenin nedeninin ihmal olduğunu iddia ederek yıkımın en üst kattan başlaması gerektiğini söyledi. Haber: Baran Bila İstanbul Esenyurt'ta D-100 kenarındaki 11 katlı binanın yıkımı sırasında facianın eşiğinden dönüldü. Sürücüler, moloz yığınlarının altında kalmaktan saniyelerle kurtuldu. Büyük korkuya neden olan olayda can kaybı ve yaralanma olmadı.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-yikim-facia-getiriyordu-esenyurttaki-bina-neden-coktu-ihmal-var-miydi-1757801"
+          "title": "Trump duyurdu: Rusya ile Ukrayna arasında 1400 esir takas edilecek",
+          "summary": "ABD Başkanı Donald Trump, Rusya ile Ukrayna arasında yeni yıl öncesinde her iki taraftan 700'er esirin takas edileceğini duyurdu.",
+          "source": "https://www.hurriyet.com.tr/gundem/trump-duyurdu-rusya-ile-ukrayna-arasinda-1400-esir-takas-edilecek-43431100"
         },
         {
-          "title": "AYM'den kişisel veri kararı: Rızasız eşine verilen sağlık bilgisi hak ihlali sayıldı",
-          "summary": "Anayasa Mahkemesi, boşanma aşamasındaki eşe hastanın rızası dışında verilen psikiyatri belgesiyle ilgili soruşturma izni verilmemesini inceledi. Yüksek Mahkeme, kişisel verilerin korunmasını isteme hakkının oy birliğiyle ihlal edildiğine hükmetti.",
-          "source": "https://www.hurriyet.com.tr/gundem/aymden-kisisel-veri-karari-rizasiz-esine-verilen-saglik-bilgisi-hak-ihlali-sayildi-43430597"
+          "title": "Bakan Çiftçi, Katarlı mevkidaşı ile bir araya geldi",
+          "summary": "İÇİŞLERİ Bakanı Mustafa Çiftçi, Katar İçişleri Bakanı ve İç Güvenlik Kuvvetleri Komutanı Şeyh Halife bin Hamad bin Halife Al Sani ve beraberindeki heyetle görüştü.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-katarli-mevkidasi-ile-bir-araya-geldi-43431095"
         },
         {
-          "title": "80 yaşındaki Alzheimer hastası için seferber oldular! Boş arazide yatarken bulundu",
-          "summary": "Kahramanmaraş'ın Onikişubat ilçesinde kaybolan 80 yaşındaki Alzheimer hastası, termal kameralı dronla yürütülen arama çalışması sonucu bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/80-yasindaki-alzheimer-hastasi-icin-seferber-oldular-bos-arazide-yatarken-bulundu-43430578"
+          "title": "Bakanlıktan bebeğin ağzına emzik bantlandığı iddiasına soruşturma",
+          "summary": "SAĞLIK Bakanlığı, Hatay'da yoğun bakım servisinde görevli hemşirenin 4 aylık bebeğin ağzına emziğini bantla yapıştırdığı iddiasına ilişkin soruşturma başlatıldığını açıkladı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakanliktan-bebegin-agzina-emzik-bantlandigi-iddiasina-sorusturma-43431088"
         },
         {
-          "title": "Avrupa'dan Kudüs'e barış yürüyüşü! İstanbul'a ulaştılar",
-          "summary": "Gazze ile dayanışma için Avrupa'dan Kudüs'e yürüyen barış aktivistleri İstanbul'a ulaştı. Yürüyüşe öncülük eden Rikko Voorberg, \"Hükümetler çoğu zaman savaşa yatırım yapıyor, bu nedenle biz halk olarak barışa yatırım yapmalıyız\" açıklamasında bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/avrupadan-kuduse-baris-yuruyusu-istanbula-ulastilar-43430560"
+          "title": "12,5 milyon dolarlık kamu zararı iddiası | İstanbul Altın Rafinerisi AŞ'ye yönelik davada yargılama başladı",
+          "summary": "İstanbul Altın Rafinerisi (İAR) AŞ ile ilişkili şirketlerin yetkililerinin de aralarında bulunduğu 44 sanığın, hileli yollarla devlet desteği alarak örgütlü şekilde kamu zararına yol açtıkları iddiasıyla yargılanmasına başlandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/istanbul-altin-rafinerisi-asye-yonelik-davada-yargilama-basladi-43431066"
         },
         {
-          "title": "Market ve restoranlarda yeni uygulama başlıyor: Hamburger, döner, süt ve peynirde yeni yasaklar",
-          "summary": "Margarinden bisküviye, burger köftesinden dönere kadar pek çok gıdada tüketiciyi aldatan isim ve görseller yeni yılda yasaklanacak. Gıdadan içeceğe, süt ürünlerinden et ve et ürünlerine kadar birçok üründe yeni dönem başlıyor. Tarım ve Orman Bakanı İbrahim Yumaklı, 2027 yılında zorunlu hale gelecek düzenlemelere ilişkin açıklamalarda bulundu. Ulusal Gıda Kodeks Komisyon Toplantısı öncesinde konuşan Bakan Yumaklı, tüketiciyi yanıltan ürün isimleri ve görsellerin kullanımına sınırlama getirileceğini söyledi.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-market-ve-restoranlarda-yeni-uygulama-basliyor-hamburger-doner-sut-ve-peynirde-yeni-yasaklar-1757769"
+          "title": "İstanbul'da trafik yoğunluğu yüzde 85'e yükseldi",
+          "summary": "İstanbul'da akşam saatlerinde trafik yoğunluğu yüzde 85'e kadar yükseldi",
+          "source": "https://www.hurriyet.com.tr/gundem/istanbulda-trafik-yogunlugu-yuzde-85e-yukseldi-43431065"
         },
         {
-          "title": "Kaçak emtia operasyonunda 11 beyin cerrahına gözaltı",
-          "summary": "Isparta'da kaçak emtia soruşturmasında 21 şüpheli gözaltına alındı. Gözaltına alınanlardan 11'inin beyin cerrahı olduğu öğrenildi. Isparta merkezli altı şehirde kaçak emtia operasyonu düzenlendi. Isparta Cumhuriyet Başsavcılığı tarafından şehre farklı illerden kargo firmaları vasıtasıyla gelen kaçak emtialar hakkında yapılan soruşturmalar kapsamında araç aramalarında ele geçen not ve paraların tespiti üzerine soruşturma başlatılmıştı.",
-          "source": "https://www.ntv.com.tr/turkiye/kacak-emtia-operasyonunda-11-beyin-cerrahina-gozalti-1757797"
+          "title": "Market çalışanından skandal hareket: O anlar kamerada",
+          "summary": "Adana'da bir market çalışanının, reyondaki ürünleri deviren kediyi tekmelediği anlar güvenlik kamerasına yansıdı.",
+          "source": "https://www.hurriyet.com.tr/gundem/market-calisanindan-skandal-hareket-o-anlar-kamerada-43431058"
         }
       ]
     },
     "dunya": {
-      "text": "İran'dan yeni hamle! Büyükelçilikler devreye giriyor. ABD Küba'ya saldırdı şimdi ne olacak?. ABD'nin Küba saldırısı Latin Amerika'yı ikiye böldü. Destekleyen de var karşı çıkan da. Gazze soykırımının bilançosu: Hayatını kaybedenlerin sayısı 75 bine yükseldi. Emirden darbeye 32 dakika: ABD Küba’ya anbean işte böyle saldırdı. Terk edilen kışla sosyal konuta dönüştürüldü, 150 kişi \"resmi kiracı\" oldu. Yunan ordusuna ağır darbe: Atina'nın hesapları altüst oldu.",
+      "text": "Trump’tan İran açıklaması: Efsanevi olacak bir anlaşma yapmak için can atıyor. Putin, Küba lideri Diaz-Canel ile görüştü. Netanyahu, Eisenkot için ayrılan başbakanlık konutunu boşaltmıyor. 1976'dan beri yasaktı, Vatikan açıklama yaptı. Papa Leo'nun aracında görülen yavru köpeğin sırrı. Kremlin açıkladı: Küba saldırısında Putin'in haberi yoktu. Almanya'da dört katlı bina çöktü: Enkaz altında kalanlar aranıyor. Raul Castro'dan ailesine talimat: ABD esir alacak olursa beni öldürün.",
       "items": [
         {
-          "title": "İran'dan yeni hamle! Büyükelçilikler devreye giriyor",
-          "summary": "İran Dışişleri Bakanı Abbas Erakçi, petrol ihracatını artırmak için büyükelçiliklerini devreye sokacaklarını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/irandan-yeni-hamle-buyukelcilikler-devreye-giriyor-43430579"
+          "title": "Trump’tan İran açıklaması: Efsanevi olacak bir anlaşma yapmak için can atıyor",
+          "summary": "ABD Başkanı Donald Trump, \"İran, ABD ve gerçekten de tüm dünya için efsanevi olacak bir anlaşma yapmak için can atıyor ancak Demokratların, Cumhuriyetçi Parti’yi her türlü misilleme ve aşağılamayla sürekli tehdit etmesine güvenerek direniyor\" dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/trumptan-iran-aciklamasi-efsanevi-olacak-bir-anlasma-yapmak-icin-can-atiyor-43431094"
         },
         {
-          "title": "ABD Küba'ya saldırdı şimdi ne olacak?",
-          "summary": "ABD'nin dünkü Küba saldırısının ardından adanın geleceği konuşulurken, Washington'ın, eski Venezuela lideri Nicolas Maduro gibi Küba liderini de kaçırıp kaçırmayacağı sorusu da gündeme geldi. Washington yönetiminin aylardır Havana üzerindeki siyasi ve ekonomik baskısını artırdığı bir dönemde dün Küba'ya gerçekleştirilen hava saldırısı, iki ülke arasındaki gerilimi doğrudan askeri müdahale boyutuna taşıdı.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-bundan-sonra-ne-olacak-abd-maduro-gibi-kuba-liderini-de-kacirabilir-mi-1757792"
+          "title": "Putin, Küba lideri Diaz-Canel ile görüştü",
+          "summary": "Rusya Devlet Başkanı Vladimir Putin, ABD'nin Küba'ya yönelik saldırısının ardından Kübalı mevkidaşı Miguel Diaz-Canel ile görüştü. Rusya Devlet Başkanı Vladimir Putin, ABD'nin Küba'ya yönelik hava saldırısının ardından Küba Devlet Başkanı Miguel Diaz-Canel ile telefonda görüştü. Görüşmede Putin, Rusya'nın Küba hükümeti ve halkıyla dayanışma içinde olduğunu ifade etti. Putin ayrıca ABD'nin Küba'ya karşı güç kullanmasının uluslararası hukukun ihlali olduğu yönündeki değerlendirmesini Diaz-Canel'e iletti.",
+          "source": "https://www.ntv.com.tr/dunya/putin-kuba-lideri-diaz-canel-ile-gorustu-1757838"
         },
         {
-          "title": "ABD'nin Küba saldırısı Latin Amerika'yı ikiye böldü. Destekleyen de var karşı çıkan da",
-          "summary": "ABD'nin dün Havana'daki askeri tesisler ile donanma tersanesini bombalaması, Latin Amerika'da sol ve sağ yönetimler arasındaki ayrışmayı belirginleştirdi. Amerikan savaş uçaklarının dün Küba'nın başkenti Havana'daki askeri tesisler ile donanma tersanesini bombalaması, 1961'deki Domuzlar Körfezi çıkarmasından bu yana adaya ABD'den yapılan ilk saldırı olarak kayda geçti. ABD Başkanı Donald Trump, operasyonun Küba'nın insansız hava aracı ve füze programını sonlandırmak amacıyla düzenlendiğini duyurdu.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-abdnin-kuba-saldirisi-latin-amerikayi-ikiye-boldu-destekleyen-de-var-karsi-cikan-da-1757790"
+          "title": "Netanyahu, Eisenkot için ayrılan başbakanlık konutunu boşaltmıyor",
+          "summary": "Eski İsrail Başbakanı Binyamin Netanyahu, koltuğunu kaybetmesinin ardından halefi Gadi Eisenkot için tahsis edilen geçici başbakanlık konutundan ayrılmayı reddediyor. İsrail'de yayımlanan Haaretz gazetesinin konuyla ilgilenen bir kaynağa dayandırdığı haberine göre, Netanyahu, Eisenkot'a tahsis edilen geçici devlet konutunu henüz boşaltmadı.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-netanyahu-eisenkot-icin-ayrilan-basbakanlik-konutunu-bosaltmiyor-1757834"
         },
         {
-          "title": "Gazze soykırımının bilançosu: Hayatını kaybedenlerin sayısı 75 bine yükseldi",
-          "summary": "İsrail'in 7 Ekim 2023'ten bu yana Gazze Şeridi'ne düzenlediği saldırılarda hayatını kaybedenlerin sayısı 75 bine yükseldi. Ateşkese rağmen saldırılar devam ederken enkaz altında halen binlerce kişinin bulunduğu belirtiliyor.",
-          "source": "https://www.hurriyet.com.tr/dunya/gazze-soykiriminin-bilancosu-hayatini-kaybedenlerin-sayisi-75-bine-yukseldi-43430483"
+          "title": "1976'dan beri yasaktı, Vatikan açıklama yaptı. Papa Leo'nun aracında görülen yavru köpeğin sırrı",
+          "summary": "Vatikan, Papa Leo'nun ekibinin baktığı altı aylık Çin aslanı Max'in kişisel evcil hayvan olmadığını ve 1976 yasağının sürdüğünü açıkladı. Vatikan, Papa 14. Leo'nun konutunda altı aylık beyaz bir Çin aslanı (Chow Chow) yavru köpeğinin bakıma alındığını duyurdu. İtalyan televizyon kanalı TG5'in hafta sonu yer verdiği haberde Papa'nın evcil hayvanı olduğunu öne sürmesi ve ardından bir köpeğin papalık aracında seyahat ederken çekilen fotoğraflarının ortaya çıkması üzerine Vatikan açıklama yaptı.",
+          "source": "https://www.ntv.com.tr/dunya/1976dan-beri-yasakti-vatikan-aciklama-yapti-papa-leonun-aracinda-gorulen-yavru-kopegin-sirri-1757833"
         },
         {
-          "title": "Emirden darbeye 32 dakika: ABD Küba’ya anbean işte böyle saldırdı",
-          "summary": "Pazartesi sabaha karşı Florida’dan sessizce havalanan tanker uçakları, Donald Trump’ın verdiği emirle birlikte yönünü bir anda güneye çevirdi. Emrin verilmesinden bombaların Havana’daki askeri tersaneye düştüğü o ana kadar geçen tam 32 dakikalık kritik süreçte neler yaşandı? 1961’deki Domuzlar Körfezi Çıkarması’ndan bu yana Küba’ya yönelik en büyük saldırı olarak kayıtlara geçen operasyonun bilinmeyenleri, uydu görüntüleri ve uçuş takip verileriyle dakika dakika ortaya çıktı.",
-          "source": "https://www.hurriyet.com.tr/dunya/emirden-darbeye-32-dakika-abd-kubaya-anbean-iste-boyle-saldirdi-43430327"
+          "title": "Kremlin açıkladı: Küba saldırısında Putin'in haberi yoktu",
+          "summary": "Kremlin Sarayı Sözcüsü Dmitriy Peskov, ABD yönetiminin Küba'ya yönelik saldırı hakkında Rusya Devlet Başkanı Vladimir Putin'i önceden bilgilendirmediğini belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/kremlin-acikladi-kuba-saldirisinda-putinin-haberi-yoktu-43430946"
         },
         {
-          "title": "Terk edilen kışla sosyal konuta dönüştürüldü, 150 kişi \"resmi kiracı\" oldu",
-          "summary": "Roma Belediyesi, yıllarca evsizlerin işgal ettiği eski kışla Porto Fluviale'yi Avrupa Birliği'nin salgın sonrası kurtarma fonuyla yenileyerek sosyal konuta dönüştürdü. İtalya'nın başkenti Roma Belediyesi, kentteki konut krizine karşı eski bir kışlayı yasal sosyal konuta dönüştürdü. Ostiense semtindeki Porto Fluviale binasında yapılan yenileme çalışmalarıyla toplam 54 daire oluşturuldu ve yapıda yıllardır yaşayan 150 kişi resmi kiracı statüsü kazandı.",
-          "source": "https://www.ntv.com.tr/dunya/terk-edilen-kisla-sosyal-konuta-donusturuldu-150-kisi-resmi-kiraci-oldu-1757773"
+          "title": "Almanya'da dört katlı bina çöktü: Enkaz altında kalanlar aranıyor",
+          "summary": "Almanya'nın Leverkusen kentinde çöken dört katlı apartmanda 2 kişi hayatını kaybetti, 3 kişi yaralandı. Enkaz altında kalan 6 kişiye ulaşılması için çalışma başlatıldı.",
+          "source": "https://www.hurriyet.com.tr/dunya/almanyada-dort-katli-bina-coktu-enkaz-altinda-kalanlar-araniyor-43430914"
         },
         {
-          "title": "Yunan ordusuna ağır darbe: Atina'nın hesapları altüst oldu",
-          "summary": "Yunanistan, bütçe yetersizliği ve yaklaşan seçimler nedeniyle silahlanma programlarını durdurma kararı aldı. Kara, hava ve deniz kuvvetlerinin modernizasyonuna yönelik kritik projelerin bir bölümü tamamen iptal edildi, bazıları askıya alındı.",
-          "source": "https://www.hurriyet.com.tr/dunya/yunan-ordusuna-agir-darbe-atinanin-hesaplari-altust-oldu-43430309"
+          "title": "Raul Castro'dan ailesine talimat: ABD esir alacak olursa beni öldürün",
+          "summary": "ABD'nin Havana saldırısının ardından, eski Küba Devlet Başkanı Raul Castro'nun, olası bir ABD işgali durumunda canlı ele geçmemek için, ailesine kendisini öldürme talimatı verdiği öne sürüldü. İngiliz The Telegraph gazetesinin, Küba Dışişleri Bakanlığı'na yakın bir kaynağa dayandırdığı habere göre, 95 yaşındaki Raul Castro, ailesine, Amerikan güçleri tarafından esir alınmaktansa ölmeyi tercih edeceğini söyledi.",
+          "source": "https://www.ntv.com.tr/dunya/raul-castrodan-ailesine-talimat-abd-esir-alacak-olursa-beni-oldurun-1757824"
         }
       ]
     },
     "ekonomi": {
-      "text": "Ekonomi Koordinasyon Kurulu toplandı. Türkiye'nin en hızlı büyüyen üç şehri: Biri ortalamanın üzerinde büyüdü, diğeri deprem bölgesinden çıktı…. TÜGİAD Ege’de hedefler büyük. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. 5’inci buluşma Kuşadası’nda. Aynı masada buluştular. Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz.",
+      "text": "Kılıçdaroğlu: Kul hakkı yiyenler yanımızda değil. Ekonomi Koordinasyon Kurulu toplandı. Türkiye'nin en hızlı büyüyen üç şehri: Biri ortalamanın üzerinde büyüdü, diğeri deprem bölgesinden çıktı…. TÜGİAD Ege’de hedefler büyük. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. 5’inci buluşma Kuşadası’nda. Aynı masada buluştular.",
       "items": [
+        {
+          "title": "Kılıçdaroğlu: Kul hakkı yiyenler yanımızda değil",
+          "summary": "CHP Genel Başkanı Kemal Kılıçdaroğlu, \"Bizim kirlilikle işimiz yok, kul hakkı yemeyiz; kul hakkı yiyenler bizim yanımızda değil, başka yerlerdedir\" dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/kilicdaroglu-kul-hakki-yiyenler-yanimizda-degil-43430773"
+        },
         {
           "title": "Ekonomi Koordinasyon Kurulu toplandı",
           "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz başkanlığında Ekonomi Koordinasyon Kurulu (EKK) toplandı.",
@@ -115,51 +120,46 @@
           "title": "Aynı masada buluştular",
           "summary": "İZMİR Sanayici ve İş İnsanları Derneği (İZSİAD), İzmir Defterdarlığı ve İzmir Yeminli Mali Müşavirler Odası ortaklığında ‘İzmir İş Dünyası ve Vergi İdaresi Buluşması’ gerçekleştirildi.",
           "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/ayni-masada-bulustular-43415179"
-        },
-        {
-          "title": "Son dakika... Cumhurbaşkanı Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti: Türkiyesiz AB ekonomisi olmaz",
-          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Zirvesi'nde dünya liderlerine hitap etti. Cumhurbaşkanı Erdoğan, \"Türkiyesiz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını biliyoruz. Büyümenin lokomotifi olarak gördüğümüz üretim ve ihracat noktasında özellikle yatırımların önündeki engellerin kaldırılmasını destekliyoruz. Bu yönde geliştirdiğimiz politikaları kararlılıkla uyguluyoruz\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/son-dakika-cumhurbaskani-erdogandan-g20-zirvesinde-onemli-aciklamalar-43414332"
         }
       ]
     },
     "spor": {
-      "text": "Arda Güler, Maradona ödülü aldı dünyada manşet oldu: Türk futbolu için kutlama nedeni. Boston Celtics'ten üst üste 12. galibiyet. Beşiktaş Fuzul, Euroleague'de yarın Bayern Münih'e konuk olacak. İngilizler duyurdu: Fenerbahçe, İspanyol golcü için Premier Lig ekipleriyle yarışıyor! Serbest kalma bedeli var. Fenerbahçe'de ayrılık yakın! Transfer listesine girdi. Manchester City, Everton deplasmanında! Maçın heyecanı canlı sohbet ile Misli'de. Kenan Yıldız tarihe geçiyor! PSG'nin teklifi belli oldu.",
+      "text": "Alanyaspor, Metehan Mimaroğlu ile 1,5 yıllık sözleşme imzaladı!. Emre Belözoğlu'ndan transfer ve ayrılık açıklaması! Oosterwolde ve Asensio detayı. Mason Greenwood: Tüm odağımız Süper Kupa'da. Barış Alper Yılmaz, Galatasaray ile yol ayrımında! Menajeri, İngiltere'ye gitti. Fenerbahçe transfer görüşmelerine başladı! 10 milyon dolar istiyorlar. Trabzon'da Mısırlı yıldız Mohamed Salah'ın ismi caddeye verildi. Fenerbahçe'ye Diego Carlos şoku! Gönderiyorlar.",
       "items": [
         {
-          "title": "Arda Güler, Maradona ödülü aldı dünyada manşet oldu: Türk futbolu için kutlama nedeni",
-          "summary": "A Milli Takım'ımızın ve Real Madrid'in yıldızı Arda Güler, Maradona ödülü aldı. Arda'nın bu dünya çapında aldığı ödül, çeşitli medya kuruluşlarında manşetleri süsledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/arda-guler-maradona-odulu-aldi-dunyada-manset-oldu-turk-futbolu-icin-kutlama-nedeni-43430440"
+          "title": "Alanyaspor, Metehan Mimaroğlu ile 1,5 yıllık sözleşme imzaladı!",
+          "summary": "Alanyaspor, devre arası transfer çalışmalarının ilkini 32 yaşındaki kanat oyuncusu Metehan Mimaroğlu ile gerçekleştirdi. Trabzonspor’dan transfer edilen futbolcu, turuncu-yeşilli kulüple 1,5 yıllık sözleşmeye imza attı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/alanyaspor-metehan-mimaroglu-ile-1-5-yillik-sozlesme-imzaladi-43431119"
         },
         {
-          "title": "Boston Celtics'ten üst üste 12. galibiyet",
-          "summary": "NBA'de Cleveland Cavaliers'ı 134-120 yenen Boston Celtics üst üste 12. galibiyetini aldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/boston-celticsten-ust-uste-12-galibiyet-43430531"
+          "title": "Emre Belözoğlu'ndan transfer ve ayrılık açıklaması! Oosterwolde ve Asensio detayı",
+          "summary": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, oyun gücünde gelişim olduğunu ve hiçbir hedeflerinden vazgeçmediklerini söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/emre-belozoglundan-transfer-ve-ayrilik-aciklamasi-oosterwolde-ve-asensio-detayi-43431091"
         },
         {
-          "title": "Beşiktaş Fuzul, Euroleague'de yarın Bayern Münih'e konuk olacak",
-          "summary": "Beşiktaş Fuzul Erkek Basketbol Takımı, EuroLeague'in 20. haftasında yarın deplasmanda Almanya'nın Bayern Münih ekibiyle karşılaşacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-fuzul-euroleaguede-yarin-bayern-munihe-konuk-olacak-43430512"
+          "title": "Mason Greenwood: Tüm odağımız Süper Kupa'da",
+          "summary": "Fenerbahçe'nin İngiliz yıldızı Mason Greenwood, sarı lacivertlilerin Antalya kampında konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/mason-greenwood-tum-odagimiz-super-kupada-43431047"
         },
         {
-          "title": "İngilizler duyurdu: Fenerbahçe, İspanyol golcü için Premier Lig ekipleriyle yarışıyor! Serbest kalma bedeli var",
-          "summary": "1 Ocak'ta başlayacak olan ara transfer döneminde Romelu Lukaku ile yollarını ayırıp forvet hattına bir takviye yapmak isteyen Fenerbahçe, Espanyol'da attığı gollerle dikkatleri üzerine toplan Roberto Fernandez'i gündemine aldı. İspanyol santrforla Fenerbahçe'nin yanı sıra Premier Lig'den üç kulüp daha ilgileniyor. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/ingilizler-duyurdu-fenerbahce-ispanyol-golcu-icin-premier-lig-ekipleriyle-yarisiyor-serbest-kalma-bedeli-var-43430388"
+          "title": "Barış Alper Yılmaz, Galatasaray ile yol ayrımında! Menajeri, İngiltere'ye gitti",
+          "summary": "Galatasaraylı Barış Alper Yılmaz, Premier Lig kulüplerinin gözdesi oldu. Milli oyuncunun menajeri İngiltere'ye uçtu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/baris-alper-yilmaz-galatasaray-ile-yol-ayriminda-menajeri-ingiltereye-gitti-43430613"
         },
         {
-          "title": "Fenerbahçe'de ayrılık yakın! Transfer listesine girdi",
-          "summary": "Fenerbahçe, ara transfer sezonunda ilk ayrılığı Mert Hakan Yandaş ile yaşamıştı. Sarı lacivertlilerde yeni ayrılıklar da yaşanacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-ayrilik-yakin-transfer-listesine-girdi-43430357"
+          "title": "Fenerbahçe transfer görüşmelerine başladı! 10 milyon dolar istiyorlar",
+          "summary": "Ara transfer dönemi için çalışmalarını sürdüren Fenerbahçe, River Plate'in genç yıldızına kancayı attı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-transfer-gorusmelerine-basladi-10-milyon-dolar-istiyorlar-43430953"
         },
         {
-          "title": "Manchester City, Everton deplasmanında! Maçın heyecanı canlı sohbet ile Misli'de",
-          "summary": "Premier Lig'in 18. haftasında Everton evinde Manchester City'i ağırlıyor! Maçın heyecanı canlı sohbet ile Misli'de yaşanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/manchester-city-everton-deplasmaninda-macin-heyecani-canli-sohbet-ile-mislide-43430359"
+          "title": "Trabzon'da Mısırlı yıldız Mohamed Salah'ın ismi caddeye verildi",
+          "summary": "Trabzonspor'un dünyaca ünlü futbolcusu Mohamed Salah'ın Yomra ilçesinde yaşadığı Selvi Sokak, ilçe belediye meclisinin aldığı kararla caddeye dönüştürülerek 'Mohamed Salah Caddesi' adını aldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/trabzonda-misirli-yildiz-mohamed-salahin-ismi-caddeye-verildi-43430745"
         },
         {
-          "title": "Kenan Yıldız tarihe geçiyor! PSG'nin teklifi belli oldu",
-          "summary": "Juventus'un ve A Milli Futbol Takımı'mızın golcülerinden Kenan Yıldız, PSG'ye transferiyle tarihe geçmeye hazırlanıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/kenan-yildiz-tarihe-geciyor-psgnin-teklifi-belli-oldu-43430221"
+          "title": "Fenerbahçe'ye Diego Carlos şoku! Gönderiyorlar",
+          "summary": "Fenerbahçe'nin sezon başında Parma'ya kiraladığı Diego Carlos'a dair kötü haber geldi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceye-diego-carlos-soku-gonderiyorlar-43430702"
         }
       ]
     },
@@ -204,8 +204,13 @@
       ]
     },
     "saglik": {
-      "text": "Sağlık Bakanlığı'ndan influenza açıklaması: Türkiye'de salgın var mı?. Grip yoğun bakımlık ediyor. Her hasta 1,5 kişiye bulaştırıyor. Domuz gribi yeniden tırmanışta: Uzman isimden kritik uyarı. Gribin etkisi yoğun bakımlarda. İlk 48 saate dikkat. Acil servisler doldu taştı. Covid-19 ve domuz gribi geri döndü. Türkiye'de estetikte tercih değişti: En çok tercih edilen operasyon artık burun değil. FDA'dan tarihi onay. Tek kan örneğiyle birden fazla kanser tespit edilebilecek.",
+      "text": "Uzmanlardan kritik uyarı: Soğuk algınlığı gibi başlıyor ama iki hafta yataktan kaldırmıyor. Sağlık Bakanlığı'ndan influenza açıklaması: Türkiye'de salgın var mı?. Grip yoğun bakımlık ediyor. Her hasta 1,5 kişiye bulaştırıyor. Domuz gribi yeniden tırmanışta: Uzman isimden kritik uyarı. Gribin etkisi yoğun bakımlarda. İlk 48 saate dikkat. Acil servisler doldu taştı. Covid-19 ve domuz gribi geri döndü. Türkiye'de estetikte tercih değişti: En çok tercih edilen operasyon artık burun değil.",
       "items": [
+        {
+          "title": "Uzmanlardan kritik uyarı: Soğuk algınlığı gibi başlıyor ama iki hafta yataktan kaldırmıyor",
+          "summary": "Grip, Covid-19 vakalarındaki artış hastanelerde yoğunluğa neden oluyor.Uzmanlar, özellikle 65 yaş üstü ve kronik hastalığı bulunanları risklere karşı aşı, hijyen ve dengeli beslenme konusunda uyarıyor",
+          "source": "https://www.ntv.com.tr/saglik/video-uzmanlardan-kritik-uyari-soguk-alginligi-gibi-basliyor-ama-iki-hafta-yataktan-kaldirmiyor-1757808"
+        },
         {
           "title": "Sağlık Bakanlığı'ndan influenza açıklaması: Türkiye'de salgın var mı?",
           "summary": "Sağlık Bakanlığı Halk Sağlığı Genel Müdürü Erdoğan Öz, artış gösteren solunum yolu enfeksiyonları için, \"Salgından bahsetmek mümkün değil.\" dedi. Öz, tüm vakaların yakından takip edildiğini söyledi. Son dönemde Covid-19 ve domuz gribi vakalarında artış yaşanıyor. Eklem ağrısı, ateş ve öksürük gibi birçok belirtiyle hastaneye başvuran vatandaşlar, acil servislerde yoğunluk yaşanmasına neden oldu. Artış gösteren vakalar nedeniyle yoğun bakımlarda da doluluk oranı arttı.",
@@ -235,17 +240,17 @@
           "title": "Türkiye'de estetikte tercih değişti: En çok tercih edilen operasyon artık burun değil",
           "summary": "Yıllardır en çok tercih edilen estetik operasyon olan burun ameliyatı, yerini göz kapağı estetiğine bıraktı. Hazırlanan rapora göre Türkiye, bu alanda dünyada 6'ncı sırada yer aldı",
           "source": "https://www.ntv.com.tr/saglik/video-turkiyede-estetikte-tercih-degisti-en-cok-tercih-edilen-operasyon-artik-burun-degil-1756593"
-        },
-        {
-          "title": "FDA'dan tarihi onay. Tek kan örneğiyle birden fazla kanser tespit edilebilecek",
-          "summary": "ABD Gıda ve İlaç Dairesi (FDA), tek bir kan örneğiyle birden fazla kanser türünün tespit edilmesini amaçlayan Galleri adlı teste onay verdi. ABD Gıda ve İlaç Dairesi (FDA), tek bir kan örneğiyle birden fazla kanser türünün tespit edilmesini amaçlayan Galleri adlı teste onay verdi. Galleri, FDA onayı alan ilk çoklu kanser tespit testi oldu. Test, halihazırda kanser şüphesiyle tıbbi değerlendirmeden geçmeyen 50 yaş ve üzerindeki yetişkinlerde kullanılabilecek.",
-          "source": "https://www.ntv.com.tr/saglik/tek-kan-ornegiyle-kanser-taramasi-fdadan-tarihi-onay-1755701"
         }
       ]
     },
     "magazin": {
-      "text": "Kıvanç Tatlıtuğ: Şan dersi alacağım. Gonca Vuslateri: Evlilikte saygı önemli. Rafet El Roman evleniyor. Düğün tarihi sene başında belli olacak. Bekar olduğumu nereden biliyorsun. Merve Dizdar'dan güldüren paylaşım: 5 dakikada çocuğunu uyutmuş gururlu bir anne. Sorular yanıtsız kaldı. Yatırımı kıyafete değil mutfağa yapıyorum.",
+      "text": "Uyuşturucu soruşturması | Oyuncu Nilperi Şahinkaya hakkında takipsizlik kararı. Kıvanç Tatlıtuğ: Şan dersi alacağım. Gonca Vuslateri: Evlilikte saygı önemli. Rafet El Roman evleniyor. Düğün tarihi sene başında belli olacak. Bekar olduğumu nereden biliyorsun. Merve Dizdar'dan güldüren paylaşım: 5 dakikada çocuğunu uyutmuş gururlu bir anne. Sorular yanıtsız kaldı.",
       "items": [
+        {
+          "title": "Uyuşturucu soruşturması | Oyuncu Nilperi Şahinkaya hakkında takipsizlik kararı",
+          "summary": "Bakırköy Cumhuriyet Başsavcılığı, Nilperi Şahinkaya'nın pozitif çıkan uyuşturucu testinde hata yapıldığını açıkladı. Oyuncu hakkında takipsizlik kararı verildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/uyusturucu-sorusturmasi-oyuncu-nilperi-sahinkaya-hakkinda-takipsizlik-karari-43430809"
+        },
         {
           "title": "Kıvanç Tatlıtuğ: Şan dersi alacağım",
           "summary": "The Hollywood Reporter’ın Türkiye’deki ilk sayısının kapak yıldızı Kıvanç Tatlıtuğ oldu.",
@@ -275,11 +280,6 @@
           "title": "Sorular yanıtsız kaldı",
           "summary": "Oyuncu Müjde Uzman önceki akşam bir erkek arkadaşıyla Nişantaşı’nda görüntülendi.",
           "source": "https://www.hurriyet.com.tr/kelebek/televizyon/sorular-yanitsiz-kaldi-43422480"
-        },
-        {
-          "title": "Yatırımı kıyafete değil mutfağa yapıyorum",
-          "summary": "Şarkıcı Seda Üren, önceki gün Nişantaşı’nda görüntülendi.",
-          "source": "https://www.hurriyet.com.tr/kelebek/hayat/yatirimi-kiyafete-degil-mutfaga-yapiyorum-43422356"
         }
       ]
     }
