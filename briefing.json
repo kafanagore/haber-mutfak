@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-30T16:00:05.350Z",
+  "generatedAt": "2026-12-31T04:00:04.344Z",
   "categories": {
     "gundem": {
-      "text": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti. TÜBİTAK BİGG Yatırım 2026 yılı 2. çağrısı sonuçlandı... Girişimcilere 1 milyon 350 bin lira yatırım desteği. İletişim Başkanlığı açıkladı… CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı. Bakan Kurum: 2026’da 2 milyon metrekareden fazla alanı fidanla buluşturduk. Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü. İletişim Başkanı Duran, Cumhurbaşkanı Erdoğan'ın 2026 temaslarını paylaştı. 37 yıl hapis cezasıyla aranan firari profesör Alanya'da yakalandı.",
+      "text": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti. Tütün ürünlerinde özel tüketim vergisi oranları Resmi Gazete’de. Kars’ta cenaze dönüşü feci kaza: 3 ölü, 3 ağır yaralı. Bakan Gürlek: Bin hâkim ve savcı yardımcısı alınacak. ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı. 30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor. Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım.",
       "items": [
         {
-          "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
-          "summary": "Kocaeli'nin Derince ilçesinde aynı kaldırımda dördüncü kez çökme meydana geldi. Oluşan çukurda mahsur kalan bir kişi yaşamını yitirdi. Kocaeli'nin Derince ilçesinde Denizciler Caddesi'nde bir kaldırım, bugün dördüncü kez çöktü. O sırada kaldırımda yürüyen bir kişi, oluşan çukura düşerek mahsur kaldı. Ekipler kurtarma çalışması yürütse de çabalar sonuç vermedi. HASTANEDE HAYATINI KAYBETTİ Hastanede tedavi altına alınan Murat Karslı (65) doktorların tüm müdahalelerine rağmen kurtarılamadı.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-kocaelide-ayni-kaldirim-dorduncu-kez-coktu-cukura-dusen-kisi-hayatini-kaybetti-1758012"
+          "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+          "summary": "Erzurum-Artvin kara yolunda otobüs şarampole devrildi. İhbar üzerine kaza yerine çok sayıda polis, jandarma, AFAD, sağlık ve itfaiye ekibi sevk edildi. Kazada 23 kişinin hayatını kaybettiği öğrenildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/erzurumda-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-43432615"
         },
         {
-          "title": "TÜBİTAK BİGG Yatırım 2026 yılı 2. çağrısı sonuçlandı... Girişimcilere 1 milyon 350 bin lira yatırım desteği",
-          "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK BiGG Yatırım Programı kapsamında 2026 yılı ikinci çağrısı sonucunda 103 girişimciye Mükemmeliyet Mührü verildiğini bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/tubitak-bigg-yatirim-2026-yili-2-cagrisi-sonuclandi-girisimcilere-1-milyon-350-bin-lira-yatirim-destegi-43432390"
+          "title": "Tütün ürünlerinde özel tüketim vergisi oranları Resmi Gazete’de",
+          "summary": "TÜTÜN ürünlerinde uygulanan özel tüketim vergisi oranları ve maktu vergi tutarları yeniden belirlendi. Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmî Gazete'de yayımlanan karar, 4 Ocak 2027 tarihinde yürürlüğe girecek.",
+          "source": "https://www.hurriyet.com.tr/gundem/tutun-urunlerinde-ozel-tuketim-vergisi-oranlari-resmi-gazetede-43432610"
         },
         {
-          "title": "İletişim Başkanlığı açıkladı… CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı",
-          "summary": "İletişim Başkanlığı, Cumhurbaşkanlığı İletişim Merkezine (CİMER) 2026'da 7 milyon 525 bin başvuru yapıldığını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/iletisim-baskanligi-acikladi-cimere-2026da-7-milyon-525-bin-basvuru-yapildi-43432386"
+          "title": "Kars’ta cenaze dönüşü feci kaza: 3 ölü, 3 ağır yaralı",
+          "summary": "KARS’ın Kağızman ilçesinde cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu meydana gelen kazada 3 kişi öldü, 3 kişi ağır yaralandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/karsta-cenaze-donusu-feci-kaza-3-olu-3-agir-yarali-43432597"
         },
         {
-          "title": "Bakan Kurum: 2026’da 2 milyon metrekareden fazla alanı fidanla buluşturduk",
-          "summary": "ÇEVRE, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, “2026 yılında 14 şehrimizde 2 milyon metrekareden fazla alanı fidanlarla buluşturduk” dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-kurum-2026da-2-milyon-metrekareden-fazla-alani-fidanla-bulusturduk-43432378"
+          "title": "Bakan Gürlek: Bin hâkim ve savcı yardımcısı alınacak",
+          "summary": "ADALET Bakanı Akın Gürlek, 20-21 Şubat 2027 tarihlerinde ÖSYM tarafından gerçekleştirilecek Hâkim ve Savcı Yardımcılığı Yazılı Yarışma Sınavı kapsamında toplam bin hâkim ve savcı yardımcısı alınacağını açıkladı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-bin-hakim-ve-savci-yardimcisi-alinacak-43432595"
         },
         {
-          "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
-          "summary": "Dışişleri Bakanı Hakan Fidan, Arap Ligi Genel Sekreteri Nebil Fehmi ile telefonda görüştü. Görüşmede bölgesel gelişmeler ile Türkiye ve Arap Ligi arasındaki ilişkiler ele alındı. Dışişleri Bakanlığı kaynaklarından edinilen bilgiye göre, Dışişleri Bakanı Hakan Fidan, Arap Ligi Genel Sekreteri Nebil Fehmi ile bugün bir telefon görüşmesi gerçekleştirdi. Görüşmede bölgede yaşanan son gelişmeler ve Türkiye ile Arap Ligi arasındaki ilişkiler değerlendirildi.",
-          "source": "https://www.ntv.com.tr/turkiye/disisleri-bakani-fidan-arap-ligi-genel-sekreteri-fehmi-ile-gorustu-1758026"
+          "title": "ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı",
+          "summary": "ABD'nin Ankara Büyükelçisi Tom Barrack, S-400'lerin Türkiye'den ayrıldığı yönündeki haberlere atıf yaparak bunun memnuniyet verici olduğunu belirtti.",
+          "source": "https://www.hurriyet.com.tr/gundem/abdnin-ankara-buyukelcisi-barracktan-s-400-paylasimi-43432583"
         },
         {
-          "title": "İletişim Başkanı Duran, Cumhurbaşkanı Erdoğan'ın 2026 temaslarını paylaştı",
-          "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Cumhurbaşkanı Recep Tayyip Erdoğan'ın 2026'daki program ve temaslarından görüntülerin yer aldığı videoyu paylaştı. Duran, yeni miladi yılda da Türkiye Yüzyılı hedefleri için çalışmayı sürdüreceklerini belirtti.",
-          "source": "https://www.hurriyet.com.tr/gundem/iletisim-baskani-duran-cumhurbaskani-erdoganin-2026-temaslarini-paylasti-43432313"
+          "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
+          "summary": "Sinop'ta bir pastanede 30 yıldır sürdürülen bir yeni yıl geleneği olarak pastaların içerisine altın ve pırlantalar yerleşleştiriliyor. Sinop'ta faaliyet gösteren pastanede, yeni yıl döneminde hazırlanan pastaların içerisine değerli hediyeler konuluyor. Müşteriler için adeta piyango ve çekiliş heyecanı oluşturan uygulama, yaklaşık 30 yıldır kesintisiz devam ediyor.",
+          "source": "https://www.ntv.com.tr/turkiye/30-yillik-gelenek-surecek-pastalardan-altin-ve-pirlanta-cikiyor-1758036"
         },
         {
-          "title": "37 yıl hapis cezasıyla aranan firari profesör Alanya'da yakalandı",
-          "summary": "Antalya'nın Alanya ilçesinde dolandırıcılıktan 37 yıl 5 ay 22 gün kesinleşmiş hapis cezasıyla aranan profesör M.E., JASAT operasyonuyla yakalanarak cezaevine gönderildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/37-yil-hapis-cezasiyla-aranan-firari-profesor-alanyada-yakalandi-43432295"
+          "title": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
+          "summary": "Cumhurbaşkanlığı Kabinesi üyeleri, Gazze'de yaşanan zulme sessiz kalmamak ve Filistin halkının haklı mücadelesine destek olmak amacıyla 1 Ocak'ta Galata Köprüsü'nde düzenlenecek destek yürüyüşüne ilişkin sosyal medya hesaplarından paylaşımda bulundu.",
+          "source": "https://www.hurriyet.com.tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-43432568"
         }
       ]
     },
     "dunya": {
-      "text": "Rusya ile Ukrayna arasında yeni esir takası yapıldı… Toplam 700 asker serbest. Trump, Putin ile telefonda görüştü. Bin 404 kişilik esir takası yarın. Trump duyurdu… Putin, bin savaş esirini serbest bıraktı. Gizli toplantı sızdı! 'Yapay zeka insanları geride bırakacak'. Trump: Putin 'barış görmek' istiyor. Ukrayna'dan ateşkes öncesi saldırı: 10 ölü. S-400'ler Türkiye'den ayrıldı, Rusya'dan ilk açıklama.",
+      "text": "Ekvador'da askeri uçak düştü. ABD basını duyurdu… Trump İran ile ilgili kabineyi topladı. ABD: Türkiye'nin S-400 kararı, F-35 için işbirliğinin önünü açabilir. Arjantin'de termometreler 55 dereceyi gördü: 37 ölü. Küba lideri Diaz-Canel'den ABD'ye \"Boyun eğmeyeceğiz\" mesajı. Türkiye'nin S-400 kararına ABD'den ilk mesaj: Memnuniyetle karşıladık. Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı.",
       "items": [
         {
-          "title": "Rusya ile Ukrayna arasında yeni esir takası yapıldı… Toplam 700 asker serbest",
-          "summary": "Rusya Savunma Bakanlığı, Ukrayna ile yapılan esir takası kapsamında 350 Rus ve 350 Ukraynalı askerin serbest bırakıldığını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-yapildi-toplam-700-asker-serbest-43432395"
+          "title": "Ekvador'da askeri uçak düştü",
+          "summary": "Ekvador ordusuna ait küçük bir uçak, Mariscal La Mar Havalimanı'na acil iniş yaparken pistten çıkıp düştü. İlk belirlemelere göre 3 kişi sağ kurtuldu. Güney Amerika ülkesi Ekvador'da, Hava Kuvvetleri'ne ait Beechcraft King Air 350i tipi uçak, Cuenca kentindeki Mariscal La Mar Havalimanı'nda acil iniş yaptığı sırada pistten çıktı. Sivil Havacılık Genel Müdürlüğü (DGAC) raporuna göre, havalimanının çevre duvarı ve yakınındaki yapılara çarptıktan sonra alev alan uçakta 5 kişi bulunuyordu.",
+          "source": "https://www.ntv.com.tr/dunya/ekvadorda-askeri-ucak-dustu-1758060"
         },
         {
-          "title": "Trump, Putin ile telefonda görüştü. Bin 404 kişilik esir takası yarın",
-          "summary": "ABD Başkanı Trump, Rus lider Putin ile görüştüğünü açıkladı. Rusya ve Ukrayna arasında bin 404 kişilik esir takasının yarın gerçekleşeceğini belirtti. ABD Başkanı Donald Trump, Rusya Devlet Başkanı Vladimir Putin telefonda bir görüşme gerçekleştirdiğini duyurdu. Truth sosyal medya hesabından paylaşımda bulunan Trump, görüşmenin Rusya ve Ukrayna arasındaki savaş konusund a olduğunu söyledi.",
-          "source": "https://www.ntv.com.tr/dunya/trump-putin-ile-telefonda-gorustu-bin-404-kisilik-esir-takasi-yarin-1758022"
+          "title": "ABD basını duyurdu… Trump İran ile ilgili kabineyi topladı",
+          "summary": "ABD Başkanı Donald Trump'ın İran'la ilgili son durumu ele almak üzere kabine üyeleriyle bir araya geldiği bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/abd-basini-duyurdu-trump-iran-ile-ilgili-kabineyi-topladi-43432611"
         },
         {
-          "title": "Trump duyurdu… Putin, bin savaş esirini serbest bıraktı",
-          "summary": "ABD Başkanı Donald Trump, Rusya Devlet Başkanı Vladimir Putin ile Ukrayna savaşına ilişkin görüşme gerçekleştirdiğini belirterek, \"Kendisi az önce bin esiri serbest bıraktı. Ayrıca her iki tarafın da 702'şer esirini kapsayan toplam bin 404 kişilik bir esir takası gerçekleştirecek Takas yarın gerçekleşecek\" ifadelerini kullandı. Trump, \"Putin’in savaşı sona erdirip barışı görmek istediğine dair güçlü bir hisse kapılıyorum\" dedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/trump-duyurdu-putin-bin-savas-esirini-serbest-birakti-43432376"
+          "title": "ABD: Türkiye'nin S-400 kararı, F-35 için işbirliğinin önünü açabilir",
+          "summary": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 hava savunma sistemlerine ilişkin kararını memnuniyetle karşıladıklarını açıkladı. Milli Savunma Bakanlığı'nın (MSB) S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını duyurmasının ardından ABD'den açıklama geldi. Anadolu Ajansı'na (AA) konuşan ABD Dışişleri Bakanlığı Sözcüsü, Türkiye'nin S-400 hava savunma sistemlerine ilişkin kararını memnuniyetle karşıladıklarını belirtti.",
+          "source": "https://www.ntv.com.tr/dunya/abdden-turkiyenin-s-400-kararina-ilk-tepki-f-35-isbirliginin-onunu-acabilir-1758043"
         },
         {
-          "title": "Gizli toplantı sızdı! 'Yapay zeka insanları geride bırakacak'",
-          "summary": "Silikon Vadisi'ndeki özel bir zirveden sızan ses kaydı, teknoloji dünyasında büyük bir tartışmanın fitilini ateşledi. Meta'nın Baş Yapay Zekâ Sorumlusu Alexandr Wang'ın kapalı kapılar ardında insan zekâsını yetersiz bulan ifadeleri gündeme bomba gibi düşerken, tepkilerin ardından gelen özür açıklaması dikkat çekti.",
-          "source": "https://www.hurriyet.com.tr/dunya/gizli-toplanti-sizdi-yapay-zeka-insanlari-geride-birakacak-43432361"
+          "title": "Arjantin'de termometreler 55 dereceyi gördü: 37 ölü",
+          "summary": "Arjantin'in kuzeybatısında etkili olan aşırı sıcaklar nedeniyle en az 37 kişi hayatını kaybetti. Ülkenin bazı bölgelerinde hava sıcaklığının 55 dereceye kadar yükseldiği bildirildi. Arjantin, yılın son günlerinde etkili olan sıcak hava dalgasıyla mücadele ediyor. Ülkenin kuzeybatısındaki Jujuy ve Salta eyaletlerinde yerel sağlık yetkilileri, en az 37 kişinin ölümünün aşırı sıcaklarla bağlantılı olduğunu açıkladı.",
+          "source": "https://www.ntv.com.tr/dunya/arjantinde-termometreler-55-dereceyi-gordu-37-olu-1758050"
         },
         {
-          "title": "Trump: Putin 'barış görmek' istiyor",
-          "summary": "ABD Başkanı Donald Trump, Rusya lideri Putin'in \"barış\" istediğini öne sürdü. Trump, bu konuda Putin'den \"güçlü izlenim\" edindiğini söyledi.",
-          "source": "https://www.hurriyet.com.tr/dunya/trump-putin-baris-gormek-istiyor-43432331"
+          "title": "Küba lideri Diaz-Canel'den ABD'ye \"Boyun eğmeyeceğiz\" mesajı",
+          "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, Washington'un saldırıları sonrası ABD'ye \"boyun eğmeyeceklerini\" vurguladı. Küba Devlet Başkanı Miguel Diaz-Canel, \"Criterio Compartido\" adlı radyo podcast yayınında yaptığı açıklamada, ABD'nin Küba'ya yönelik saldırısını değerlendirdi.",
+          "source": "https://www.ntv.com.tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji-1758047"
         },
         {
-          "title": "Ukrayna'dan ateşkes öncesi saldırı: 10 ölü",
-          "summary": "Ukrayna'nın, ABD arabuluculuğunda sağlanan yılbaşı ateşkesinin yürürlüğe girmesine saatler kala Rusya'nın Kursk bölgesine düzenlediği saldırıda 10 kişi hayatını kaybederken, 20'den fazla kişi yaralandı.",
-          "source": "https://www.hurriyet.com.tr/dunya/ukraynadan-ateskes-oncesi-saldiri-10-olu-43432322"
+          "title": "Türkiye'nin S-400 kararına ABD'den ilk mesaj: Memnuniyetle karşıladık",
+          "summary": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını ve bu adımla F-35 savaş uçaklarına ilişkin iki ülke arasında yeniden işbirliği yapılmasının önünün açılacağını belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/turkiyenin-s-400-kararina-abdden-ilk-mesaj-memnuniyetle-karsiladik-43432516"
         },
         {
-          "title": "S-400'ler Türkiye'den ayrıldı, Rusya'dan ilk açıklama",
-          "summary": "Kremlin Sözcüsü Dmitriy Peskov, S-400'lerin Türkiye'den ayrılmasına ilişkin \"Bunlar Rusya'ya ait S-400 hava savunma sistemleri değil, Rus yapımı sistemler. Bunlar Türkiye'ye ait.\" dedi. Kremlin Sözcüsü Peskov, başkent Moskova'da gazetecilere yaptığı açıklamada, S-400'lerin Türkiye'den ayrılmasını değerlendirdi. Basın toplantısında Kommersant FM'den Andrey Dubkov, \"Milli Savunma Bakanlığı bugün, Rus yapımı S-400 hava savunma sistemlerinin ülke dışına çıkarıldığını duyurdu.",
-          "source": "https://www.ntv.com.tr/dunya/s-400ler-turkiyeden-ayrildi-rusyadan-ilk-aciklama-1758015"
+          "title": "Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı",
+          "summary": "ABD merkezli SpaceX şirketinin mühendislerinin, yapay zeka sohbet robotu Grok'u eğitmek amacıyla rakip şirket Anthropic'in yapay zeka modellerini gizlice kullandığı iddia edildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/grokun-egitiminde-anthropic-iddiasi-gizlice-kullanildi-43432459"
         }
       ]
     },
@@ -124,8 +124,28 @@
       ]
     },
     "spor": {
-      "text": "Kasımpaşa teknik direktörü Schreuder, Club Brugge’ün başına geçti. Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması!. Dirk Kuyt'a polis şoku! Ehliyetine el konulabilir. Trabzonspor'un yeni forma ve stadyum sponsoru belli oldu. Beşiktaş ve Fenerbahçe, 18'lik gurbetçinin peşinde! Takibe alındı. RAMS Park’ın yeni zemini havadan görüntülendi!. Torreira, Galatasaray'dan ayrılığa sıcak bakıyor! Yönetimden net tavır.",
+      "text": "Fenerbahçe'den '10 numara' hamle: Julio Enciso için resmi teklif yapıldı!. Gençlerbirliği'nden orta sahaya transfer. Satrançta tarihi başarı: Ediz Gürel dünya ikincisi!. Matteo Guendouzi'den Trabzonspor açıklaması: 'Maçı kazanmak, adımızı finale yazdırmak istiyoruz'. Kasımpaşa teknik direktörü Schreuder, Club Brugge’ün başına geçti. Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması!. Dirk Kuyt'a polis şoku! Ehliyetine el konulabilir.",
       "items": [
+        {
+          "title": "Fenerbahçe'den '10 numara' hamle: Julio Enciso için resmi teklif yapıldı!",
+          "summary": "Marco Asensio'nun yerine 10 numara takviyesi yapmak isteyen Fenerbahçe, Julio Enciso'yu renklerine bağlamak için harekete geçti. İşte detaylar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-10-numara-hamle-julio-enciso-icin-resmi-teklif-yapildi-43432467"
+        },
+        {
+          "title": "Gençlerbirliği'nden orta sahaya transfer",
+          "summary": "Süper Lig ekiplerinden Gençlerbirliği, 31 yaşındaki orta saha oyuncusu Morten Bjorlo ile anlaştı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/genclerbirliginden-orta-sahaya-transfer-43432444"
+        },
+        {
+          "title": "Satrançta tarihi başarı: Ediz Gürel dünya ikincisi!",
+          "summary": "Milli satranççımız GM Ediz Gürel, İstanbul'daki Dünya Yıldırım Satranç Şampiyonası'nda finalde Magnus Carlsen'e mağlup olarak turnuvayı ikinci sırada, gümüş madalyayla tamamladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/satrancta-tarihi-basari-ediz-gurel-dunya-ikincisi-43432407"
+        },
+        {
+          "title": "Matteo Guendouzi'den Trabzonspor açıklaması: 'Maçı kazanmak, adımızı finale yazdırmak istiyoruz'",
+          "summary": "Fenerbahçeli oyuncu Matteo Guendouzi, Trabzonspor’a karşı oynayacakları Süper Kupa yarı final maçını kazanarak finale yükselmek istediklenini söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/matteo-guendouziden-trabzonspor-aciklamasi-maci-kazanmak-adimizi-finale-yazdirmak-istiyoruz-43432401"
+        },
         {
           "title": "Kasımpaşa teknik direktörü Schreuder, Club Brugge’ün başına geçti",
           "summary": "Belçika Ligi ekiplerinden Club Brugge, Kasımpaşa Teknik Direktörü Schreuder’i resmen duyurdu.",
@@ -140,26 +160,6 @@
           "title": "Dirk Kuyt'a polis şoku! Ehliyetine el konulabilir",
           "summary": "Fenerbahçe'den ayrılığının ardından Belçika Ligi ekiplerinden OH Leuven'in başına geçen Dirk Kuyt, ehliyetine el konulmasıyla karşı karşıya.",
           "source": "https://www.hurriyet.com.tr/sporarena/dirk-kuyta-polis-soku-ehliyetine-el-konulabilir-43432248"
-        },
-        {
-          "title": "Trabzonspor'un yeni forma ve stadyum sponsoru belli oldu",
-          "summary": "Turkcell, Trabzonspor futbol takımıyla kapsamlı bir sponsorluk anlaşması imzaladı. Bordo-mavili kulübün stadyum isim hakkını alan Turkcell, Süper Lig ve Avrupa maçlarında Trabzonspor'un forma göğüs sponsorluğunu da üstlendi. Yıllık bedeli 5 milyon euro olan anlaşma, reklam, markalama ve dijital hakları kapsıyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonsporun-yeni-forma-ve-stadyum-sponsoru-belli-oldu-43432274"
-        },
-        {
-          "title": "Beşiktaş ve Fenerbahçe, 18'lik gurbetçinin peşinde! Takibe alındı",
-          "summary": "Beşiktaş ve Fenerbahçe, Ajax'ta forma giyen ve bu sezon yıldızını parlatan 18 yaşındaki gurbetçi yeteneği takibe aldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-ve-fenerbahce-18lik-gurbetcinin-pesinde-takibe-alindi-43432222"
-        },
-        {
-          "title": "RAMS Park’ın yeni zemini havadan görüntülendi!",
-          "summary": "Galatasaray'da RAMS Park Stadyumu'ndaki zeminin son hali ortaya çıktı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/rams-parkin-yeni-zemini-havadan-goruntulendi-43432201"
-        },
-        {
-          "title": "Torreira, Galatasaray'dan ayrılığa sıcak bakıyor! Yönetimden net tavır",
-          "summary": "Galatasaray'ın Uruguaylı yıldızı Lucas Torreira'ya Serie A'dan talip çıktı ancak sarı kırmızılı yönetimin kararı net oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/torreira-galatasaraydan-ayriliga-sicak-bakiyor-yonetimden-net-tavir-43431772"
         }
       ]
     },
