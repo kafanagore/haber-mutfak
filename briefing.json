@@ -1,91 +1,96 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-31T04:00:04.344Z",
+  "generatedAt": "2026-12-31T10:00:04.213Z",
   "categories": {
     "gundem": {
-      "text": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti. Tütün ürünlerinde özel tüketim vergisi oranları Resmi Gazete’de. Kars’ta cenaze dönüşü feci kaza: 3 ölü, 3 ağır yaralı. Bakan Gürlek: Bin hâkim ve savcı yardımcısı alınacak. ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı. 30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor. Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım.",
+      "text": "Erzurum'daki otobüs kazasından kurtulan yolcunun iddiası: \"Şoför gaza basınca duramadı\". Galata Kulesi'ne Filistin kefiyesi asıldı. Uludağ'da ortalık karıştı: Kayak takımlarıyla saldırdılar. Bedelli askerlik başvurusu yapacaklar dikkat! Milli Savunma Bakanlığı duyurdu: Bugün son gün. Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\". Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı. MSB’den S-400 açıklaması: Devredilen ülke güvenlik nedeniyle açıklanmayacak.",
       "items": [
         {
-          "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
-          "summary": "Erzurum-Artvin kara yolunda otobüs şarampole devrildi. İhbar üzerine kaza yerine çok sayıda polis, jandarma, AFAD, sağlık ve itfaiye ekibi sevk edildi. Kazada 23 kişinin hayatını kaybettiği öğrenildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/erzurumda-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-43432615"
+          "title": "Erzurum'daki otobüs kazasından kurtulan yolcunun iddiası: \"Şoför gaza basınca duramadı\"",
+          "summary": "Diyarbakır'dan Gürcistan'a giden tur otobüsünün Erzurum'da şarampole devrilmesi sonucu 23 kişi yaşamını yitirdi, 26 kişi yaralandı. Sağ kurtulan yolcuların iddiaları dikkati çekti. Diyarbakır'dan iki gece, üç günlük tur için Gürcistan'a doğru yola çıkan Ömer Akın idaresindeki tur otobüsü, 31 Aralık 2026 tarihinde saat 02.25 sıralarında Erzurum'un Tortum ilçesinde don ve buzlanmanın etkisiyle 50 metre yüksekten şarampole yuvarlandı.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasindan-kurtulan-yolcunun-iddiasi-sofor-gaza-basinca-duramadi-1758128"
         },
         {
-          "title": "Tütün ürünlerinde özel tüketim vergisi oranları Resmi Gazete’de",
-          "summary": "TÜTÜN ürünlerinde uygulanan özel tüketim vergisi oranları ve maktu vergi tutarları yeniden belirlendi. Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmî Gazete'de yayımlanan karar, 4 Ocak 2027 tarihinde yürürlüğe girecek.",
-          "source": "https://www.hurriyet.com.tr/gundem/tutun-urunlerinde-ozel-tuketim-vergisi-oranlari-resmi-gazetede-43432610"
+          "title": "Galata Kulesi'ne Filistin kefiyesi asıldı",
+          "summary": "İstanbul'un simge yapılarından Galata Kulesi'ne Filistin kefiyesi asıldı. Galata Kulesi, yeni yılın ilk günü gerçekleştirilecek Filistin yürüyüşü öncesinde kefiye ile donatıldı. Kuleye asılan kefiye ile Filistin halkıyla dayanışma mesajı verildi. DİRENİŞİN VE KİMLİĞİN SİMGESİ Filistinli köylülerin geleneksel kıyafetlerinin bir parçası olan kefiye, 1930'lu yıllardaki ayaklanmalar sırasında Filistin halkının ulusal sembollerinden biri haline geldi.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-galata-kulesine-filistin-kefiyesi-asildi-1758137"
         },
         {
-          "title": "Kars’ta cenaze dönüşü feci kaza: 3 ölü, 3 ağır yaralı",
-          "summary": "KARS’ın Kağızman ilçesinde cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu meydana gelen kazada 3 kişi öldü, 3 kişi ağır yaralandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/karsta-cenaze-donusu-feci-kaza-3-olu-3-agir-yarali-43432597"
+          "title": "Uludağ'da ortalık karıştı: Kayak takımlarıyla saldırdılar",
+          "summary": "Uludağ'da teleski kuyruğunda kavga çıktı. Tarafların birbirlerine kayak takımlarıyla saldırdığı olayda iki kişi yaralandı. Uludağ'da kaynak tartışması kavgaya dönüştü. Olay, geçen pazar günü Uludağ Birinci Bölge Beceren Pisti'nde meydana geldi. İddiaya göre, teleski sırası bekleyen bir kişi öne geçerek kaynak yapmak istedi. Sırada bekleyen başka bir kişinin buna izin vermemesi üzerine taraflar arasında sözlü tartışma çıktı.",
+          "source": "https://www.ntv.com.tr/turkiye/uludagda-ortalik-karisti-kayak-takimlariyla-saldirdilar-1758135"
         },
         {
-          "title": "Bakan Gürlek: Bin hâkim ve savcı yardımcısı alınacak",
-          "summary": "ADALET Bakanı Akın Gürlek, 20-21 Şubat 2027 tarihlerinde ÖSYM tarafından gerçekleştirilecek Hâkim ve Savcı Yardımcılığı Yazılı Yarışma Sınavı kapsamında toplam bin hâkim ve savcı yardımcısı alınacağını açıkladı.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-gurlek-bin-hakim-ve-savci-yardimcisi-alinacak-43432595"
+          "title": "Bedelli askerlik başvurusu yapacaklar dikkat! Milli Savunma Bakanlığı duyurdu: Bugün son gün",
+          "summary": "Milli Savunma Bakanlığı, 2026 yılı bedelli askerlik müracaatlarının bugün sona ereceğini duyurdu.",
+          "source": "https://www.hurriyet.com.tr/gundem/bedelli-askerlik-basvurusu-yapacaklar-dikkat-milli-savunma-bakanligi-duyurdu-bugun-son-gun-43433042"
         },
         {
-          "title": "ABD'nin Ankara Büyükelçisi Barrack'tan S-400 paylaşımı",
-          "summary": "ABD'nin Ankara Büyükelçisi Tom Barrack, S-400'lerin Türkiye'den ayrıldığı yönündeki haberlere atıf yaparak bunun memnuniyet verici olduğunu belirtti.",
-          "source": "https://www.hurriyet.com.tr/gundem/abdnin-ankara-buyukelcisi-barracktan-s-400-paylasimi-43432583"
+          "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+          "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan yeni yıl mesajında, \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti.\" dedi. Cumhurbaşkanı Recep Tayyip Erdoğan bir yeni yıl mesajı yayımladı. Mesajında 2026 yılı değerlendirmesi yapan Cumhurbaşkanı Erdoğan, ekonomi, diplomasi, terörsüz Türkiye süreci ve Gazze'de yaşananlara dair mesajlar verdi. Cumhurbaşkanı Erdoğan, yeni yılın tüm insanlık için hayırlı olmasını temenni ederek, şehitlere rahmet, gazilere şükranlarını iletti.",
+          "source": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-yeni-yil-mesaji-turk-ekonomisi-2026-yili-boyunca-buyumeye-devam-etti-1758132"
         },
         {
-          "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
-          "summary": "Sinop'ta bir pastanede 30 yıldır sürdürülen bir yeni yıl geleneği olarak pastaların içerisine altın ve pırlantalar yerleşleştiriliyor. Sinop'ta faaliyet gösteren pastanede, yeni yıl döneminde hazırlanan pastaların içerisine değerli hediyeler konuluyor. Müşteriler için adeta piyango ve çekiliş heyecanı oluşturan uygulama, yaklaşık 30 yıldır kesintisiz devam ediyor.",
-          "source": "https://www.ntv.com.tr/turkiye/30-yillik-gelenek-surecek-pastalardan-altin-ve-pirlanta-cikiyor-1758036"
+          "title": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı",
+          "summary": "İçişleri Bakanı Mustafa Çiftçi, GAMER Toplantı Salonu’nda Yılbaşı Tedbirleri Değerlendirme Toplantısı’na katıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-yilbasi-tedbirleri-degerlendirme-toplantisina-katildi-43433006"
         },
         {
-          "title": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
-          "summary": "Cumhurbaşkanlığı Kabinesi üyeleri, Gazze'de yaşanan zulme sessiz kalmamak ve Filistin halkının haklı mücadelesine destek olmak amacıyla 1 Ocak'ta Galata Köprüsü'nde düzenlenecek destek yürüyüşüne ilişkin sosyal medya hesaplarından paylaşımda bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-43432568"
+          "title": "MSB’den S-400 açıklaması: Devredilen ülke güvenlik nedeniyle açıklanmayacak",
+          "summary": "Milli Savunma Bakanlığı’ndan(MSB) yapılan açıklamada S-400 sistemlerinin 24 Aralık’ta sevkiyatına başlandığını hatırlatılarak “Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır” denildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/msbden-s-400-aciklamasi-devredilen-ulke-guvenlik-nedeniyle-aciklanmayacak-43433001"
         }
       ]
     },
     "dunya": {
-      "text": "Ekvador'da askeri uçak düştü. ABD basını duyurdu… Trump İran ile ilgili kabineyi topladı. ABD: Türkiye'nin S-400 kararı, F-35 için işbirliğinin önünü açabilir. Arjantin'de termometreler 55 dereceyi gördü: 37 ölü. Küba lideri Diaz-Canel'den ABD'ye \"Boyun eğmeyeceğiz\" mesajı. Türkiye'nin S-400 kararına ABD'den ilk mesaj: Memnuniyetle karşıladık. Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı.",
+      "text": "Azerbaycan'dan Türkiye'ye taziye mesajı. Cumhurbaşkanı Erdoğan'ı yılın kişisi seçtiler! 'Gerçek devlet adamı'. Brüksel'de yılbaşı tedbirleri sıkılaştırıldı: Askerler devriyeye çıkacak. Trump imzaladı. ABD'de savaş ve ölüm bahisleri yasaklandı. Elon Musk'tan medya devine ağır sözler: \"Dünyayı kirleten paçavra\". İsrail ordusu alarma geçti: Trump'ın hedefi İran mı?. Microsoft'un yapay zeka patronundan 2027 uyarısı: \"Türümüzün karşılaştığı en büyük sınav\".",
       "items": [
         {
-          "title": "Ekvador'da askeri uçak düştü",
-          "summary": "Ekvador ordusuna ait küçük bir uçak, Mariscal La Mar Havalimanı'na acil iniş yaparken pistten çıkıp düştü. İlk belirlemelere göre 3 kişi sağ kurtuldu. Güney Amerika ülkesi Ekvador'da, Hava Kuvvetleri'ne ait Beechcraft King Air 350i tipi uçak, Cuenca kentindeki Mariscal La Mar Havalimanı'nda acil iniş yaptığı sırada pistten çıktı. Sivil Havacılık Genel Müdürlüğü (DGAC) raporuna göre, havalimanının çevre duvarı ve yakınındaki yapılara çarptıktan sonra alev alan uçakta 5 kişi bulunuyordu.",
-          "source": "https://www.ntv.com.tr/dunya/ekvadorda-askeri-ucak-dustu-1758060"
+          "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+          "summary": "Azerbaycan Dışişleri Bakanlığı, Erzurum'da 23 kişinin hayatını kaybettiği, 35 kişinin yaralandığı otobüs kazasının ardından taziye mesajı yayımladı.",
+          "source": "https://www.hurriyet.com.tr/dunya/azerbaycandan-turkiyeye-taziye-mesaji-43433103"
         },
         {
-          "title": "ABD basını duyurdu… Trump İran ile ilgili kabineyi topladı",
-          "summary": "ABD Başkanı Donald Trump'ın İran'la ilgili son durumu ele almak üzere kabine üyeleriyle bir araya geldiği bildirildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/abd-basini-duyurdu-trump-iran-ile-ilgili-kabineyi-topladi-43432611"
+          "title": "Cumhurbaşkanı Erdoğan'ı yılın kişisi seçtiler! 'Gerçek devlet adamı'",
+          "summary": "Bosna Hersek’in en yüksek tirajlı gazetesi Dnevni Avaz, Cumhurbaşkanı Recep Tayyip Erdoğan’ı yılın uluslararası kişisi seçti.",
+          "source": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogani-yilin-kisisi-sectiler-gercek-devlet-adami-43433079"
         },
         {
-          "title": "ABD: Türkiye'nin S-400 kararı, F-35 için işbirliğinin önünü açabilir",
-          "summary": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 hava savunma sistemlerine ilişkin kararını memnuniyetle karşıladıklarını açıkladı. Milli Savunma Bakanlığı'nın (MSB) S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını duyurmasının ardından ABD'den açıklama geldi. Anadolu Ajansı'na (AA) konuşan ABD Dışişleri Bakanlığı Sözcüsü, Türkiye'nin S-400 hava savunma sistemlerine ilişkin kararını memnuniyetle karşıladıklarını belirtti.",
-          "source": "https://www.ntv.com.tr/dunya/abdden-turkiyenin-s-400-kararina-ilk-tepki-f-35-isbirliginin-onunu-acabilir-1758043"
+          "title": "Brüksel'de yılbaşı tedbirleri sıkılaştırıldı: Askerler devriyeye çıkacak",
+          "summary": "Belçika'nın başkenti Brüksel'de yeni yıl kutlamaları öncesinde güvenlik tedbirleri en üst düzeye çıkarılıyor. Önceki yıllarda yaşanan şiddet olaylarının tekrarlanmasını önlemek amacıyla askerler ve polisler ortak devriye görevi yürütecek.",
+          "source": "https://www.hurriyet.com.tr/dunya/brukselde-yilbasi-tedbirleri-sikilastirildi-askerler-devriyeye-cikacak-43433064"
         },
         {
-          "title": "Arjantin'de termometreler 55 dereceyi gördü: 37 ölü",
-          "summary": "Arjantin'in kuzeybatısında etkili olan aşırı sıcaklar nedeniyle en az 37 kişi hayatını kaybetti. Ülkenin bazı bölgelerinde hava sıcaklığının 55 dereceye kadar yükseldiği bildirildi. Arjantin, yılın son günlerinde etkili olan sıcak hava dalgasıyla mücadele ediyor. Ülkenin kuzeybatısındaki Jujuy ve Salta eyaletlerinde yerel sağlık yetkilileri, en az 37 kişinin ölümünün aşırı sıcaklarla bağlantılı olduğunu açıkladı.",
-          "source": "https://www.ntv.com.tr/dunya/arjantinde-termometreler-55-dereceyi-gordu-37-olu-1758050"
+          "title": "Trump imzaladı. ABD'de savaş ve ölüm bahisleri yasaklandı",
+          "summary": "ABD Başkanı Donald Trump, ülkede savaş, ölüm veya terörizm olaylarında tahmine dayalı bahis oynanmasını yasaklayan tasarıyı imzaladı. Beyaz Saray'dan yapılan açıklamaya göre, Demokrat Senatör Adam Schiff'in sunduğu, 19 Kasım'da Senato'da, 21 Aralık'ta da Temsilciler Meclisi'nde kabul edilen yasa tasarısı, Trump'ın imzasına sunuldu. Trump'ın imzasıyla yasalaşan tasarıda, savaş, ölüm ve terörizm gibi olaylar üzerine bahis oynanmasının yasaklanması öngörülüyor.",
+          "source": "https://www.ntv.com.tr/dunya/trump-imzaladi-abdde-savas-ve-olum-bahisleri-yasaklandi-1758131"
         },
         {
-          "title": "Küba lideri Diaz-Canel'den ABD'ye \"Boyun eğmeyeceğiz\" mesajı",
-          "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, Washington'un saldırıları sonrası ABD'ye \"boyun eğmeyeceklerini\" vurguladı. Küba Devlet Başkanı Miguel Diaz-Canel, \"Criterio Compartido\" adlı radyo podcast yayınında yaptığı açıklamada, ABD'nin Küba'ya yönelik saldırısını değerlendirdi.",
-          "source": "https://www.ntv.com.tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji-1758047"
+          "title": "Elon Musk'tan medya devine ağır sözler: \"Dünyayı kirleten paçavra\"",
+          "summary": "Milyarder Elon Musk, SpaceX'in yapay zeka modeli Grok'u eğitmek için Anthropic'in Claude modelini gizlice kullandığı iddiasını reddetti ve medya devini hedef aldı. Milyarder Elon Musk, SpaceX'in yapay zeka modeli Grok'u eğitmek için rakibi Anthropic'in Claude modelini gizlice kullandığı yönündeki haberin ardından New York Times'a yüklendi. X hesabından paylaşım yapan Musk, New York Times'ı \"dünyayı kirleten paçavra\" diye niteledi ve gazetenin \"itibar edilmemeyi\" hak ettiğini savundu.",
+          "source": "https://www.ntv.com.tr/dunya/elon-musktan-medya-devine-agir-sozler-dunyayi-kirleten-pacavra-1758126"
         },
         {
-          "title": "Türkiye'nin S-400 kararına ABD'den ilk mesaj: Memnuniyetle karşıladık",
-          "summary": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını ve bu adımla F-35 savaş uçaklarına ilişkin iki ülke arasında yeniden işbirliği yapılmasının önünün açılacağını belirtti.",
-          "source": "https://www.hurriyet.com.tr/dunya/turkiyenin-s-400-kararina-abdden-ilk-mesaj-memnuniyetle-karsiladik-43432516"
+          "title": "İsrail ordusu alarma geçti: Trump'ın hedefi İran mı?",
+          "summary": "ABD'nin Küba'ya yönelik askeri saldırısının ardından gözler yeniden İran'a çevrildi. ABD Başkanı Donald Trump'ın İran'a yönelik geniş çaplı saldırıları yeniden başlatmayı ciddi şekilde değerlendirdiği öne sürüldü. İsrail ordusunun da hazırlık seviyesini artırarak alarm durumuna geçtiği bildirildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/israil-ordusu-alarma-gecti-trumpin-hedefi-iran-mi-43432777"
         },
         {
-          "title": "Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı",
-          "summary": "ABD merkezli SpaceX şirketinin mühendislerinin, yapay zeka sohbet robotu Grok'u eğitmek amacıyla rakip şirket Anthropic'in yapay zeka modellerini gizlice kullandığı iddia edildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/grokun-egitiminde-anthropic-iddiasi-gizlice-kullanildi-43432459"
+          "title": "Microsoft'un yapay zeka patronundan 2027 uyarısı: \"Türümüzün karşılaştığı en büyük sınav\"",
+          "summary": "Microsoft yapay zeka sorumlusu Mustafa Suleyman, yapay zekanın 2027 sonunda her insandan daha zeki ve yetenekli olacağı uyarısını yaptı. Teknoloji devi Microsoft'un yapay zeka biriminin sorumlusu Mustafa Suleyman, yapay zekanın 2027 yılı sonuna kadar insan zekasını geride bırakacağını öngörerek küresel işbirliği çağrısı yaptı. Suleyman, sosyal medya platformu X'te yayımladığı 2027 yılına yönelik 15 maddelik tahmin listesinde, giderek güçlenen yapay zeka sistemlerinin yarattığı risklere dikkat çekti.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-microsoftun-yapay-zeka-patronundan-2027-uyarisi-turumuzun-karsilastigi-en-buyuk-sinav-1758107"
         }
       ]
     },
     "ekonomi": {
-      "text": "Kılıçdaroğlu: Kul hakkı yiyenler yanımızda değil. Ekonomi Koordinasyon Kurulu toplandı. Türkiye'nin en hızlı büyüyen üç şehri: Biri ortalamanın üzerinde büyüdü, diğeri deprem bölgesinden çıktı…. TÜGİAD Ege’de hedefler büyük. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. 5’inci buluşma Kuşadası’nda. Aynı masada buluştular.",
+      "text": "Almanya'da 2027'de ailelerin aylık ek yükü 61 euroyu bulacak. Kılıçdaroğlu: Kul hakkı yiyenler yanımızda değil. Ekonomi Koordinasyon Kurulu toplandı. Türkiye'nin en hızlı büyüyen üç şehri: Biri ortalamanın üzerinde büyüdü, diğeri deprem bölgesinden çıktı…. TÜGİAD Ege’de hedefler büyük. 2027 yılı bütçesi, TBMM Genel Kurulu'nda kabul edildi. 5’inci buluşma Kuşadası’nda.",
       "items": [
+        {
+          "title": "Almanya'da 2027'de ailelerin aylık ek yükü 61 euroyu bulacak",
+          "summary": "Almanya'da yeni yılda birçok hane ek harcamalarla karşılaşacak. Akaryakıt indiriminin sona ermesi, tütün ve alkollü içkilere gelen zamlar, sağlık hizmetlerindeki katkı payı artışları ve ulaşım biletlerindeki fiyat artışları cüzdanlarda hissedilecek.",
+          "source": "https://www.hurriyet.com.tr/avrupa/almanyada-2027de-ailelerin-aylik-ek-yuku-61-euroyu-bulacak-43432701"
+        },
         {
           "title": "Kılıçdaroğlu: Kul hakkı yiyenler yanımızda değil",
           "summary": "CHP Genel Başkanı Kemal Kılıçdaroğlu, \"Bizim kirlilikle işimiz yok, kul hakkı yemeyiz; kul hakkı yiyenler bizim yanımızda değil, başka yerlerdedir\" dedi.",
@@ -115,51 +120,46 @@
           "title": "5’inci buluşma Kuşadası’nda",
           "summary": "TÜRKİYE’deki tüm yeminli mali müşavir (YMM) odalarının başkanlarını ve yönetim kurulu üyelerini bir araya getiren YMM Oda Başkanları Kurulu Toplantısı, İzmir Yeminli Mali Müşavirler Odası’nın (İzmir YMMO) ev sahipliğinde Kuşadası’nda gerçekleştirildi.",
           "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/5inci-bulusma-kusadasinda-43417584"
-        },
-        {
-          "title": "Aynı masada buluştular",
-          "summary": "İZMİR Sanayici ve İş İnsanları Derneği (İZSİAD), İzmir Defterdarlığı ve İzmir Yeminli Mali Müşavirler Odası ortaklığında ‘İzmir İş Dünyası ve Vergi İdaresi Buluşması’ gerçekleştirildi.",
-          "source": "https://www.hurriyet.com.tr/yerel-haberler/izmir/ayni-masada-bulustular-43415179"
         }
       ]
     },
     "spor": {
-      "text": "Fenerbahçe'den '10 numara' hamle: Julio Enciso için resmi teklif yapıldı!. Gençlerbirliği'nden orta sahaya transfer. Satrançta tarihi başarı: Ediz Gürel dünya ikincisi!. Matteo Guendouzi'den Trabzonspor açıklaması: 'Maçı kazanmak, adımızı finale yazdırmak istiyoruz'. Kasımpaşa teknik direktörü Schreuder, Club Brugge’ün başına geçti. Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması!. Dirk Kuyt'a polis şoku! Ehliyetine el konulabilir.",
+      "text": "Süper Lig ekibinden Jankat Yılmaz hamlesi!. İspanyollar, Fenerbahçe'yi ve Asensio'yu yazdı: Yükü omuzlarına almak, Şükrü Saraçoğlu'nu coşturmak istiyor!. Beşiktaş Hadj Moussa transferinde sona geldi!. Fenerbahçe, Balogun için görüşmelere başladı! 5 ocak sürprizi. Alperen Şengün'den Phoenix karşısında double double!. Celta Vigo’dan Altay Bayındır’a şok karar!. Galatasaray'da Batrakov planı! 80 milyon Euro.",
       "items": [
         {
-          "title": "Fenerbahçe'den '10 numara' hamle: Julio Enciso için resmi teklif yapıldı!",
-          "summary": "Marco Asensio'nun yerine 10 numara takviyesi yapmak isteyen Fenerbahçe, Julio Enciso'yu renklerine bağlamak için harekete geçti. İşte detaylar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-10-numara-hamle-julio-enciso-icin-resmi-teklif-yapildi-43432467"
+          "title": "Süper Lig ekibinden Jankat Yılmaz hamlesi!",
+          "summary": "Süper Lig'de sezonun ilk devresini 22 puanla 10'uncu sırada tamamlayan Göztepe; Juan, Bokele ve Arda Okan'a gelen transfer tekliflerini değerlendirirken takımda kaleci hareketliliği de yaşanıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/super-lig-ekibinden-jankat-yilmaz-hamlesi-43433029"
         },
         {
-          "title": "Gençlerbirliği'nden orta sahaya transfer",
-          "summary": "Süper Lig ekiplerinden Gençlerbirliği, 31 yaşındaki orta saha oyuncusu Morten Bjorlo ile anlaştı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/genclerbirliginden-orta-sahaya-transfer-43432444"
+          "title": "İspanyollar, Fenerbahçe'yi ve Asensio'yu yazdı: Yükü omuzlarına almak, Şükrü Saraçoğlu'nu coşturmak istiyor!",
+          "summary": "İspanyol AS gazetesi, Fenerbahçe ve Marco Asensio'ya dair özel bir yazı kaleme aldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/ispanyollar-fenerbahceyi-ve-asensioyu-yazdi-yuku-omuzlarina-almak-sukru-saracoglunu-costurmak-istiyor-43432966"
         },
         {
-          "title": "Satrançta tarihi başarı: Ediz Gürel dünya ikincisi!",
-          "summary": "Milli satranççımız GM Ediz Gürel, İstanbul'daki Dünya Yıldırım Satranç Şampiyonası'nda finalde Magnus Carlsen'e mağlup olarak turnuvayı ikinci sırada, gümüş madalyayla tamamladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/satrancta-tarihi-basari-ediz-gurel-dunya-ikincisi-43432407"
+          "title": "Beşiktaş Hadj Moussa transferinde sona geldi!",
+          "summary": "Beşiktaş, Hadj Moussa transferinde sona yaklaştı. Siyah-beyazlılar, hafta başında transferi noktalamak istiyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-hadj-moussa-transferinde-sona-geldi-43432914"
         },
         {
-          "title": "Matteo Guendouzi'den Trabzonspor açıklaması: 'Maçı kazanmak, adımızı finale yazdırmak istiyoruz'",
-          "summary": "Fenerbahçeli oyuncu Matteo Guendouzi, Trabzonspor’a karşı oynayacakları Süper Kupa yarı final maçını kazanarak finale yükselmek istediklenini söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/matteo-guendouziden-trabzonspor-aciklamasi-maci-kazanmak-adimizi-finale-yazdirmak-istiyoruz-43432401"
+          "title": "Fenerbahçe, Balogun için görüşmelere başladı! 5 ocak sürprizi",
+          "summary": "Fenerbahçe, teknik direktör Emre Belözoğlu'nun talepleri doğrultusunda transfer çalışmalarına başladı. Sarı lacivertliler, bu bağlamda Balogun transferi için Monaco kulübü ile görüşüyor. Öte yandan 5 ocağa dair planlar yürütülüyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-balogun-icin-gorusmelere-basladi-5-ocak-surprizi-43432864"
         },
         {
-          "title": "Kasımpaşa teknik direktörü Schreuder, Club Brugge’ün başına geçti",
-          "summary": "Belçika Ligi ekiplerinden Club Brugge, Kasımpaşa Teknik Direktörü Schreuder’i resmen duyurdu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/kasimpasa-teknik-direktoru-schreuder-club-bruggeun-basina-gecti-43432328"
+          "title": "Alperen Şengün'den Phoenix karşısında double double!",
+          "summary": "NBA'de Houston Rockets deplasmanda Golden State Warriors'a 106-105 kaybederken, milli basketbolcu Alperen Şengün 17 sayı, 11 ribaund ve 9 asistle oynadı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengunden-phoenix-karsisinda-double-double-43432833"
         },
         {
-          "title": "Keçiörengücü Başkanı Sedat Tahiroğlu'ndan Barış Alper Yılmaz açıklaması!",
-          "summary": "Ankara Keçiörengücü Başkanı Sedat Tahiroğlu, Galatasaray Başkanı Dursun Özbek'le yaptığı görüşmeyi anlattı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/keciorengucu-baskani-sedat-tahiroglundan-baris-alper-yilmaz-aciklamasi-43432314"
+          "title": "Celta Vigo’dan Altay Bayındır’a şok karar!",
+          "summary": "La Liga ekibi Celta Vigo’da forma giyen Altay Bayındır’la ilgili flaş bir gelişme yaşandı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/celta-vigodan-altay-bayindira-sok-karar-43432744"
         },
         {
-          "title": "Dirk Kuyt'a polis şoku! Ehliyetine el konulabilir",
-          "summary": "Fenerbahçe'den ayrılığının ardından Belçika Ligi ekiplerinden OH Leuven'in başına geçen Dirk Kuyt, ehliyetine el konulmasıyla karşı karşıya.",
-          "source": "https://www.hurriyet.com.tr/sporarena/dirk-kuyta-polis-soku-ehliyetine-el-konulabilir-43432248"
+          "title": "Galatasaray'da Batrakov planı! 80 milyon Euro",
+          "summary": "Galatasaray, Rus yıldız Batrakov'a dair aldığı kararı sonuçlandırmaya hazırlanıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-batrakov-plani-80-milyon-euro-43432728"
         }
       ]
     },
@@ -244,8 +244,13 @@
       ]
     },
     "magazin": {
-      "text": "Uyuşturucu soruşturması | Oyuncu Nilperi Şahinkaya hakkında takipsizlik kararı. Kıvanç Tatlıtuğ: Şan dersi alacağım. Gonca Vuslateri: Evlilikte saygı önemli. Rafet El Roman evleniyor. Düğün tarihi sene başında belli olacak. Bekar olduğumu nereden biliyorsun. Merve Dizdar'dan güldüren paylaşım: 5 dakikada çocuğunu uyutmuş gururlu bir anne. Sorular yanıtsız kaldı.",
+      "text": "Oyun öncesi mola. Uyuşturucu soruşturması | Oyuncu Nilperi Şahinkaya hakkında takipsizlik kararı. Kıvanç Tatlıtuğ: Şan dersi alacağım. Gonca Vuslateri: Evlilikte saygı önemli. Rafet El Roman evleniyor. Düğün tarihi sene başında belli olacak. Bekar olduğumu nereden biliyorsun. Merve Dizdar'dan güldüren paylaşım: 5 dakikada çocuğunu uyutmuş gururlu bir anne.",
       "items": [
+        {
+          "title": "Oyun öncesi mola",
+          "summary": "Engin Hepileri de önceki gün Zorlu Alışveriş Merkezi’ndeydi.",
+          "source": "https://www.hurriyet.com.tr/kelebek/stil/oyun-oncesi-mola-43432891"
+        },
         {
           "title": "Uyuşturucu soruşturması | Oyuncu Nilperi Şahinkaya hakkında takipsizlik kararı",
           "summary": "Bakırköy Cumhuriyet Başsavcılığı, Nilperi Şahinkaya'nın pozitif çıkan uyuşturucu testinde hata yapıldığını açıkladı. Oyuncu hakkında takipsizlik kararı verildi.",
@@ -275,11 +280,6 @@
           "title": "Merve Dizdar'dan güldüren paylaşım: 5 dakikada çocuğunu uyutmuş gururlu bir anne",
           "summary": "Masumlar Apartmanı dizisinde hayat verdiği Gülben karakteriyle adını geniş kitlelere duyuran Merve Dizdar, geçtiğimiz günlerde oğlu Metin’i kucağına alarak ilk kez anne olmanın mutluluğunu yaşadı.",
           "source": "https://www.hurriyet.com.tr/kelebek/televizyon/merve-dizdardan-gulduren-paylasim-5-dakikada-cocugunu-uyutmus-gururlu-bir-anne-43422997"
-        },
-        {
-          "title": "Sorular yanıtsız kaldı",
-          "summary": "Oyuncu Müjde Uzman önceki akşam bir erkek arkadaşıyla Nişantaşı’nda görüntülendi.",
-          "source": "https://www.hurriyet.com.tr/kelebek/televizyon/sorular-yanitsiz-kaldi-43422480"
         }
       ]
     }
