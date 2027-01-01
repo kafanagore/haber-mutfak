@@ -1,59 +1,69 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2026-12-31T16:00:03.095Z",
+  "generatedAt": "2027-01-01T04:00:03.059Z",
   "categories": {
     "gundem": {
-      "text": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki. Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oluyor. AK Parti Sözcüsü Çelik’ten İsrail’e kınama. Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız. Savunma Sanayii Başkanı Görgün: SİPER 1'i envantere kazandırdık. Bakan Yumaklı duyurdu… 286,3 milyon lira destek ödemesi yapılacak. Kahramanmaraş’ta AVM deposunda yangın.",
+      "text": "Gökyüzünde nöbet tutan sessiz kalkan! 10-12 gün havada kalabiliyor... Neleri değiştirecek?. Vali Gül, Taksim'de yılbaşı denetimlerinin ardından konuştu. Galata'da Filistin'e destek yürüyüşü: Hangi yollar kapalı olacak?. Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu. KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu. KAAN P1 ikinci uçuşunu gerçekleştirdi. Bakan Kacır: 2026'da 61 bin 222 Togg üretildi.",
       "items": [
         {
-          "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-          "summary": "Dışişleri Bakanlığı ve AK Parti Sözcüsü Ömer Çelik, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerinde düzenlediği saldırıları kınadı. Türkiye'den İsrail'in Suriye'nin güneyinde düzenlediği son saldırılara peş peşe tepkiler geldi. Dışişleri Bakanlığı'ndan yapılan yazılı açıklamada, İsrail'in Dera ve Kuneytra vilayetlerinde gerçekleştirdiği saldırılar ve sivillere yönelik devam eden ihlalleri en güçlü şekilde kınandı.",
-          "source": "https://www.ntv.com.tr/turkiye/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-1758177"
+          "title": "Gökyüzünde nöbet tutan sessiz kalkan! 10-12 gün havada kalabiliyor... Neleri değiştirecek?",
+          "summary": "Türk savunma sanayiinin son yıllarda yakaladığı ivme, artık yalnızca savaş uçakları, hava savunma sistemleri ya da silahlı insansız hava araçlarıyla sınırlı değil. İnsansız hava araçlarından katmanlı savunmaya uzanan bu dönüşümde, görünürlüğü yüksek platformların yanında sahayı günlerce kesintisiz izleyebilen 'sabit hava platformları' da stratejik denklemde yerini alıyor. İşte bu başlıkta öne çıkan yerli sistemlerden biri Gökçeri.",
+          "source": "https://www.hurriyet.com.tr/gundem/gokyuzunde-nobet-tutan-sessiz-kalkan-10-12-gun-havada-kalabiliyor-neleri-degistirecek-43433091"
         },
         {
-          "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oluyor",
-          "summary": "2027 Milli Piyango yılbaşı çekiliş sonuçlarında ilk numaralar açıklanmaya başladı. Bayilerden ve Milli Piyango İdaresi (MPİ) üzerinden çeyrek, yarım ve tam bilet alan vatandaşlar sonuçları bekliyor. Milli Piyango yılbaşı çekiliş sonuçları için geri sayım başladı. Yılın son gününde milyonların gözü noter huzurunda dönecek şans kürelerine çevrildi.",
+          "title": "Vali Gül, Taksim'de yılbaşı denetimlerinin ardından konuştu",
+          "summary": "Taksim'de yılbaşı gecesi alınan güvenlik önlemleri kapsamında gerçekleştirilen denetimlerin ardından açıklamalarda bulunan İstanbul Valisi Davut Gül, \"İstanbul’umuz bir dünya şehri. Dünyanın birçok ülkesinden ziyaretçilerimiz var ve yılbaşı İstanbul’a yakışır şekilde huzur içerisinde geçiyor. 2027 yılında inşallah kazasız, belasız bir yıl olarak hepimiz geçiririz” dedi.",
+          "source": "https://www.hurriyet.com.tr/gundem/vali-gul-taksimde-yilbasi-denetimlerinin-ardindan-konustu-43434066"
+        },
+        {
+          "title": "Galata'da Filistin'e destek yürüyüşü: Hangi yollar kapalı olacak?",
+          "summary": "İsrail'in Gazze'de saldırılarını sürdürdüğü, Filistin'de sadece 2026 yılında 1563 kişinin hayatını kaybettiği bildirilirken, İstanbul'da yeni yılın ilk gününde Filistin'e destek yürüyüşü düzenlenecek. İstanbul'da 1 Ocak'ta İsrail'in Gazze Şeridi'ndeki saldırılarına tepki göstermek ve Filistin halkıyla dayanışma amacıyla yürüyüş düzenlenecek.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-galatada-filistine-destek-yuruyusu-hangi-yollar-kapali-olacak-1758193"
+        },
+        {
+          "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
+          "summary": "2027 Milli Piyango yılbaşı çekilişi sona erdi. 1 milyar TL'lik büyük ikramiyeyi kazanan rakamlar belli oldu. Milli Piyango yılbaşı çekilişi gerçekleşti. Yılın son gününde milyonların gözü noter huzurunda dönecek şans kürelerine çevrilmişti. 31 Aralık 2026 Perşembe akşamı gerçekleşem 2027 Milli Piyango Yılbaşı Özel Çekilişi ile toplam 5 milyar 796 milyon 300 bin TL ikramiye ve tamamı dağıtım garantili 1 milyar TL'lik büyük ikramiye sahibini buldu.",
           "source": "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikramiye-numaralari-belli-oluyor-1758144"
         },
         {
-          "title": "AK Parti Sözcüsü Çelik’ten İsrail’e kınama",
-          "summary": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, İsrail'in Suriye'nin Dera ile Kuneytra bölgelerindeki saldırılarını ve sivillere yönelik ihlallerini en güçlü şekilde kınadıklarını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-celikten-israile-kinama-43433612"
+          "title": "KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu",
+          "summary": "KAAN'ın seri üretim konfigürasyonuna esas teşkil edecek P1 prototipi, ilk uçuşundan 1 hafta sonra ikinci uçuşunu yaptı. Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, \"Milli Muharip Uçağımız KAAN, bugün gerçekleştirdiği test uçuşunda iniş takımlarını başarıyla kapattı. 15 bin feet irtifaya ulaştı. 295 knot hıza çıktı. 34 dakika havada kaldı.\" ifadelerini kullandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/kaan-yilin-son-gununde-de-gokyuzundeydi-ilk-kez-inis-takimlari-kapali-uctu-43433875"
         },
         {
-          "title": "Bakan Kacır'dan 2027 mesajı: Milli Teknoloji Hamlemizi daha ileriye taşıyacağız",
-          "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, “Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan’ın liderliğinde 2027 yılında Milli Teknoloji Hamlemizi daha ileriye taşıyacağız” dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-kacirdan-2027-mesaji-milli-teknoloji-hamlemizi-daha-ileriye-tasiyacagiz-43433607"
+          "title": "KAAN P1 ikinci uçuşunu gerçekleştirdi",
+          "summary": "Türkiye'nin milli muharip uçağı KAAN'ın seri üretime esas prototipi KAAN P1, ikinci uçuşunu başarıyla gerçekleştirdi. Türk Havacılık ve Uzay Sanayii (TUSAŞ) tarafından geliştirilen Türkiye'nin milli muharip uçağı KAAN P1 prototipi 2026'nın son gününde ikinci kez gökyüzüyle buluştu. KAAN P1, ilk uçuşunu 24 Aralık günü Ankara'daki TUSAŞ tesislerinde yapılmıştı. Milli muharip uçak, 31 Aralık günü ikinci kez havalanarak başarılı bir uçuş gerçekleştirdi.",
+          "source": "https://www.ntv.com.tr/turkiye/kaan-p1-ikinci-ucusunu-gerceklestirdi-1758172"
         },
         {
-          "title": "Savunma Sanayii Başkanı Görgün: SİPER 1'i envantere kazandırdık",
-          "summary": "SAVUNMA Sanayii Başkanı Haluk Görgün, \"Uzun menzilli hava ve füze savunma sistemimiz SİPER 1'in seri üretim kabul atışını yaparak bir batarya sistemi daha envantere kazandırdık\" dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/savunma-sanayii-baskani-gorgun-siper-1i-envantere-kazandirdik-43433606"
-        },
-        {
-          "title": "Bakan Yumaklı duyurdu… 286,3 milyon lira destek ödemesi yapılacak",
-          "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, 286 milyon 259 bin 677 lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını belirtti.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-yumakli-duyurdu-286-3-milyon-lira-destek-odemesi-yapilacak-43433604"
-        },
-        {
-          "title": "Kahramanmaraş’ta AVM deposunda yangın",
-          "summary": "Kahramanmaraş’ın Onikişubat ilçesi Hayrullah Mahallesi’nde bulunan Tütüncü AVM deposunda çıkan yangına itfaiye ekipleri müdahale ediyor.",
-          "source": "https://www.hurriyet.com.tr/gundem/kahramanmarasta-avm-deposunda-yangin-43433603"
+          "title": "Bakan Kacır: 2026'da 61 bin 222 Togg üretildi",
+          "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-kacir-2026da-61-bin-222-togg-uretildi-43433848"
         }
       ]
     },
     "dunya": {
-      "text": "Hamaney'in gizli taktiği deşifre oldu! Plan 110... Tahran yönetimi nasıl ayakta kaldı?. Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi. Dünya da hazır biz de... Hadi gel 2027. Miçotakis'in sözleri Yunanistan'ı karıştırdı! 'Yargı bağımsızlığına saldırı'. Bir köyü çığ yuttu. 65'ten fazla can kaybı. KKTC'nin dünyaya açılan kapısı için kritik uyarı! Kapanma tehlikesi gündemde. Fransa'da alarm! İki kamu kurumu hizmeti askıya alındı.",
+      "text": "İran ile örtülü operasyon dönemi: Fizikçiler, mühendisler, kimyagerler… Suikastların perde arkası. Trump, 73 yıllık Soğuk Savaş yasasını geri getirdi. ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi. Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi. Dünya da hazır biz de... Hadi gel 2027. Pakistan’da güvenlik noktasına terör saldırısı: 18 asker öldü. İran açıkladı… Hürmüz’de 4 petrol tankerinde patlama.",
       "items": [
         {
-          "title": "Hamaney'in gizli taktiği deşifre oldu! Plan 110... Tahran yönetimi nasıl ayakta kaldı?",
-          "summary": "İran'ın, ABD ve İsrail'in suikastları sonrası Tahran'da oluşabilecek yönetim boşluğunu önlemek için yıllar önce hazırlanan gizli savunma planı ortaya çıktı. New York Times'ın haberine göre, İran'ın dini lideri Ali Hamaney bu amaçla \"Plan 110\" adlı stratejiyi devreye soktu.",
-          "source": "https://www.hurriyet.com.tr/dunya/hamaneyin-gizli-taktigi-desifre-oldu-plan-110-tahran-yonetimi-nasil-ayakta-kaldi-43433527"
+          "title": "İran ile örtülü operasyon dönemi: Fizikçiler, mühendisler, kimyagerler… Suikastların perde arkası",
+          "summary": "İranlı bilim insanlarına ve kritik komutanlara yönelik suikastlar neyi amaçlıyor? \"Projeleri durdurmuyor ama yavaşlatıyor\" diyen Dr. Hazar Vural, CIA ve MOSSAD'ın istihbarat hamlelerinden İsrail'in yeni Eisenkot hükümetinin olası adımlarına kadar sıcak hattın perde arkasını anlattı.",
+          "source": "https://www.hurriyet.com.tr/dunya/iran-ile-ortulu-operasyon-donemi-fizikciler-muhendisler-kimyagerler-suikastlarin-perde-arkasi-43431087"
+        },
+        {
+          "title": "Trump, 73 yıllık Soğuk Savaş yasasını geri getirdi",
+          "summary": "ABD Başkanı Donald Trump, Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması ve bu çerçevede federal soruşturmalar başlatılması için kararname imzaladı. Hafta başı Havana'ya düzenlenen saldırının ardından Donald Trump'tan Küba'ya yönelik yeni bir hamle geldi. Trump, eski Başkan Dwight D. Eisenhower'ın görevde olduğu Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması ve bu çerçevede soruşturmalar başlatılması için kararname imzaladığını açıkladı.",
+          "source": "https://www.ntv.com.tr/dunya/trump-73-yillik-soguk-savas-yasasini-geri-getirdi-1758199"
+        },
+        {
+          "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+          "summary": "ABD'nin Virginia eyaletinde, artan siber tehditler ve kamu kurumlarını hedef alan siber saldırılar nedeniyle olağanüstü hal ilan edildi. Virginia Valiliğinden yapılan yazılı açıklamada, Vali Abigail Spanberger'in artan siber tehditler ve eyalet genelindeki kamu kurumlarını etkileyen siber saldırılar nedeniyle olağanüstü hal ilan edilmesini öngören kararnameyi imzaladığı bildirildi.",
+          "source": "https://www.ntv.com.tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-1758190"
         },
         {
           "title": "Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi",
-          "summary": "Dünyanın dört bir yanında yeni yıl heyecanı yaşanıyor. Saat farkı nedeniyle 2027'yi ilk karşılayan ülkeler arasında yer alan Yeni Zelanda'da yılbaşı kutlamaları başladı.",
+          "summary": "Dünyanın dört bir yanında yeni yıl heyecanı yaşanıyor. Saat farkı nedeniyle 2027'yi ilk karşılayan ülkeler arasında yer alan Yeni Zelanda'da yılbaşı kutlamaları başladı. İşte yeni yıla giren ülkeler...",
           "source": "https://www.hurriyet.com.tr/dunya/dunya-2027ye-merhaba-diyor-yeni-zelanda-yeni-yila-girdi-43433197"
         },
         {
@@ -62,24 +72,14 @@
           "source": "https://www.hurriyet.com.tr/gundem/dunya-da-hazir-biz-de-hadi-gel-2027-43432546"
         },
         {
-          "title": "Miçotakis'in sözleri Yunanistan'ı karıştırdı! 'Yargı bağımsızlığına saldırı'",
-          "summary": "Yunanistan Başbakanı Kiryakos Miçotakis'in sözleri ülkeyi karıştırdı. Yunanistan İdari Hakimler Birliği, açıklamaları nedeniyle Miçotakis'i yargı bağımsızlığını zayıflatmakla suçlayarak sert tepki gösterdi.",
-          "source": "https://www.hurriyet.com.tr/dunya/micotakisin-sozleri-yunanistani-karistirdi-yargi-bagimsizligina-saldiri-43433452"
+          "title": "Pakistan’da güvenlik noktasına terör saldırısı: 18 asker öldü",
+          "summary": "Pakistan ordusu, Belucistan eyaletindeki Noshki bölgesindeki bir güvenlik noktasına teröristler tarafından düzenlenen saldırı sonucu 18 askerin hayatını kaybettiğini, çıkan çatışma sonucu 13 teröristin ise etkisiz hale getirildiğini açıkladı. Bölgede daha önce yürütülen operasyonlarla birlikte etkisiz hale getirilen teröristlerin sayısının 23’e ulaştığı kaydedildi.",
+          "source": "https://www.hurriyet.com.tr/dunya/pakistanda-guvenlik-noktasina-teror-saldirisi-18-asker-oldu-43433684"
         },
         {
-          "title": "Bir köyü çığ yuttu. 65'ten fazla can kaybı",
-          "summary": "Hindistan idaresindeki Cammu Keşmir bölgesinde bir köye çığ düşmesi sonucu yaşamını yitirenlerin sayısı 65'i geçti. Yetkililer, afetin, ilk ihbardan iki ya da üç gün önce gerçekleştiğini düşünüyor. NDTV'nin haberine göre, Cammu Keşmir Başbakanı Ömer Abdullah, Gurez bölgesindeki bir köye çığ düştüğünü duyurdu. Cammu Keşmir Polis yetkilisi Sujit Kumar da arama kurtarma çalışmalarını başlattıklarını belirterek, \"Tüm köy çığ altında.\" dedi.",
-          "source": "https://www.ntv.com.tr/dunya/bir-koyu-cig-yuttu-65ten-fazla-can-kaybi-1758158"
-        },
-        {
-          "title": "KKTC'nin dünyaya açılan kapısı için kritik uyarı! Kapanma tehlikesi gündemde",
-          "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) Hava Trafik Kontrolörleri Sendikası (HTKS), Ercan Havalimanı'nda yıllardır çözülemeyen teknik altyapı ve personel sorunları nedeniyle gerekli adımların atılmaması halinde havalimanının kapanma tehlikesiyle karşı karşıya kalabileceği uyarısında bulundu.",
-          "source": "https://www.hurriyet.com.tr/dunya/kktcnin-dunyaya-acilan-kapisi-icin-kritik-uyari-kapanma-tehlikesi-gundemde-43433436"
-        },
-        {
-          "title": "Fransa'da alarm! İki kamu kurumu hizmeti askıya alındı",
-          "summary": "Fransa'da son günlerde artan siber saldırılara karşı tedbir amacıyla iki kamu kurumunun internet hizmeti askıya alındı.",
-          "source": "https://www.hurriyet.com.tr/dunya/fransada-alarm-iki-kamu-kurumu-hizmeti-askiya-alindi-43433413"
+          "title": "İran açıkladı… Hürmüz’de 4 petrol tankerinde patlama",
+          "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğu ve batısı ile Umman'a ait Ganem Adası'nın kuzeyinde gün içinde 4 petrol tankerinde patlama ve yangın meydana geldiğini duyurdu.",
+          "source": "https://www.hurriyet.com.tr/dunya/iran-acikladi-hurmuzde-4-petrol-tankerinde-patlama-43433683"
         }
       ]
     },
@@ -124,8 +124,28 @@
       ]
     },
     "spor": {
-      "text": "Trabzonspor, Umut Nayir'in sözleşmesini feshetti. TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı. Mazraoui, Türkiye'yi reddetti! Gitmek istediği takım belli oldu. Arsenal genç yıldızı Max Dowman ile sözleşme imzaladı. Fenerbahçe Tarfin'de Emma Meesseman, üç ay ABD'de oynayacak. Real Madrid'e Thibaut Courtois'dan kötü haber!. Ozan Kabak, Hakan Çalhanoğlu'nun yanına! 'Takip ediyorlar'.",
+      "text": "Beşiktaş Kulübü Başkanı Serdal Adalı'dan yeni yıl mesajı!. Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu!. Real Madrid'e Courtois'dan kötü haber!. TFF Başkanı İbrahim Hacıosmanoğlu'ndan yeni yıl mesajı. Trabzonspor, Umut Nayir'in sözleşmesini feshetti. TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı. Mazraoui, Türkiye'yi reddetti! Gitmek istediği takım belli oldu.",
       "items": [
+        {
+          "title": "Beşiktaş Kulübü Başkanı Serdal Adalı'dan yeni yıl mesajı!",
+          "summary": "Beşiktaş Kulübü Başkanı Serdal Adalı, yeni yıl dolayısıyla mesaj yayımladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-kulubu-baskani-serdal-adalidan-yeni-yil-mesaji-43433740"
+        },
+        {
+          "title": "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu!",
+          "summary": "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu oldu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-43433636"
+        },
+        {
+          "title": "Real Madrid'e Courtois'dan kötü haber!",
+          "summary": "Real Madrid'de Thibaut Courtois, sakatlığı nedeniyle birkaç hafta sahalardan uzak kalacak.",
+          "source": "https://www.hurriyet.com.tr/sporarena/real-madride-courtoisdan-kotu-haber-43433629"
+        },
+        {
+          "title": "TFF Başkanı İbrahim Hacıosmanoğlu'ndan yeni yıl mesajı",
+          "summary": "TFF Başkanı İbrahim Hacıosmanoğlu, yeni yıl dolayısıyla mesaj yayımladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/tff-baskani-ibrahim-haciosmanoglundan-yeni-yil-mesaji-43433628"
+        },
         {
           "title": "Trabzonspor, Umut Nayir'in sözleşmesini feshetti",
           "summary": "Trabzonspor, Umut Nayir'in sözleşmesinin feshedildiğini resmen açıkladı.",
@@ -140,32 +160,17 @@
           "title": "Mazraoui, Türkiye'yi reddetti! Gitmek istediği takım belli oldu",
           "summary": "Bir süredir adı Fenerbahçe ve Galatasaray ile anılan Manchester United'ın 29 yaşındaki Faslı savunmacısı Mazraoui, transfer dair tercihini yaptı.",
           "source": "https://www.hurriyet.com.tr/sporarena/mazraoui-turkiyeyi-reddetti-gitmek-istedigi-takim-belli-oldu-43433409"
-        },
-        {
-          "title": "Arsenal genç yıldızı Max Dowman ile sözleşme imzaladı",
-          "summary": "İngiltere Premier Lig ekiplerinden Arsenal, bugün 17 yaşına giren İngiliz sağ kanat oyuncusu Max Dowman ile uzun süreli profesyonel sözleşme imzaladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/arsenal-genc-yildizi-max-dowman-ile-sozlesme-imzaladi-43433479"
-        },
-        {
-          "title": "Fenerbahçe Tarfin'de Emma Meesseman, üç ay ABD'de oynayacak",
-          "summary": "Fenerbahçe Tarfin Kadın Basketbol Takımı'nın Belçikalı uzun forveti Emma Meesseman, gelecek üç ay boyunca ABD'nin Project B Ligi'nde forma giyecek.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahce-tarfinde-emma-meesseman-uc-ay-abdde-oynayacak-43433450"
-        },
-        {
-          "title": "Real Madrid'e Thibaut Courtois'dan kötü haber!",
-          "summary": "Real Madrid'de gerçekleştirilen 2026 yılının son antrenmanında Thibaut Courtois, yaşadığı sakatlık nedeniyle çalışmayı yarıda bıraktı. Kulüp, Belçikalı kaleci için açıklama yaptı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/real-madride-thibaut-courtoisdan-kotu-haber-43433391"
-        },
-        {
-          "title": "Ozan Kabak, Hakan Çalhanoğlu'nun yanına! 'Takip ediyorlar'",
-          "summary": "A Milli Takım'ımızın ve Hoffenheim'ın başarılı savunmacısı Ozan Kabak, Inter'in transfer listesine girdi. İşte ayrıntılar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/ozan-kabak-hakan-calhanoglunun-yanina-takip-ediyorlar-43433398"
         }
       ]
     },
     "teknoloji": {
-      "text": "Yapay zeka devlerine siber saldırı. Google modellerinin kodu çalındı, Anthropic kurtuldu. Erzurumlu lise öğrencisinin oyun ve uygulamaları 6 kıtada kullanılıyor. Bakan Kacır: Türkiye, Milli Teknoloji Hamlesi ile yükselişini sürdürüyor. Google'a siber saldırı. Gemini modellerinin kodları ele geçirildi. Bir milyon makaleyi incelediler. Yapay zekada 2027 için dört çarpıcı öngörü. Yapay zeka uygulamasında şüpheli modül. Şirket varlığını doğruladı. TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonları kabul testlerini başarıyla tamamladı.",
+      "text": "150 bin 52 Togg yollarda. Yapay zeka devlerine siber saldırı. Google modellerinin kodu çalındı, Anthropic kurtuldu. Erzurumlu lise öğrencisinin oyun ve uygulamaları 6 kıtada kullanılıyor. Bakan Kacır: Türkiye, Milli Teknoloji Hamlesi ile yükselişini sürdürüyor. Google'a siber saldırı. Gemini modellerinin kodları ele geçirildi. Bir milyon makaleyi incelediler. Yapay zekada 2027 için dört çarpıcı öngörü. Yapay zeka uygulamasında şüpheli modül. Şirket varlığını doğruladı.",
       "items": [
+        {
+          "title": "150 bin 52 Togg yollarda",
+          "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını duyurdu. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır Türkiye'nin yerli ve milli otomobili Togg'a ilişkin 2026 yılı üretim verilerini açıkladı. Sosyal medya hesabından yaptığı paylaşımda Togg'un Türkiye'nin gururu olduğunu belirten Kacır, \"2026'da 61 bin 222 Togg üretildi. Yollara çıkan Togg sayısı 150 bin 52'ye ulaştı.\" ifadelerini kullandı.",
+          "source": "https://www.ntv.com.tr/teknoloji/150-bin-52-togg-yollarda-1758194"
+        },
         {
           "title": "Yapay zeka devlerine siber saldırı. Google modellerinin kodu çalındı, Anthropic kurtuldu",
           "summary": "Anthropic CEO'su Dario Amodei, Google'ın iki yapay zeka modelinin kodlarının çalınmasından bir gün sonra saldırıyı engellediklerini duyurdu. Yapay zeka devi Anthropic'in CEO'su Dario Amodei, şirket sistemlerine yönelik siber saldırı girişimini engellediklerini açıkladı. Amodei, X hesabından yaptığı paylaşımda \"Bu haftaki saldırılardan yara almadan kurtulduk\" dedi.",
@@ -195,11 +200,6 @@
           "title": "Yapay zeka uygulamasında şüpheli modül. Şirket varlığını doğruladı",
           "summary": "Yapay zeka uygulaması Claude'un kullanıcıların bilgisayarlarından donanım bilgileri, IP adresleri ve klavye ile fare hareketlerine ilişkin veriler topladığı öne sürüldü. ABD merkezli yapay zeka şirketi Anthropic'in yapay zeka modeli Claude'un masaüstü uygulamasını kullanan bazı kişilerin bilgisayarlarından çeşitli sistem bilgilerini toplayan bir modül tespit edildiği iddia edildi.",
           "source": "https://www.ntv.com.tr/teknoloji/yapay-zeka-uygulamasinda-supheli-modul-sirket-varligini-dogruladi-1757686"
-        },
-        {
-          "title": "TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonları kabul testlerini başarıyla tamamladı",
-          "summary": "Savunma Sanayii Başkanı Haluk Görgün, ROKETSAN tarafından geliştirilen TAYFUN balistik füzesinin Blok-2 ve Blok-3 versiyonlarının kabul testlerini tamamladığını duyurdu. Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, TAYFUN füze ailesinin Blok-2 versiyonuyla salvo atışlı kafile kabul testi gerçekleştirildiğini, Blok-3'ün kafile kabul testinin de başarıyla tamamlandığını açıkladı.",
-          "source": "https://www.ntv.com.tr/teknoloji/tayfun-balistik-fuzesinin-blok-2-ve-blok-3-versiyonlari-kabul-testlerini-basariyla-tamamladi-1757608"
         }
       ]
     },
