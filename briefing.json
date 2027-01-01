@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2027-01-01T04:00:03.059Z",
+  "generatedAt": "2027-01-01T10:00:03.125Z",
   "categories": {
     "gundem": {
-      "text": "Gökyüzünde nöbet tutan sessiz kalkan! 10-12 gün havada kalabiliyor... Neleri değiştirecek?. Vali Gül, Taksim'de yılbaşı denetimlerinin ardından konuştu. Galata'da Filistin'e destek yürüyüşü: Hangi yollar kapalı olacak?. Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu. KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu. KAAN P1 ikinci uçuşunu gerçekleştirdi. Bakan Kacır: 2026'da 61 bin 222 Togg üretildi.",
+      "text": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı. MHP’den Devlet Bahçeli’ye doğum günü kutlaması. Miçotakis, Fener Rum Patrikhanesi'nde yılın ilk ayinine katıldı. Minibüsü el frenini çekmeden bırakıp kaçtı: 3'üncü kez alkollü yakalandı. 4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı. Torununu kaybettiği yolda kendisi de yaralandı: Üst geçit yapılsın, millet kurtulsun. Bakan Ersoy, sahne sanatlarında 2026 yılının karnesini açıkladı.",
       "items": [
         {
-          "title": "Gökyüzünde nöbet tutan sessiz kalkan! 10-12 gün havada kalabiliyor... Neleri değiştirecek?",
-          "summary": "Türk savunma sanayiinin son yıllarda yakaladığı ivme, artık yalnızca savaş uçakları, hava savunma sistemleri ya da silahlı insansız hava araçlarıyla sınırlı değil. İnsansız hava araçlarından katmanlı savunmaya uzanan bu dönüşümde, görünürlüğü yüksek platformların yanında sahayı günlerce kesintisiz izleyebilen 'sabit hava platformları' da stratejik denklemde yerini alıyor. İşte bu başlıkta öne çıkan yerli sistemlerden biri Gökçeri.",
-          "source": "https://www.hurriyet.com.tr/gundem/gokyuzunde-nobet-tutan-sessiz-kalkan-10-12-gun-havada-kalabiliyor-neleri-degistirecek-43433091"
+          "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+          "summary": "İstanbul'da Filistin'e destek için \"Herkes sussa biz susmayız\" sloganıyla yüz binlerce kişi, Galata Köprüsü'nde toplandı. Bilal Erdoğan, \"Biz yine Filistin'in yanındayız.\" dedi. İSTANBUL'DAN DÜNYAYA GAZZE MESAJI İstanbul'da bugün İsrail'in Gazze Şeridi'ndeki saldırılarına tepki göstermek ve Filistin halkıyla dayanışma amacıyla yürüyüş düzenlendi. Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında bu yıl 4.",
+          "source": "https://www.ntv.com.tr/turkiye/galeri-istanbuldan-dunyaya-gazze-mesaji-yuz-binlerce-kisi-galata-koprusunde-1758193"
         },
         {
-          "title": "Vali Gül, Taksim'de yılbaşı denetimlerinin ardından konuştu",
-          "summary": "Taksim'de yılbaşı gecesi alınan güvenlik önlemleri kapsamında gerçekleştirilen denetimlerin ardından açıklamalarda bulunan İstanbul Valisi Davut Gül, \"İstanbul’umuz bir dünya şehri. Dünyanın birçok ülkesinden ziyaretçilerimiz var ve yılbaşı İstanbul’a yakışır şekilde huzur içerisinde geçiyor. 2027 yılında inşallah kazasız, belasız bir yıl olarak hepimiz geçiririz” dedi.",
-          "source": "https://www.hurriyet.com.tr/gundem/vali-gul-taksimde-yilbasi-denetimlerinin-ardindan-konustu-43434066"
+          "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
+          "summary": "MHP, Genel Başkan Devlet Bahçeli'nin 79. yaş gününü kutladı. MHP Genel Başkanı Devlet Bahçeli'nin doğum gününe ilişkin olarak partisinin sosyal medya hesabında yeni bir mesaj yayınlandı. Paylaşımda, \"Doğum gününüz kutlu olsun Sayın Genel Başkanımız. Allah sizi başımızdan eksik etmesin.\" ifadelerine yer verildi. Bahçeli, bu sene 79'uncu yaşına girmiş oldu. OSMANİYE'DE DÜNYAYA GELDİ Bahçeli, 1948 yılında Osmaniye'de dünyaya geldi.",
+          "source": "https://www.ntv.com.tr/turkiye/mhpden-devlet-bahceliye-dogum-gunu-kutlamasi-1758253"
         },
         {
-          "title": "Galata'da Filistin'e destek yürüyüşü: Hangi yollar kapalı olacak?",
-          "summary": "İsrail'in Gazze'de saldırılarını sürdürdüğü, Filistin'de sadece 2026 yılında 1563 kişinin hayatını kaybettiği bildirilirken, İstanbul'da yeni yılın ilk gününde Filistin'e destek yürüyüşü düzenlenecek. İstanbul'da 1 Ocak'ta İsrail'in Gazze Şeridi'ndeki saldırılarına tepki göstermek ve Filistin halkıyla dayanışma amacıyla yürüyüş düzenlenecek.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-galatada-filistine-destek-yuruyusu-hangi-yollar-kapali-olacak-1758193"
+          "title": "Miçotakis, Fener Rum Patrikhanesi'nde yılın ilk ayinine katıldı",
+          "summary": "Yunanistan Başbakanı Kiryakos Miçotakis, Fener Rum Ortodoks Patrikhanesi'nde düzenlenen yılın ilk ayinine katıldı.",
+          "source": "https://www.hurriyet.com.tr/gundem/micotakis-fener-rum-patrikhanesinde-yilin-ilk-ayinine-katildi-43434379"
         },
         {
-          "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-          "summary": "2027 Milli Piyango yılbaşı çekilişi sona erdi. 1 milyar TL'lik büyük ikramiyeyi kazanan rakamlar belli oldu. Milli Piyango yılbaşı çekilişi gerçekleşti. Yılın son gününde milyonların gözü noter huzurunda dönecek şans kürelerine çevrilmişti. 31 Aralık 2026 Perşembe akşamı gerçekleşem 2027 Milli Piyango Yılbaşı Özel Çekilişi ile toplam 5 milyar 796 milyon 300 bin TL ikramiye ve tamamı dağıtım garantili 1 milyar TL'lik büyük ikramiye sahibini buldu.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikramiye-numaralari-belli-oluyor-1758144"
+          "title": "Minibüsü el frenini çekmeden bırakıp kaçtı: 3'üncü kez alkollü yakalandı",
+          "summary": "Polisten yaya kaçarken el frenini unuttuğu minibüs otomobile çarpan Yusuf T., 100 metre sonra yakalandı. 1,00 promil alkollü sürücüye üç ayrı ihlalden 372 bin lira ceza uygulandı.",
+          "source": "https://www.hurriyet.com.tr/gundem/minibusu-el-frenini-cekmeden-birakip-kacti-3uncu-kez-alkollu-yakalandi-43434358"
         },
         {
-          "title": "KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu",
-          "summary": "KAAN'ın seri üretim konfigürasyonuna esas teşkil edecek P1 prototipi, ilk uçuşundan 1 hafta sonra ikinci uçuşunu yaptı. Cumhurbaşkanlığı Savunma Sanayii Başkanı Haluk Görgün, \"Milli Muharip Uçağımız KAAN, bugün gerçekleştirdiği test uçuşunda iniş takımlarını başarıyla kapattı. 15 bin feet irtifaya ulaştı. 295 knot hıza çıktı. 34 dakika havada kaldı.\" ifadelerini kullandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/kaan-yilin-son-gununde-de-gokyuzundeydi-ilk-kez-inis-takimlari-kapali-uctu-43433875"
+          "title": "4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı",
+          "summary": "Aksaray'da 4’üncü kattan düşen Özge Koca'nın (18) ölümüne ilişkin soruşturmada tutuklanan ev sahibi arkadaşı Ekrem Ayalp'in (35) annesi B.A. gözaltına alındı. Olayın ardından mühürlenen kapıyı kırıp eve girdiği belirtilen B.A.’nın işlemlerinin sürdüğü bildirildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/4uncu-kattan-dusen-ozge-kocanin-olumune-iliskin-sorusturmada-yeni-gelisme-muhurlu-eve-girdi-gozaltina-alindi-43434344"
         },
         {
-          "title": "KAAN P1 ikinci uçuşunu gerçekleştirdi",
-          "summary": "Türkiye'nin milli muharip uçağı KAAN'ın seri üretime esas prototipi KAAN P1, ikinci uçuşunu başarıyla gerçekleştirdi. Türk Havacılık ve Uzay Sanayii (TUSAŞ) tarafından geliştirilen Türkiye'nin milli muharip uçağı KAAN P1 prototipi 2026'nın son gününde ikinci kez gökyüzüyle buluştu. KAAN P1, ilk uçuşunu 24 Aralık günü Ankara'daki TUSAŞ tesislerinde yapılmıştı. Milli muharip uçak, 31 Aralık günü ikinci kez havalanarak başarılı bir uçuş gerçekleştirdi.",
-          "source": "https://www.ntv.com.tr/turkiye/kaan-p1-ikinci-ucusunu-gerceklestirdi-1758172"
+          "title": "Torununu kaybettiği yolda kendisi de yaralandı: Üst geçit yapılsın, millet kurtulsun",
+          "summary": "Diyarbakır'da hastane yolu üzerindeki caddede öğrencilerin ve yaşlıların karşıya geçmekte zorlandığını anlatan mahalle sakinleri, peş peşe yaşanan kazaların ardından yetkililere üst geçit çağrısında bulundu.",
+          "source": "https://www.hurriyet.com.tr/gundem/torununu-kaybettigi-yolda-kendisi-de-yaralandi-ust-gecit-yapilsin-millet-kurtulsun-43434311"
         },
         {
-          "title": "Bakan Kacır: 2026'da 61 bin 222 Togg üretildi",
-          "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-kacir-2026da-61-bin-222-togg-uretildi-43433848"
+          "title": "Bakan Ersoy, sahne sanatlarında 2026 yılının karnesini açıkladı",
+          "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Devlet Tiyatroları ile Devlet Opera ve Balesinin 2026 yılı çalışmalarına ilişkin verileri açıkladı. Devlet Tiyatroları 2025-2026 tiyatro sezonunda 1 milyon 684 bin 765 seyirciye ulaşırken Devlet Opera ve Balesi 2026 yılında gerçekleştirdiği 1.078 temsille 572 bin 265 sanatseveri ağırladı. Devlet Tiyatrolarının sahne sayısı 70’e, ödül sayısı 121’e yükselirken Anadolu Opera ve Bale Festivali, başladığı 2024 yılından bu yana 77 ile ulaştı.",
+          "source": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-sahne-sanatlarinda-2026-yilinin-karnesini-acikladi-43434303"
         }
       ]
     },
     "dunya": {
-      "text": "İran ile örtülü operasyon dönemi: Fizikçiler, mühendisler, kimyagerler… Suikastların perde arkası. Trump, 73 yıllık Soğuk Savaş yasasını geri getirdi. ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi. Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi. Dünya da hazır biz de... Hadi gel 2027. Pakistan’da güvenlik noktasına terör saldırısı: 18 asker öldü. İran açıkladı… Hürmüz’de 4 petrol tankerinde patlama.",
+      "text": "Ateşkese rağmen saldırılar devam etti. Gazze'de bir günde 15 kişi öldü, Eisenkot tehdit etti. Kuzey Kore açıkladı: Yabancı ülkelerden yardım almıyoruz. ABD'den Türkiye açıklamasına düzeltme... 'Sehven hata yapıldı'. Oyunda gördü, gerçek hayatta da tarlaya indi. 200 hektar ekti ama kar edemedi. Dünyanın en az ziyaret edilen ülkelerinden biri, yılbaşı için popüler adreslerden biri haline geldi. Trump ilk kez açıkladı! 'Evimi vuracaklardı'. İngiltere'de \"dumansız nesil\" yasası yürürlükte. Ömür boyu sigara alamayacaklar.",
       "items": [
         {
-          "title": "İran ile örtülü operasyon dönemi: Fizikçiler, mühendisler, kimyagerler… Suikastların perde arkası",
-          "summary": "İranlı bilim insanlarına ve kritik komutanlara yönelik suikastlar neyi amaçlıyor? \"Projeleri durdurmuyor ama yavaşlatıyor\" diyen Dr. Hazar Vural, CIA ve MOSSAD'ın istihbarat hamlelerinden İsrail'in yeni Eisenkot hükümetinin olası adımlarına kadar sıcak hattın perde arkasını anlattı.",
-          "source": "https://www.hurriyet.com.tr/dunya/iran-ile-ortulu-operasyon-donemi-fizikciler-muhendisler-kimyagerler-suikastlarin-perde-arkasi-43431087"
+          "title": "Ateşkese rağmen saldırılar devam etti. Gazze'de bir günde 15 kişi öldü, Eisenkot tehdit etti",
+          "summary": "İsrail'in Gazze saldırılarında bir günde 15 kişi hayatını kaybetti. Ateşkesle ilgili tartışmalar büyürken İstanbul'da yüz binlerce kişi Filistin'e destek için Galata Köprüsü'ne yürüdü. İsrail ordusu, son 24 saatte Gazze Şeridi'nde düzenlediği saldırılarda 15 Filistinliyi katletti. İsrail ordusu, bugün Gazze Şeridi'nin orta kesimindeki Nusayrat Mülteci Kampı'nın kuzeybatısında sivil bir aracı hedef aldı, saldırıda üç Filistinli hayatını kaybetti.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-bir-gunde-15-kisi-oldu-eisenkot-tehdit-etti-1758214"
         },
         {
-          "title": "Trump, 73 yıllık Soğuk Savaş yasasını geri getirdi",
-          "summary": "ABD Başkanı Donald Trump, Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması ve bu çerçevede federal soruşturmalar başlatılması için kararname imzaladı. Hafta başı Havana'ya düzenlenen saldırının ardından Donald Trump'tan Küba'ya yönelik yeni bir hamle geldi. Trump, eski Başkan Dwight D. Eisenhower'ın görevde olduğu Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması ve bu çerçevede soruşturmalar başlatılması için kararname imzaladığını açıkladı.",
-          "source": "https://www.ntv.com.tr/dunya/trump-73-yillik-soguk-savas-yasasini-geri-getirdi-1758199"
+          "title": "Kuzey Kore açıkladı: Yabancı ülkelerden yardım almıyoruz",
+          "summary": "Kuzey Kore lideri Kim Jong-un, savunma sanayisi konusunda başka ülkelerden yardım aldıkları yönündeki iddiaların gerçeği yansıtmadığını belirterek, \"Bizi karalamakla meşgul olan düşmanlar, olağanüstü askeri teknolojilerimizle ilgili haberleri duyduklarında, sanki birileri Kuzey Kore'ye yardım ediyormuş gibi konuşuyorlar. Bunun nedeni, teknolojilerimizi kabul etmekten korkmaları ya da sahip oldukları bilgilerin yanlış olmasıdır\" dedi.",
+          "source": "https://www.hurriyet.com.tr/dunya/kuzey-kore-acikladi-yabanci-ulkelerden-yardim-almiyoruz-43434365"
         },
         {
-          "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
-          "summary": "ABD'nin Virginia eyaletinde, artan siber tehditler ve kamu kurumlarını hedef alan siber saldırılar nedeniyle olağanüstü hal ilan edildi. Virginia Valiliğinden yapılan yazılı açıklamada, Vali Abigail Spanberger'in artan siber tehditler ve eyalet genelindeki kamu kurumlarını etkileyen siber saldırılar nedeniyle olağanüstü hal ilan edilmesini öngören kararnameyi imzaladığı bildirildi.",
-          "source": "https://www.ntv.com.tr/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-1758190"
+          "title": "ABD'den Türkiye açıklamasına düzeltme... 'Sehven hata yapıldı'",
+          "summary": "ABD Büyükelçiliği, Türkiye'nin S-400 sistemlerine ilişkin açıklamasının ardından ABD Ankara Büyükelçisi Tom Barrack'ın paylaşımında hata yapıldığını duyurarak ifadeyi düzeltti.",
+          "source": "https://www.hurriyet.com.tr/dunya/abdden-turkiye-aciklamasina-duzeltme-sehven-hata-yapildi-43434315"
         },
         {
-          "title": "Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi",
-          "summary": "Dünyanın dört bir yanında yeni yıl heyecanı yaşanıyor. Saat farkı nedeniyle 2027'yi ilk karşılayan ülkeler arasında yer alan Yeni Zelanda'da yılbaşı kutlamaları başladı. İşte yeni yıla giren ülkeler...",
-          "source": "https://www.hurriyet.com.tr/dunya/dunya-2027ye-merhaba-diyor-yeni-zelanda-yeni-yila-girdi-43433197"
+          "title": "Oyunda gördü, gerçek hayatta da tarlaya indi. 200 hektar ekti ama kar edemedi",
+          "summary": "Video oyunlarında çiftçiliğe merak salan gençler gerçek hayatta da tarlaya iniyor. Deneyimli çiftçilerse ağır maliyetler konusunda uyarıyor. Oyun kumandasını bırakıp gerçek traktörün direksiyonuna geçmek artık hayal değil. ABD'de American Farming ve Farming Simulator gibi aşırı gerçekçi video oyunlarına bağlanan gençler, hayatlarını kazanmak için gerçek çiftçiliğe soyunuyor. Üstelik bu hevesin arkasında çoğu zaman bir aile geleneği de yok.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-oyunda-gordu-gercek-hayatta-da-tarlaya-indi-200-hektar-ekti-ama-kar-edemedi-1758229"
         },
         {
-          "title": "Dünya da hazır biz de... Hadi gel 2027",
-          "summary": "Yeni yılı coşkuyla karşılamak için tüm dünyada ve ülkemizde hazırlıklar tamamlandı. Caddeler ve meydanlar süslendi; konserler, etkinlikler düzenlendi. İşte dünyadan ve Türkiye’den yeni yıl hazırlıkları...",
-          "source": "https://www.hurriyet.com.tr/gundem/dunya-da-hazir-biz-de-hadi-gel-2027-43432546"
+          "title": "Dünyanın en az ziyaret edilen ülkelerinden biri, yılbaşı için popüler adreslerden biri haline geldi",
+          "summary": "Pasifik'in ortasında yer alan Kiribati, dünyada yeni seneye giren ilk ülke oldu. Normalde çok az kişinin ziyaret ettiği ada ülkesi, son yıllarda yılbaşı için popüler adreslerden biri haline geldi. Pasifik Okyanusu'nun ortasındaki Kiribati, dün yeni yıla giren ilk ülke oldu. Adı \"Kiribas\" diye okunan ülkede saatler gece yarısını gösterdiğinde, yerel adıyla Kiritimati olarak bilinen Noel Adası sakinleri yeni yılın ilk ışıklarını karşılamak için kayalık kıyıya indi.",
+          "source": "https://www.ntv.com.tr/dunya/galeri-dunyanin-en-az-ziyaret-edilen-ulkelerinden-biri-yilbasi-icin-populer-adreslerden-biri-haline-geldi-1758233"
         },
         {
-          "title": "Pakistan’da güvenlik noktasına terör saldırısı: 18 asker öldü",
-          "summary": "Pakistan ordusu, Belucistan eyaletindeki Noshki bölgesindeki bir güvenlik noktasına teröristler tarafından düzenlenen saldırı sonucu 18 askerin hayatını kaybettiğini, çıkan çatışma sonucu 13 teröristin ise etkisiz hale getirildiğini açıkladı. Bölgede daha önce yürütülen operasyonlarla birlikte etkisiz hale getirilen teröristlerin sayısının 23’e ulaştığı kaydedildi.",
-          "source": "https://www.hurriyet.com.tr/dunya/pakistanda-guvenlik-noktasina-teror-saldirisi-18-asker-oldu-43433684"
+          "title": "Trump ilk kez açıkladı! 'Evimi vuracaklardı'",
+          "summary": "ABD Başkanı Donald Trump, Küba'ya ait insansız hava araçlarının (İHA) Florida eyaletindeki Mar-a-Lago konutunu hedef alabileceğine ilişkin İsrail istihbaratı konusunda bilgilendirildiğini belirtti.",
+          "source": "https://www.hurriyet.com.tr/dunya/trump-ilk-kez-acikladi-evimi-vuracaklardi-43434195"
         },
         {
-          "title": "İran açıkladı… Hürmüz’de 4 petrol tankerinde patlama",
-          "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğu ve batısı ile Umman'a ait Ganem Adası'nın kuzeyinde gün içinde 4 petrol tankerinde patlama ve yangın meydana geldiğini duyurdu.",
-          "source": "https://www.hurriyet.com.tr/dunya/iran-acikladi-hurmuzde-4-petrol-tankerinde-patlama-43433683"
+          "title": "İngiltere'de \"dumansız nesil\" yasası yürürlükte. Ömür boyu sigara alamayacaklar",
+          "summary": "İngiltere'de 1 Ocak 2009 ve sonrasında doğanlara sigara ile tütün ürünlerinin satışını ömür boyu yasaklayan yasa bugün yürürlüğe girdi. İngiltere'de 1 Ocak 2009 ve sonrasında doğanların ömür boyu yasal olarak sigara satın alamayacağı yeni dönem bugün başladı. Nisan ayında kabul edilen yasa uyarınca dükkanların bu tarihte ve sonrasında doğanlara sigara, sarmalık tütün, tütün kağıdı ve bitkisel tütün ürünleri satması suç sayılıyor. Ancak yasa sigara içmenin kendisini cezalandırmıyor.",
+          "source": "https://www.ntv.com.tr/dunya/ingilterede-dumansiz-nesil-yasasi-yururlukte-omur-boyu-sigara-alamayacaklar-1758220"
         }
       ]
     },
@@ -124,48 +124,53 @@
       ]
     },
     "spor": {
-      "text": "Beşiktaş Kulübü Başkanı Serdal Adalı'dan yeni yıl mesajı!. Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu!. Real Madrid'e Courtois'dan kötü haber!. TFF Başkanı İbrahim Hacıosmanoğlu'ndan yeni yıl mesajı. Trabzonspor, Umut Nayir'in sözleşmesini feshetti. TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı. Mazraoui, Türkiye'yi reddetti! Gitmek istediği takım belli oldu.",
+      "text": "Melissa Vargas: 'Fenerbahçe'de yapacağımız daha çok şey var!'. Fenerbahçeli Asensio'ya talip çıktı! Resmi teklif yolda. Fenerbahçe’den Julio Enciso hamlesi! Emre Belözoğlu onay verdi. Okan Buruk'tan Galata'da dünyaya insanlık mesajı. Galatasaray'da İlkay Gündoğan'a İtalyan kancası!. Fenerbahçe'den 30 milyon Euro'luk teklif!. Beşiktaşlı yıldızlar Kadıköy'deki derbiyi unutmuyor!.",
       "items": [
         {
-          "title": "Beşiktaş Kulübü Başkanı Serdal Adalı'dan yeni yıl mesajı!",
-          "summary": "Beşiktaş Kulübü Başkanı Serdal Adalı, yeni yıl dolayısıyla mesaj yayımladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktas-kulubu-baskani-serdal-adalidan-yeni-yil-mesaji-43433740"
+          "title": "Melissa Vargas: 'Fenerbahçe'de yapacağımız daha çok şey var!'",
+          "summary": "Fenerbahçe Medicana'nın yıldızı Melissa Vargas, sarı-lacivertli kulübün hayatında büyük bir yer kapladığını ve burada kupalar kazanmaya odaklandığını söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/melissa-vargas-fenerbahcede-yapacagimiz-daha-cok-sey-var-43434286"
         },
         {
-          "title": "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu!",
-          "summary": "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu oldu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-43433636"
+          "title": "Fenerbahçeli Asensio'ya talip çıktı! Resmi teklif yolda",
+          "summary": "Fenerbahçe'de uzun süredir sakatlığı nedeniyle forma giyemeyen Marco Asensio, sahalara dönüşü ile beraber İspanya'ya transfer olabilir.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceli-asensioya-talip-cikti-resmi-teklif-yolda-43434288"
         },
         {
-          "title": "Real Madrid'e Courtois'dan kötü haber!",
-          "summary": "Real Madrid'de Thibaut Courtois, sakatlığı nedeniyle birkaç hafta sahalardan uzak kalacak.",
-          "source": "https://www.hurriyet.com.tr/sporarena/real-madride-courtoisdan-kotu-haber-43433629"
+          "title": "Fenerbahçe’den Julio Enciso hamlesi! Emre Belözoğlu onay verdi",
+          "summary": "Marco Asensio'nun sahalara dönüş sürecinin uzaması üzerine harekete geçen Fenerbahçe, Teknik Direktör Emre Belözoğlu'nun raporu doğrultusunda sürpriz bir ismi gündemine aldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-julio-enciso-hamlesi-emre-belozoglu-onay-verdi-43434193"
         },
         {
-          "title": "TFF Başkanı İbrahim Hacıosmanoğlu'ndan yeni yıl mesajı",
-          "summary": "TFF Başkanı İbrahim Hacıosmanoğlu, yeni yıl dolayısıyla mesaj yayımladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/tff-baskani-ibrahim-haciosmanoglundan-yeni-yil-mesaji-43433628"
+          "title": "Okan Buruk'tan Galata'da dünyaya insanlık mesajı",
+          "summary": "Galatasaray Teknik Direktörü Okan Buruk, Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde düzenlenen Filistin'e destek yürüyüşünde konuştu.",
+          "source": "https://www.hurriyet.com.tr/sporarena/okan-buruktan-galatada-dunyaya-insanlik-mesaji-43434155"
         },
         {
-          "title": "Trabzonspor, Umut Nayir'in sözleşmesini feshetti",
-          "summary": "Trabzonspor, Umut Nayir'in sözleşmesinin feshedildiğini resmen açıkladı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/trabzonspor-umut-nayirin-sozlesmesini-feshetti-43433537"
+          "title": "Galatasaray'da İlkay Gündoğan'a İtalyan kancası!",
+          "summary": "Galatasaray'ın tecrübeli oyuncusu İlkay Gündoğan için İtalya'dan sürpriz bir haber geldi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-ilkay-gundogana-italyan-kancasi-43434161"
         },
         {
-          "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
-          "summary": "Süper Lig'de 2026-27 sezonu ikinci transfer ve tescil dönemi öncesinde takım harcama limitleri güncellendi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi-43433535"
+          "title": "Fenerbahçe'den 30 milyon Euro'luk teklif!",
+          "summary": "Fenerbahçe, aradığı sol kanadı İtalya'da buldu. İşte ayrıntılar...",
+          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-30-milyon-euroluk-teklif-43434143"
         },
         {
-          "title": "Mazraoui, Türkiye'yi reddetti! Gitmek istediği takım belli oldu",
-          "summary": "Bir süredir adı Fenerbahçe ve Galatasaray ile anılan Manchester United'ın 29 yaşındaki Faslı savunmacısı Mazraoui, transfer dair tercihini yaptı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/mazraoui-turkiyeyi-reddetti-gitmek-istedigi-takim-belli-oldu-43433409"
+          "title": "Beşiktaşlı yıldızlar Kadıköy'deki derbiyi unutmuyor!",
+          "summary": "Beşiktaş bu sezon 3 farklı kulvarda 29 resmi maçta 20 galibiyet alırken oyuncular, derbi galibiyetini unutmuyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/besiktasli-yildizlar-kadikoydeki-derbiyi-unutmuyor-43433809"
         }
       ]
     },
     "teknoloji": {
-      "text": "150 bin 52 Togg yollarda. Yapay zeka devlerine siber saldırı. Google modellerinin kodu çalındı, Anthropic kurtuldu. Erzurumlu lise öğrencisinin oyun ve uygulamaları 6 kıtada kullanılıyor. Bakan Kacır: Türkiye, Milli Teknoloji Hamlesi ile yükselişini sürdürüyor. Google'a siber saldırı. Gemini modellerinin kodları ele geçirildi. Bir milyon makaleyi incelediler. Yapay zekada 2027 için dört çarpıcı öngörü. Yapay zeka uygulamasında şüpheli modül. Şirket varlığını doğruladı.",
+      "text": "Yapay zeka devinde sızıntı alarmı | Anthropic: Bazı hatalar bulduk. 150 bin 52 Togg yollarda. Yapay zeka devlerine siber saldırı. Google modellerinin kodu çalındı, Anthropic kurtuldu. Erzurumlu lise öğrencisinin oyun ve uygulamaları 6 kıtada kullanılıyor. Bakan Kacır: Türkiye, Milli Teknoloji Hamlesi ile yükselişini sürdürüyor. Google'a siber saldırı. Gemini modellerinin kodları ele geçirildi. Bir milyon makaleyi incelediler. Yapay zekada 2027 için dört çarpıcı öngörü.",
       "items": [
+        {
+          "title": "Yapay zeka devinde sızıntı alarmı | Anthropic: Bazı hatalar bulduk",
+          "summary": "Yapay zeka şirketi Anthropic, son bir haftada açıkladığı iki gizlilik ihlalinin ardından veri toplama yöntemlerini ve tedarikçi ilişkilerini denetleme kararı aldı. Yapay zeka dünyasının önde gelen şirketlerinden Anthropic, son bir hafta içinde iki ayrı gizlilik ihlali açıkladı. Şirket, veri toplama yöntemlerini ve tüm tedarikçi ilişkilerini denetleme kararı aldı.",
+          "source": "https://www.ntv.com.tr/teknoloji/yapay-zeka-devinde-sizinti-alarmi-anthropic-bazi-hatalar-bulduk-1758226"
+        },
         {
           "title": "150 bin 52 Togg yollarda",
           "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını duyurdu. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır Türkiye'nin yerli ve milli otomobili Togg'a ilişkin 2026 yılı üretim verilerini açıkladı. Sosyal medya hesabından yaptığı paylaşımda Togg'un Türkiye'nin gururu olduğunu belirten Kacır, \"2026'da 61 bin 222 Togg üretildi. Yollara çıkan Togg sayısı 150 bin 52'ye ulaştı.\" ifadelerini kullandı.",
@@ -195,11 +200,6 @@
           "title": "Bir milyon makaleyi incelediler. Yapay zekada 2027 için dört çarpıcı öngörü",
           "summary": "Bir milyon makaleyi inceleyen araştırmacılar, yapay zekanın 2027'de yol açabileceği dört büyük değişimi sıraladı. Yapay zekaya yönelik ilgi 2026 yılında yeni bir zirveye ulaştı. Teknolojinin yaygınlaşma hızı, kişisel bilgisayarların ve internetin geçmişteki yaygınlaşma hızını geride bıraktı. Peki yapay zeka alanında 2027'de dünyayı neler bekliyor? Bireyler ve şirketler bu değişime nasıl hazırlanabilir?",
           "source": "https://www.ntv.com.tr/teknoloji/galeri-bir-milyon-makaleyi-incelediler-yapay-zekada-2027-icin-dort-carpici-ongoru-1757690"
-        },
-        {
-          "title": "Yapay zeka uygulamasında şüpheli modül. Şirket varlığını doğruladı",
-          "summary": "Yapay zeka uygulaması Claude'un kullanıcıların bilgisayarlarından donanım bilgileri, IP adresleri ve klavye ile fare hareketlerine ilişkin veriler topladığı öne sürüldü. ABD merkezli yapay zeka şirketi Anthropic'in yapay zeka modeli Claude'un masaüstü uygulamasını kullanan bazı kişilerin bilgisayarlarından çeşitli sistem bilgilerini toplayan bir modül tespit edildiği iddia edildi.",
-          "source": "https://www.ntv.com.tr/teknoloji/yapay-zeka-uygulamasinda-supheli-modul-sirket-varligini-dogruladi-1757686"
         }
       ]
     },
@@ -244,8 +244,13 @@
       ]
     },
     "magazin": {
-      "text": "Oyun öncesi mola. Uyuşturucu soruşturması | Oyuncu Nilperi Şahinkaya hakkında takipsizlik kararı. Kıvanç Tatlıtuğ: Şan dersi alacağım. Gonca Vuslateri: Evlilikte saygı önemli. Rafet El Roman evleniyor. Düğün tarihi sene başında belli olacak. Bekar olduğumu nereden biliyorsun. Merve Dizdar'dan güldüren paylaşım: 5 dakikada çocuğunu uyutmuş gururlu bir anne.",
+      "text": "Dondurucu soğuğa aldırış etmedi. Oyun öncesi mola. Uyuşturucu soruşturması | Oyuncu Nilperi Şahinkaya hakkında takipsizlik kararı. Kıvanç Tatlıtuğ: Şan dersi alacağım. Gonca Vuslateri: Evlilikte saygı önemli. Rafet El Roman evleniyor. Düğün tarihi sene başında belli olacak. Bekar olduğumu nereden biliyorsun.",
       "items": [
+        {
+          "title": "Dondurucu soğuğa aldırış etmedi",
+          "summary": "ABD’li reality şov yıldızı Kylie Jenner, oyuncu sevgilisi Timothee Chalamet ile Colorado eyaletinin Aspen kentinde romantik bir akşam yemeğine çıktı.",
+          "source": "https://www.hurriyet.com.tr/dunya/dondurucu-soguga-aldiris-etmedi-43434058"
+        },
         {
           "title": "Oyun öncesi mola",
           "summary": "Engin Hepileri de önceki gün Zorlu Alışveriş Merkezi’ndeydi.",
@@ -275,11 +280,6 @@
           "title": "Bekar olduğumu nereden biliyorsun",
           "summary": "Ankara 2026 Yılın Enleri Ödül Töreni geçtiğimiz akşam Emrah Yılmaz’ın organizasyonuyla Hilton Garden Inn Ankara Gimat’ta gerçekleşti.",
           "source": "https://www.hurriyet.com.tr/kelebek/stil/bekar-oldugumu-nereden-biliyorsun-43424910"
-        },
-        {
-          "title": "Merve Dizdar'dan güldüren paylaşım: 5 dakikada çocuğunu uyutmuş gururlu bir anne",
-          "summary": "Masumlar Apartmanı dizisinde hayat verdiği Gülben karakteriyle adını geniş kitlelere duyuran Merve Dizdar, geçtiğimiz günlerde oğlu Metin’i kucağına alarak ilk kez anne olmanın mutluluğunu yaşadı.",
-          "source": "https://www.hurriyet.com.tr/kelebek/televizyon/merve-dizdardan-gulduren-paylasim-5-dakikada-cocugunu-uyutmus-gururlu-bir-anne-43422997"
         }
       ]
     }
