@@ -1,85 +1,85 @@
 {
   "app": "haber-saati",
   "version": 1,
-  "generatedAt": "2027-01-01T10:00:03.125Z",
+  "generatedAt": "2027-01-01T16:00:03.073Z",
   "categories": {
     "gundem": {
-      "text": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı. MHP’den Devlet Bahçeli’ye doğum günü kutlaması. Miçotakis, Fener Rum Patrikhanesi'nde yılın ilk ayinine katıldı. Minibüsü el frenini çekmeden bırakıp kaçtı: 3'üncü kez alkollü yakalandı. 4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı. Torununu kaybettiği yolda kendisi de yaralandı: Üst geçit yapılsın, millet kurtulsun. Bakan Ersoy, sahne sanatlarında 2026 yılının karnesini açıkladı.",
+      "text": "KAAN 1'i gören öğrencilerin sevinci. Cumhurbaşkanı Erdoğan'a memleketi Rize'de yoğun ilgi. Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi. Erkek arkadaşını boğarak öldürdü. İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi. Arkadaşını bıçaklayıp kaçtı: 2 gün önce camiye zarar verdiği iddia edildi. Arnavutköy'de betona çarpan otomobil otluk alana düştü: 2'si ağır 5 yaralı.",
       "items": [
         {
-          "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
-          "summary": "İstanbul'da Filistin'e destek için \"Herkes sussa biz susmayız\" sloganıyla yüz binlerce kişi, Galata Köprüsü'nde toplandı. Bilal Erdoğan, \"Biz yine Filistin'in yanındayız.\" dedi. İSTANBUL'DAN DÜNYAYA GAZZE MESAJI İstanbul'da bugün İsrail'in Gazze Şeridi'ndeki saldırılarına tepki göstermek ve Filistin halkıyla dayanışma amacıyla yürüyüş düzenlendi. Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında bu yıl 4.",
-          "source": "https://www.ntv.com.tr/turkiye/galeri-istanbuldan-dunyaya-gazze-mesaji-yuz-binlerce-kisi-galata-koprusunde-1758193"
+          "title": "KAAN 1'i gören öğrencilerin sevinci",
+          "summary": "Milli Muharip Uçak KAAN-1'in uçuşundan paylaşılan yeni görüntülerde ilkokul öğrencilerinin sevinci kameraya yansıdı. Türk Havacılık ve Uzay Sanayii A.Ş.'nin (TUSAŞ) sanal medya hesabından Milli Muharip Uçak KAAN-1'in ikinci uçuşundan yeni görüntüler yayınlandı. Paylaşılan uçuş görüntülerinde KAAN-1'in uçuşu ve uçuşu pistte takip eden mühendisler ve TUSAŞ çalışanları yer aldı. TUSAŞ'ın paylaşımında, \"Her uçuşta daha ileriye, daha yükseğe.",
+          "source": "https://www.ntv.com.tr/turkiye/kaan-1i-goren-ogrencilerin-sevinc-cigligi-1758308"
         },
         {
-          "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
-          "summary": "MHP, Genel Başkan Devlet Bahçeli'nin 79. yaş gününü kutladı. MHP Genel Başkanı Devlet Bahçeli'nin doğum gününe ilişkin olarak partisinin sosyal medya hesabında yeni bir mesaj yayınlandı. Paylaşımda, \"Doğum gününüz kutlu olsun Sayın Genel Başkanımız. Allah sizi başımızdan eksik etmesin.\" ifadelerine yer verildi. Bahçeli, bu sene 79'uncu yaşına girmiş oldu. OSMANİYE'DE DÜNYAYA GELDİ Bahçeli, 1948 yılında Osmaniye'de dünyaya geldi.",
-          "source": "https://www.ntv.com.tr/turkiye/mhpden-devlet-bahceliye-dogum-gunu-kutlamasi-1758253"
+          "title": "Cumhurbaşkanı Erdoğan'a memleketi Rize'de yoğun ilgi",
+          "summary": "Yeni yıl tatilini geçirmek üzere memleketi Rize'de bulunan Cumhurbaşkanı Recep Tayyip Erdoğan, cuma namazını kıldığı Sahil Camisi'nde vatandaşların yoğun ilgisiyle karşılaştı.",
+          "source": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogana-memleketi-rizede-yogun-ilgi-43434685"
         },
         {
-          "title": "Miçotakis, Fener Rum Patrikhanesi'nde yılın ilk ayinine katıldı",
-          "summary": "Yunanistan Başbakanı Kiryakos Miçotakis, Fener Rum Ortodoks Patrikhanesi'nde düzenlenen yılın ilk ayinine katıldı.",
-          "source": "https://www.hurriyet.com.tr/gundem/micotakis-fener-rum-patrikhanesinde-yilin-ilk-ayinine-katildi-43434379"
+          "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+          "summary": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi. Muradiye Kaymakamlığının sosyal medya hesaplarından yapılan açıklamada, ilçe genelindeki tüm resmi ve özel eğitim kurumlarının 4, 5, 6, 7 ve 8 Ocak tarihlerinde tatil edildiği belirtildi.",
+          "source": "https://www.ntv.com.tr/turkiye/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi-1758303"
         },
         {
-          "title": "Minibüsü el frenini çekmeden bırakıp kaçtı: 3'üncü kez alkollü yakalandı",
-          "summary": "Polisten yaya kaçarken el frenini unuttuğu minibüs otomobile çarpan Yusuf T., 100 metre sonra yakalandı. 1,00 promil alkollü sürücüye üç ayrı ihlalden 372 bin lira ceza uygulandı.",
-          "source": "https://www.hurriyet.com.tr/gundem/minibusu-el-frenini-cekmeden-birakip-kacti-3uncu-kez-alkollu-yakalandi-43434358"
+          "title": "Erkek arkadaşını boğarak öldürdü",
+          "summary": "Adana'da birlikte yaşadığı sevgilisini çıkan kavgada boğan kadın gözaltına alındı. Adana'nın Seyhan ilçesinde Şeyma V. ile 7 yıldır birlikte yaşadığı sevgilisi Mahmut Küçük arasında çıkan tartışma, kavgaya dönüştü. Kavga sırasında Şeyma V., Küçük’ü elleriyle boğdu. Nefessiz kalan Küçük bilincini kaybetti. Bir süre sonra bir akrabasını arayan Şeyma V., durumu anlattı. İhbar üzerine adrese sağlık ve polis ekipleri sevk edildi. Yapılan kontrolde Küçük’ün hayatını kaybettiği belirlendi.",
+          "source": "https://www.ntv.com.tr/turkiye/erkek-arkadasini-bogarak-oldurdu-1758304"
         },
         {
-          "title": "4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı",
-          "summary": "Aksaray'da 4’üncü kattan düşen Özge Koca'nın (18) ölümüne ilişkin soruşturmada tutuklanan ev sahibi arkadaşı Ekrem Ayalp'in (35) annesi B.A. gözaltına alındı. Olayın ardından mühürlenen kapıyı kırıp eve girdiği belirtilen B.A.’nın işlemlerinin sürdüğü bildirildi.",
-          "source": "https://www.hurriyet.com.tr/gundem/4uncu-kattan-dusen-ozge-kocanin-olumune-iliskin-sorusturmada-yeni-gelisme-muhurlu-eve-girdi-gozaltina-alindi-43434344"
+          "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+          "summary": "İstanbul'da yeni yılın ilk saatlerinde yasadışı silah imalatı ve ticaretine yönelik operasyonda, Tuzla'da gizli atölye deşifre edildi. 103 tabanca ele geçirildi 2 şüpheli gözaltına alındı. İstanbul İl Emniyet Müdürlüğü Organize Suçlarla Mücadele Şube Müdürlüğü polisleri, Anadolu Cumhuriyet Başsavcılığı tarafından yürütülen soruşturmada, İstihbarat Şube Müdürlüğü ile müşterek yürütülen çalışmalarda, Tuzla'da silah imalatı amacıyla kullanıldığı belirlenen bir depoya operasyon düzenlendi.",
+          "source": "https://www.ntv.com.tr/turkiye/istanbulda-silah-kacakcilarina-operasyonu-103-tabanca-ele-gecirildi-1758300"
         },
         {
-          "title": "Torununu kaybettiği yolda kendisi de yaralandı: Üst geçit yapılsın, millet kurtulsun",
-          "summary": "Diyarbakır'da hastane yolu üzerindeki caddede öğrencilerin ve yaşlıların karşıya geçmekte zorlandığını anlatan mahalle sakinleri, peş peşe yaşanan kazaların ardından yetkililere üst geçit çağrısında bulundu.",
-          "source": "https://www.hurriyet.com.tr/gundem/torununu-kaybettigi-yolda-kendisi-de-yaralandi-ust-gecit-yapilsin-millet-kurtulsun-43434311"
+          "title": "Arkadaşını bıçaklayıp kaçtı: 2 gün önce camiye zarar verdiği iddia edildi",
+          "summary": "Avcılar'da parkta kaldıkları öne sürülen iki arkadaş arasında çıkan tartışma bıçaklı kavgaya dönüştü. Sait K.'yi ağır yaralayan şüpheli kaçarken, mahalle sakinleri aynı kişinin 2 gün önce bir caminin mihrabındaki süslemelere ve korkuluklara zarar verdiğini iddia etti. Polis, şüpheliyi arıyor.",
+          "source": "https://www.hurriyet.com.tr/gundem/arkadasini-bicaklayip-kacti-2-gun-once-camiye-zarar-verdigi-iddia-edildi-43434643"
         },
         {
-          "title": "Bakan Ersoy, sahne sanatlarında 2026 yılının karnesini açıkladı",
-          "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Devlet Tiyatroları ile Devlet Opera ve Balesinin 2026 yılı çalışmalarına ilişkin verileri açıkladı. Devlet Tiyatroları 2025-2026 tiyatro sezonunda 1 milyon 684 bin 765 seyirciye ulaşırken Devlet Opera ve Balesi 2026 yılında gerçekleştirdiği 1.078 temsille 572 bin 265 sanatseveri ağırladı. Devlet Tiyatrolarının sahne sayısı 70’e, ödül sayısı 121’e yükselirken Anadolu Opera ve Bale Festivali, başladığı 2024 yılından bu yana 77 ile ulaştı.",
-          "source": "https://www.hurriyet.com.tr/gundem/bakan-ersoy-sahne-sanatlarinda-2026-yilinin-karnesini-acikladi-43434303"
+          "title": "Arnavutköy'de betona çarpan otomobil otluk alana düştü: 2'si ağır 5 yaralı",
+          "summary": "İstanbul Arnavutköy'de sürücüsünün direksiyon hakimiyetini kaybettiği otomobil yol kenarındaki betona çarptıktan sonra otluk alana düştü. Kazada yaralanan 5 kişi ambulansla hastaneye kaldırıldı. Yaralılardan 2'sinin hayati tehlikesinin bulunduğu öğrenildi.",
+          "source": "https://www.hurriyet.com.tr/gundem/arnavutkoyde-otomobil-otluk-alana-dustu-mahsur-kalanlarin-kurtarilmasi-icin-calisma-baslatildi-43434638"
         }
       ]
     },
     "dunya": {
-      "text": "Ateşkese rağmen saldırılar devam etti. Gazze'de bir günde 15 kişi öldü, Eisenkot tehdit etti. Kuzey Kore açıkladı: Yabancı ülkelerden yardım almıyoruz. ABD'den Türkiye açıklamasına düzeltme... 'Sehven hata yapıldı'. Oyunda gördü, gerçek hayatta da tarlaya indi. 200 hektar ekti ama kar edemedi. Dünyanın en az ziyaret edilen ülkelerinden biri, yılbaşı için popüler adreslerden biri haline geldi. Trump ilk kez açıkladı! 'Evimi vuracaklardı'. İngiltere'de \"dumansız nesil\" yasası yürürlükte. Ömür boyu sigara alamayacaklar.",
+      "text": "Gazze’de İsrail saldırılarındaki can kaybı 19’a yükseldi. Soğuk havaya aldırmadılar! 2027'yi denizde kutladılar. Çocukların sosyal medyaya erişimini sınırlama hamleleri 2026'da hız kazandı. Çin'den Küba'ya elektrik desteği. AB'de ilk: Yunanistan'dan sosyal medya kararı. Trump, 73 yıllık Soğuk Savaş yasasını geri getirdi. ABD'nin yeni hedefi! Milyarlarca dolarlık can simidine kıskaç.",
       "items": [
         {
-          "title": "Ateşkese rağmen saldırılar devam etti. Gazze'de bir günde 15 kişi öldü, Eisenkot tehdit etti",
-          "summary": "İsrail'in Gazze saldırılarında bir günde 15 kişi hayatını kaybetti. Ateşkesle ilgili tartışmalar büyürken İstanbul'da yüz binlerce kişi Filistin'e destek için Galata Köprüsü'ne yürüdü. İsrail ordusu, son 24 saatte Gazze Şeridi'nde düzenlediği saldırılarda 15 Filistinliyi katletti. İsrail ordusu, bugün Gazze Şeridi'nin orta kesimindeki Nusayrat Mülteci Kampı'nın kuzeybatısında sivil bir aracı hedef aldı, saldırıda üç Filistinli hayatını kaybetti.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-ateskese-ragmen-saldirilar-devam-etti-gazzede-bir-gunde-15-kisi-oldu-eisenkot-tehdit-etti-1758214"
+          "title": "Gazze’de İsrail saldırılarındaki can kaybı 19’a yükseldi",
+          "summary": "İsrail’in yeni yılın ilk saatlerinde Gazze Şeridi’ne düzenlediği hava saldırılarında hayatını kaybedenlerin sayısı 19’a yükseldi.",
+          "source": "https://www.hurriyet.com.tr/dunya/gazzede-israil-saldirilarindaki-can-kaybi-19a-yukseldi-43434677"
         },
         {
-          "title": "Kuzey Kore açıkladı: Yabancı ülkelerden yardım almıyoruz",
-          "summary": "Kuzey Kore lideri Kim Jong-un, savunma sanayisi konusunda başka ülkelerden yardım aldıkları yönündeki iddiaların gerçeği yansıtmadığını belirterek, \"Bizi karalamakla meşgul olan düşmanlar, olağanüstü askeri teknolojilerimizle ilgili haberleri duyduklarında, sanki birileri Kuzey Kore'ye yardım ediyormuş gibi konuşuyorlar. Bunun nedeni, teknolojilerimizi kabul etmekten korkmaları ya da sahip oldukları bilgilerin yanlış olmasıdır\" dedi.",
-          "source": "https://www.hurriyet.com.tr/dunya/kuzey-kore-acikladi-yabanci-ulkelerden-yardim-almiyoruz-43434365"
+          "title": "Soğuk havaya aldırmadılar! 2027'yi denizde kutladılar",
+          "summary": "Hollanda'da yeni yılın ilk gününde geleneksel denize girme etkinliği düzenlendi. Öte yandan Hollanda'da, havai fişek yasağının uygulandığı ilk yılbaşında 1 kişi öldü.",
+          "source": "https://www.hurriyet.com.tr/dunya/soguk-havaya-aldirmadilar-2027yi-denizde-kutladilar-43434655"
         },
         {
-          "title": "ABD'den Türkiye açıklamasına düzeltme... 'Sehven hata yapıldı'",
-          "summary": "ABD Büyükelçiliği, Türkiye'nin S-400 sistemlerine ilişkin açıklamasının ardından ABD Ankara Büyükelçisi Tom Barrack'ın paylaşımında hata yapıldığını duyurarak ifadeyi düzeltti.",
-          "source": "https://www.hurriyet.com.tr/dunya/abdden-turkiye-aciklamasina-duzeltme-sehven-hata-yapildi-43434315"
+          "title": "Çocukların sosyal medyaya erişimini sınırlama hamleleri 2026'da hız kazandı",
+          "summary": "Birçok ülke, sosyal medya platformlarına erişimini kısıtlamaya yönelik adımlarını 2026 yılında da sürdürdü. Yunanistan, erişim için yaş sınırı uygulayan ilk Avrupa Birliği (AB) ülkesi oldu. Yunanistan'da 15 yaş altı çocuklar için sosyal medya yasağı bugün itibarıyla yürürlüğe girdi. 1 Ocak 2013 veya sonrasında doğanlar yasaktan etkilenirken, yalnızca 31 Aralık 2012 ve daha önce doğanlar sosyal medyaya erişim hakkına sahip olacak.",
+          "source": "https://www.ntv.com.tr/dunya/cocuklarin-sosyal-medyaya-erisimini-sinirlama-hamleleri-2026da-hiz-kazandi-1758301"
         },
         {
-          "title": "Oyunda gördü, gerçek hayatta da tarlaya indi. 200 hektar ekti ama kar edemedi",
-          "summary": "Video oyunlarında çiftçiliğe merak salan gençler gerçek hayatta da tarlaya iniyor. Deneyimli çiftçilerse ağır maliyetler konusunda uyarıyor. Oyun kumandasını bırakıp gerçek traktörün direksiyonuna geçmek artık hayal değil. ABD'de American Farming ve Farming Simulator gibi aşırı gerçekçi video oyunlarına bağlanan gençler, hayatlarını kazanmak için gerçek çiftçiliğe soyunuyor. Üstelik bu hevesin arkasında çoğu zaman bir aile geleneği de yok.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-oyunda-gordu-gercek-hayatta-da-tarlaya-indi-200-hektar-ekti-ama-kar-edemedi-1758229"
+          "title": "Çin'den Küba'ya elektrik desteği",
+          "summary": "Çin, ABD'nin Küba'ya saldırısı sonrasında, halihazırda Washington'ın uyguladığı abluka nedeniyle enerji tedarikinde sıkıntılarla karşı karşıya olan ülkeye elektrik yardımını sürdüreceğini bildirdi.",
+          "source": "https://www.hurriyet.com.tr/dunya/cinden-kubaya-elektrik-destegi-43434627"
         },
         {
-          "title": "Dünyanın en az ziyaret edilen ülkelerinden biri, yılbaşı için popüler adreslerden biri haline geldi",
-          "summary": "Pasifik'in ortasında yer alan Kiribati, dünyada yeni seneye giren ilk ülke oldu. Normalde çok az kişinin ziyaret ettiği ada ülkesi, son yıllarda yılbaşı için popüler adreslerden biri haline geldi. Pasifik Okyanusu'nun ortasındaki Kiribati, dün yeni yıla giren ilk ülke oldu. Adı \"Kiribas\" diye okunan ülkede saatler gece yarısını gösterdiğinde, yerel adıyla Kiritimati olarak bilinen Noel Adası sakinleri yeni yılın ilk ışıklarını karşılamak için kayalık kıyıya indi.",
-          "source": "https://www.ntv.com.tr/dunya/galeri-dunyanin-en-az-ziyaret-edilen-ulkelerinden-biri-yilbasi-icin-populer-adreslerden-biri-haline-geldi-1758233"
+          "title": "AB'de ilk: Yunanistan'dan sosyal medya kararı",
+          "summary": "Yunanistan'da 15 yaş altı çocuklara sosyal medya yasağı, 1 Ocak itibarıyla yürürlüğe girdi. Yunanistan, böylece Facebook, Instagram ve TikTok gibi platformlara erişim için yaş sınırı uygulayan ilk Avrupa Birliği (AB) ülkesi oldu.",
+          "source": "https://www.hurriyet.com.tr/dunya/abde-ilk-yunanistandan-sosyal-medya-karari-43434626"
         },
         {
-          "title": "Trump ilk kez açıkladı! 'Evimi vuracaklardı'",
-          "summary": "ABD Başkanı Donald Trump, Küba'ya ait insansız hava araçlarının (İHA) Florida eyaletindeki Mar-a-Lago konutunu hedef alabileceğine ilişkin İsrail istihbaratı konusunda bilgilendirildiğini belirtti.",
-          "source": "https://www.hurriyet.com.tr/dunya/trump-ilk-kez-acikladi-evimi-vuracaklardi-43434195"
+          "title": "Trump, 73 yıllık Soğuk Savaş yasasını geri getirdi",
+          "summary": "ABD Başkanı Donald Trump, Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması ve bu çerçevede federal soruşturmalar başlatılması için kararname imzaladı. Hafta başı Havana'ya düzenlenen saldırının ardından Donald Trump'tan Küba'ya yönelik yeni bir hamle geldi. Trump, eski Başkan Dwight D. Eisenhower'ın görevde olduğu Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması ve bu çerçevede soruşturmalar başlatılması için kararname imzaladığını açıkladı.",
+          "source": "https://www.ntv.com.tr/dunya/trump-73-yillik-soguk-savas-yasasini-geri-getirdi-1758199"
         },
         {
-          "title": "İngiltere'de \"dumansız nesil\" yasası yürürlükte. Ömür boyu sigara alamayacaklar",
-          "summary": "İngiltere'de 1 Ocak 2009 ve sonrasında doğanlara sigara ile tütün ürünlerinin satışını ömür boyu yasaklayan yasa bugün yürürlüğe girdi. İngiltere'de 1 Ocak 2009 ve sonrasında doğanların ömür boyu yasal olarak sigara satın alamayacağı yeni dönem bugün başladı. Nisan ayında kabul edilen yasa uyarınca dükkanların bu tarihte ve sonrasında doğanlara sigara, sarmalık tütün, tütün kağıdı ve bitkisel tütün ürünleri satması suç sayılıyor. Ancak yasa sigara içmenin kendisini cezalandırmıyor.",
-          "source": "https://www.ntv.com.tr/dunya/ingilterede-dumansiz-nesil-yasasi-yururlukte-omur-boyu-sigara-alamayacaklar-1758220"
+          "title": "ABD'nin yeni hedefi! Milyarlarca dolarlık can simidine kıskaç",
+          "summary": "ABD, Küba ekonomisinin en kritik döviz kaynaklarından birini kıskaca aldı. Trump yönetimi, yaptırımlar ve diplomatik baskılarla Havana'nın uluslararası gelir kapısı kapatmaya çalışıyor.",
+          "source": "https://www.hurriyet.com.tr/dunya/abdnin-yeni-hedefi-milyarlarca-dolarlik-can-simidine-kiskac-43434582"
         }
       ]
     },
@@ -124,42 +124,42 @@
       ]
     },
     "spor": {
-      "text": "Melissa Vargas: 'Fenerbahçe'de yapacağımız daha çok şey var!'. Fenerbahçeli Asensio'ya talip çıktı! Resmi teklif yolda. Fenerbahçe’den Julio Enciso hamlesi! Emre Belözoğlu onay verdi. Okan Buruk'tan Galata'da dünyaya insanlık mesajı. Galatasaray'da İlkay Gündoğan'a İtalyan kancası!. Fenerbahçe'den 30 milyon Euro'luk teklif!. Beşiktaşlı yıldızlar Kadıköy'deki derbiyi unutmuyor!.",
+      "text": "Kojo Oppong: 'Süper Kupa’yı kazanmak istiyoruz!'. Sergej Jakirovic açıkladı! Hull City'de Robinio Vaz kayıplara karıştı. Richarlison, Trabzon'a vardı!. Galatasaray transferde gözünü alt liglere çevirdi!. NBA efsanesi David Stern'ün hayali gerçeğe dönüşüyor: NBA Europe. Galatasaray, Osimhen'in yanına 19'luk golcü getiriyor!. Fenerbahçeli Asensio'ya talip çıktı! Resmi teklif yolda.",
       "items": [
         {
-          "title": "Melissa Vargas: 'Fenerbahçe'de yapacağımız daha çok şey var!'",
-          "summary": "Fenerbahçe Medicana'nın yıldızı Melissa Vargas, sarı-lacivertli kulübün hayatında büyük bir yer kapladığını ve burada kupalar kazanmaya odaklandığını söyledi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/melissa-vargas-fenerbahcede-yapacagimiz-daha-cok-sey-var-43434286"
+          "title": "Kojo Oppong: 'Süper Kupa’yı kazanmak istiyoruz!'",
+          "summary": "Fenerbahçe’nin savunma oyuncusu Kojo Oppong, geçen sezon olduğu gibi bu sezon da Turkcell Süper Kupa’yı kazanmak istediklerini ve bu rüyalarının gerçekleşmeleri adına çalışacaklarını söyledi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/kojo-oppong-super-kupayi-kazanmak-istiyoruz-43434636"
+        },
+        {
+          "title": "Sergej Jakirovic açıkladı! Hull City'de Robinio Vaz kayıplara karıştı",
+          "summary": "Hull City Teknik Direktörü Sergej Jakirovic, Robinio Vaz'ı 19 Aralık'tan bu yana görmediğini açıkladı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/sergej-jakirovic-acikladi-hull-cityde-robinio-vaz-kayiplara-karisti-43434547"
+        },
+        {
+          "title": "Richarlison, Trabzon'a vardı!",
+          "summary": "Trabzonspor, Brezilyalı yıldız Richarlison'u şehre getirdi.",
+          "source": "https://www.hurriyet.com.tr/sporarena/richarlison-trabzona-vardi-43434513"
+        },
+        {
+          "title": "Galatasaray transferde gözünü alt liglere çevirdi!",
+          "summary": "Ara transfer dönemi için çalışmalarını sürdüren Galatasaray'da arayışlar sürüyor. Sarı kırmızılılar, özellikle alt liglerden genç futbolcularla da ilgileniyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-transferde-gozunu-alt-liglere-cevirdi-43434506"
+        },
+        {
+          "title": "NBA efsanesi David Stern'ün hayali gerçeğe dönüşüyor: NBA Europe",
+          "summary": "NBA'i bir Amerikan basketbol liginden dünyanın en güçlü spor markalarından birine dönüştüren efsanevi başkan David Stern'ün uzun yıllar önce gündeme getirdiği NBA'in Avrupa'ya açılması fikri, bugün çok daha büyük ve kapsamlı bir projeye dönüşmüş durumda. Adam Silver yönetimindeki NBA, FIBA iş birliğiyle Avrupa basketbolunun geleceğini şekillendirecek yeni organizasyonunu bu yıl hayata geçirmeye hazırlanıyor.",
+          "source": "https://www.hurriyet.com.tr/sporarena/nba-efsanesi-david-sternun-hayali-gercege-donusuyor-nba-europe-43434495"
+        },
+        {
+          "title": "Galatasaray, Osimhen'in yanına 19'luk golcü getiriyor!",
+          "summary": "Galatasaray, hücum rotasyonunu genişletmek isterken, gündemine yeni bir isim aldı.",
+          "source": "https://www.hurriyet.com.tr/sporarena/galatasaray-osimhenin-yanina-19luk-golcu-getiriyor-43434473"
         },
         {
           "title": "Fenerbahçeli Asensio'ya talip çıktı! Resmi teklif yolda",
           "summary": "Fenerbahçe'de uzun süredir sakatlığı nedeniyle forma giyemeyen Marco Asensio, sahalara dönüşü ile beraber İspanya'ya transfer olabilir.",
           "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceli-asensioya-talip-cikti-resmi-teklif-yolda-43434288"
-        },
-        {
-          "title": "Fenerbahçe’den Julio Enciso hamlesi! Emre Belözoğlu onay verdi",
-          "summary": "Marco Asensio'nun sahalara dönüş sürecinin uzaması üzerine harekete geçen Fenerbahçe, Teknik Direktör Emre Belözoğlu'nun raporu doğrultusunda sürpriz bir ismi gündemine aldı.",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-julio-enciso-hamlesi-emre-belozoglu-onay-verdi-43434193"
-        },
-        {
-          "title": "Okan Buruk'tan Galata'da dünyaya insanlık mesajı",
-          "summary": "Galatasaray Teknik Direktörü Okan Buruk, Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde düzenlenen Filistin'e destek yürüyüşünde konuştu.",
-          "source": "https://www.hurriyet.com.tr/sporarena/okan-buruktan-galatada-dunyaya-insanlik-mesaji-43434155"
-        },
-        {
-          "title": "Galatasaray'da İlkay Gündoğan'a İtalyan kancası!",
-          "summary": "Galatasaray'ın tecrübeli oyuncusu İlkay Gündoğan için İtalya'dan sürpriz bir haber geldi.",
-          "source": "https://www.hurriyet.com.tr/sporarena/galatasarayda-ilkay-gundogana-italyan-kancasi-43434161"
-        },
-        {
-          "title": "Fenerbahçe'den 30 milyon Euro'luk teklif!",
-          "summary": "Fenerbahçe, aradığı sol kanadı İtalya'da buldu. İşte ayrıntılar...",
-          "source": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-30-milyon-euroluk-teklif-43434143"
-        },
-        {
-          "title": "Beşiktaşlı yıldızlar Kadıköy'deki derbiyi unutmuyor!",
-          "summary": "Beşiktaş bu sezon 3 farklı kulvarda 29 resmi maçta 20 galibiyet alırken oyuncular, derbi galibiyetini unutmuyor.",
-          "source": "https://www.hurriyet.com.tr/sporarena/besiktasli-yildizlar-kadikoydeki-derbiyi-unutmuyor-43433809"
         }
       ]
     },
